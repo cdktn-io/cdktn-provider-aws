@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -16,7 +16,7 @@ export interface TimestreaminfluxdbDbClusterConfig extends cdktn.TerraformMetaAr
   * The amount of storage to allocate for your DB storage type in GiB (gibibytes).
   * 					This field is forbidden for InfluxDB V3 clusters (when using an InfluxDB V3 db parameter group).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#allocated_storage TimestreaminfluxdbDbCluster#allocated_storage}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#allocated_storage TimestreaminfluxdbDbCluster#allocated_storage}
   */
   readonly allocatedStorage?: number;
   /**
@@ -27,21 +27,22 @@ export interface TimestreaminfluxdbDbClusterConfig extends cdktn.TerraformMetaAr
   * 					influx_auth_parameters_secret_arn attribute. This field is forbidden for InfluxDB V3 clusters
   * 					(when using an InfluxDB V3 db parameter group).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#bucket TimestreaminfluxdbDbCluster#bucket}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#bucket TimestreaminfluxdbDbCluster#bucket}
   */
   readonly bucket?: string;
   /**
   * The Timestream for InfluxDB DB instance type to run InfluxDB on.
+  * 					Required unless the restore block is configured, in which case it is inherited from the backup.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#db_instance_type TimestreaminfluxdbDbCluster#db_instance_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#db_instance_type TimestreaminfluxdbDbCluster#db_instance_type}
   */
-  readonly dbInstanceType: string;
+  readonly dbInstanceType?: string;
   /**
   * The ID of the DB parameter group to assign to your DB cluster. 
   * 					DB parameter groups specify how the database is configured. For example, DB parameter groups 
   * 					can specify the limit for query concurrency.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#db_parameter_group_identifier TimestreaminfluxdbDbCluster#db_parameter_group_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#db_parameter_group_identifier TimestreaminfluxdbDbCluster#db_parameter_group_identifier}
   */
   readonly dbParameterGroupIdentifier?: string;
   /**
@@ -50,21 +51,21 @@ export interface TimestreaminfluxdbDbClusterConfig extends cdktn.TerraformMetaAr
   * 					to your workloads requirements: Influx IO Included 3000 IOPS, Influx IO Included 12000 IOPS, 
   * 					Influx IO Included 16000 IOPS.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#db_storage_type TimestreaminfluxdbDbCluster#db_storage_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#db_storage_type TimestreaminfluxdbDbCluster#db_storage_type}
   */
   readonly dbStorageType?: string;
   /**
   * Specifies the type of cluster to create. This field is forbidden for InfluxDB V3 clusters
   * 					(when using an InfluxDB V3 db parameter group).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#deployment_type TimestreaminfluxdbDbCluster#deployment_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#deployment_type TimestreaminfluxdbDbCluster#deployment_type}
   */
   readonly deploymentType?: string;
   /**
   * Specifies the behavior of failure recovery when the primary node of the cluster
   * 					fails.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#failover_mode TimestreaminfluxdbDbCluster#failover_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#failover_mode TimestreaminfluxdbDbCluster#failover_mode}
   */
   readonly failoverMode?: string;
   /**
@@ -73,7 +74,7 @@ export interface TimestreaminfluxdbDbClusterConfig extends cdktn.TerraformMetaAr
   * 					prefix included in the endpoint. DB cluster names must be unique per customer 
   * 					and per region.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#name TimestreaminfluxdbDbCluster#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#name TimestreaminfluxdbDbCluster#name}
   */
   readonly name: string;
   /**
@@ -81,7 +82,7 @@ export interface TimestreaminfluxdbDbClusterConfig extends cdktn.TerraformMetaAr
   * 					IPV4, which can communicate over IPv4 protocol only, or DUAL, which can communicate 
   * 					over both IPv4 and IPv6 protocols.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#network_type TimestreaminfluxdbDbCluster#network_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#network_type TimestreaminfluxdbDbCluster#network_type}
   */
   readonly networkType?: string;
   /**
@@ -91,7 +92,7 @@ export interface TimestreaminfluxdbDbClusterConfig extends cdktn.TerraformMetaAr
   * 					influx_auth_parameters_secret_arn attribute. This field is forbidden for InfluxDB V3 clusters
   * 					(when using an InfluxDB V3 db parameter group).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#organization TimestreaminfluxdbDbCluster#organization}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#organization TimestreaminfluxdbDbCluster#organization}
   */
   readonly organization?: string;
   /**
@@ -102,29 +103,29 @@ export interface TimestreaminfluxdbDbClusterConfig extends cdktn.TerraformMetaAr
   * 					influx_auth_parameters_secret_arn attribute. This field is forbidden for InfluxDB V3 clusters
   * 					(when using an InfluxDB V3 db parameter group) as the AWS API rejects it.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#password TimestreaminfluxdbDbCluster#password}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#password TimestreaminfluxdbDbCluster#password}
   */
   readonly password?: string;
   /**
   * The port number on which InfluxDB accepts connections.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#port TimestreaminfluxdbDbCluster#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#port TimestreaminfluxdbDbCluster#port}
   */
   readonly port?: number;
   /**
   * Configures the Timestream for InfluxDB cluster with a public IP to facilitate access.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#publicly_accessible TimestreaminfluxdbDbCluster#publicly_accessible}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#publicly_accessible TimestreaminfluxdbDbCluster#publicly_accessible}
   */
   readonly publiclyAccessible?: boolean | cdktn.IResolvable;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#region TimestreaminfluxdbDbCluster#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#region TimestreaminfluxdbDbCluster#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#tags TimestreaminfluxdbDbCluster#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#tags TimestreaminfluxdbDbCluster#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
@@ -135,52 +136,278 @@ export interface TimestreaminfluxdbDbClusterConfig extends cdktn.TerraformMetaAr
   * 					this argument will be stored in the secret referred to by the influx_auth_parameters_secret_arn
   * 					attribute. This field is forbidden for InfluxDB V3 clusters (when using an InfluxDB V3 db parameter group).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#username TimestreaminfluxdbDbCluster#username}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#username TimestreaminfluxdbDbCluster#username}
   */
   readonly username?: string;
   /**
   * A list of VPC security group IDs to associate with the Timestream for InfluxDB cluster.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#vpc_security_group_ids TimestreaminfluxdbDbCluster#vpc_security_group_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#vpc_security_group_ids TimestreaminfluxdbDbCluster#vpc_security_group_ids}
   */
-  readonly vpcSecurityGroupIds: string[];
+  readonly vpcSecurityGroupIds?: string[];
   /**
   * A list of VPC subnet IDs to associate with the DB cluster. Provide at least 
   * 					two VPC subnet IDs in different availability zones when deploying with a Multi-AZ standby.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#vpc_subnet_ids TimestreaminfluxdbDbCluster#vpc_subnet_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#vpc_subnet_ids TimestreaminfluxdbDbCluster#vpc_subnet_ids}
   */
-  readonly vpcSubnetIds: string[];
+  readonly vpcSubnetIds?: string[];
+  /**
+  * db_backup_configuration block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#db_backup_configuration TimestreaminfluxdbDbCluster#db_backup_configuration}
+  */
+  readonly dbBackupConfiguration?: TimestreaminfluxdbDbClusterDbBackupConfiguration[] | cdktn.IResolvable;
   /**
   * log_delivery_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#log_delivery_configuration TimestreaminfluxdbDbCluster#log_delivery_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#log_delivery_configuration TimestreaminfluxdbDbCluster#log_delivery_configuration}
   */
   readonly logDeliveryConfiguration?: TimestreaminfluxdbDbClusterLogDeliveryConfiguration[] | cdktn.IResolvable;
   /**
   * maintenance_schedule block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#maintenance_schedule TimestreaminfluxdbDbCluster#maintenance_schedule}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#maintenance_schedule TimestreaminfluxdbDbCluster#maintenance_schedule}
   */
   readonly maintenanceSchedule?: TimestreaminfluxdbDbClusterMaintenanceSchedule[] | cdktn.IResolvable;
   /**
+  * restore block
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#restore TimestreaminfluxdbDbCluster#restore}
+  */
+  readonly restore?: TimestreaminfluxdbDbClusterRestore[] | cdktn.IResolvable;
+  /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#timeouts TimestreaminfluxdbDbCluster#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#timeouts TimestreaminfluxdbDbCluster#timeouts}
   */
   readonly timeouts?: TimestreaminfluxdbDbClusterTimeouts;
+}
+export interface TimestreaminfluxdbDbClusterDbBackupConfiguration {
+  /**
+  * A cron expression defining the backup schedule. Required when type is CUSTOM_SCHEDULE.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#custom_schedule TimestreaminfluxdbDbCluster#custom_schedule}
+  */
+  readonly customSchedule?: string;
+  /**
+  * Whether this automated backup configuration is enabled.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#enabled TimestreaminfluxdbDbCluster#enabled}
+  */
+  readonly enabled: boolean | cdktn.IResolvable;
+  /**
+  * The number of days to retain automated backups. Valid values are 1 to 365.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#retention_days TimestreaminfluxdbDbCluster#retention_days}
+  */
+  readonly retentionDays: number;
+  /**
+  * The automated backup schedule type. Valid values are HOURLY, DAILY, WEEKLY, MONTHLY, CUSTOM_SCHEDULE, and CONTINUOUS.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#type TimestreaminfluxdbDbCluster#type}
+  */
+  readonly type: string;
+}
+
+export function timestreaminfluxdbDbClusterDbBackupConfigurationToTerraform(struct?: TimestreaminfluxdbDbClusterDbBackupConfiguration | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    custom_schedule: cdktn.stringToTerraform(struct!.customSchedule),
+    enabled: cdktn.booleanToTerraform(struct!.enabled),
+    retention_days: cdktn.numberToTerraform(struct!.retentionDays),
+    type: cdktn.stringToTerraform(struct!.type),
+  }
+}
+
+
+export function timestreaminfluxdbDbClusterDbBackupConfigurationToHclTerraform(struct?: TimestreaminfluxdbDbClusterDbBackupConfiguration | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    custom_schedule: {
+      value: cdktn.stringToHclTerraform(struct!.customSchedule),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    enabled: {
+      value: cdktn.booleanToHclTerraform(struct!.enabled),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "boolean",
+    },
+    retention_days: {
+      value: cdktn.numberToHclTerraform(struct!.retentionDays),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "number",
+    },
+    type: {
+      value: cdktn.stringToHclTerraform(struct!.type),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class TimestreaminfluxdbDbClusterDbBackupConfigurationOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): TimestreaminfluxdbDbClusterDbBackupConfiguration | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._customSchedule !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.customSchedule = this._customSchedule;
+    }
+    if (this._enabled !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.enabled = this._enabled;
+    }
+    if (this._retentionDays !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.retentionDays = this._retentionDays;
+    }
+    if (this._type !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.type = this._type;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: TimestreaminfluxdbDbClusterDbBackupConfiguration | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._customSchedule = undefined;
+      this._enabled = undefined;
+      this._retentionDays = undefined;
+      this._type = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._customSchedule = value.customSchedule;
+      this._enabled = value.enabled;
+      this._retentionDays = value.retentionDays;
+      this._type = value.type;
+    }
+  }
+
+  // custom_schedule - computed: false, optional: true, required: false
+  private _customSchedule?: string; 
+  public get customSchedule() {
+    return this.getStringAttribute('custom_schedule');
+  }
+  public set customSchedule(value: string) {
+    this._customSchedule = value;
+  }
+  public resetCustomSchedule() {
+    this._customSchedule = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get customScheduleInput() {
+    return this._customSchedule;
+  }
+
+  // enabled - computed: false, optional: false, required: true
+  private _enabled?: boolean | cdktn.IResolvable; 
+  public get enabled() {
+    return this.getBooleanAttribute('enabled');
+  }
+  public set enabled(value: boolean | cdktn.IResolvable) {
+    this._enabled = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get enabledInput() {
+    return this._enabled;
+  }
+
+  // retention_days - computed: false, optional: false, required: true
+  private _retentionDays?: number; 
+  public get retentionDays() {
+    return this.getNumberAttribute('retention_days');
+  }
+  public set retentionDays(value: number) {
+    this._retentionDays = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get retentionDaysInput() {
+    return this._retentionDays;
+  }
+
+  // type - computed: false, optional: false, required: true
+  private _type?: string; 
+  public get type() {
+    return this.getStringAttribute('type');
+  }
+  public set type(value: string) {
+    this._type = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get typeInput() {
+    return this._type;
+  }
+}
+
+export class TimestreaminfluxdbDbClusterDbBackupConfigurationList extends cdktn.ComplexList {
+  public internalValue? : TimestreaminfluxdbDbClusterDbBackupConfiguration[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): TimestreaminfluxdbDbClusterDbBackupConfigurationOutputReference {
+    return new TimestreaminfluxdbDbClusterDbBackupConfigurationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
 }
 export interface TimestreaminfluxdbDbClusterLogDeliveryConfigurationS3Configuration {
   /**
   * The name of the S3 bucket to deliver logs to.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#bucket_name TimestreaminfluxdbDbCluster#bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#bucket_name TimestreaminfluxdbDbCluster#bucket_name}
   */
   readonly bucketName: string;
   /**
   * Indicates whether log delivery to the S3 bucket is enabled.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#enabled TimestreaminfluxdbDbCluster#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#enabled TimestreaminfluxdbDbCluster#enabled}
   */
   readonly enabled: boolean | cdktn.IResolvable;
 }
@@ -321,7 +548,7 @@ export interface TimestreaminfluxdbDbClusterLogDeliveryConfiguration {
   /**
   * s3_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#s3_configuration TimestreaminfluxdbDbCluster#s3_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#s3_configuration TimestreaminfluxdbDbCluster#s3_configuration}
   */
   readonly s3Configuration?: TimestreaminfluxdbDbClusterLogDeliveryConfigurationS3Configuration[] | cdktn.IResolvable;
 }
@@ -441,14 +668,14 @@ export interface TimestreaminfluxdbDbClusterMaintenanceSchedule {
   * 								Day must be one of Mon, Tue, Wed, Thu, Fri, Sat, or Sun. Provide an empty
   * 								string to let the system choose a window.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#preferred_maintenance_window TimestreaminfluxdbDbCluster#preferred_maintenance_window}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#preferred_maintenance_window TimestreaminfluxdbDbCluster#preferred_maintenance_window}
   */
   readonly preferredMaintenanceWindow: string;
   /**
   * The IANA timezone identifier for the maintenance window. For
   * 								example, America/New_York or UTC.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#timezone TimestreaminfluxdbDbCluster#timezone}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#timezone TimestreaminfluxdbDbCluster#timezone}
   */
   readonly timezone: string;
 }
@@ -585,23 +812,208 @@ export class TimestreaminfluxdbDbClusterMaintenanceScheduleList extends cdktn.Co
     return new TimestreaminfluxdbDbClusterMaintenanceScheduleOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
   }
 }
+export interface TimestreaminfluxdbDbClusterRestore {
+  /**
+  * Whether to restore to a new resource (NEW_RESOURCE, the default) or replace an existing resource (REPLACE_EXISTING).
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#restore_mode TimestreaminfluxdbDbCluster#restore_mode}
+  */
+  readonly restoreMode?: string;
+  /**
+  * The point in time to restore to, in RFC3339 format. Only applies to CONTINUOUS backups.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#restore_to_time TimestreaminfluxdbDbCluster#restore_to_time}
+  */
+  readonly restoreToTime?: string;
+  /**
+  * The identifier of the backup to restore from.
+  *
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#source_db_backup_id TimestreaminfluxdbDbCluster#source_db_backup_id}
+  */
+  readonly sourceDbBackupId: string;
+}
+
+export function timestreaminfluxdbDbClusterRestoreToTerraform(struct?: TimestreaminfluxdbDbClusterRestore | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  return {
+    restore_mode: cdktn.stringToTerraform(struct!.restoreMode),
+    restore_to_time: cdktn.stringToTerraform(struct!.restoreToTime),
+    source_db_backup_id: cdktn.stringToTerraform(struct!.sourceDbBackupId),
+  }
+}
+
+
+export function timestreaminfluxdbDbClusterRestoreToHclTerraform(struct?: TimestreaminfluxdbDbClusterRestore | cdktn.IResolvable): any {
+  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
+  if (cdktn.isComplexElement(struct)) {
+    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
+  }
+  const attrs = {
+    restore_mode: {
+      value: cdktn.stringToHclTerraform(struct!.restoreMode),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    restore_to_time: {
+      value: cdktn.stringToHclTerraform(struct!.restoreToTime),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    source_db_backup_id: {
+      value: cdktn.stringToHclTerraform(struct!.sourceDbBackupId),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+  };
+
+  // remove undefined attributes
+  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
+}
+
+export class TimestreaminfluxdbDbClusterRestoreOutputReference extends cdktn.ComplexObject {
+  private isEmptyObject = false;
+  private resolvableValue?: cdktn.IResolvable;
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param complexObjectIndex the index of this item in the list
+  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
+    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
+  }
+
+  public get internalValue(): TimestreaminfluxdbDbClusterRestore | cdktn.IResolvable | undefined {
+    if (this.resolvableValue) {
+      return this.resolvableValue;
+    }
+    let hasAnyValues = this.isEmptyObject;
+    const internalValueResult: any = {};
+    if (this._restoreMode !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.restoreMode = this._restoreMode;
+    }
+    if (this._restoreToTime !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.restoreToTime = this._restoreToTime;
+    }
+    if (this._sourceDbBackupId !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.sourceDbBackupId = this._sourceDbBackupId;
+    }
+    return hasAnyValues ? internalValueResult : undefined;
+  }
+
+  public set internalValue(value: TimestreaminfluxdbDbClusterRestore | cdktn.IResolvable | undefined) {
+    if (value === undefined) {
+      this.isEmptyObject = false;
+      this.resolvableValue = undefined;
+      this._restoreMode = undefined;
+      this._restoreToTime = undefined;
+      this._sourceDbBackupId = undefined;
+    }
+    else if (cdktn.Tokenization.isResolvable(value)) {
+      this.isEmptyObject = false;
+      this.resolvableValue = value;
+    }
+    else {
+      this.isEmptyObject = Object.keys(value).length === 0;
+      this.resolvableValue = undefined;
+      this._restoreMode = value.restoreMode;
+      this._restoreToTime = value.restoreToTime;
+      this._sourceDbBackupId = value.sourceDbBackupId;
+    }
+  }
+
+  // restore_mode - computed: false, optional: true, required: false
+  private _restoreMode?: string; 
+  public get restoreMode() {
+    return this.getStringAttribute('restore_mode');
+  }
+  public set restoreMode(value: string) {
+    this._restoreMode = value;
+  }
+  public resetRestoreMode() {
+    this._restoreMode = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get restoreModeInput() {
+    return this._restoreMode;
+  }
+
+  // restore_to_time - computed: false, optional: true, required: false
+  private _restoreToTime?: string; 
+  public get restoreToTime() {
+    return this.getStringAttribute('restore_to_time');
+  }
+  public set restoreToTime(value: string) {
+    this._restoreToTime = value;
+  }
+  public resetRestoreToTime() {
+    this._restoreToTime = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get restoreToTimeInput() {
+    return this._restoreToTime;
+  }
+
+  // source_db_backup_id - computed: false, optional: false, required: true
+  private _sourceDbBackupId?: string; 
+  public get sourceDbBackupId() {
+    return this.getStringAttribute('source_db_backup_id');
+  }
+  public set sourceDbBackupId(value: string) {
+    this._sourceDbBackupId = value;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get sourceDbBackupIdInput() {
+    return this._sourceDbBackupId;
+  }
+}
+
+export class TimestreaminfluxdbDbClusterRestoreList extends cdktn.ComplexList {
+  public internalValue? : TimestreaminfluxdbDbClusterRestore[] | cdktn.IResolvable
+
+  /**
+  * @param terraformResource The parent resource
+  * @param terraformAttribute The attribute on the parent resource this class is referencing
+  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
+  */
+  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
+    super(terraformResource, terraformAttribute, wrapsSet);
+  }
+
+  /**
+  * @param index the index of the item to return
+  */
+  public get(index: number): TimestreaminfluxdbDbClusterRestoreOutputReference {
+    return new TimestreaminfluxdbDbClusterRestoreOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
+  }
+}
 export interface TimestreaminfluxdbDbClusterTimeouts {
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#create TimestreaminfluxdbDbCluster#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#create TimestreaminfluxdbDbCluster#create}
   */
   readonly create?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Setting a timeout for a Delete operation is only applicable if changes are saved into state before the destroy operation occurs.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#delete TimestreaminfluxdbDbCluster#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#delete TimestreaminfluxdbDbCluster#delete}
   */
   readonly delete?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#update TimestreaminfluxdbDbCluster#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#update TimestreaminfluxdbDbCluster#update}
   */
   readonly update?: string;
 }
@@ -753,7 +1165,7 @@ export class TimestreaminfluxdbDbClusterTimeoutsOutputReference extends cdktn.Co
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster aws_timestreaminfluxdb_db_cluster}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster aws_timestreaminfluxdb_db_cluster}
 */
 export class TimestreaminfluxdbDbCluster extends cdktn.TerraformResource {
 
@@ -769,7 +1181,7 @@ export class TimestreaminfluxdbDbCluster extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a TimestreaminfluxdbDbCluster resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the TimestreaminfluxdbDbCluster to import
-  * @param importFromId The id of the existing TimestreaminfluxdbDbCluster that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing TimestreaminfluxdbDbCluster that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the TimestreaminfluxdbDbCluster to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -781,7 +1193,7 @@ export class TimestreaminfluxdbDbCluster extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/timestreaminfluxdb_db_cluster aws_timestreaminfluxdb_db_cluster} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_cluster aws_timestreaminfluxdb_db_cluster} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -792,7 +1204,7 @@ export class TimestreaminfluxdbDbCluster extends cdktn.TerraformResource {
       terraformResourceType: 'aws_timestreaminfluxdb_db_cluster',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -821,8 +1233,10 @@ export class TimestreaminfluxdbDbCluster extends cdktn.TerraformResource {
     this._username = config.username;
     this._vpcSecurityGroupIds = config.vpcSecurityGroupIds;
     this._vpcSubnetIds = config.vpcSubnetIds;
+    this._dbBackupConfiguration.internalValue = config.dbBackupConfiguration;
     this._logDeliveryConfiguration.internalValue = config.logDeliveryConfiguration;
     this._maintenanceSchedule.internalValue = config.maintenanceSchedule;
+    this._restore.internalValue = config.restore;
     this._timeouts.internalValue = config.timeouts;
   }
 
@@ -830,7 +1244,7 @@ export class TimestreaminfluxdbDbCluster extends cdktn.TerraformResource {
   // ATTRIBUTES
   // ==========
 
-  // allocated_storage - computed: false, optional: true, required: false
+  // allocated_storage - computed: true, optional: true, required: false
   private _allocatedStorage?: number; 
   public get allocatedStorage() {
     return this.getNumberAttribute('allocated_storage');
@@ -867,13 +1281,16 @@ export class TimestreaminfluxdbDbCluster extends cdktn.TerraformResource {
     return this._bucket;
   }
 
-  // db_instance_type - computed: false, optional: false, required: true
+  // db_instance_type - computed: true, optional: true, required: false
   private _dbInstanceType?: string; 
   public get dbInstanceType() {
     return this.getStringAttribute('db_instance_type');
   }
   public set dbInstanceType(value: string) {
     this._dbInstanceType = value;
+  }
+  public resetDbInstanceType() {
+    this._dbInstanceType = undefined;
   }
   // Temporarily expose input value. Use with caution.
   public get dbInstanceTypeInput() {
@@ -1078,6 +1495,11 @@ export class TimestreaminfluxdbDbCluster extends cdktn.TerraformResource {
     return this._region;
   }
 
+  // restored_from_db_backup_id - computed: true, optional: false, required: false
+  public get restoredFromDbBackupId() {
+    return this.getStringAttribute('restored_from_db_backup_id');
+  }
+
   // tags - computed: false, optional: true, required: false
   private _tags?: { [key: string]: string }; 
   public get tags() {
@@ -1116,7 +1538,7 @@ export class TimestreaminfluxdbDbCluster extends cdktn.TerraformResource {
     return this._username;
   }
 
-  // vpc_security_group_ids - computed: false, optional: false, required: true
+  // vpc_security_group_ids - computed: true, optional: true, required: false
   private _vpcSecurityGroupIds?: string[]; 
   public get vpcSecurityGroupIds() {
     return cdktn.Fn.tolist(this.getListAttribute('vpc_security_group_ids'));
@@ -1124,12 +1546,15 @@ export class TimestreaminfluxdbDbCluster extends cdktn.TerraformResource {
   public set vpcSecurityGroupIds(value: string[]) {
     this._vpcSecurityGroupIds = value;
   }
+  public resetVpcSecurityGroupIds() {
+    this._vpcSecurityGroupIds = undefined;
+  }
   // Temporarily expose input value. Use with caution.
   public get vpcSecurityGroupIdsInput() {
     return this._vpcSecurityGroupIds;
   }
 
-  // vpc_subnet_ids - computed: false, optional: false, required: true
+  // vpc_subnet_ids - computed: true, optional: true, required: false
   private _vpcSubnetIds?: string[]; 
   public get vpcSubnetIds() {
     return cdktn.Fn.tolist(this.getListAttribute('vpc_subnet_ids'));
@@ -1137,9 +1562,28 @@ export class TimestreaminfluxdbDbCluster extends cdktn.TerraformResource {
   public set vpcSubnetIds(value: string[]) {
     this._vpcSubnetIds = value;
   }
+  public resetVpcSubnetIds() {
+    this._vpcSubnetIds = undefined;
+  }
   // Temporarily expose input value. Use with caution.
   public get vpcSubnetIdsInput() {
     return this._vpcSubnetIds;
+  }
+
+  // db_backup_configuration - computed: false, optional: true, required: false
+  private _dbBackupConfiguration = new TimestreaminfluxdbDbClusterDbBackupConfigurationList(this, "db_backup_configuration", true);
+  public get dbBackupConfiguration() {
+    return this._dbBackupConfiguration;
+  }
+  public putDbBackupConfiguration(value: TimestreaminfluxdbDbClusterDbBackupConfiguration[] | cdktn.IResolvable) {
+    this._dbBackupConfiguration.internalValue = value;
+  }
+  public resetDbBackupConfiguration() {
+    this._dbBackupConfiguration.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get dbBackupConfigurationInput() {
+    return this._dbBackupConfiguration.internalValue;
   }
 
   // log_delivery_configuration - computed: false, optional: true, required: false
@@ -1172,6 +1616,22 @@ export class TimestreaminfluxdbDbCluster extends cdktn.TerraformResource {
   // Temporarily expose input value. Use with caution.
   public get maintenanceScheduleInput() {
     return this._maintenanceSchedule.internalValue;
+  }
+
+  // restore - computed: false, optional: true, required: false
+  private _restore = new TimestreaminfluxdbDbClusterRestoreList(this, "restore", false);
+  public get restore() {
+    return this._restore;
+  }
+  public putRestore(value: TimestreaminfluxdbDbClusterRestore[] | cdktn.IResolvable) {
+    this._restore.internalValue = value;
+  }
+  public resetRestore() {
+    this._restore.internalValue = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get restoreInput() {
+    return this._restore.internalValue;
   }
 
   // timeouts - computed: false, optional: true, required: false
@@ -1214,8 +1674,10 @@ export class TimestreaminfluxdbDbCluster extends cdktn.TerraformResource {
       username: cdktn.stringToTerraform(this._username),
       vpc_security_group_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(this._vpcSecurityGroupIds),
       vpc_subnet_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(this._vpcSubnetIds),
+      db_backup_configuration: cdktn.listMapper(timestreaminfluxdbDbClusterDbBackupConfigurationToTerraform, true)(this._dbBackupConfiguration.internalValue),
       log_delivery_configuration: cdktn.listMapper(timestreaminfluxdbDbClusterLogDeliveryConfigurationToTerraform, true)(this._logDeliveryConfiguration.internalValue),
       maintenance_schedule: cdktn.listMapper(timestreaminfluxdbDbClusterMaintenanceScheduleToTerraform, true)(this._maintenanceSchedule.internalValue),
+      restore: cdktn.listMapper(timestreaminfluxdbDbClusterRestoreToTerraform, true)(this._restore.internalValue),
       timeouts: timestreaminfluxdbDbClusterTimeoutsToTerraform(this._timeouts.internalValue),
     };
   }
@@ -1330,6 +1792,12 @@ export class TimestreaminfluxdbDbCluster extends cdktn.TerraformResource {
         type: "set",
         storageClassType: "stringList",
       },
+      db_backup_configuration: {
+        value: cdktn.listMapperHcl(timestreaminfluxdbDbClusterDbBackupConfigurationToHclTerraform, true)(this._dbBackupConfiguration.internalValue),
+        isBlock: true,
+        type: "set",
+        storageClassType: "TimestreaminfluxdbDbClusterDbBackupConfigurationList",
+      },
       log_delivery_configuration: {
         value: cdktn.listMapperHcl(timestreaminfluxdbDbClusterLogDeliveryConfigurationToHclTerraform, true)(this._logDeliveryConfiguration.internalValue),
         isBlock: true,
@@ -1341,6 +1809,12 @@ export class TimestreaminfluxdbDbCluster extends cdktn.TerraformResource {
         isBlock: true,
         type: "list",
         storageClassType: "TimestreaminfluxdbDbClusterMaintenanceScheduleList",
+      },
+      restore: {
+        value: cdktn.listMapperHcl(timestreaminfluxdbDbClusterRestoreToHclTerraform, true)(this._restore.internalValue),
+        isBlock: true,
+        type: "list",
+        storageClassType: "TimestreaminfluxdbDbClusterRestoreList",
       },
       timeouts: {
         value: timestreaminfluxdbDbClusterTimeoutsToHclTerraform(this._timeouts.internalValue),

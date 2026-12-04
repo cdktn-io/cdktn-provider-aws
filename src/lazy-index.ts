@@ -409,6 +409,8 @@ Object.defineProperty(exports, 'connectUser', { get: function () { return requir
 Object.defineProperty(exports, 'connectUserHierarchyGroup', { get: function () { return require('./connect-user-hierarchy-group'); } });
 Object.defineProperty(exports, 'connectUserHierarchyStructure', { get: function () { return require('./connect-user-hierarchy-structure'); } });
 Object.defineProperty(exports, 'connectVocabulary', { get: function () { return require('./connect-vocabulary'); } });
+Object.defineProperty(exports, 'continuumCollector', { get: function () { return require('./continuum-collector'); } });
+Object.defineProperty(exports, 'continuumIntegration', { get: function () { return require('./continuum-integration'); } });
 Object.defineProperty(exports, 'controltowerBaseline', { get: function () { return require('./controltower-baseline'); } });
 Object.defineProperty(exports, 'controltowerControl', { get: function () { return require('./controltower-control'); } });
 Object.defineProperty(exports, 'controltowerLandingZone', { get: function () { return require('./controltower-landing-zone'); } });
@@ -698,6 +700,7 @@ Object.defineProperty(exports, 'emrStudioSessionMapping', { get: function () { r
 Object.defineProperty(exports, 'emrcontainersJobTemplate', { get: function () { return require('./emrcontainers-job-template'); } });
 Object.defineProperty(exports, 'emrcontainersVirtualCluster', { get: function () { return require('./emrcontainers-virtual-cluster'); } });
 Object.defineProperty(exports, 'emrserverlessApplication', { get: function () { return require('./emrserverless-application'); } });
+Object.defineProperty(exports, 'eventbridgev2EventBus', { get: function () { return require('./eventbridgev2-event-bus'); } });
 Object.defineProperty(exports, 'evidentlyFeature', { get: function () { return require('./evidently-feature'); } });
 Object.defineProperty(exports, 'evidentlyLaunch', { get: function () { return require('./evidently-launch'); } });
 Object.defineProperty(exports, 'evidentlyProject', { get: function () { return require('./evidently-project'); } });
@@ -1610,6 +1613,7 @@ Object.defineProperty(exports, 'swfDomain', { get: function () { return require(
 Object.defineProperty(exports, 'syntheticsCanary', { get: function () { return require('./synthetics-canary'); } });
 Object.defineProperty(exports, 'syntheticsGroup', { get: function () { return require('./synthetics-group'); } });
 Object.defineProperty(exports, 'syntheticsGroupAssociation', { get: function () { return require('./synthetics-group-association'); } });
+Object.defineProperty(exports, 'timestreaminfluxdbDbBackup', { get: function () { return require('./timestreaminfluxdb-db-backup'); } });
 Object.defineProperty(exports, 'timestreaminfluxdbDbCluster', { get: function () { return require('./timestreaminfluxdb-db-cluster'); } });
 Object.defineProperty(exports, 'timestreaminfluxdbDbInstance', { get: function () { return require('./timestreaminfluxdb-db-instance'); } });
 Object.defineProperty(exports, 'timestreamqueryScheduledQuery', { get: function () { return require('./timestreamquery-scheduled-query'); } });
@@ -2415,6 +2419,7 @@ Object.defineProperty(exports, 'dataAwsSubnet', { get: function () { return requ
 Object.defineProperty(exports, 'dataAwsSubnets', { get: function () { return require('./data-aws-subnets'); } });
 Object.defineProperty(exports, 'dataAwsSyntheticsRuntimeVersion', { get: function () { return require('./data-aws-synthetics-runtime-version'); } });
 Object.defineProperty(exports, 'dataAwsSyntheticsRuntimeVersions', { get: function () { return require('./data-aws-synthetics-runtime-versions'); } });
+Object.defineProperty(exports, 'dataAwsTimestreaminfluxdbDbBackups', { get: function () { return require('./data-aws-timestreaminfluxdb-db-backups'); } });
 Object.defineProperty(exports, 'dataAwsTimestreamwriteDatabase', { get: function () { return require('./data-aws-timestreamwrite-database'); } });
 Object.defineProperty(exports, 'dataAwsTimestreamwriteTable', { get: function () { return require('./data-aws-timestreamwrite-table'); } });
 Object.defineProperty(exports, 'dataAwsTransferConnector', { get: function () { return require('./data-aws-transfer-connector'); } });
