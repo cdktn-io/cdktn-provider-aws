@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,75 +13,75 @@ import * as cdktn from 'cdktn';
 
 export interface BedrockdataautomationProjectConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#description BedrockdataautomationProject#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#description BedrockdataautomationProject#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#name BedrockdataautomationProject#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#name BedrockdataautomationProject#name}
   */
   readonly name: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#region BedrockdataautomationProject#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#region BedrockdataautomationProject#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#tags BedrockdataautomationProject#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#tags BedrockdataautomationProject#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#type BedrockdataautomationProject#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#type BedrockdataautomationProject#type}
   */
   readonly type?: string;
   /**
   * custom_output_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#custom_output_configuration BedrockdataautomationProject#custom_output_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#custom_output_configuration BedrockdataautomationProject#custom_output_configuration}
   */
   readonly customOutputConfiguration?: BedrockdataautomationProjectCustomOutputConfiguration[] | cdktn.IResolvable;
   /**
   * data_automation_library_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#data_automation_library_configuration BedrockdataautomationProject#data_automation_library_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#data_automation_library_configuration BedrockdataautomationProject#data_automation_library_configuration}
   */
   readonly dataAutomationLibraryConfiguration?: BedrockdataautomationProjectDataAutomationLibraryConfiguration[] | cdktn.IResolvable;
   /**
   * encryption_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#encryption_configuration BedrockdataautomationProject#encryption_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#encryption_configuration BedrockdataautomationProject#encryption_configuration}
   */
   readonly encryptionConfiguration?: BedrockdataautomationProjectEncryptionConfiguration[] | cdktn.IResolvable;
   /**
   * override_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#override_configuration BedrockdataautomationProject#override_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#override_configuration BedrockdataautomationProject#override_configuration}
   */
   readonly overrideConfiguration?: BedrockdataautomationProjectOverrideConfiguration[] | cdktn.IResolvable;
   /**
   * standard_output_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#standard_output_configuration BedrockdataautomationProject#standard_output_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#standard_output_configuration BedrockdataautomationProject#standard_output_configuration}
   */
   readonly standardOutputConfiguration?: BedrockdataautomationProjectStandardOutputConfiguration[] | cdktn.IResolvable;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#timeouts BedrockdataautomationProject#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#timeouts BedrockdataautomationProject#timeouts}
   */
   readonly timeouts?: BedrockdataautomationProjectTimeouts;
 }
 export interface BedrockdataautomationProjectCustomOutputConfigurationBlueprint {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}
   */
   readonly blueprintArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}
   */
   readonly blueprintStage?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}
   */
   readonly blueprintVersion?: string;
 }
@@ -252,15 +252,15 @@ export class BedrockdataautomationProjectCustomOutputConfigurationBlueprintList 
 }
 export interface BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}
   */
   readonly blueprintArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}
   */
   readonly blueprintStage?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}
   */
   readonly blueprintVersion?: string;
 }
@@ -433,7 +433,7 @@ export interface BedrockdataautomationProjectCustomOutputConfigurationDocument {
   /**
   * fallback_blueprint block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#fallback_blueprint BedrockdataautomationProject#fallback_blueprint}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#fallback_blueprint BedrockdataautomationProject#fallback_blueprint}
   */
   readonly fallbackBlueprint?: BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint[] | cdktn.IResolvable;
 }
@@ -551,13 +551,13 @@ export interface BedrockdataautomationProjectCustomOutputConfiguration {
   /**
   * blueprint block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint BedrockdataautomationProject#blueprint}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint BedrockdataautomationProject#blueprint}
   */
   readonly blueprint?: BedrockdataautomationProjectCustomOutputConfigurationBlueprint[] | cdktn.IResolvable;
   /**
   * document block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
   */
   readonly document?: BedrockdataautomationProjectCustomOutputConfigurationDocument[] | cdktn.IResolvable;
 }
@@ -702,7 +702,7 @@ export class BedrockdataautomationProjectCustomOutputConfigurationList extends c
 }
 export interface BedrockdataautomationProjectDataAutomationLibraryConfigurationLibrary {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#library_arn BedrockdataautomationProject#library_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#library_arn BedrockdataautomationProject#library_arn}
   */
   readonly libraryArn: string;
 }
@@ -817,7 +817,7 @@ export interface BedrockdataautomationProjectDataAutomationLibraryConfiguration 
   /**
   * library block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#library BedrockdataautomationProject#library}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#library BedrockdataautomationProject#library}
   */
   readonly library?: BedrockdataautomationProjectDataAutomationLibraryConfigurationLibrary[] | cdktn.IResolvable;
 }
@@ -933,11 +933,11 @@ export class BedrockdataautomationProjectDataAutomationLibraryConfigurationList 
 }
 export interface BedrockdataautomationProjectEncryptionConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#kms_encryption_context BedrockdataautomationProject#kms_encryption_context}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#kms_encryption_context BedrockdataautomationProject#kms_encryption_context}
   */
   readonly kmsEncryptionContext?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#kms_key_id BedrockdataautomationProject#kms_key_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#kms_key_id BedrockdataautomationProject#kms_key_id}
   */
   readonly kmsKeyId: string;
 }
@@ -1079,15 +1079,15 @@ export class BedrockdataautomationProjectEncryptionConfigurationList extends cdk
 }
 export interface BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_output_language BedrockdataautomationProject#generative_output_language}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_output_language BedrockdataautomationProject#generative_output_language}
   */
   readonly generativeOutputLanguage?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#identify_multiple_languages BedrockdataautomationProject#identify_multiple_languages}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#identify_multiple_languages BedrockdataautomationProject#identify_multiple_languages}
   */
   readonly identifyMultipleLanguages?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#input_languages BedrockdataautomationProject#input_languages}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#input_languages BedrockdataautomationProject#input_languages}
   */
   readonly inputLanguages?: string[];
 }
@@ -1261,7 +1261,7 @@ export class BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfi
 }
 export interface BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
@@ -1374,11 +1374,11 @@ export class BedrockdataautomationProjectOverrideConfigurationAudioModalityProce
 }
 export interface BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}
   */
   readonly piiEntityTypes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}
   */
   readonly redactionMaskMode?: string;
 }
@@ -1523,17 +1523,17 @@ export class BedrockdataautomationProjectOverrideConfigurationAudioSensitiveData
 }
 export interface BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}
   */
   readonly detectionMode: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}
   */
   readonly detectionScope?: string[];
   /**
   * pii_entities_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
   */
   readonly piiEntitiesConfiguration?: BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfiguration[] | cdktn.IResolvable;
 }
@@ -1706,19 +1706,19 @@ export interface BedrockdataautomationProjectOverrideConfigurationAudio {
   /**
   * language_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#language_configuration BedrockdataautomationProject#language_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#language_configuration BedrockdataautomationProject#language_configuration}
   */
   readonly languageConfiguration?: BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfiguration[] | cdktn.IResolvable;
   /**
   * modality_processing block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
   */
   readonly modalityProcessing?: BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing[] | cdktn.IResolvable;
   /**
   * sensitive_data_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
   */
   readonly sensitiveDataConfiguration?: BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfiguration[] | cdktn.IResolvable;
 }
@@ -1892,7 +1892,7 @@ export class BedrockdataautomationProjectOverrideConfigurationAudioList extends 
 }
 export interface BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
@@ -2005,11 +2005,11 @@ export class BedrockdataautomationProjectOverrideConfigurationDocumentModalityPr
 }
 export interface BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}
   */
   readonly piiEntityTypes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}
   */
   readonly redactionMaskMode?: string;
 }
@@ -2154,17 +2154,17 @@ export class BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveD
 }
 export interface BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}
   */
   readonly detectionMode: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}
   */
   readonly detectionScope?: string[];
   /**
   * pii_entities_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
   */
   readonly piiEntitiesConfiguration?: BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration[] | cdktn.IResolvable;
 }
@@ -2335,7 +2335,7 @@ export class BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveD
 }
 export interface BedrockdataautomationProjectOverrideConfigurationDocumentSplitter {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
@@ -2450,19 +2450,19 @@ export interface BedrockdataautomationProjectOverrideConfigurationDocument {
   /**
   * modality_processing block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
   */
   readonly modalityProcessing?: BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing[] | cdktn.IResolvable;
   /**
   * sensitive_data_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
   */
   readonly sensitiveDataConfiguration?: BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration[] | cdktn.IResolvable;
   /**
   * splitter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#splitter BedrockdataautomationProject#splitter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#splitter BedrockdataautomationProject#splitter}
   */
   readonly splitter?: BedrockdataautomationProjectOverrideConfigurationDocumentSplitter[] | cdktn.IResolvable;
 }
@@ -2636,7 +2636,7 @@ export class BedrockdataautomationProjectOverrideConfigurationDocumentList exten
 }
 export interface BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
@@ -2749,11 +2749,11 @@ export class BedrockdataautomationProjectOverrideConfigurationImageModalityProce
 }
 export interface BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}
   */
   readonly piiEntityTypes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}
   */
   readonly redactionMaskMode?: string;
 }
@@ -2898,17 +2898,17 @@ export class BedrockdataautomationProjectOverrideConfigurationImageSensitiveData
 }
 export interface BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}
   */
   readonly detectionMode: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}
   */
   readonly detectionScope?: string[];
   /**
   * pii_entities_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
   */
   readonly piiEntitiesConfiguration?: BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration[] | cdktn.IResolvable;
 }
@@ -3081,13 +3081,13 @@ export interface BedrockdataautomationProjectOverrideConfigurationImage {
   /**
   * modality_processing block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
   */
   readonly modalityProcessing?: BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing[] | cdktn.IResolvable;
   /**
   * sensitive_data_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
   */
   readonly sensitiveDataConfiguration?: BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration[] | cdktn.IResolvable;
 }
@@ -3232,19 +3232,19 @@ export class BedrockdataautomationProjectOverrideConfigurationImageList extends 
 }
 export interface BedrockdataautomationProjectOverrideConfigurationModalityRouting {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#jpeg BedrockdataautomationProject#jpeg}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#jpeg BedrockdataautomationProject#jpeg}
   */
   readonly jpeg?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#mov BedrockdataautomationProject#mov}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#mov BedrockdataautomationProject#mov}
   */
   readonly mov?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#mp4 BedrockdataautomationProject#mp4}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#mp4 BedrockdataautomationProject#mp4}
   */
   readonly mp4?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#png BedrockdataautomationProject#png}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#png BedrockdataautomationProject#png}
   */
   readonly png?: string;
 }
@@ -3447,7 +3447,7 @@ export class BedrockdataautomationProjectOverrideConfigurationModalityRoutingLis
 }
 export interface BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
@@ -3560,11 +3560,11 @@ export class BedrockdataautomationProjectOverrideConfigurationVideoModalityProce
 }
 export interface BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}
   */
   readonly piiEntityTypes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}
   */
   readonly redactionMaskMode?: string;
 }
@@ -3709,17 +3709,17 @@ export class BedrockdataautomationProjectOverrideConfigurationVideoSensitiveData
 }
 export interface BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}
   */
   readonly detectionMode: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}
   */
   readonly detectionScope?: string[];
   /**
   * pii_entities_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
   */
   readonly piiEntitiesConfiguration?: BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration[] | cdktn.IResolvable;
 }
@@ -3892,13 +3892,13 @@ export interface BedrockdataautomationProjectOverrideConfigurationVideo {
   /**
   * modality_processing block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
   */
   readonly modalityProcessing?: BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing[] | cdktn.IResolvable;
   /**
   * sensitive_data_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
   */
   readonly sensitiveDataConfiguration?: BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration[] | cdktn.IResolvable;
 }
@@ -4045,31 +4045,31 @@ export interface BedrockdataautomationProjectOverrideConfiguration {
   /**
   * audio block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#audio BedrockdataautomationProject#audio}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#audio BedrockdataautomationProject#audio}
   */
   readonly audio?: BedrockdataautomationProjectOverrideConfigurationAudio[] | cdktn.IResolvable;
   /**
   * document block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
   */
   readonly document?: BedrockdataautomationProjectOverrideConfigurationDocument[] | cdktn.IResolvable;
   /**
   * image block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#image BedrockdataautomationProject#image}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#image BedrockdataautomationProject#image}
   */
   readonly image?: BedrockdataautomationProjectOverrideConfigurationImage[] | cdktn.IResolvable;
   /**
   * modality_routing block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#modality_routing BedrockdataautomationProject#modality_routing}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#modality_routing BedrockdataautomationProject#modality_routing}
   */
   readonly modalityRouting?: BedrockdataautomationProjectOverrideConfigurationModalityRouting[] | cdktn.IResolvable;
   /**
   * video block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#video BedrockdataautomationProject#video}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#video BedrockdataautomationProject#video}
   */
   readonly video?: BedrockdataautomationProjectOverrideConfigurationVideo[] | cdktn.IResolvable;
 }
@@ -4301,7 +4301,7 @@ export class BedrockdataautomationProjectOverrideConfigurationList extends cdktn
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
@@ -4414,7 +4414,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationAudioExtract
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
@@ -4529,13 +4529,13 @@ export interface BedrockdataautomationProjectStandardOutputConfigurationAudioExt
   /**
   * channel_labeling block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#channel_labeling BedrockdataautomationProject#channel_labeling}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#channel_labeling BedrockdataautomationProject#channel_labeling}
   */
   readonly channelLabeling?: BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling[] | cdktn.IResolvable;
   /**
   * speaker_labeling block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#speaker_labeling BedrockdataautomationProject#speaker_labeling}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#speaker_labeling BedrockdataautomationProject#speaker_labeling}
   */
   readonly speakerLabeling?: BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling[] | cdktn.IResolvable;
 }
@@ -4682,7 +4682,7 @@ export interface BedrockdataautomationProjectStandardOutputConfigurationAudioExt
   /**
   * transcript block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#transcript BedrockdataautomationProject#transcript}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#transcript BedrockdataautomationProject#transcript}
   */
   readonly transcript?: BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscript[] | cdktn.IResolvable;
 }
@@ -4798,17 +4798,17 @@ export class BedrockdataautomationProjectStandardOutputConfigurationAudioExtract
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
   */
   readonly types?: string[];
   /**
   * type_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#type_configuration BedrockdataautomationProject#type_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#type_configuration BedrockdataautomationProject#type_configuration}
   */
   readonly typeConfiguration?: BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfiguration[] | cdktn.IResolvable;
 }
@@ -4981,7 +4981,7 @@ export interface BedrockdataautomationProjectStandardOutputConfigurationAudioExt
   /**
   * category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
   */
   readonly category?: BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategory[] | cdktn.IResolvable;
 }
@@ -5097,11 +5097,11 @@ export class BedrockdataautomationProjectStandardOutputConfigurationAudioExtract
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeField {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
   */
   readonly types?: string[];
 }
@@ -5245,13 +5245,13 @@ export interface BedrockdataautomationProjectStandardOutputConfigurationAudio {
   /**
   * extraction block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
   */
   readonly extraction?: BedrockdataautomationProjectStandardOutputConfigurationAudioExtraction[] | cdktn.IResolvable;
   /**
   * generative_field block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
   */
   readonly generativeField?: BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeField[] | cdktn.IResolvable;
 }
@@ -5396,7 +5396,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationAudioList ex
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
@@ -5509,7 +5509,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationDocumentExtr
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularity {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
   */
   readonly types?: string[];
 }
@@ -5627,13 +5627,13 @@ export interface BedrockdataautomationProjectStandardOutputConfigurationDocument
   /**
   * bounding_box block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
   */
   readonly boundingBox?: BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox[] | cdktn.IResolvable;
   /**
   * granularity block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#granularity BedrockdataautomationProject#granularity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#granularity BedrockdataautomationProject#granularity}
   */
   readonly granularity?: BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularity[] | cdktn.IResolvable;
 }
@@ -5778,7 +5778,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationDocumentExtr
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
@@ -5891,7 +5891,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationDocumentGene
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
@@ -6004,7 +6004,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationDocumentOutp
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
   */
   readonly types?: string[];
 }
@@ -6122,13 +6122,13 @@ export interface BedrockdataautomationProjectStandardOutputConfigurationDocument
   /**
   * additional_file_format block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#additional_file_format BedrockdataautomationProject#additional_file_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#additional_file_format BedrockdataautomationProject#additional_file_format}
   */
   readonly additionalFileFormat?: BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat[] | cdktn.IResolvable;
   /**
   * text_format block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#text_format BedrockdataautomationProject#text_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#text_format BedrockdataautomationProject#text_format}
   */
   readonly textFormat?: BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat[] | cdktn.IResolvable;
 }
@@ -6275,19 +6275,19 @@ export interface BedrockdataautomationProjectStandardOutputConfigurationDocument
   /**
   * extraction block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
   */
   readonly extraction?: BedrockdataautomationProjectStandardOutputConfigurationDocumentExtraction[] | cdktn.IResolvable;
   /**
   * generative_field block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
   */
   readonly generativeField?: BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField[] | cdktn.IResolvable;
   /**
   * output_format block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#output_format BedrockdataautomationProject#output_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#output_format BedrockdataautomationProject#output_format}
   */
   readonly outputFormat?: BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormat[] | cdktn.IResolvable;
 }
@@ -6461,7 +6461,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationDocumentList
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
@@ -6574,11 +6574,11 @@ export class BedrockdataautomationProjectStandardOutputConfigurationImageExtract
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
   */
   readonly types?: string[];
 }
@@ -6722,13 +6722,13 @@ export interface BedrockdataautomationProjectStandardOutputConfigurationImageExt
   /**
   * bounding_box block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
   */
   readonly boundingBox?: BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox[] | cdktn.IResolvable;
   /**
   * category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
   */
   readonly category?: BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory[] | cdktn.IResolvable;
 }
@@ -6873,11 +6873,11 @@ export class BedrockdataautomationProjectStandardOutputConfigurationImageExtract
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
   */
   readonly types?: string[];
 }
@@ -7021,13 +7021,13 @@ export interface BedrockdataautomationProjectStandardOutputConfigurationImage {
   /**
   * extraction block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
   */
   readonly extraction?: BedrockdataautomationProjectStandardOutputConfigurationImageExtraction[] | cdktn.IResolvable;
   /**
   * generative_field block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
   */
   readonly generativeField?: BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField[] | cdktn.IResolvable;
 }
@@ -7172,7 +7172,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationImageList ex
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
@@ -7285,11 +7285,11 @@ export class BedrockdataautomationProjectStandardOutputConfigurationVideoExtract
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
   */
   readonly types?: string[];
 }
@@ -7433,13 +7433,13 @@ export interface BedrockdataautomationProjectStandardOutputConfigurationVideoExt
   /**
   * bounding_box block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
   */
   readonly boundingBox?: BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox[] | cdktn.IResolvable;
   /**
   * category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
   */
   readonly category?: BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory[] | cdktn.IResolvable;
 }
@@ -7584,11 +7584,11 @@ export class BedrockdataautomationProjectStandardOutputConfigurationVideoExtract
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
   */
   readonly types?: string[];
 }
@@ -7732,13 +7732,13 @@ export interface BedrockdataautomationProjectStandardOutputConfigurationVideo {
   /**
   * extraction block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
   */
   readonly extraction?: BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction[] | cdktn.IResolvable;
   /**
   * generative_field block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
   */
   readonly generativeField?: BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField[] | cdktn.IResolvable;
 }
@@ -7885,25 +7885,25 @@ export interface BedrockdataautomationProjectStandardOutputConfiguration {
   /**
   * audio block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#audio BedrockdataautomationProject#audio}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#audio BedrockdataautomationProject#audio}
   */
   readonly audio?: BedrockdataautomationProjectStandardOutputConfigurationAudio[] | cdktn.IResolvable;
   /**
   * document block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
   */
   readonly document?: BedrockdataautomationProjectStandardOutputConfigurationDocument[] | cdktn.IResolvable;
   /**
   * image block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#image BedrockdataautomationProject#image}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#image BedrockdataautomationProject#image}
   */
   readonly image?: BedrockdataautomationProjectStandardOutputConfigurationImage[] | cdktn.IResolvable;
   /**
   * video block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#video BedrockdataautomationProject#video}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#video BedrockdataautomationProject#video}
   */
   readonly video?: BedrockdataautomationProjectStandardOutputConfigurationVideo[] | cdktn.IResolvable;
 }
@@ -8108,19 +8108,19 @@ export interface BedrockdataautomationProjectTimeouts {
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#create BedrockdataautomationProject#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#create BedrockdataautomationProject#create}
   */
   readonly create?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Setting a timeout for a Delete operation is only applicable if changes are saved into state before the destroy operation occurs.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#delete BedrockdataautomationProject#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#delete BedrockdataautomationProject#delete}
   */
   readonly delete?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#update BedrockdataautomationProject#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#update BedrockdataautomationProject#update}
   */
   readonly update?: string;
 }
@@ -8272,7 +8272,7 @@ export class BedrockdataautomationProjectTimeoutsOutputReference extends cdktn.C
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project aws_bedrockdataautomation_project}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project aws_bedrockdataautomation_project}
 */
 export class BedrockdataautomationProject extends cdktn.TerraformResource {
 
@@ -8288,7 +8288,7 @@ export class BedrockdataautomationProject extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a BedrockdataautomationProject resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the BedrockdataautomationProject to import
-  * @param importFromId The id of the existing BedrockdataautomationProject that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing BedrockdataautomationProject that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the BedrockdataautomationProject to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -8300,7 +8300,7 @@ export class BedrockdataautomationProject extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project aws_bedrockdataautomation_project} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project aws_bedrockdataautomation_project} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -8311,7 +8311,7 @@ export class BedrockdataautomationProject extends cdktn.TerraformResource {
       terraformResourceType: 'aws_bedrockdataautomation_project',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
