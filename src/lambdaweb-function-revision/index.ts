@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,53 +13,53 @@ import * as cdktn from 'cdktn';
 
 export interface LambdawebFunctionRevisionConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#description LambdawebFunctionRevision#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#description LambdawebFunctionRevision#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#function_name LambdawebFunctionRevision#function_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#function_name LambdawebFunctionRevision#function_name}
   */
   readonly functionName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#kms_key_arn LambdawebFunctionRevision#kms_key_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#kms_key_arn LambdawebFunctionRevision#kms_key_arn}
   */
   readonly kmsKeyArn?: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#region LambdawebFunctionRevision#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#region LambdawebFunctionRevision#region}
   */
   readonly region?: string;
   /**
   * build_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#build_config LambdawebFunctionRevision#build_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#build_config LambdawebFunctionRevision#build_config}
   */
   readonly buildConfig?: LambdawebFunctionRevisionBuildConfig[] | cdktn.IResolvable;
   /**
   * service_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#service_config LambdawebFunctionRevision#service_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#service_config LambdawebFunctionRevision#service_config}
   */
   readonly serviceConfig?: LambdawebFunctionRevisionServiceConfig[] | cdktn.IResolvable;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#timeouts LambdawebFunctionRevision#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#timeouts LambdawebFunctionRevision#timeouts}
   */
   readonly timeouts?: LambdawebFunctionRevisionTimeouts;
 }
 export interface LambdawebFunctionRevisionBuildConfigCodeConfigS3Object {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#bucket LambdawebFunctionRevision#bucket}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#bucket LambdawebFunctionRevision#bucket}
   */
   readonly bucket: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#key LambdawebFunctionRevision#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#key LambdawebFunctionRevision#key}
   */
   readonly key: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#version_id LambdawebFunctionRevision#version_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#version_id LambdawebFunctionRevision#version_id}
   */
   readonly versionId?: string;
 }
@@ -229,7 +229,7 @@ export interface LambdawebFunctionRevisionBuildConfigCodeConfig {
   /**
   * s3_object block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#s3_object LambdawebFunctionRevision#s3_object}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#s3_object LambdawebFunctionRevision#s3_object}
   */
   readonly s3Object?: LambdawebFunctionRevisionBuildConfigCodeConfigS3Object[] | cdktn.IResolvable;
 }
@@ -345,7 +345,7 @@ export class LambdawebFunctionRevisionBuildConfigCodeConfigList extends cdktn.Co
 }
 export interface LambdawebFunctionRevisionBuildConfigRuntimeConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#runtime LambdawebFunctionRevision#runtime}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#runtime LambdawebFunctionRevision#runtime}
   */
   readonly runtime: string;
 }
@@ -460,13 +460,13 @@ export interface LambdawebFunctionRevisionBuildConfig {
   /**
   * code_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#code_config LambdawebFunctionRevision#code_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#code_config LambdawebFunctionRevision#code_config}
   */
   readonly codeConfig?: LambdawebFunctionRevisionBuildConfigCodeConfig[] | cdktn.IResolvable;
   /**
   * runtime_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#runtime_config LambdawebFunctionRevision#runtime_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#runtime_config LambdawebFunctionRevision#runtime_config}
   */
   readonly runtimeConfig?: LambdawebFunctionRevisionBuildConfigRuntimeConfig[] | cdktn.IResolvable;
 }
@@ -772,15 +772,15 @@ export class LambdawebFunctionRevisionServiceConfigTelemetryConfigActualList ext
 }
 export interface LambdawebFunctionRevisionServiceConfigTelemetryConfigLoggingConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#application_log_level LambdawebFunctionRevision#application_log_level}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#application_log_level LambdawebFunctionRevision#application_log_level}
   */
   readonly applicationLogLevel?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#log_group LambdawebFunctionRevision#log_group}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#log_group LambdawebFunctionRevision#log_group}
   */
   readonly logGroup?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#system_log_level LambdawebFunctionRevision#system_log_level}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#system_log_level LambdawebFunctionRevision#system_log_level}
   */
   readonly systemLogLevel?: string;
 }
@@ -956,7 +956,7 @@ export interface LambdawebFunctionRevisionServiceConfigTelemetryConfig {
   /**
   * logging_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#logging_config LambdawebFunctionRevision#logging_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#logging_config LambdawebFunctionRevision#logging_config}
   */
   readonly loggingConfig?: LambdawebFunctionRevisionServiceConfigTelemetryConfigLoggingConfig[] | cdktn.IResolvable;
 }
@@ -1072,29 +1072,29 @@ export class LambdawebFunctionRevisionServiceConfigTelemetryConfigList extends c
 }
 export interface LambdawebFunctionRevisionServiceConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#egress_network_connector_arn LambdawebFunctionRevision#egress_network_connector_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#egress_network_connector_arn LambdawebFunctionRevision#egress_network_connector_arn}
   */
   readonly egressNetworkConnectorArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#environment_variables LambdawebFunctionRevision#environment_variables}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#environment_variables LambdawebFunctionRevision#environment_variables}
   */
   readonly environmentVariables?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#execution_role_arn LambdawebFunctionRevision#execution_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#execution_role_arn LambdawebFunctionRevision#execution_role_arn}
   */
   readonly executionRoleArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#max_concurrency_per_environment LambdawebFunctionRevision#max_concurrency_per_environment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#max_concurrency_per_environment LambdawebFunctionRevision#max_concurrency_per_environment}
   */
   readonly maxConcurrencyPerEnvironment?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#timeout_seconds LambdawebFunctionRevision#timeout_seconds}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#timeout_seconds LambdawebFunctionRevision#timeout_seconds}
   */
   readonly timeoutSeconds?: number;
   /**
   * telemetry_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#telemetry_config LambdawebFunctionRevision#telemetry_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#telemetry_config LambdawebFunctionRevision#telemetry_config}
   */
   readonly telemetryConfig?: LambdawebFunctionRevisionServiceConfigTelemetryConfig[] | cdktn.IResolvable;
 }
@@ -1360,7 +1360,7 @@ export interface LambdawebFunctionRevisionTimeouts {
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#create LambdawebFunctionRevision#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#create LambdawebFunctionRevision#create}
   */
   readonly create?: string;
 }
@@ -1454,7 +1454,7 @@ export class LambdawebFunctionRevisionTimeoutsOutputReference extends cdktn.Comp
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision aws_lambdaweb_function_revision}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision aws_lambdaweb_function_revision}
 */
 export class LambdawebFunctionRevision extends cdktn.TerraformResource {
 
@@ -1470,7 +1470,7 @@ export class LambdawebFunctionRevision extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a LambdawebFunctionRevision resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the LambdawebFunctionRevision to import
-  * @param importFromId The id of the existing LambdawebFunctionRevision that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing LambdawebFunctionRevision that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the LambdawebFunctionRevision to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1482,7 +1482,7 @@ export class LambdawebFunctionRevision extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision aws_lambdaweb_function_revision} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision aws_lambdaweb_function_revision} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1493,7 +1493,7 @@ export class LambdawebFunctionRevision extends cdktn.TerraformResource {
       terraformResourceType: 'aws_lambdaweb_function_revision',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

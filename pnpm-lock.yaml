@@ -22,7 +22,7 @@ importers:
         version: 3.0.1
       '@cdktn/provider-project':
         specifier: ^0.9.0
-        version: 0.9.22(constructs@10.8.1)(projen@0.104.27(constructs@10.8.1))
+        version: 0.9.27(constructs@10.8.1)(projen@0.104.27(constructs@10.8.1))
       '@types/node':
         specifier: ^22
         version: 22.20.5
@@ -57,7 +57,7 @@ importers:
         specifier: ~5.9.0
         version: 5.9.73
       projen:
-        specifier: '>=0.104.0 <1.0.0'
+        specifier: '>=0.104.0 <0.105.0'
         version: 0.104.27(constructs@10.8.1)
       semver:
         specifier: ^7.5.3
@@ -133,12 +133,12 @@ packages:
   '@cdktn/provider-generator@0.25.0':
     resolution: {integrity: sha512-vsfQt0WtVota9y4DFMF7F7HrD9n8EvJyjJ1B2480I8b23PJXTldNBvfWoy8tPYKPKxjMdrrNCwCdOufc0dGypQ==}
 
-  '@cdktn/provider-project@0.9.22':
-    resolution: {integrity: sha512-2MhEounKaUE2gCHJwYjZTyE9rPcEwN1txQQNewvlXrJiLbbZ8UCQwxxSFK3AO538FhmdOozzghLiLQ2bLUxGkQ==}
+  '@cdktn/provider-project@0.9.27':
+    resolution: {integrity: sha512-obdfq7DAJ5cmegvURbrsIetGgKmO0wNuIw/vPqz6D5WBXQH67jxGIEjb/2jThQMqyMh2q4R6PyQjzoWOE2f8Bw==}
     engines: {node: '>= 22.11.0'}
     peerDependencies:
       constructs: ^10.5.0
-      projen: ^0.101.20
+      projen: ^0.104.27
     bundledDependencies:
       - change-case
       - fs-extra
@@ -659,8 +659,8 @@ packages:
     engines: {node: '>=22'}
     hasBin: true
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   date-format@4.0.14:
@@ -850,6 +850,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   gopd@1.2.0:
     resolution: {integrity: sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg==}
@@ -1544,7 +1545,7 @@ snapshots:
       cdktn: 0.25.0(constructs@10.8.1)
       ci-info: 4.4.0
       codemaker: 1.140.0
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       follow-redirects: 1.16.2
       fs-extra: 11.4.0
       log4js: 6.9.1
@@ -1611,7 +1612,7 @@ snapshots:
       - jsii-rosetta
       - supports-color
 
-  '@cdktn/provider-project@0.9.22(constructs@10.8.1)(projen@0.104.27(constructs@10.8.1))':
+  '@cdktn/provider-project@0.9.27(constructs@10.8.1)(projen@0.104.27(constructs@10.8.1))':
     dependencies:
       constructs: 10.8.1
       projen: 0.104.27(constructs@10.8.1)
@@ -2156,7 +2157,7 @@ snapshots:
       conventional-commits-filter: 6.0.1
       conventional-commits-parser: 7.1.4
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0

@@ -1,3 +1,3 @@
 # `aws_networksecuritymanager_template`
 
-Refer to the Terraform Registry for docs: [`aws_networksecuritymanager_template`](https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_template).
+Refer to the Terraform Registry for docs: [`aws_networksecuritymanager_template`](https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template).
