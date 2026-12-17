@@ -4,7 +4,7 @@
 
 ### LambdawebResourcePolicy <a name="LambdawebResourcePolicy" id="@cdktn/provider-aws.lambdawebResourcePolicy.LambdawebResourcePolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_resource_policy aws_lambdaweb_resource_policy}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_resource_policy aws_lambdaweb_resource_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.lambdawebResourcePolicy.LambdawebResourcePolicy.Initializer"></a>
 
@@ -496,7 +496,7 @@ The construct id used in the generated config for the LambdawebResourcePolicy to
 
 The id of the existing LambdawebResourcePolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_resource_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_resource_policy#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -800,8 +800,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebresourcepolic
 | <code><a href="#@cdktn/provider-aws.lambdawebResourcePolicy.LambdawebResourcePolicyConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.lambdawebResourcePolicy.LambdawebResourcePolicyConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.lambdawebResourcePolicy.LambdawebResourcePolicyConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.lambdawebResourcePolicy.LambdawebResourcePolicyConfig.property.policy">Policy</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_resource_policy#policy LambdawebResourcePolicy#policy}. |
-| <code><a href="#@cdktn/provider-aws.lambdawebResourcePolicy.LambdawebResourcePolicyConfig.property.resourceArn">ResourceArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_resource_policy#resource_arn LambdawebResourcePolicy#resource_arn}. |
+| <code><a href="#@cdktn/provider-aws.lambdawebResourcePolicy.LambdawebResourcePolicyConfig.property.policy">Policy</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_resource_policy#policy LambdawebResourcePolicy#policy}. |
+| <code><a href="#@cdktn/provider-aws.lambdawebResourcePolicy.LambdawebResourcePolicyConfig.property.resourceArn">ResourceArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_resource_policy#resource_arn LambdawebResourcePolicy#resource_arn}. |
 | <code><a href="#@cdktn/provider-aws.lambdawebResourcePolicy.LambdawebResourcePolicyConfig.property.region">Region</a></code> | <code>*string</code> | Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference). |
 
 ---
@@ -884,7 +884,7 @@ Policy *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_resource_policy#policy LambdawebResourcePolicy#policy}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_resource_policy#policy LambdawebResourcePolicy#policy}.
 
 ---
 
@@ -896,7 +896,7 @@ ResourceArn *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_resource_policy#resource_arn LambdawebResourcePolicy#resource_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_resource_policy#resource_arn LambdawebResourcePolicy#resource_arn}.
 
 ---
 
@@ -910,7 +910,7 @@ Region *string
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_resource_policy#region LambdawebResourcePolicy#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_resource_policy#region LambdawebResourcePolicy#region}
 
 ---
 
