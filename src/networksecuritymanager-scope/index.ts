@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,45 +13,45 @@ import * as cdktn from 'cdktn';
 
 export interface NetworksecuritymanagerScopeConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#description NetworksecuritymanagerScope#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#description NetworksecuritymanagerScope#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#is_published NetworksecuritymanagerScope#is_published}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#is_published NetworksecuritymanagerScope#is_published}
   */
   readonly isPublished?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#name NetworksecuritymanagerScope#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#name NetworksecuritymanagerScope#name}
   */
   readonly name: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#region NetworksecuritymanagerScope#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#region NetworksecuritymanagerScope#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#specialized_scope_type NetworksecuritymanagerScope#specialized_scope_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#specialized_scope_type NetworksecuritymanagerScope#specialized_scope_type}
   */
   readonly specializedScopeType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#tags NetworksecuritymanagerScope#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#tags NetworksecuritymanagerScope#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * scope_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#scope_configuration NetworksecuritymanagerScope#scope_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#scope_configuration NetworksecuritymanagerScope#scope_configuration}
   */
   readonly scopeConfiguration?: NetworksecuritymanagerScopeScopeConfiguration[] | cdktn.IResolvable;
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationAccountFilterExclude {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#account_ids NetworksecuritymanagerScope#account_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#account_ids NetworksecuritymanagerScope#account_ids}
   */
   readonly accountIds?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#organizational_units NetworksecuritymanagerScope#organizational_units}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#organizational_units NetworksecuritymanagerScope#organizational_units}
   */
   readonly organizationalUnits?: string[];
 }
@@ -196,11 +196,11 @@ export class NetworksecuritymanagerScopeScopeConfigurationAccountFilterExcludeLi
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationAccountFilterInclude {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#account_ids NetworksecuritymanagerScope#account_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#account_ids NetworksecuritymanagerScope#account_ids}
   */
   readonly accountIds?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#organizational_units NetworksecuritymanagerScope#organizational_units}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#organizational_units NetworksecuritymanagerScope#organizational_units}
   */
   readonly organizationalUnits?: string[];
 }
@@ -345,19 +345,19 @@ export class NetworksecuritymanagerScopeScopeConfigurationAccountFilterIncludeLi
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationAccountFilter {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#include_all NetworksecuritymanagerScope#include_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#include_all NetworksecuritymanagerScope#include_all}
   */
   readonly includeAll?: boolean | cdktn.IResolvable;
   /**
   * exclude block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#exclude NetworksecuritymanagerScope#exclude}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#exclude NetworksecuritymanagerScope#exclude}
   */
   readonly exclude?: NetworksecuritymanagerScopeScopeConfigurationAccountFilterExclude[] | cdktn.IResolvable;
   /**
   * include block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#include NetworksecuritymanagerScope#include}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#include NetworksecuritymanagerScope#include}
   */
   readonly include?: NetworksecuritymanagerScopeScopeConfigurationAccountFilterInclude[] | cdktn.IResolvable;
 }
@@ -531,11 +531,11 @@ export class NetworksecuritymanagerScopeScopeConfigurationAccountFilterList exte
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeExpressionAndAlbConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#ip_address_type NetworksecuritymanagerScope#ip_address_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#ip_address_type NetworksecuritymanagerScope#ip_address_type}
   */
   readonly ipAddressType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#scheme NetworksecuritymanagerScope#scheme}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#scheme NetworksecuritymanagerScope#scheme}
   */
   readonly scheme?: string;
 }
@@ -680,13 +680,13 @@ export class NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeEx
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeExpressionAnd {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#tags NetworksecuritymanagerScope#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#tags NetworksecuritymanagerScope#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * alb_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#alb_config NetworksecuritymanagerScope#alb_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#alb_config NetworksecuritymanagerScope#alb_config}
   */
   readonly albConfig?: NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeExpressionAndAlbConfig[] | cdktn.IResolvable;
 }
@@ -831,11 +831,11 @@ export class NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeEx
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeExpressionCriteriaAlbConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#ip_address_type NetworksecuritymanagerScope#ip_address_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#ip_address_type NetworksecuritymanagerScope#ip_address_type}
   */
   readonly ipAddressType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#scheme NetworksecuritymanagerScope#scheme}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#scheme NetworksecuritymanagerScope#scheme}
   */
   readonly scheme?: string;
 }
@@ -980,13 +980,13 @@ export class NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeEx
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeExpressionCriteria {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#tags NetworksecuritymanagerScope#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#tags NetworksecuritymanagerScope#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * alb_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#alb_config NetworksecuritymanagerScope#alb_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#alb_config NetworksecuritymanagerScope#alb_config}
   */
   readonly albConfig?: NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeExpressionCriteriaAlbConfig[] | cdktn.IResolvable;
 }
@@ -1131,11 +1131,11 @@ export class NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeEx
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeExpressionNotAlbConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#ip_address_type NetworksecuritymanagerScope#ip_address_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#ip_address_type NetworksecuritymanagerScope#ip_address_type}
   */
   readonly ipAddressType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#scheme NetworksecuritymanagerScope#scheme}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#scheme NetworksecuritymanagerScope#scheme}
   */
   readonly scheme?: string;
 }
@@ -1280,13 +1280,13 @@ export class NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeEx
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeExpressionNot {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#tags NetworksecuritymanagerScope#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#tags NetworksecuritymanagerScope#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * alb_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#alb_config NetworksecuritymanagerScope#alb_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#alb_config NetworksecuritymanagerScope#alb_config}
   */
   readonly albConfig?: NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeExpressionNotAlbConfig[] | cdktn.IResolvable;
 }
@@ -1431,11 +1431,11 @@ export class NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeEx
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeExpressionOrAlbConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#ip_address_type NetworksecuritymanagerScope#ip_address_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#ip_address_type NetworksecuritymanagerScope#ip_address_type}
   */
   readonly ipAddressType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#scheme NetworksecuritymanagerScope#scheme}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#scheme NetworksecuritymanagerScope#scheme}
   */
   readonly scheme?: string;
 }
@@ -1580,13 +1580,13 @@ export class NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeEx
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeExpressionOr {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#tags NetworksecuritymanagerScope#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#tags NetworksecuritymanagerScope#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * alb_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#alb_config NetworksecuritymanagerScope#alb_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#alb_config NetworksecuritymanagerScope#alb_config}
   */
   readonly albConfig?: NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeExpressionOrAlbConfig[] | cdktn.IResolvable;
 }
@@ -1733,25 +1733,25 @@ export interface NetworksecuritymanagerScopeScopeConfigurationResourceScopeExclu
   /**
   * and block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#and NetworksecuritymanagerScope#and}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#and NetworksecuritymanagerScope#and}
   */
   readonly and?: NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeExpressionAnd[] | cdktn.IResolvable;
   /**
   * criteria block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#criteria NetworksecuritymanagerScope#criteria}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#criteria NetworksecuritymanagerScope#criteria}
   */
   readonly criteria?: NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeExpressionCriteria[] | cdktn.IResolvable;
   /**
   * not block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#not NetworksecuritymanagerScope#not}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#not NetworksecuritymanagerScope#not}
   */
   readonly not?: NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeExpressionNot[] | cdktn.IResolvable;
   /**
   * or block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#or NetworksecuritymanagerScope#or}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#or NetworksecuritymanagerScope#or}
   */
   readonly or?: NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeExpressionOr[] | cdktn.IResolvable;
 }
@@ -1954,13 +1954,13 @@ export class NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeEx
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationResourceScopeExclude {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#explicit_arns NetworksecuritymanagerScope#explicit_arns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#explicit_arns NetworksecuritymanagerScope#explicit_arns}
   */
   readonly explicitArns?: string[];
   /**
   * expression block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#expression NetworksecuritymanagerScope#expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#expression NetworksecuritymanagerScope#expression}
   */
   readonly expression?: NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeExpression[] | cdktn.IResolvable;
 }
@@ -2105,11 +2105,11 @@ export class NetworksecuritymanagerScopeScopeConfigurationResourceScopeExcludeLi
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeExpressionAndAlbConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#ip_address_type NetworksecuritymanagerScope#ip_address_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#ip_address_type NetworksecuritymanagerScope#ip_address_type}
   */
   readonly ipAddressType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#scheme NetworksecuritymanagerScope#scheme}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#scheme NetworksecuritymanagerScope#scheme}
   */
   readonly scheme?: string;
 }
@@ -2254,13 +2254,13 @@ export class NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeEx
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeExpressionAnd {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#tags NetworksecuritymanagerScope#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#tags NetworksecuritymanagerScope#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * alb_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#alb_config NetworksecuritymanagerScope#alb_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#alb_config NetworksecuritymanagerScope#alb_config}
   */
   readonly albConfig?: NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeExpressionAndAlbConfig[] | cdktn.IResolvable;
 }
@@ -2405,11 +2405,11 @@ export class NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeEx
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeExpressionCriteriaAlbConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#ip_address_type NetworksecuritymanagerScope#ip_address_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#ip_address_type NetworksecuritymanagerScope#ip_address_type}
   */
   readonly ipAddressType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#scheme NetworksecuritymanagerScope#scheme}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#scheme NetworksecuritymanagerScope#scheme}
   */
   readonly scheme?: string;
 }
@@ -2554,13 +2554,13 @@ export class NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeEx
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeExpressionCriteria {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#tags NetworksecuritymanagerScope#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#tags NetworksecuritymanagerScope#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * alb_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#alb_config NetworksecuritymanagerScope#alb_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#alb_config NetworksecuritymanagerScope#alb_config}
   */
   readonly albConfig?: NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeExpressionCriteriaAlbConfig[] | cdktn.IResolvable;
 }
@@ -2705,11 +2705,11 @@ export class NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeEx
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeExpressionNotAlbConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#ip_address_type NetworksecuritymanagerScope#ip_address_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#ip_address_type NetworksecuritymanagerScope#ip_address_type}
   */
   readonly ipAddressType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#scheme NetworksecuritymanagerScope#scheme}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#scheme NetworksecuritymanagerScope#scheme}
   */
   readonly scheme?: string;
 }
@@ -2854,13 +2854,13 @@ export class NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeEx
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeExpressionNot {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#tags NetworksecuritymanagerScope#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#tags NetworksecuritymanagerScope#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * alb_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#alb_config NetworksecuritymanagerScope#alb_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#alb_config NetworksecuritymanagerScope#alb_config}
   */
   readonly albConfig?: NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeExpressionNotAlbConfig[] | cdktn.IResolvable;
 }
@@ -3005,11 +3005,11 @@ export class NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeEx
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeExpressionOrAlbConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#ip_address_type NetworksecuritymanagerScope#ip_address_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#ip_address_type NetworksecuritymanagerScope#ip_address_type}
   */
   readonly ipAddressType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#scheme NetworksecuritymanagerScope#scheme}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#scheme NetworksecuritymanagerScope#scheme}
   */
   readonly scheme?: string;
 }
@@ -3154,13 +3154,13 @@ export class NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeEx
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeExpressionOr {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#tags NetworksecuritymanagerScope#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#tags NetworksecuritymanagerScope#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * alb_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#alb_config NetworksecuritymanagerScope#alb_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#alb_config NetworksecuritymanagerScope#alb_config}
   */
   readonly albConfig?: NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeExpressionOrAlbConfig[] | cdktn.IResolvable;
 }
@@ -3307,25 +3307,25 @@ export interface NetworksecuritymanagerScopeScopeConfigurationResourceScopeInclu
   /**
   * and block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#and NetworksecuritymanagerScope#and}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#and NetworksecuritymanagerScope#and}
   */
   readonly and?: NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeExpressionAnd[] | cdktn.IResolvable;
   /**
   * criteria block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#criteria NetworksecuritymanagerScope#criteria}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#criteria NetworksecuritymanagerScope#criteria}
   */
   readonly criteria?: NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeExpressionCriteria[] | cdktn.IResolvable;
   /**
   * not block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#not NetworksecuritymanagerScope#not}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#not NetworksecuritymanagerScope#not}
   */
   readonly not?: NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeExpressionNot[] | cdktn.IResolvable;
   /**
   * or block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#or NetworksecuritymanagerScope#or}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#or NetworksecuritymanagerScope#or}
   */
   readonly or?: NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeExpressionOr[] | cdktn.IResolvable;
 }
@@ -3528,13 +3528,13 @@ export class NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeEx
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationResourceScopeInclude {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#explicit_arns NetworksecuritymanagerScope#explicit_arns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#explicit_arns NetworksecuritymanagerScope#explicit_arns}
   */
   readonly explicitArns?: string[];
   /**
   * expression block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#expression NetworksecuritymanagerScope#expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#expression NetworksecuritymanagerScope#expression}
   */
   readonly expression?: NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeExpression[] | cdktn.IResolvable;
 }
@@ -3679,23 +3679,23 @@ export class NetworksecuritymanagerScopeScopeConfigurationResourceScopeIncludeLi
 }
 export interface NetworksecuritymanagerScopeScopeConfigurationResourceScope {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#include_all NetworksecuritymanagerScope#include_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#include_all NetworksecuritymanagerScope#include_all}
   */
   readonly includeAll?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#resource_type NetworksecuritymanagerScope#resource_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#resource_type NetworksecuritymanagerScope#resource_type}
   */
   readonly resourceType: string;
   /**
   * exclude block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#exclude NetworksecuritymanagerScope#exclude}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#exclude NetworksecuritymanagerScope#exclude}
   */
   readonly exclude?: NetworksecuritymanagerScopeScopeConfigurationResourceScopeExclude[] | cdktn.IResolvable;
   /**
   * include block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#include NetworksecuritymanagerScope#include}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#include NetworksecuritymanagerScope#include}
   */
   readonly include?: NetworksecuritymanagerScopeScopeConfigurationResourceScopeInclude[] | cdktn.IResolvable;
 }
@@ -3897,13 +3897,13 @@ export interface NetworksecuritymanagerScopeScopeConfiguration {
   /**
   * account_filter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#account_filter NetworksecuritymanagerScope#account_filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#account_filter NetworksecuritymanagerScope#account_filter}
   */
   readonly accountFilter?: NetworksecuritymanagerScopeScopeConfigurationAccountFilter[] | cdktn.IResolvable;
   /**
   * resource_scope block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#resource_scope NetworksecuritymanagerScope#resource_scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#resource_scope NetworksecuritymanagerScope#resource_scope}
   */
   readonly resourceScope?: NetworksecuritymanagerScopeScopeConfigurationResourceScope[] | cdktn.IResolvable;
 }
@@ -4048,7 +4048,7 @@ export class NetworksecuritymanagerScopeScopeConfigurationList extends cdktn.Com
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope aws_networksecuritymanager_scope}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope aws_networksecuritymanager_scope}
 */
 export class NetworksecuritymanagerScope extends cdktn.TerraformResource {
 
@@ -4064,7 +4064,7 @@ export class NetworksecuritymanagerScope extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a NetworksecuritymanagerScope resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the NetworksecuritymanagerScope to import
-  * @param importFromId The id of the existing NetworksecuritymanagerScope that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing NetworksecuritymanagerScope that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the NetworksecuritymanagerScope to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -4076,7 +4076,7 @@ export class NetworksecuritymanagerScope extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/networksecuritymanager_scope aws_networksecuritymanager_scope} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_scope aws_networksecuritymanager_scope} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -4087,7 +4087,7 @@ export class NetworksecuritymanagerScope extends cdktn.TerraformResource {
       terraformResourceType: 'aws_networksecuritymanager_scope',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
