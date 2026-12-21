@@ -4,12 +4,12 @@
 
 ### WorkmailDomain <a name="WorkmailDomain" id="@cdktn/provider-aws.workmailDomain.WorkmailDomain"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/workmail_domain aws_workmail_domain}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/workmail_domain aws_workmail_domain}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.workmailDomain.WorkmailDomain.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/workmaildomain"
+import "github.com/cdktn-io/cdktn-provider-aws-go/workmail/v27/workmaildomain"
 
 workmaildomain.NewWorkmailDomain(scope Construct, id *string, config WorkmailDomainConfig) WorkmailDomain
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.workmailDomain.WorkmailDomain.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.workmailDomain.WorkmailDomain.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.workmailDomain.WorkmailDomain.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-aws.workmailDomain.WorkmailDomain.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-aws.workmailDomain.WorkmailDomain.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-aws.workmailDomain.WorkmailDomain.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.workmailDomain.WorkmailDomain.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.workmailDomain.WorkmailDomain.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.workmailDomain.WorkmailDomain.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.workmailDomain.WorkmailDomain.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.workmailDomain.WorkmailDomain.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-aws.workmailDomain.WorkmailDomain.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.workmailDomain.WorkmailDomain.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-aws.workmailDomain.WorkmailDomain.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -168,6 +170,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-aws.workmailDomain.WorkmailDomain.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-aws.workmailDomain.WorkmailDomain.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-aws.workmailDomain.WorkmailDomain.addMoveTarget"></a>
 
@@ -317,6 +333,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-aws.workmailDomain.WorkmailDomain.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-aws.workmailDomain.WorkmailDomain.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-aws.workmailDomain.WorkmailDomain.interpolationForAttribute"></a>
 
 ```go
@@ -407,7 +442,7 @@ func ResetRegion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-aws.workmailDomain.WorkmailDomain.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/workmaildomain"
+import "github.com/cdktn-io/cdktn-provider-aws-go/workmail/v27/workmaildomain"
 
 workmaildomain.WorkmailDomain_IsConstruct(x interface{}) *bool
 ```
@@ -439,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-aws.workmailDomain.WorkmailDomain.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/workmaildomain"
+import "github.com/cdktn-io/cdktn-provider-aws-go/workmail/v27/workmaildomain"
 
 workmaildomain.WorkmailDomain_IsTerraformElement(x interface{}) *bool
 ```
@@ -453,7 +488,7 @@ workmaildomain.WorkmailDomain_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-aws.workmailDomain.WorkmailDomain.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/workmaildomain"
+import "github.com/cdktn-io/cdktn-provider-aws-go/workmail/v27/workmaildomain"
 
 workmaildomain.WorkmailDomain_IsTerraformResource(x interface{}) *bool
 ```
@@ -467,7 +502,7 @@ workmaildomain.WorkmailDomain_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-aws.workmailDomain.WorkmailDomain.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/workmaildomain"
+import "github.com/cdktn-io/cdktn-provider-aws-go/workmail/v27/workmaildomain"
 
 workmaildomain.WorkmailDomain_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -496,7 +531,7 @@ The construct id used in the generated config for the WorkmailDomain to import.
 
 The id of the existing WorkmailDomain that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/workmail_domain#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/workmail_domain#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -817,7 +852,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.workmailDomain.WorkmailDomainConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/workmaildomain"
+import "github.com/cdktn-io/cdktn-provider-aws-go/workmail/v27/workmaildomain"
 
 &workmaildomain.WorkmailDomainConfig {
 	Connection: interface{},
@@ -930,7 +965,7 @@ DomainName *string
 
 Mail domain name to register.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/workmail_domain#domain_name WorkmailDomain#domain_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/workmail_domain#domain_name WorkmailDomain#domain_name}
 
 ---
 
@@ -944,7 +979,7 @@ OrganizationId *string
 
 Identifier of the WorkMail organization.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/workmail_domain#organization_id WorkmailDomain#organization_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/workmail_domain#organization_id WorkmailDomain#organization_id}
 
 ---
 
@@ -958,7 +993,7 @@ Region *string
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/workmail_domain#region WorkmailDomain#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/workmail_domain#region WorkmailDomain#region}
 
 ---
 
@@ -967,7 +1002,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.workmailDomain.WorkmailDomainRecords.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/workmaildomain"
+import "github.com/cdktn-io/cdktn-provider-aws-go/workmail/v27/workmaildomain"
 
 &workmaildomain.WorkmailDomainRecords {
 
@@ -982,7 +1017,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/workmaildomain"
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.workmailDomain.WorkmailDomainRecordsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/workmaildomain"
+import "github.com/cdktn-io/cdktn-provider-aws-go/workmail/v27/workmaildomain"
 
 workmaildomain.NewWorkmailDomainRecordsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) WorkmailDomainRecordsList
 ```
@@ -1131,7 +1166,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.workmailDomain.WorkmailDomainRecordsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/workmaildomain"
+import "github.com/cdktn-io/cdktn-provider-aws-go/workmail/v27/workmaildomain"
 
 workmaildomain.NewWorkmailDomainRecordsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) WorkmailDomainRecordsOutputReference
 ```

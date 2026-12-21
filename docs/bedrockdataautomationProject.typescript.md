@@ -4,7 +4,7 @@
 
 ### BedrockdataautomationProject <a name="BedrockdataautomationProject" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project aws_bedrockdataautomation_project}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project aws_bedrockdataautomation_project}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -183,6 +185,20 @@ public toTerraform(): any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.addDependsOn"></a>
+
+```typescript
+public addDependsOn(dependency: ITerraformDependable): void
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.addMoveTarget"></a>
 
@@ -329,6 +345,25 @@ public importFrom(id: string, provider?: TerraformProvider): void
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.importFrom.parameter.provider"></a>
 
 - *Type:* cdktn.TerraformProvider
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.instanceFqn"></a>
+
+```typescript
+public instanceFqn(key: string | number): string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.instanceFqn.parameter.key"></a>
+
+- *Type:* string | number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -637,7 +672,7 @@ The construct id used in the generated config for the BedrockdataautomationProje
 
 The id of the existing BedrockdataautomationProject that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1161,17 +1196,17 @@ const bedrockdataautomationProjectConfig: bedrockdataautomationProject.Bedrockda
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#name BedrockdataautomationProject#name}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#name BedrockdataautomationProject#name}. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.customOutputConfiguration">customOutputConfiguration</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfiguration">BedrockdataautomationProjectCustomOutputConfiguration</a>[]</code> | custom_output_configuration block. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.dataAutomationLibraryConfiguration">dataAutomationLibraryConfiguration</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectDataAutomationLibraryConfiguration">BedrockdataautomationProjectDataAutomationLibraryConfiguration</a>[]</code> | data_automation_library_configuration block. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.description">description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#description BedrockdataautomationProject#description}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.description">description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#description BedrockdataautomationProject#description}. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.encryptionConfiguration">encryptionConfiguration</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectEncryptionConfiguration">BedrockdataautomationProjectEncryptionConfiguration</a>[]</code> | encryption_configuration block. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.overrideConfiguration">overrideConfiguration</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfiguration">BedrockdataautomationProjectOverrideConfiguration</a>[]</code> | override_configuration block. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.region">region</a></code> | <code>string</code> | Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference). |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.standardOutputConfiguration">standardOutputConfiguration</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfiguration">BedrockdataautomationProjectStandardOutputConfiguration</a>[]</code> | standard_output_configuration block. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.tags">tags</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#tags BedrockdataautomationProject#tags}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.tags">tags</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#tags BedrockdataautomationProject#tags}. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectTimeouts">BedrockdataautomationProjectTimeouts</a></code> | timeouts block. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.type">type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#type BedrockdataautomationProject#type}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.type">type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#type BedrockdataautomationProject#type}. |
 
 ---
 
@@ -1253,7 +1288,7 @@ public readonly name: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#name BedrockdataautomationProject#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#name BedrockdataautomationProject#name}.
 
 ---
 
@@ -1267,7 +1302,7 @@ public readonly customOutputConfiguration: IResolvable | BedrockdataautomationPr
 
 custom_output_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#custom_output_configuration BedrockdataautomationProject#custom_output_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#custom_output_configuration BedrockdataautomationProject#custom_output_configuration}
 
 ---
 
@@ -1281,7 +1316,7 @@ public readonly dataAutomationLibraryConfiguration: IResolvable | Bedrockdataaut
 
 data_automation_library_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#data_automation_library_configuration BedrockdataautomationProject#data_automation_library_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#data_automation_library_configuration BedrockdataautomationProject#data_automation_library_configuration}
 
 ---
 
@@ -1293,7 +1328,7 @@ public readonly description: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#description BedrockdataautomationProject#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#description BedrockdataautomationProject#description}.
 
 ---
 
@@ -1307,7 +1342,7 @@ public readonly encryptionConfiguration: IResolvable | BedrockdataautomationProj
 
 encryption_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#encryption_configuration BedrockdataautomationProject#encryption_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#encryption_configuration BedrockdataautomationProject#encryption_configuration}
 
 ---
 
@@ -1321,7 +1356,7 @@ public readonly overrideConfiguration: IResolvable | BedrockdataautomationProjec
 
 override_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#override_configuration BedrockdataautomationProject#override_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#override_configuration BedrockdataautomationProject#override_configuration}
 
 ---
 
@@ -1335,7 +1370,7 @@ public readonly region: string;
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#region BedrockdataautomationProject#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#region BedrockdataautomationProject#region}
 
 ---
 
@@ -1349,7 +1384,7 @@ public readonly standardOutputConfiguration: IResolvable | Bedrockdataautomation
 
 standard_output_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#standard_output_configuration BedrockdataautomationProject#standard_output_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#standard_output_configuration BedrockdataautomationProject#standard_output_configuration}
 
 ---
 
@@ -1361,7 +1396,7 @@ public readonly tags: {[ key: string ]: string};
 
 - *Type:* {[ key: string ]: string}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#tags BedrockdataautomationProject#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#tags BedrockdataautomationProject#tags}.
 
 ---
 
@@ -1375,7 +1410,7 @@ public readonly timeouts: BedrockdataautomationProjectTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#timeouts BedrockdataautomationProject#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#timeouts BedrockdataautomationProject#timeouts}
 
 ---
 
@@ -1387,7 +1422,7 @@ public readonly type: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#type BedrockdataautomationProject#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#type BedrockdataautomationProject#type}.
 
 ---
 
@@ -1420,7 +1455,7 @@ public readonly blueprint: IResolvable | BedrockdataautomationProjectCustomOutpu
 
 blueprint block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint BedrockdataautomationProject#blueprint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint BedrockdataautomationProject#blueprint}
 
 ---
 
@@ -1434,7 +1469,7 @@ public readonly document: IResolvable | BedrockdataautomationProjectCustomOutput
 
 document block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
 
 ---
 
@@ -1452,9 +1487,9 @@ const bedrockdataautomationProjectCustomOutputConfigurationBlueprint: bedrockdat
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationBlueprint.property.blueprintArn">blueprintArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationBlueprint.property.blueprintStage">blueprintStage</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationBlueprint.property.blueprintVersion">blueprintVersion</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationBlueprint.property.blueprintArn">blueprintArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationBlueprint.property.blueprintStage">blueprintStage</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationBlueprint.property.blueprintVersion">blueprintVersion</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}. |
 
 ---
 
@@ -1466,7 +1501,7 @@ public readonly blueprintArn: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}.
 
 ---
 
@@ -1478,7 +1513,7 @@ public readonly blueprintStage: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}.
 
 ---
 
@@ -1490,7 +1525,7 @@ public readonly blueprintVersion: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}.
 
 ---
 
@@ -1522,7 +1557,7 @@ public readonly fallbackBlueprint: IResolvable | BedrockdataautomationProjectCus
 
 fallback_blueprint block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#fallback_blueprint BedrockdataautomationProject#fallback_blueprint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#fallback_blueprint BedrockdataautomationProject#fallback_blueprint}
 
 ---
 
@@ -1540,9 +1575,9 @@ const bedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBluep
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint.property.blueprintArn">blueprintArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint.property.blueprintStage">blueprintStage</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint.property.blueprintVersion">blueprintVersion</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint.property.blueprintArn">blueprintArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint.property.blueprintStage">blueprintStage</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint.property.blueprintVersion">blueprintVersion</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}. |
 
 ---
 
@@ -1554,7 +1589,7 @@ public readonly blueprintArn: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}.
 
 ---
 
@@ -1566,7 +1601,7 @@ public readonly blueprintStage: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}.
 
 ---
 
@@ -1578,7 +1613,7 @@ public readonly blueprintVersion: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}.
 
 ---
 
@@ -1610,7 +1645,7 @@ public readonly library: IResolvable | BedrockdataautomationProjectDataAutomatio
 
 library block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#library BedrockdataautomationProject#library}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#library BedrockdataautomationProject#library}
 
 ---
 
@@ -1628,7 +1663,7 @@ const bedrockdataautomationProjectDataAutomationLibraryConfigurationLibrary: bed
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectDataAutomationLibraryConfigurationLibrary.property.libraryArn">libraryArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#library_arn BedrockdataautomationProject#library_arn}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectDataAutomationLibraryConfigurationLibrary.property.libraryArn">libraryArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#library_arn BedrockdataautomationProject#library_arn}. |
 
 ---
 
@@ -1640,7 +1675,7 @@ public readonly libraryArn: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#library_arn BedrockdataautomationProject#library_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#library_arn BedrockdataautomationProject#library_arn}.
 
 ---
 
@@ -1658,8 +1693,8 @@ const bedrockdataautomationProjectEncryptionConfiguration: bedrockdataautomation
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectEncryptionConfiguration.property.kmsKeyId">kmsKeyId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#kms_key_id BedrockdataautomationProject#kms_key_id}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectEncryptionConfiguration.property.kmsEncryptionContext">kmsEncryptionContext</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#kms_encryption_context BedrockdataautomationProject#kms_encryption_context}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectEncryptionConfiguration.property.kmsKeyId">kmsKeyId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#kms_key_id BedrockdataautomationProject#kms_key_id}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectEncryptionConfiguration.property.kmsEncryptionContext">kmsEncryptionContext</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#kms_encryption_context BedrockdataautomationProject#kms_encryption_context}. |
 
 ---
 
@@ -1671,7 +1706,7 @@ public readonly kmsKeyId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#kms_key_id BedrockdataautomationProject#kms_key_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#kms_key_id BedrockdataautomationProject#kms_key_id}.
 
 ---
 
@@ -1683,7 +1718,7 @@ public readonly kmsEncryptionContext: {[ key: string ]: string};
 
 - *Type:* {[ key: string ]: string}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#kms_encryption_context BedrockdataautomationProject#kms_encryption_context}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#kms_encryption_context BedrockdataautomationProject#kms_encryption_context}.
 
 ---
 
@@ -1719,7 +1754,7 @@ public readonly audio: IResolvable | BedrockdataautomationProjectOverrideConfigu
 
 audio block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#audio BedrockdataautomationProject#audio}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#audio BedrockdataautomationProject#audio}
 
 ---
 
@@ -1733,7 +1768,7 @@ public readonly document: IResolvable | BedrockdataautomationProjectOverrideConf
 
 document block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
 
 ---
 
@@ -1747,7 +1782,7 @@ public readonly image: IResolvable | BedrockdataautomationProjectOverrideConfigu
 
 image block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#image BedrockdataautomationProject#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#image BedrockdataautomationProject#image}
 
 ---
 
@@ -1761,7 +1796,7 @@ public readonly modalityRouting: IResolvable | BedrockdataautomationProjectOverr
 
 modality_routing block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#modality_routing BedrockdataautomationProject#modality_routing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#modality_routing BedrockdataautomationProject#modality_routing}
 
 ---
 
@@ -1775,7 +1810,7 @@ public readonly video: IResolvable | BedrockdataautomationProjectOverrideConfigu
 
 video block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#video BedrockdataautomationProject#video}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#video BedrockdataautomationProject#video}
 
 ---
 
@@ -1809,7 +1844,7 @@ public readonly languageConfiguration: IResolvable | BedrockdataautomationProjec
 
 language_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#language_configuration BedrockdataautomationProject#language_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#language_configuration BedrockdataautomationProject#language_configuration}
 
 ---
 
@@ -1823,7 +1858,7 @@ public readonly modalityProcessing: IResolvable | BedrockdataautomationProjectOv
 
 modality_processing block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
 
 ---
 
@@ -1837,7 +1872,7 @@ public readonly sensitiveDataConfiguration: IResolvable | BedrockdataautomationP
 
 sensitive_data_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
 
 ---
 
@@ -1855,9 +1890,9 @@ const bedrockdataautomationProjectOverrideConfigurationAudioLanguageConfiguratio
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfiguration.property.generativeOutputLanguage">generativeOutputLanguage</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_output_language BedrockdataautomationProject#generative_output_language}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfiguration.property.identifyMultipleLanguages">identifyMultipleLanguages</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#identify_multiple_languages BedrockdataautomationProject#identify_multiple_languages}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfiguration.property.inputLanguages">inputLanguages</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#input_languages BedrockdataautomationProject#input_languages}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfiguration.property.generativeOutputLanguage">generativeOutputLanguage</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_output_language BedrockdataautomationProject#generative_output_language}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfiguration.property.identifyMultipleLanguages">identifyMultipleLanguages</a></code> | <code>boolean \| cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#identify_multiple_languages BedrockdataautomationProject#identify_multiple_languages}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfiguration.property.inputLanguages">inputLanguages</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#input_languages BedrockdataautomationProject#input_languages}. |
 
 ---
 
@@ -1869,7 +1904,7 @@ public readonly generativeOutputLanguage: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_output_language BedrockdataautomationProject#generative_output_language}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_output_language BedrockdataautomationProject#generative_output_language}.
 
 ---
 
@@ -1881,7 +1916,7 @@ public readonly identifyMultipleLanguages: boolean | IResolvable;
 
 - *Type:* boolean | cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#identify_multiple_languages BedrockdataautomationProject#identify_multiple_languages}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#identify_multiple_languages BedrockdataautomationProject#identify_multiple_languages}.
 
 ---
 
@@ -1893,7 +1928,7 @@ public readonly inputLanguages: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#input_languages BedrockdataautomationProject#input_languages}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#input_languages BedrockdataautomationProject#input_languages}.
 
 ---
 
@@ -1911,7 +1946,7 @@ const bedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing: 
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -1923,7 +1958,7 @@ public readonly state: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -1941,8 +1976,8 @@ const bedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigu
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfiguration.property.detectionMode">detectionMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfiguration.property.detectionScope">detectionScope</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfiguration.property.detectionMode">detectionMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfiguration.property.detectionScope">detectionScope</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfiguration.property.piiEntitiesConfiguration">piiEntitiesConfiguration</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfiguration</a>[]</code> | pii_entities_configuration block. |
 
 ---
@@ -1955,7 +1990,7 @@ public readonly detectionMode: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}.
 
 ---
 
@@ -1967,7 +2002,7 @@ public readonly detectionScope: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}.
 
 ---
 
@@ -1981,7 +2016,7 @@ public readonly piiEntitiesConfiguration: IResolvable | BedrockdataautomationPro
 
 pii_entities_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
 
 ---
 
@@ -1999,8 +2034,8 @@ const bedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigu
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfiguration.property.piiEntityTypes">piiEntityTypes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfiguration.property.redactionMaskMode">redactionMaskMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfiguration.property.piiEntityTypes">piiEntityTypes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfiguration.property.redactionMaskMode">redactionMaskMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}. |
 
 ---
 
@@ -2012,7 +2047,7 @@ public readonly piiEntityTypes: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}.
 
 ---
 
@@ -2024,7 +2059,7 @@ public readonly redactionMaskMode: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}.
 
 ---
 
@@ -2058,7 +2093,7 @@ public readonly modalityProcessing: IResolvable | BedrockdataautomationProjectOv
 
 modality_processing block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
 
 ---
 
@@ -2072,7 +2107,7 @@ public readonly sensitiveDataConfiguration: IResolvable | BedrockdataautomationP
 
 sensitive_data_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
 
 ---
 
@@ -2086,7 +2121,7 @@ public readonly splitter: IResolvable | BedrockdataautomationProjectOverrideConf
 
 splitter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#splitter BedrockdataautomationProject#splitter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#splitter BedrockdataautomationProject#splitter}
 
 ---
 
@@ -2104,7 +2139,7 @@ const bedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessin
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -2116,7 +2151,7 @@ public readonly state: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -2134,8 +2169,8 @@ const bedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConf
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration.property.detectionMode">detectionMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration.property.detectionScope">detectionScope</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration.property.detectionMode">detectionMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration.property.detectionScope">detectionScope</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration.property.piiEntitiesConfiguration">piiEntitiesConfiguration</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration</a>[]</code> | pii_entities_configuration block. |
 
 ---
@@ -2148,7 +2183,7 @@ public readonly detectionMode: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}.
 
 ---
 
@@ -2160,7 +2195,7 @@ public readonly detectionScope: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}.
 
 ---
 
@@ -2174,7 +2209,7 @@ public readonly piiEntitiesConfiguration: IResolvable | BedrockdataautomationPro
 
 pii_entities_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
 
 ---
 
@@ -2192,8 +2227,8 @@ const bedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConf
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration.property.piiEntityTypes">piiEntityTypes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration.property.redactionMaskMode">redactionMaskMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration.property.piiEntityTypes">piiEntityTypes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration.property.redactionMaskMode">redactionMaskMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}. |
 
 ---
 
@@ -2205,7 +2240,7 @@ public readonly piiEntityTypes: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}.
 
 ---
 
@@ -2217,7 +2252,7 @@ public readonly redactionMaskMode: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}.
 
 ---
 
@@ -2235,7 +2270,7 @@ const bedrockdataautomationProjectOverrideConfigurationDocumentSplitter: bedrock
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitter.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitter.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -2247,7 +2282,7 @@ public readonly state: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -2280,7 +2315,7 @@ public readonly modalityProcessing: IResolvable | BedrockdataautomationProjectOv
 
 modality_processing block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
 
 ---
 
@@ -2294,7 +2329,7 @@ public readonly sensitiveDataConfiguration: IResolvable | BedrockdataautomationP
 
 sensitive_data_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
 
 ---
 
@@ -2312,7 +2347,7 @@ const bedrockdataautomationProjectOverrideConfigurationImageModalityProcessing: 
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -2324,7 +2359,7 @@ public readonly state: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -2342,8 +2377,8 @@ const bedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigu
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration.property.detectionMode">detectionMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration.property.detectionScope">detectionScope</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration.property.detectionMode">detectionMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration.property.detectionScope">detectionScope</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration.property.piiEntitiesConfiguration">piiEntitiesConfiguration</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration</a>[]</code> | pii_entities_configuration block. |
 
 ---
@@ -2356,7 +2391,7 @@ public readonly detectionMode: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}.
 
 ---
 
@@ -2368,7 +2403,7 @@ public readonly detectionScope: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}.
 
 ---
 
@@ -2382,7 +2417,7 @@ public readonly piiEntitiesConfiguration: IResolvable | BedrockdataautomationPro
 
 pii_entities_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
 
 ---
 
@@ -2400,8 +2435,8 @@ const bedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigu
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration.property.piiEntityTypes">piiEntityTypes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration.property.redactionMaskMode">redactionMaskMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration.property.piiEntityTypes">piiEntityTypes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration.property.redactionMaskMode">redactionMaskMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}. |
 
 ---
 
@@ -2413,7 +2448,7 @@ public readonly piiEntityTypes: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}.
 
 ---
 
@@ -2425,7 +2460,7 @@ public readonly redactionMaskMode: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}.
 
 ---
 
@@ -2443,10 +2478,10 @@ const bedrockdataautomationProjectOverrideConfigurationModalityRouting: bedrockd
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationModalityRouting.property.jpeg">jpeg</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#jpeg BedrockdataautomationProject#jpeg}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationModalityRouting.property.mov">mov</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#mov BedrockdataautomationProject#mov}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationModalityRouting.property.mp4">mp4</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#mp4 BedrockdataautomationProject#mp4}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationModalityRouting.property.png">png</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#png BedrockdataautomationProject#png}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationModalityRouting.property.jpeg">jpeg</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#jpeg BedrockdataautomationProject#jpeg}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationModalityRouting.property.mov">mov</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#mov BedrockdataautomationProject#mov}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationModalityRouting.property.mp4">mp4</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#mp4 BedrockdataautomationProject#mp4}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationModalityRouting.property.png">png</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#png BedrockdataautomationProject#png}. |
 
 ---
 
@@ -2458,7 +2493,7 @@ public readonly jpeg: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#jpeg BedrockdataautomationProject#jpeg}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#jpeg BedrockdataautomationProject#jpeg}.
 
 ---
 
@@ -2470,7 +2505,7 @@ public readonly mov: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#mov BedrockdataautomationProject#mov}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#mov BedrockdataautomationProject#mov}.
 
 ---
 
@@ -2482,7 +2517,7 @@ public readonly mp4: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#mp4 BedrockdataautomationProject#mp4}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#mp4 BedrockdataautomationProject#mp4}.
 
 ---
 
@@ -2494,7 +2529,7 @@ public readonly png: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#png BedrockdataautomationProject#png}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#png BedrockdataautomationProject#png}.
 
 ---
 
@@ -2527,7 +2562,7 @@ public readonly modalityProcessing: IResolvable | BedrockdataautomationProjectOv
 
 modality_processing block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
 
 ---
 
@@ -2541,7 +2576,7 @@ public readonly sensitiveDataConfiguration: IResolvable | BedrockdataautomationP
 
 sensitive_data_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
 
 ---
 
@@ -2559,7 +2594,7 @@ const bedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing: 
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -2571,7 +2606,7 @@ public readonly state: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -2589,8 +2624,8 @@ const bedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigu
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration.property.detectionMode">detectionMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration.property.detectionScope">detectionScope</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration.property.detectionMode">detectionMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration.property.detectionScope">detectionScope</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration.property.piiEntitiesConfiguration">piiEntitiesConfiguration</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration</a>[]</code> | pii_entities_configuration block. |
 
 ---
@@ -2603,7 +2638,7 @@ public readonly detectionMode: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}.
 
 ---
 
@@ -2615,7 +2650,7 @@ public readonly detectionScope: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}.
 
 ---
 
@@ -2629,7 +2664,7 @@ public readonly piiEntitiesConfiguration: IResolvable | BedrockdataautomationPro
 
 pii_entities_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
 
 ---
 
@@ -2647,8 +2682,8 @@ const bedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigu
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration.property.piiEntityTypes">piiEntityTypes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration.property.redactionMaskMode">redactionMaskMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration.property.piiEntityTypes">piiEntityTypes</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration.property.redactionMaskMode">redactionMaskMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}. |
 
 ---
 
@@ -2660,7 +2695,7 @@ public readonly piiEntityTypes: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}.
 
 ---
 
@@ -2672,7 +2707,7 @@ public readonly redactionMaskMode: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}.
 
 ---
 
@@ -2707,7 +2742,7 @@ public readonly audio: IResolvable | BedrockdataautomationProjectStandardOutputC
 
 audio block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#audio BedrockdataautomationProject#audio}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#audio BedrockdataautomationProject#audio}
 
 ---
 
@@ -2721,7 +2756,7 @@ public readonly document: IResolvable | BedrockdataautomationProjectStandardOutp
 
 document block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
 
 ---
 
@@ -2735,7 +2770,7 @@ public readonly image: IResolvable | BedrockdataautomationProjectStandardOutputC
 
 image block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#image BedrockdataautomationProject#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#image BedrockdataautomationProject#image}
 
 ---
 
@@ -2749,7 +2784,7 @@ public readonly video: IResolvable | BedrockdataautomationProjectStandardOutputC
 
 video block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#video BedrockdataautomationProject#video}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#video BedrockdataautomationProject#video}
 
 ---
 
@@ -2782,7 +2817,7 @@ public readonly extraction: IResolvable | BedrockdataautomationProjectStandardOu
 
 extraction block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
 
 ---
 
@@ -2796,7 +2831,7 @@ public readonly generativeField: IResolvable | BedrockdataautomationProjectStand
 
 generative_field block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
 
 ---
 
@@ -2828,7 +2863,7 @@ public readonly category: IResolvable | BedrockdataautomationProjectStandardOutp
 
 category block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
 
 ---
 
@@ -2846,9 +2881,9 @@ const bedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCate
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategory.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategory.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategory.property.typeConfiguration">typeConfiguration</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfiguration">BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfiguration</a>[]</code> | type_configuration block. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategory.property.types">types</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategory.property.types">types</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
 
 ---
 
@@ -2860,7 +2895,7 @@ public readonly state: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -2874,7 +2909,7 @@ public readonly typeConfiguration: IResolvable | BedrockdataautomationProjectSta
 
 type_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#type_configuration BedrockdataautomationProject#type_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#type_configuration BedrockdataautomationProject#type_configuration}
 
 ---
 
@@ -2886,7 +2921,7 @@ public readonly types: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
 
 ---
 
@@ -2918,7 +2953,7 @@ public readonly transcript: IResolvable | BedrockdataautomationProjectStandardOu
 
 transcript block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#transcript BedrockdataautomationProject#transcript}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#transcript BedrockdataautomationProject#transcript}
 
 ---
 
@@ -2951,7 +2986,7 @@ public readonly channelLabeling: IResolvable | BedrockdataautomationProjectStand
 
 channel_labeling block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#channel_labeling BedrockdataautomationProject#channel_labeling}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#channel_labeling BedrockdataautomationProject#channel_labeling}
 
 ---
 
@@ -2965,7 +3000,7 @@ public readonly speakerLabeling: IResolvable | BedrockdataautomationProjectStand
 
 speaker_labeling block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#speaker_labeling BedrockdataautomationProject#speaker_labeling}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#speaker_labeling BedrockdataautomationProject#speaker_labeling}
 
 ---
 
@@ -2983,7 +3018,7 @@ const bedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCate
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -2995,7 +3030,7 @@ public readonly state: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3013,7 +3048,7 @@ const bedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCate
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -3025,7 +3060,7 @@ public readonly state: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3043,8 +3078,8 @@ const bedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFiel
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeField.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeField.property.types">types</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeField.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeField.property.types">types</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
 
 ---
 
@@ -3056,7 +3091,7 @@ public readonly state: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3068,7 +3103,7 @@ public readonly types: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
 
 ---
 
@@ -3102,7 +3137,7 @@ public readonly extraction: IResolvable | BedrockdataautomationProjectStandardOu
 
 extraction block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
 
 ---
 
@@ -3116,7 +3151,7 @@ public readonly generativeField: IResolvable | BedrockdataautomationProjectStand
 
 generative_field block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
 
 ---
 
@@ -3130,7 +3165,7 @@ public readonly outputFormat: IResolvable | BedrockdataautomationProjectStandard
 
 output_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#output_format BedrockdataautomationProject#output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#output_format BedrockdataautomationProject#output_format}
 
 ---
 
@@ -3163,7 +3198,7 @@ public readonly boundingBox: IResolvable | BedrockdataautomationProjectStandardO
 
 bounding_box block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
 
 ---
 
@@ -3177,7 +3212,7 @@ public readonly granularity: IResolvable | BedrockdataautomationProjectStandardO
 
 granularity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#granularity BedrockdataautomationProject#granularity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#granularity BedrockdataautomationProject#granularity}
 
 ---
 
@@ -3195,7 +3230,7 @@ const bedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionB
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -3207,7 +3242,7 @@ public readonly state: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3225,7 +3260,7 @@ const bedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionG
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularity.property.types">types</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularity.property.types">types</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
 
 ---
 
@@ -3237,7 +3272,7 @@ public readonly types: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
 
 ---
 
@@ -3255,7 +3290,7 @@ const bedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeF
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -3267,7 +3302,7 @@ public readonly state: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3300,7 +3335,7 @@ public readonly additionalFileFormat: IResolvable | BedrockdataautomationProject
 
 additional_file_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#additional_file_format BedrockdataautomationProject#additional_file_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#additional_file_format BedrockdataautomationProject#additional_file_format}
 
 ---
 
@@ -3314,7 +3349,7 @@ public readonly textFormat: IResolvable | BedrockdataautomationProjectStandardOu
 
 text_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#text_format BedrockdataautomationProject#text_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#text_format BedrockdataautomationProject#text_format}
 
 ---
 
@@ -3332,7 +3367,7 @@ const bedrockdataautomationProjectStandardOutputConfigurationDocumentOutputForma
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -3344,7 +3379,7 @@ public readonly state: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3362,7 +3397,7 @@ const bedrockdataautomationProjectStandardOutputConfigurationDocumentOutputForma
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat.property.types">types</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat.property.types">types</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
 
 ---
 
@@ -3374,7 +3409,7 @@ public readonly types: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
 
 ---
 
@@ -3407,7 +3442,7 @@ public readonly extraction: IResolvable | BedrockdataautomationProjectStandardOu
 
 extraction block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
 
 ---
 
@@ -3421,7 +3456,7 @@ public readonly generativeField: IResolvable | BedrockdataautomationProjectStand
 
 generative_field block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
 
 ---
 
@@ -3454,7 +3489,7 @@ public readonly boundingBox: IResolvable | BedrockdataautomationProjectStandardO
 
 bounding_box block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
 
 ---
 
@@ -3468,7 +3503,7 @@ public readonly category: IResolvable | BedrockdataautomationProjectStandardOutp
 
 category block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
 
 ---
 
@@ -3486,7 +3521,7 @@ const bedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoun
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -3498,7 +3533,7 @@ public readonly state: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3516,8 +3551,8 @@ const bedrockdataautomationProjectStandardOutputConfigurationImageExtractionCate
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory.property.types">types</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory.property.types">types</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
 
 ---
 
@@ -3529,7 +3564,7 @@ public readonly state: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3541,7 +3576,7 @@ public readonly types: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
 
 ---
 
@@ -3559,8 +3594,8 @@ const bedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFiel
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField.property.types">types</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField.property.types">types</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
 
 ---
 
@@ -3572,7 +3607,7 @@ public readonly state: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3584,7 +3619,7 @@ public readonly types: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
 
 ---
 
@@ -3617,7 +3652,7 @@ public readonly extraction: IResolvable | BedrockdataautomationProjectStandardOu
 
 extraction block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
 
 ---
 
@@ -3631,7 +3666,7 @@ public readonly generativeField: IResolvable | BedrockdataautomationProjectStand
 
 generative_field block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
 
 ---
 
@@ -3664,7 +3699,7 @@ public readonly boundingBox: IResolvable | BedrockdataautomationProjectStandardO
 
 bounding_box block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
 
 ---
 
@@ -3678,7 +3713,7 @@ public readonly category: IResolvable | BedrockdataautomationProjectStandardOutp
 
 category block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
 
 ---
 
@@ -3696,7 +3731,7 @@ const bedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoun
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -3708,7 +3743,7 @@ public readonly state: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3726,8 +3761,8 @@ const bedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCate
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory.property.types">types</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory.property.types">types</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
 
 ---
 
@@ -3739,7 +3774,7 @@ public readonly state: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3751,7 +3786,7 @@ public readonly types: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
 
 ---
 
@@ -3769,8 +3804,8 @@ const bedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFiel
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField.property.types">types</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField.property.state">state</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField.property.types">types</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
 
 ---
 
@@ -3782,7 +3817,7 @@ public readonly state: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3794,7 +3829,7 @@ public readonly types: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
 
 ---
 
@@ -3828,7 +3863,7 @@ public readonly create: string;
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#create BedrockdataautomationProject#create}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#create BedrockdataautomationProject#create}
 
 ---
 
@@ -3842,7 +3877,7 @@ public readonly delete: string;
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Setting a timeout for a Delete operation is only applicable if changes are saved into state before the destroy operation occurs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#delete BedrockdataautomationProject#delete}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#delete BedrockdataautomationProject#delete}
 
 ---
 
@@ -3856,7 +3891,7 @@ public readonly update: string;
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#update BedrockdataautomationProject#update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#update BedrockdataautomationProject#update}
 
 ---
 
@@ -4369,513 +4404,6 @@ public readonly internalValue: IResolvable | BedrockdataautomationProjectCustomO
 ---
 
 
-### BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList <a name="BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint">BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint">BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint</a>[]
-
----
-
-
-### BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference <a name="BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.resetBlueprintStage">resetBlueprintStage</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.resetBlueprintVersion">resetBlueprintVersion</a></code> | *No description.* |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `resetBlueprintStage` <a name="resetBlueprintStage" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.resetBlueprintStage"></a>
-
-```typescript
-public resetBlueprintStage(): void
-```
-
-##### `resetBlueprintVersion` <a name="resetBlueprintVersion" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.resetBlueprintVersion"></a>
-
-```typescript
-public resetBlueprintVersion(): void
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.property.blueprintArnInput">blueprintArnInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.property.blueprintStageInput">blueprintStageInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.property.blueprintVersionInput">blueprintVersionInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.property.blueprintArn">blueprintArn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.property.blueprintStage">blueprintStage</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.property.blueprintVersion">blueprintVersion</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint">BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `blueprintArnInput`<sup>Optional</sup> <a name="blueprintArnInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.property.blueprintArnInput"></a>
-
-```typescript
-public readonly blueprintArnInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `blueprintStageInput`<sup>Optional</sup> <a name="blueprintStageInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.property.blueprintStageInput"></a>
-
-```typescript
-public readonly blueprintStageInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `blueprintVersionInput`<sup>Optional</sup> <a name="blueprintVersionInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.property.blueprintVersionInput"></a>
-
-```typescript
-public readonly blueprintVersionInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `blueprintArn`<sup>Required</sup> <a name="blueprintArn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.property.blueprintArn"></a>
-
-```typescript
-public readonly blueprintArn: string;
-```
-
-- *Type:* string
-
----
-
-##### `blueprintStage`<sup>Required</sup> <a name="blueprintStage" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.property.blueprintStage"></a>
-
-```typescript
-public readonly blueprintStage: string;
-```
-
-- *Type:* string
-
----
-
-##### `blueprintVersion`<sup>Required</sup> <a name="blueprintVersion" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.property.blueprintVersion"></a>
-
-```typescript
-public readonly blueprintVersion: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint">BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint</a>
-
----
-
-
 ### BedrockdataautomationProjectCustomOutputConfigurationDocumentList <a name="BedrockdataautomationProjectCustomOutputConfigurationDocumentList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentList"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentList.Initializer"></a>
@@ -5284,7 +4812,7 @@ public resetFallbackBlueprint(): void
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentOutputReference.property.fallbackBlueprint">fallbackBlueprint</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList">BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentOutputReference.property.fallbackBlueprint">fallbackBlueprint</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationBlueprintList">BedrockdataautomationProjectCustomOutputConfigurationBlueprintList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentOutputReference.property.fallbackBlueprintInput">fallbackBlueprintInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint">BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocument">BedrockdataautomationProjectCustomOutputConfigurationDocument</a></code> | *No description.* |
 
@@ -5317,10 +4845,10 @@ public readonly fqn: string;
 ##### `fallbackBlueprint`<sup>Required</sup> <a name="fallbackBlueprint" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentOutputReference.property.fallbackBlueprint"></a>
 
 ```typescript
-public readonly fallbackBlueprint: BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList;
+public readonly fallbackBlueprint: BedrockdataautomationProjectCustomOutputConfigurationBlueprintList;
 ```
 
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList">BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList</a>
+- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationBlueprintList">BedrockdataautomationProjectCustomOutputConfigurationBlueprintList</a>
 
 ---
 
@@ -7926,455 +7454,6 @@ public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrid
 ---
 
 
-### BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList <a name="BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing">BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing">BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing</a>[]
-
----
-
-
-### BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference <a name="BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.property.stateInput">stateInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.property.state">state</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing">BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `stateInput`<sup>Optional</sup> <a name="stateInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.property.stateInput"></a>
-
-```typescript
-public readonly stateInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `state`<sup>Required</sup> <a name="state" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.property.state"></a>
-
-```typescript
-public readonly state: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing">BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing</a>
-
----
-
-
 ### BedrockdataautomationProjectOverrideConfigurationAudioOutputReference <a name="BedrockdataautomationProjectOverrideConfigurationAudioOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioOutputReference.Initializer"></a>
@@ -8664,7 +7743,7 @@ public resetSensitiveDataConfiguration(): void
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioOutputReference.property.languageConfiguration">languageConfiguration</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfigurationList">BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfigurationList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioOutputReference.property.modalityProcessing">modalityProcessing</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList">BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioOutputReference.property.modalityProcessing">modalityProcessing</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList">BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioOutputReference.property.sensitiveDataConfiguration">sensitiveDataConfiguration</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationList">BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioOutputReference.property.languageConfigurationInput">languageConfigurationInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfiguration">BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfiguration</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioOutputReference.property.modalityProcessingInput">modalityProcessingInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing">BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing</a>[]</code> | *No description.* |
@@ -8710,10 +7789,10 @@ public readonly languageConfiguration: BedrockdataautomationProjectOverrideConfi
 ##### `modalityProcessing`<sup>Required</sup> <a name="modalityProcessing" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioOutputReference.property.modalityProcessing"></a>
 
 ```typescript
-public readonly modalityProcessing: BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList;
+public readonly modalityProcessing: BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList;
 ```
 
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList">BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList</a>
+- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList">BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList</a>
 
 ---
 
@@ -9933,455 +9012,6 @@ public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrid
 ---
 
 
-### BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList <a name="BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing">BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing">BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing</a>[]
-
----
-
-
-### BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference <a name="BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.property.stateInput">stateInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.property.state">state</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing">BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `stateInput`<sup>Optional</sup> <a name="stateInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.property.stateInput"></a>
-
-```typescript
-public readonly stateInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `state`<sup>Required</sup> <a name="state" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.property.state"></a>
-
-```typescript
-public readonly state: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing">BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing</a>
-
----
-
-
 ### BedrockdataautomationProjectOverrideConfigurationDocumentOutputReference <a name="BedrockdataautomationProjectOverrideConfigurationDocumentOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentOutputReference.Initializer"></a>
@@ -10670,8 +9300,8 @@ public resetSplitter(): void
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentOutputReference.property.modalityProcessing">modalityProcessing</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList">BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentOutputReference.property.sensitiveDataConfiguration">sensitiveDataConfiguration</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList">BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentOutputReference.property.modalityProcessing">modalityProcessing</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList">BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentOutputReference.property.sensitiveDataConfiguration">sensitiveDataConfiguration</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationList">BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentOutputReference.property.splitter">splitter</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList">BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentOutputReference.property.modalityProcessingInput">modalityProcessingInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing">BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentOutputReference.property.sensitiveDataConfigurationInput">sensitiveDataConfigurationInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration">BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration</a>[]</code> | *No description.* |
@@ -10707,20 +9337,20 @@ public readonly fqn: string;
 ##### `modalityProcessing`<sup>Required</sup> <a name="modalityProcessing" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentOutputReference.property.modalityProcessing"></a>
 
 ```typescript
-public readonly modalityProcessing: BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList;
+public readonly modalityProcessing: BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList;
 ```
 
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList">BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList</a>
+- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList">BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList</a>
 
 ---
 
 ##### `sensitiveDataConfiguration`<sup>Required</sup> <a name="sensitiveDataConfiguration" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentOutputReference.property.sensitiveDataConfiguration"></a>
 
 ```typescript
-public readonly sensitiveDataConfiguration: BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList;
+public readonly sensitiveDataConfiguration: BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationList;
 ```
 
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList">BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList</a>
+- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationList">BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationList</a>
 
 ---
 
@@ -10771,1011 +9401,6 @@ public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrid
 ```
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocument">BedrockdataautomationProjectOverrideConfigurationDocument</a>
-
----
-
-
-### BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList <a name="BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration">BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration">BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration</a>[]
-
----
-
-
-### BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference <a name="BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.putPiiEntitiesConfiguration">putPiiEntitiesConfiguration</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.resetDetectionScope">resetDetectionScope</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.resetPiiEntitiesConfiguration">resetPiiEntitiesConfiguration</a></code> | *No description.* |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `putPiiEntitiesConfiguration` <a name="putPiiEntitiesConfiguration" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.putPiiEntitiesConfiguration"></a>
-
-```typescript
-public putPiiEntitiesConfiguration(value: IResolvable | BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration[]): void
-```
-
-###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.putPiiEntitiesConfiguration.parameter.value"></a>
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration</a>[]
-
----
-
-##### `resetDetectionScope` <a name="resetDetectionScope" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.resetDetectionScope"></a>
-
-```typescript
-public resetDetectionScope(): void
-```
-
-##### `resetPiiEntitiesConfiguration` <a name="resetPiiEntitiesConfiguration" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.resetPiiEntitiesConfiguration"></a>
-
-```typescript
-public resetPiiEntitiesConfiguration(): void
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.property.piiEntitiesConfiguration">piiEntitiesConfiguration</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList">BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.property.detectionModeInput">detectionModeInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.property.detectionScopeInput">detectionScopeInput</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.property.piiEntitiesConfigurationInput">piiEntitiesConfigurationInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration</a>[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.property.detectionMode">detectionMode</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.property.detectionScope">detectionScope</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration">BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `piiEntitiesConfiguration`<sup>Required</sup> <a name="piiEntitiesConfiguration" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.property.piiEntitiesConfiguration"></a>
-
-```typescript
-public readonly piiEntitiesConfiguration: BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList;
-```
-
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList">BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList</a>
-
----
-
-##### `detectionModeInput`<sup>Optional</sup> <a name="detectionModeInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.property.detectionModeInput"></a>
-
-```typescript
-public readonly detectionModeInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `detectionScopeInput`<sup>Optional</sup> <a name="detectionScopeInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.property.detectionScopeInput"></a>
-
-```typescript
-public readonly detectionScopeInput: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `piiEntitiesConfigurationInput`<sup>Optional</sup> <a name="piiEntitiesConfigurationInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.property.piiEntitiesConfigurationInput"></a>
-
-```typescript
-public readonly piiEntitiesConfigurationInput: IResolvable | BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration</a>[]
-
----
-
-##### `detectionMode`<sup>Required</sup> <a name="detectionMode" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.property.detectionMode"></a>
-
-```typescript
-public readonly detectionMode: string;
-```
-
-- *Type:* string
-
----
-
-##### `detectionScope`<sup>Required</sup> <a name="detectionScope" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.property.detectionScope"></a>
-
-```typescript
-public readonly detectionScope: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration">BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration</a>
-
----
-
-
-### BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList <a name="BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration</a>[]
-
----
-
-
-### BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference <a name="BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.resetPiiEntityTypes">resetPiiEntityTypes</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.resetRedactionMaskMode">resetRedactionMaskMode</a></code> | *No description.* |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `resetPiiEntityTypes` <a name="resetPiiEntityTypes" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.resetPiiEntityTypes"></a>
-
-```typescript
-public resetPiiEntityTypes(): void
-```
-
-##### `resetRedactionMaskMode` <a name="resetRedactionMaskMode" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.resetRedactionMaskMode"></a>
-
-```typescript
-public resetRedactionMaskMode(): void
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.piiEntityTypesInput">piiEntityTypesInput</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.redactionMaskModeInput">redactionMaskModeInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.piiEntityTypes">piiEntityTypes</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.redactionMaskMode">redactionMaskMode</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `piiEntityTypesInput`<sup>Optional</sup> <a name="piiEntityTypesInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.piiEntityTypesInput"></a>
-
-```typescript
-public readonly piiEntityTypesInput: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `redactionMaskModeInput`<sup>Optional</sup> <a name="redactionMaskModeInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.redactionMaskModeInput"></a>
-
-```typescript
-public readonly redactionMaskModeInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `piiEntityTypes`<sup>Required</sup> <a name="piiEntityTypes" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.piiEntityTypes"></a>
-
-```typescript
-public readonly piiEntityTypes: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `redactionMaskMode`<sup>Required</sup> <a name="redactionMaskMode" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.redactionMaskMode"></a>
-
-```typescript
-public readonly redactionMaskMode: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration</a>
 
 ---
 
@@ -12389,455 +10014,6 @@ public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrid
 ---
 
 
-### BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList <a name="BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing">BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing">BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing</a>[]
-
----
-
-
-### BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference <a name="BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.property.stateInput">stateInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.property.state">state</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing">BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `stateInput`<sup>Optional</sup> <a name="stateInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.property.stateInput"></a>
-
-```typescript
-public readonly stateInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `state`<sup>Required</sup> <a name="state" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.property.state"></a>
-
-```typescript
-public readonly state: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing">BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing</a>
-
----
-
-
 ### BedrockdataautomationProjectOverrideConfigurationImageOutputReference <a name="BedrockdataautomationProjectOverrideConfigurationImageOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageOutputReference.Initializer"></a>
@@ -13106,8 +10282,8 @@ public resetSensitiveDataConfiguration(): void
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageOutputReference.property.modalityProcessing">modalityProcessing</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList">BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageOutputReference.property.sensitiveDataConfiguration">sensitiveDataConfiguration</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList">BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageOutputReference.property.modalityProcessing">modalityProcessing</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList">BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageOutputReference.property.sensitiveDataConfiguration">sensitiveDataConfiguration</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationList">BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageOutputReference.property.modalityProcessingInput">modalityProcessingInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing">BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageOutputReference.property.sensitiveDataConfigurationInput">sensitiveDataConfigurationInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration">BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImage">BedrockdataautomationProjectOverrideConfigurationImage</a></code> | *No description.* |
@@ -13141,20 +10317,20 @@ public readonly fqn: string;
 ##### `modalityProcessing`<sup>Required</sup> <a name="modalityProcessing" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageOutputReference.property.modalityProcessing"></a>
 
 ```typescript
-public readonly modalityProcessing: BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList;
+public readonly modalityProcessing: BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList;
 ```
 
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList">BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList</a>
+- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList">BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList</a>
 
 ---
 
 ##### `sensitiveDataConfiguration`<sup>Required</sup> <a name="sensitiveDataConfiguration" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageOutputReference.property.sensitiveDataConfiguration"></a>
 
 ```typescript
-public readonly sensitiveDataConfiguration: BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList;
+public readonly sensitiveDataConfiguration: BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationList;
 ```
 
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList">BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList</a>
+- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationList">BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationList</a>
 
 ---
 
@@ -13185,1011 +10361,6 @@ public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrid
 ```
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImage">BedrockdataautomationProjectOverrideConfigurationImage</a>
-
----
-
-
-### BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList <a name="BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration">BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration">BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration</a>[]
-
----
-
-
-### BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference <a name="BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.putPiiEntitiesConfiguration">putPiiEntitiesConfiguration</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.resetDetectionScope">resetDetectionScope</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.resetPiiEntitiesConfiguration">resetPiiEntitiesConfiguration</a></code> | *No description.* |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `putPiiEntitiesConfiguration` <a name="putPiiEntitiesConfiguration" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.putPiiEntitiesConfiguration"></a>
-
-```typescript
-public putPiiEntitiesConfiguration(value: IResolvable | BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration[]): void
-```
-
-###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.putPiiEntitiesConfiguration.parameter.value"></a>
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration</a>[]
-
----
-
-##### `resetDetectionScope` <a name="resetDetectionScope" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.resetDetectionScope"></a>
-
-```typescript
-public resetDetectionScope(): void
-```
-
-##### `resetPiiEntitiesConfiguration` <a name="resetPiiEntitiesConfiguration" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.resetPiiEntitiesConfiguration"></a>
-
-```typescript
-public resetPiiEntitiesConfiguration(): void
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.property.piiEntitiesConfiguration">piiEntitiesConfiguration</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList">BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.property.detectionModeInput">detectionModeInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.property.detectionScopeInput">detectionScopeInput</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.property.piiEntitiesConfigurationInput">piiEntitiesConfigurationInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration</a>[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.property.detectionMode">detectionMode</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.property.detectionScope">detectionScope</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration">BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `piiEntitiesConfiguration`<sup>Required</sup> <a name="piiEntitiesConfiguration" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.property.piiEntitiesConfiguration"></a>
-
-```typescript
-public readonly piiEntitiesConfiguration: BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList;
-```
-
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList">BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList</a>
-
----
-
-##### `detectionModeInput`<sup>Optional</sup> <a name="detectionModeInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.property.detectionModeInput"></a>
-
-```typescript
-public readonly detectionModeInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `detectionScopeInput`<sup>Optional</sup> <a name="detectionScopeInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.property.detectionScopeInput"></a>
-
-```typescript
-public readonly detectionScopeInput: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `piiEntitiesConfigurationInput`<sup>Optional</sup> <a name="piiEntitiesConfigurationInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.property.piiEntitiesConfigurationInput"></a>
-
-```typescript
-public readonly piiEntitiesConfigurationInput: IResolvable | BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration</a>[]
-
----
-
-##### `detectionMode`<sup>Required</sup> <a name="detectionMode" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.property.detectionMode"></a>
-
-```typescript
-public readonly detectionMode: string;
-```
-
-- *Type:* string
-
----
-
-##### `detectionScope`<sup>Required</sup> <a name="detectionScope" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.property.detectionScope"></a>
-
-```typescript
-public readonly detectionScope: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration">BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration</a>
-
----
-
-
-### BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList <a name="BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration</a>[]
-
----
-
-
-### BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference <a name="BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.resetPiiEntityTypes">resetPiiEntityTypes</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.resetRedactionMaskMode">resetRedactionMaskMode</a></code> | *No description.* |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `resetPiiEntityTypes` <a name="resetPiiEntityTypes" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.resetPiiEntityTypes"></a>
-
-```typescript
-public resetPiiEntityTypes(): void
-```
-
-##### `resetRedactionMaskMode` <a name="resetRedactionMaskMode" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.resetRedactionMaskMode"></a>
-
-```typescript
-public resetRedactionMaskMode(): void
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.piiEntityTypesInput">piiEntityTypesInput</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.redactionMaskModeInput">redactionMaskModeInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.piiEntityTypes">piiEntityTypes</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.redactionMaskMode">redactionMaskMode</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `piiEntityTypesInput`<sup>Optional</sup> <a name="piiEntityTypesInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.piiEntityTypesInput"></a>
-
-```typescript
-public readonly piiEntityTypesInput: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `redactionMaskModeInput`<sup>Optional</sup> <a name="redactionMaskModeInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.redactionMaskModeInput"></a>
-
-```typescript
-public readonly redactionMaskModeInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `piiEntityTypes`<sup>Required</sup> <a name="piiEntityTypes" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.piiEntityTypes"></a>
-
-```typescript
-public readonly piiEntityTypes: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `redactionMaskMode`<sup>Required</sup> <a name="redactionMaskMode" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.redactionMaskMode"></a>
-
-```typescript
-public readonly redactionMaskMode: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration</a>
 
 ---
 
@@ -15229,7 +11400,7 @@ public resetVideo(): void
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationOutputReference.property.document">document</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentList">BedrockdataautomationProjectOverrideConfigurationDocumentList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationOutputReference.property.image">image</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageList">BedrockdataautomationProjectOverrideConfigurationImageList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationOutputReference.property.modalityRouting">modalityRouting</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationModalityRoutingList">BedrockdataautomationProjectOverrideConfigurationModalityRoutingList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationOutputReference.property.video">video</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList">BedrockdataautomationProjectOverrideConfigurationVideoList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationOutputReference.property.video">video</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageList">BedrockdataautomationProjectOverrideConfigurationImageList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationOutputReference.property.audioInput">audioInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudio">BedrockdataautomationProjectOverrideConfigurationAudio</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationOutputReference.property.documentInput">documentInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocument">BedrockdataautomationProjectOverrideConfigurationDocument</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationOutputReference.property.imageInput">imageInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImage">BedrockdataautomationProjectOverrideConfigurationImage</a>[]</code> | *No description.* |
@@ -15306,10 +11477,10 @@ public readonly modalityRouting: BedrockdataautomationProjectOverrideConfigurati
 ##### `video`<sup>Required</sup> <a name="video" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationOutputReference.property.video"></a>
 
 ```typescript
-public readonly video: BedrockdataautomationProjectOverrideConfigurationVideoList;
+public readonly video: BedrockdataautomationProjectOverrideConfigurationImageList;
 ```
 
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList">BedrockdataautomationProjectOverrideConfigurationVideoList</a>
+- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageList">BedrockdataautomationProjectOverrideConfigurationImageList</a>
 
 ---
 
@@ -15370,1971 +11541,6 @@ public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrid
 ```
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfiguration">BedrockdataautomationProjectOverrideConfiguration</a>
-
----
-
-
-### BedrockdataautomationProjectOverrideConfigurationVideoList <a name="BedrockdataautomationProjectOverrideConfigurationVideoList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectOverrideConfigurationVideoOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideo">BedrockdataautomationProjectOverrideConfigurationVideo</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationVideo[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideo">BedrockdataautomationProjectOverrideConfigurationVideo</a>[]
-
----
-
-
-### BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList <a name="BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing">BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing">BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing</a>[]
-
----
-
-
-### BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference <a name="BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.property.stateInput">stateInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.property.state">state</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing">BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `stateInput`<sup>Optional</sup> <a name="stateInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.property.stateInput"></a>
-
-```typescript
-public readonly stateInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `state`<sup>Required</sup> <a name="state" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.property.state"></a>
-
-```typescript
-public readonly state: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing">BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing</a>
-
----
-
-
-### BedrockdataautomationProjectOverrideConfigurationVideoOutputReference <a name="BedrockdataautomationProjectOverrideConfigurationVideoOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.putModalityProcessing">putModalityProcessing</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.putSensitiveDataConfiguration">putSensitiveDataConfiguration</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.resetModalityProcessing">resetModalityProcessing</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.resetSensitiveDataConfiguration">resetSensitiveDataConfiguration</a></code> | *No description.* |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `putModalityProcessing` <a name="putModalityProcessing" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.putModalityProcessing"></a>
-
-```typescript
-public putModalityProcessing(value: IResolvable | BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing[]): void
-```
-
-###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.putModalityProcessing.parameter.value"></a>
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing">BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing</a>[]
-
----
-
-##### `putSensitiveDataConfiguration` <a name="putSensitiveDataConfiguration" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.putSensitiveDataConfiguration"></a>
-
-```typescript
-public putSensitiveDataConfiguration(value: IResolvable | BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration[]): void
-```
-
-###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.putSensitiveDataConfiguration.parameter.value"></a>
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration">BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration</a>[]
-
----
-
-##### `resetModalityProcessing` <a name="resetModalityProcessing" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.resetModalityProcessing"></a>
-
-```typescript
-public resetModalityProcessing(): void
-```
-
-##### `resetSensitiveDataConfiguration` <a name="resetSensitiveDataConfiguration" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.resetSensitiveDataConfiguration"></a>
-
-```typescript
-public resetSensitiveDataConfiguration(): void
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.property.modalityProcessing">modalityProcessing</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList">BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.property.sensitiveDataConfiguration">sensitiveDataConfiguration</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList">BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.property.modalityProcessingInput">modalityProcessingInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing">BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing</a>[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.property.sensitiveDataConfigurationInput">sensitiveDataConfigurationInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration">BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration</a>[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideo">BedrockdataautomationProjectOverrideConfigurationVideo</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `modalityProcessing`<sup>Required</sup> <a name="modalityProcessing" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.property.modalityProcessing"></a>
-
-```typescript
-public readonly modalityProcessing: BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList;
-```
-
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList">BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList</a>
-
----
-
-##### `sensitiveDataConfiguration`<sup>Required</sup> <a name="sensitiveDataConfiguration" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.property.sensitiveDataConfiguration"></a>
-
-```typescript
-public readonly sensitiveDataConfiguration: BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList;
-```
-
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList">BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList</a>
-
----
-
-##### `modalityProcessingInput`<sup>Optional</sup> <a name="modalityProcessingInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.property.modalityProcessingInput"></a>
-
-```typescript
-public readonly modalityProcessingInput: IResolvable | BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing">BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing</a>[]
-
----
-
-##### `sensitiveDataConfigurationInput`<sup>Optional</sup> <a name="sensitiveDataConfigurationInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.property.sensitiveDataConfigurationInput"></a>
-
-```typescript
-public readonly sensitiveDataConfigurationInput: IResolvable | BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration">BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration</a>[]
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationVideo;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideo">BedrockdataautomationProjectOverrideConfigurationVideo</a>
-
----
-
-
-### BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList <a name="BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration">BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration">BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration</a>[]
-
----
-
-
-### BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference <a name="BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.putPiiEntitiesConfiguration">putPiiEntitiesConfiguration</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.resetDetectionScope">resetDetectionScope</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.resetPiiEntitiesConfiguration">resetPiiEntitiesConfiguration</a></code> | *No description.* |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `putPiiEntitiesConfiguration` <a name="putPiiEntitiesConfiguration" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.putPiiEntitiesConfiguration"></a>
-
-```typescript
-public putPiiEntitiesConfiguration(value: IResolvable | BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration[]): void
-```
-
-###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.putPiiEntitiesConfiguration.parameter.value"></a>
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration</a>[]
-
----
-
-##### `resetDetectionScope` <a name="resetDetectionScope" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.resetDetectionScope"></a>
-
-```typescript
-public resetDetectionScope(): void
-```
-
-##### `resetPiiEntitiesConfiguration` <a name="resetPiiEntitiesConfiguration" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.resetPiiEntitiesConfiguration"></a>
-
-```typescript
-public resetPiiEntitiesConfiguration(): void
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.property.piiEntitiesConfiguration">piiEntitiesConfiguration</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList">BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.property.detectionModeInput">detectionModeInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.property.detectionScopeInput">detectionScopeInput</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.property.piiEntitiesConfigurationInput">piiEntitiesConfigurationInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration</a>[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.property.detectionMode">detectionMode</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.property.detectionScope">detectionScope</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration">BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `piiEntitiesConfiguration`<sup>Required</sup> <a name="piiEntitiesConfiguration" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.property.piiEntitiesConfiguration"></a>
-
-```typescript
-public readonly piiEntitiesConfiguration: BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList;
-```
-
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList">BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList</a>
-
----
-
-##### `detectionModeInput`<sup>Optional</sup> <a name="detectionModeInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.property.detectionModeInput"></a>
-
-```typescript
-public readonly detectionModeInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `detectionScopeInput`<sup>Optional</sup> <a name="detectionScopeInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.property.detectionScopeInput"></a>
-
-```typescript
-public readonly detectionScopeInput: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `piiEntitiesConfigurationInput`<sup>Optional</sup> <a name="piiEntitiesConfigurationInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.property.piiEntitiesConfigurationInput"></a>
-
-```typescript
-public readonly piiEntitiesConfigurationInput: IResolvable | BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration</a>[]
-
----
-
-##### `detectionMode`<sup>Required</sup> <a name="detectionMode" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.property.detectionMode"></a>
-
-```typescript
-public readonly detectionMode: string;
-```
-
-- *Type:* string
-
----
-
-##### `detectionScope`<sup>Required</sup> <a name="detectionScope" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.property.detectionScope"></a>
-
-```typescript
-public readonly detectionScope: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration">BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration</a>
-
----
-
-
-### BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList <a name="BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration</a>[]
-
----
-
-
-### BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference <a name="BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.resetPiiEntityTypes">resetPiiEntityTypes</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.resetRedactionMaskMode">resetRedactionMaskMode</a></code> | *No description.* |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `resetPiiEntityTypes` <a name="resetPiiEntityTypes" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.resetPiiEntityTypes"></a>
-
-```typescript
-public resetPiiEntityTypes(): void
-```
-
-##### `resetRedactionMaskMode` <a name="resetRedactionMaskMode" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.resetRedactionMaskMode"></a>
-
-```typescript
-public resetRedactionMaskMode(): void
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.piiEntityTypesInput">piiEntityTypesInput</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.redactionMaskModeInput">redactionMaskModeInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.piiEntityTypes">piiEntityTypes</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.redactionMaskMode">redactionMaskMode</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `piiEntityTypesInput`<sup>Optional</sup> <a name="piiEntityTypesInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.piiEntityTypesInput"></a>
-
-```typescript
-public readonly piiEntityTypesInput: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `redactionMaskModeInput`<sup>Optional</sup> <a name="redactionMaskModeInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.redactionMaskModeInput"></a>
-
-```typescript
-public readonly redactionMaskModeInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `piiEntityTypes`<sup>Required</sup> <a name="piiEntityTypes" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.piiEntityTypes"></a>
-
-```typescript
-public readonly piiEntityTypes: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `redactionMaskMode`<sup>Required</sup> <a name="redactionMaskMode" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.redactionMaskMode"></a>
-
-```typescript
-public readonly redactionMaskMode: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration">BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration</a>
 
 ---
 
@@ -18328,455 +12534,6 @@ public readonly internalValue: IResolvable | BedrockdataautomationProjectStandar
 ---
 
 
-### BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList <a name="BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling">BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling">BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling</a>[]
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference <a name="BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.property.stateInput">stateInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.property.state">state</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling">BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `stateInput`<sup>Optional</sup> <a name="stateInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.property.stateInput"></a>
-
-```typescript
-public readonly stateInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `state`<sup>Required</sup> <a name="state" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.property.state"></a>
-
-```typescript
-public readonly state: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling">BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling</a>
-
----
-
-
 ### BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptList <a name="BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptList"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptList.Initializer"></a>
@@ -19205,8 +12962,8 @@ public resetSpeakerLabeling(): void
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptOutputReference.property.channelLabeling">channelLabeling</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList">BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptOutputReference.property.speakerLabeling">speakerLabeling</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList">BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptOutputReference.property.channelLabeling">channelLabeling</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList">BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptOutputReference.property.speakerLabeling">speakerLabeling</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList">BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptOutputReference.property.channelLabelingInput">channelLabelingInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling">BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptOutputReference.property.speakerLabelingInput">speakerLabelingInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling">BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscript">BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscript</a></code> | *No description.* |
@@ -19240,20 +12997,20 @@ public readonly fqn: string;
 ##### `channelLabeling`<sup>Required</sup> <a name="channelLabeling" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptOutputReference.property.channelLabeling"></a>
 
 ```typescript
-public readonly channelLabeling: BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList;
+public readonly channelLabeling: BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList;
 ```
 
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList">BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList</a>
+- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList">BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList</a>
 
 ---
 
 ##### `speakerLabeling`<sup>Required</sup> <a name="speakerLabeling" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptOutputReference.property.speakerLabeling"></a>
 
 ```typescript
-public readonly speakerLabeling: BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList;
+public readonly speakerLabeling: BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList;
 ```
 
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList">BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList</a>
+- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList">BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList</a>
 
 ---
 
@@ -19284,455 +13041,6 @@ public readonly internalValue: IResolvable | BedrockdataautomationProjectStandar
 ```
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscript">BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscript</a>
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList <a name="BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling">BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling">BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling</a>[]
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference <a name="BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.property.stateInput">stateInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.property.state">state</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling">BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `stateInput`<sup>Optional</sup> <a name="stateInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.property.stateInput"></a>
-
-```typescript
-public readonly stateInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `state`<sup>Required</sup> <a name="state" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.property.state"></a>
-
-```typescript
-public readonly state: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling">BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling</a>
 
 ---
 
@@ -21195,455 +14503,6 @@ public readonly internalValue: IResolvable | BedrockdataautomationProjectStandar
 ---
 
 
-### BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList <a name="BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox">BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox">BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox</a>[]
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference <a name="BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.property.stateInput">stateInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.property.state">state</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox">BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `stateInput`<sup>Optional</sup> <a name="stateInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.property.stateInput"></a>
-
-```typescript
-public readonly stateInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `state`<sup>Required</sup> <a name="state" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.property.state"></a>
-
-```typescript
-public readonly state: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox">BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox</a>
-
----
-
-
 ### BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularityList <a name="BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularityList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularityList"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularityList.Initializer"></a>
@@ -22528,7 +15387,7 @@ public resetGranularity(): void
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionOutputReference.property.boundingBox">boundingBox</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList">BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionOutputReference.property.boundingBox">boundingBox</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList">BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionOutputReference.property.granularity">granularity</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularityList">BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularityList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionOutputReference.property.boundingBoxInput">boundingBoxInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox">BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionOutputReference.property.granularityInput">granularityInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularity">BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularity</a>[]</code> | *No description.* |
@@ -22563,10 +15422,10 @@ public readonly fqn: string;
 ##### `boundingBox`<sup>Required</sup> <a name="boundingBox" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionOutputReference.property.boundingBox"></a>
 
 ```typescript
-public readonly boundingBox: BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList;
+public readonly boundingBox: BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList;
 ```
 
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList">BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList</a>
+- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList">BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList</a>
 
 ---
 
@@ -22607,455 +15466,6 @@ public readonly internalValue: IResolvable | BedrockdataautomationProjectStandar
 ```
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtraction">BedrockdataautomationProjectStandardOutputConfigurationDocumentExtraction</a>
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList <a name="BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField">BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField">BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField</a>[]
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference <a name="BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.property.stateInput">stateInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.property.state">state</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField">BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `stateInput`<sup>Optional</sup> <a name="stateInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.property.stateInput"></a>
-
-```typescript
-public readonly stateInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `state`<sup>Required</sup> <a name="state" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.property.state"></a>
-
-```typescript
-public readonly state: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField">BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField</a>
 
 ---
 
@@ -23216,455 +15626,6 @@ public readonly internalValue: IResolvable | BedrockdataautomationProjectStandar
 ```
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocument">BedrockdataautomationProjectStandardOutputConfigurationDocument</a>[]
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList <a name="BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat">BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat">BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat</a>[]
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference <a name="BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.property.stateInput">stateInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.property.state">state</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat">BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `stateInput`<sup>Optional</sup> <a name="stateInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.property.stateInput"></a>
-
-```typescript
-public readonly stateInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `state`<sup>Required</sup> <a name="state" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.property.state"></a>
-
-```typescript
-public readonly state: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat">BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat</a>
 
 ---
 
@@ -24097,8 +16058,8 @@ public resetTextFormat(): void
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatOutputReference.property.additionalFileFormat">additionalFileFormat</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList">BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatOutputReference.property.textFormat">textFormat</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList">BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatOutputReference.property.additionalFileFormat">additionalFileFormat</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList">BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatOutputReference.property.textFormat">textFormat</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularityList">BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularityList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatOutputReference.property.additionalFileFormatInput">additionalFileFormatInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat">BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatOutputReference.property.textFormatInput">textFormatInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat">BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormat">BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormat</a></code> | *No description.* |
@@ -24132,20 +16093,20 @@ public readonly fqn: string;
 ##### `additionalFileFormat`<sup>Required</sup> <a name="additionalFileFormat" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatOutputReference.property.additionalFileFormat"></a>
 
 ```typescript
-public readonly additionalFileFormat: BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList;
+public readonly additionalFileFormat: BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList;
 ```
 
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList">BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList</a>
+- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList">BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList</a>
 
 ---
 
 ##### `textFormat`<sup>Required</sup> <a name="textFormat" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatOutputReference.property.textFormat"></a>
 
 ```typescript
-public readonly textFormat: BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList;
+public readonly textFormat: BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularityList;
 ```
 
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList">BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList</a>
+- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularityList">BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularityList</a>
 
 ---
 
@@ -24176,462 +16137,6 @@ public readonly internalValue: IResolvable | BedrockdataautomationProjectStandar
 ```
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormat">BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormat</a>
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList <a name="BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat">BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat">BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat</a>[]
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference <a name="BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.resetTypes">resetTypes</a></code> | *No description.* |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `resetTypes` <a name="resetTypes" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.resetTypes"></a>
-
-```typescript
-public resetTypes(): void
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.property.typesInput">typesInput</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.property.types">types</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat">BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `typesInput`<sup>Optional</sup> <a name="typesInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.property.typesInput"></a>
-
-```typescript
-public readonly typesInput: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `types`<sup>Required</sup> <a name="types" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.property.types"></a>
-
-```typescript
-public readonly types: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat">BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat</a>
 
 ---
 
@@ -24925,7 +16430,7 @@ public resetOutputFormat(): void
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputReference.property.extraction">extraction</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionList">BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputReference.property.generativeField">generativeField</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList">BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputReference.property.generativeField">generativeField</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList">BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputReference.property.outputFormat">outputFormat</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatList">BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputReference.property.extractionInput">extractionInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtraction">BedrockdataautomationProjectStandardOutputConfigurationDocumentExtraction</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputReference.property.generativeFieldInput">generativeFieldInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField">BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField</a>[]</code> | *No description.* |
@@ -24971,10 +16476,10 @@ public readonly extraction: BedrockdataautomationProjectStandardOutputConfigurat
 ##### `generativeField`<sup>Required</sup> <a name="generativeField" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputReference.property.generativeField"></a>
 
 ```typescript
-public readonly generativeField: BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList;
+public readonly generativeField: BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList;
 ```
 
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList">BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList</a>
+- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList">BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList</a>
 
 ---
 
@@ -25025,933 +16530,6 @@ public readonly internalValue: IResolvable | BedrockdataautomationProjectStandar
 ```
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocument">BedrockdataautomationProjectStandardOutputConfigurationDocument</a>
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList <a name="BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox">BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox">BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox</a>[]
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference <a name="BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.property.stateInput">stateInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.property.state">state</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox">BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `stateInput`<sup>Optional</sup> <a name="stateInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.property.stateInput"></a>
-
-```typescript
-public readonly stateInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `state`<sup>Required</sup> <a name="state" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.property.state"></a>
-
-```typescript
-public readonly state: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox">BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox</a>
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList <a name="BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory">BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory">BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory</a>[]
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference <a name="BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.resetTypes">resetTypes</a></code> | *No description.* |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `resetTypes` <a name="resetTypes" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.resetTypes"></a>
-
-```typescript
-public resetTypes(): void
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.property.stateInput">stateInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.property.typesInput">typesInput</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.property.state">state</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.property.types">types</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory">BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `stateInput`<sup>Optional</sup> <a name="stateInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.property.stateInput"></a>
-
-```typescript
-public readonly stateInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `typesInput`<sup>Optional</sup> <a name="typesInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.property.typesInput"></a>
-
-```typescript
-public readonly typesInput: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `state`<sup>Required</sup> <a name="state" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.property.state"></a>
-
-```typescript
-public readonly state: string;
-```
-
-- *Type:* string
-
----
-
-##### `types`<sup>Required</sup> <a name="types" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.property.types"></a>
-
-```typescript
-public readonly types: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory">BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory</a>
 
 ---
 
@@ -26384,8 +16962,8 @@ public resetCategory(): void
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionOutputReference.property.boundingBox">boundingBox</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList">BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionOutputReference.property.category">category</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList">BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionOutputReference.property.boundingBox">boundingBox</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList">BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionOutputReference.property.category">category</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldList">BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionOutputReference.property.boundingBoxInput">boundingBoxInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox">BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionOutputReference.property.categoryInput">categoryInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory">BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtraction">BedrockdataautomationProjectStandardOutputConfigurationImageExtraction</a></code> | *No description.* |
@@ -26419,20 +16997,20 @@ public readonly fqn: string;
 ##### `boundingBox`<sup>Required</sup> <a name="boundingBox" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionOutputReference.property.boundingBox"></a>
 
 ```typescript
-public readonly boundingBox: BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList;
+public readonly boundingBox: BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList;
 ```
 
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList">BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList</a>
+- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList">BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList</a>
 
 ---
 
 ##### `category`<sup>Required</sup> <a name="category" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionOutputReference.property.category"></a>
 
 ```typescript
-public readonly category: BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList;
+public readonly category: BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldList;
 ```
 
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList">BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList</a>
+- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldList">BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldList</a>
 
 ---
 
@@ -26463,484 +17041,6 @@ public readonly internalValue: IResolvable | BedrockdataautomationProjectStandar
 ```
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtraction">BedrockdataautomationProjectStandardOutputConfigurationImageExtraction</a>
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList <a name="BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField">BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField">BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField</a>[]
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference <a name="BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.resetTypes">resetTypes</a></code> | *No description.* |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `resetTypes` <a name="resetTypes" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.resetTypes"></a>
-
-```typescript
-public resetTypes(): void
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.property.stateInput">stateInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.property.typesInput">typesInput</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.property.state">state</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.property.types">types</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField">BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `stateInput`<sup>Optional</sup> <a name="stateInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.property.stateInput"></a>
-
-```typescript
-public readonly stateInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `typesInput`<sup>Optional</sup> <a name="typesInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.property.typesInput"></a>
-
-```typescript
-public readonly typesInput: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `state`<sup>Required</sup> <a name="state" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.property.state"></a>
-
-```typescript
-public readonly state: string;
-```
-
-- *Type:* string
-
----
-
-##### `types`<sup>Required</sup> <a name="types" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.property.types"></a>
-
-```typescript
-public readonly types: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField">BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField</a>
 
 ---
 
@@ -27374,7 +17474,7 @@ public resetGenerativeField(): void
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageOutputReference.property.extraction">extraction</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionList">BedrockdataautomationProjectStandardOutputConfigurationImageExtractionList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageOutputReference.property.generativeField">generativeField</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList">BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageOutputReference.property.generativeField">generativeField</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldList">BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageOutputReference.property.extractionInput">extractionInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtraction">BedrockdataautomationProjectStandardOutputConfigurationImageExtraction</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageOutputReference.property.generativeFieldInput">generativeFieldInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField">BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImage">BedrockdataautomationProjectStandardOutputConfigurationImage</a></code> | *No description.* |
@@ -27418,10 +17518,10 @@ public readonly extraction: BedrockdataautomationProjectStandardOutputConfigurat
 ##### `generativeField`<sup>Required</sup> <a name="generativeField" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageOutputReference.property.generativeField"></a>
 
 ```typescript
-public readonly generativeField: BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList;
+public readonly generativeField: BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldList;
 ```
 
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList">BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList</a>
+- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldList">BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldList</a>
 
 ---
 
@@ -27927,7 +18027,7 @@ public resetVideo(): void
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationOutputReference.property.audio">audio</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioList">BedrockdataautomationProjectStandardOutputConfigurationAudioList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationOutputReference.property.document">document</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentList">BedrockdataautomationProjectStandardOutputConfigurationDocumentList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationOutputReference.property.image">image</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageList">BedrockdataautomationProjectStandardOutputConfigurationImageList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationOutputReference.property.video">video</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList">BedrockdataautomationProjectStandardOutputConfigurationVideoList</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationOutputReference.property.video">video</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageList">BedrockdataautomationProjectStandardOutputConfigurationImageList</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationOutputReference.property.audioInput">audioInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudio">BedrockdataautomationProjectStandardOutputConfigurationAudio</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationOutputReference.property.documentInput">documentInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocument">BedrockdataautomationProjectStandardOutputConfigurationDocument</a>[]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationOutputReference.property.imageInput">imageInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImage">BedrockdataautomationProjectStandardOutputConfigurationImage</a>[]</code> | *No description.* |
@@ -27993,10 +18093,10 @@ public readonly image: BedrockdataautomationProjectStandardOutputConfigurationIm
 ##### `video`<sup>Required</sup> <a name="video" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationOutputReference.property.video"></a>
 
 ```typescript
-public readonly video: BedrockdataautomationProjectStandardOutputConfigurationVideoList;
+public readonly video: BedrockdataautomationProjectStandardOutputConfigurationImageList;
 ```
 
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList">BedrockdataautomationProjectStandardOutputConfigurationVideoList</a>
+- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageList">BedrockdataautomationProjectStandardOutputConfigurationImageList</a>
 
 ---
 
@@ -28047,2433 +18147,6 @@ public readonly internalValue: IResolvable | BedrockdataautomationProjectStandar
 ```
 
 - *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfiguration">BedrockdataautomationProjectStandardOutputConfiguration</a>
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList <a name="BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox">BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox">BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox</a>[]
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference <a name="BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.property.stateInput">stateInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.property.state">state</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox">BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `stateInput`<sup>Optional</sup> <a name="stateInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.property.stateInput"></a>
-
-```typescript
-public readonly stateInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `state`<sup>Required</sup> <a name="state" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.property.state"></a>
-
-```typescript
-public readonly state: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox">BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox</a>
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList <a name="BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory">BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory">BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory</a>[]
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference <a name="BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.resetTypes">resetTypes</a></code> | *No description.* |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `resetTypes` <a name="resetTypes" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.resetTypes"></a>
-
-```typescript
-public resetTypes(): void
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.property.stateInput">stateInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.property.typesInput">typesInput</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.property.state">state</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.property.types">types</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory">BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `stateInput`<sup>Optional</sup> <a name="stateInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.property.stateInput"></a>
-
-```typescript
-public readonly stateInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `typesInput`<sup>Optional</sup> <a name="typesInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.property.typesInput"></a>
-
-```typescript
-public readonly typesInput: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `state`<sup>Required</sup> <a name="state" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.property.state"></a>
-
-```typescript
-public readonly state: string;
-```
-
-- *Type:* string
-
----
-
-##### `types`<sup>Required</sup> <a name="types" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.property.types"></a>
-
-```typescript
-public readonly types: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory">BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory</a>
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList <a name="BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction">BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction">BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction</a>[]
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference <a name="BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.putBoundingBox">putBoundingBox</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.putCategory">putCategory</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.resetBoundingBox">resetBoundingBox</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.resetCategory">resetCategory</a></code> | *No description.* |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `putBoundingBox` <a name="putBoundingBox" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.putBoundingBox"></a>
-
-```typescript
-public putBoundingBox(value: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox[]): void
-```
-
-###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.putBoundingBox.parameter.value"></a>
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox">BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox</a>[]
-
----
-
-##### `putCategory` <a name="putCategory" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.putCategory"></a>
-
-```typescript
-public putCategory(value: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory[]): void
-```
-
-###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.putCategory.parameter.value"></a>
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory">BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory</a>[]
-
----
-
-##### `resetBoundingBox` <a name="resetBoundingBox" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.resetBoundingBox"></a>
-
-```typescript
-public resetBoundingBox(): void
-```
-
-##### `resetCategory` <a name="resetCategory" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.resetCategory"></a>
-
-```typescript
-public resetCategory(): void
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.property.boundingBox">boundingBox</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList">BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.property.category">category</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList">BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.property.boundingBoxInput">boundingBoxInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox">BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox</a>[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.property.categoryInput">categoryInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory">BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory</a>[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction">BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `boundingBox`<sup>Required</sup> <a name="boundingBox" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.property.boundingBox"></a>
-
-```typescript
-public readonly boundingBox: BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList;
-```
-
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList">BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList</a>
-
----
-
-##### `category`<sup>Required</sup> <a name="category" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.property.category"></a>
-
-```typescript
-public readonly category: BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList;
-```
-
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList">BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList</a>
-
----
-
-##### `boundingBoxInput`<sup>Optional</sup> <a name="boundingBoxInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.property.boundingBoxInput"></a>
-
-```typescript
-public readonly boundingBoxInput: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox">BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox</a>[]
-
----
-
-##### `categoryInput`<sup>Optional</sup> <a name="categoryInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.property.categoryInput"></a>
-
-```typescript
-public readonly categoryInput: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory">BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory</a>[]
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction">BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction</a>
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList <a name="BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField">BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField">BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField</a>[]
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference <a name="BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.resetTypes">resetTypes</a></code> | *No description.* |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `resetTypes` <a name="resetTypes" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.resetTypes"></a>
-
-```typescript
-public resetTypes(): void
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.property.stateInput">stateInput</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.property.typesInput">typesInput</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.property.state">state</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.property.types">types</a></code> | <code>string[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField">BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `stateInput`<sup>Optional</sup> <a name="stateInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.property.stateInput"></a>
-
-```typescript
-public readonly stateInput: string;
-```
-
-- *Type:* string
-
----
-
-##### `typesInput`<sup>Optional</sup> <a name="typesInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.property.typesInput"></a>
-
-```typescript
-public readonly typesInput: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `state`<sup>Required</sup> <a name="state" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.property.state"></a>
-
-```typescript
-public readonly state: string;
-```
-
-- *Type:* string
-
----
-
-##### `types`<sup>Required</sup> <a name="types" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.property.types"></a>
-
-```typescript
-public readonly types: string[];
-```
-
-- *Type:* string[]
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField">BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField</a>
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationVideoList <a name="BedrockdataautomationProjectStandardOutputConfigurationVideoList" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList(terraformResource: IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.Initializer.parameter.wrapsSet">wrapsSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `wrapsSet`<sup>Required</sup> <a name="wrapsSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.Initializer.parameter.wrapsSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.allWithMapKey">allWithMapKey</a></code> | Creating an iterator for this complex list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.get">get</a></code> | *No description.* |
-
----
-
-##### `allWithMapKey` <a name="allWithMapKey" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.allWithMapKey"></a>
-
-```typescript
-public allWithMapKey(mapKeyAttributeName: string): DynamicListTerraformIterator
-```
-
-Creating an iterator for this complex list.
-
-The list will be converted into a map with the mapKeyAttributeName as the key.
-
-###### `mapKeyAttributeName`<sup>Required</sup> <a name="mapKeyAttributeName" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.allWithMapKey.parameter.mapKeyAttributeName"></a>
-
-- *Type:* string
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `get` <a name="get" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.get"></a>
-
-```typescript
-public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference
-```
-
-###### `index`<sup>Required</sup> <a name="index" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.get.parameter.index"></a>
-
-- *Type:* number
-
-the index of the item to return.
-
----
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideo">BedrockdataautomationProjectStandardOutputConfigurationVideo</a>[]</code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoList.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationVideo[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideo">BedrockdataautomationProjectStandardOutputConfigurationVideo</a>[]
-
----
-
-
-### BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference <a name="BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.Initializer"></a>
-
-```typescript
-import { bedrockdataautomationProject } from '@cdktn/provider-aws'
-
-new bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference(terraformResource: IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean)
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>string</code> | The attribute on the parent resource this class is referencing. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.Initializer.parameter.complexObjectIndex">complexObjectIndex</a></code> | <code>number</code> | the index of this item in the list. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.Initializer.parameter.complexObjectIsFromSet">complexObjectIsFromSet</a></code> | <code>boolean</code> | whether the list is wrapping a set (will add tolist() to be able to access an item via an index). |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-##### `complexObjectIndex`<sup>Required</sup> <a name="complexObjectIndex" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.Initializer.parameter.complexObjectIndex"></a>
-
-- *Type:* number
-
-the index of this item in the list.
-
----
-
-##### `complexObjectIsFromSet`<sup>Required</sup> <a name="complexObjectIsFromSet" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.Initializer.parameter.complexObjectIsFromSet"></a>
-
-- *Type:* boolean
-
-whether the list is wrapping a set (will add tolist() to be able to access an item via an index).
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.computeFqn">computeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getBooleanMapAttribute">getBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getListAttribute">getListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getNumberAttribute">getNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getNumberListAttribute">getNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getNumberMapAttribute">getNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getStringAttribute">getStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.resolve">resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.toString">toString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.putExtraction">putExtraction</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.putGenerativeField">putGenerativeField</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.resetExtraction">resetExtraction</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.resetGenerativeField">resetGenerativeField</a></code> | *No description.* |
-
----
-
-##### `computeFqn` <a name="computeFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.computeFqn"></a>
-
-```typescript
-public computeFqn(): string
-```
-
-##### `getAnyMapAttribute` <a name="getAnyMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getAnyMapAttribute"></a>
-
-```typescript
-public getAnyMapAttribute(terraformAttribute: string): {[ key: string ]: any}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanAttribute` <a name="getBooleanAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getBooleanAttribute"></a>
-
-```typescript
-public getBooleanAttribute(terraformAttribute: string): IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getBooleanMapAttribute` <a name="getBooleanMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getBooleanMapAttribute"></a>
-
-```typescript
-public getBooleanMapAttribute(terraformAttribute: string): {[ key: string ]: boolean}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getListAttribute` <a name="getListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getListAttribute"></a>
-
-```typescript
-public getListAttribute(terraformAttribute: string): string[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberAttribute` <a name="getNumberAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getNumberAttribute"></a>
-
-```typescript
-public getNumberAttribute(terraformAttribute: string): number
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberListAttribute` <a name="getNumberListAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getNumberListAttribute"></a>
-
-```typescript
-public getNumberListAttribute(terraformAttribute: string): number[]
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getNumberMapAttribute` <a name="getNumberMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getNumberMapAttribute"></a>
-
-```typescript
-public getNumberMapAttribute(terraformAttribute: string): {[ key: string ]: number}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringAttribute` <a name="getStringAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getStringAttribute"></a>
-
-```typescript
-public getStringAttribute(terraformAttribute: string): string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `getStringMapAttribute` <a name="getStringMapAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getStringMapAttribute"></a>
-
-```typescript
-public getStringMapAttribute(terraformAttribute: string): {[ key: string ]: string}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* string
-
----
-
-##### `interpolationForAttribute` <a name="interpolationForAttribute" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.interpolationForAttribute"></a>
-
-```typescript
-public interpolationForAttribute(property: string): IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* string
-
----
-
-##### `resolve` <a name="resolve" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.resolve"></a>
-
-```typescript
-public resolve(_context: IResolveContext): any
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.resolve.parameter._context"></a>
-
-- *Type:* cdktn.IResolveContext
-
----
-
-##### `toString` <a name="toString" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.toString"></a>
-
-```typescript
-public toString(): string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `putExtraction` <a name="putExtraction" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.putExtraction"></a>
-
-```typescript
-public putExtraction(value: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction[]): void
-```
-
-###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.putExtraction.parameter.value"></a>
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction">BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction</a>[]
-
----
-
-##### `putGenerativeField` <a name="putGenerativeField" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.putGenerativeField"></a>
-
-```typescript
-public putGenerativeField(value: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField[]): void
-```
-
-###### `value`<sup>Required</sup> <a name="value" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.putGenerativeField.parameter.value"></a>
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField">BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField</a>[]
-
----
-
-##### `resetExtraction` <a name="resetExtraction" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.resetExtraction"></a>
-
-```typescript
-public resetExtraction(): void
-```
-
-##### `resetGenerativeField` <a name="resetGenerativeField" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.resetGenerativeField"></a>
-
-```typescript
-public resetGenerativeField(): void
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.property.creationStack">creationStack</a></code> | <code>string[]</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.property.fqn">fqn</a></code> | <code>string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.property.extraction">extraction</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList">BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.property.generativeField">generativeField</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList">BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.property.extractionInput">extractionInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction">BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction</a>[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.property.generativeFieldInput">generativeFieldInput</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField">BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField</a>[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.property.internalValue">internalValue</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideo">BedrockdataautomationProjectStandardOutputConfigurationVideo</a></code> | *No description.* |
-
----
-
-##### `creationStack`<sup>Required</sup> <a name="creationStack" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.property.creationStack"></a>
-
-```typescript
-public readonly creationStack: string[];
-```
-
-- *Type:* string[]
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `fqn`<sup>Required</sup> <a name="fqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.property.fqn"></a>
-
-```typescript
-public readonly fqn: string;
-```
-
-- *Type:* string
-
----
-
-##### `extraction`<sup>Required</sup> <a name="extraction" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.property.extraction"></a>
-
-```typescript
-public readonly extraction: BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList;
-```
-
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList">BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList</a>
-
----
-
-##### `generativeField`<sup>Required</sup> <a name="generativeField" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.property.generativeField"></a>
-
-```typescript
-public readonly generativeField: BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList;
-```
-
-- *Type:* <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList">BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList</a>
-
----
-
-##### `extractionInput`<sup>Optional</sup> <a name="extractionInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.property.extractionInput"></a>
-
-```typescript
-public readonly extractionInput: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction">BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction</a>[]
-
----
-
-##### `generativeFieldInput`<sup>Optional</sup> <a name="generativeFieldInput" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.property.generativeFieldInput"></a>
-
-```typescript
-public readonly generativeFieldInput: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField[];
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField">BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField</a>[]
-
----
-
-##### `internalValue`<sup>Optional</sup> <a name="internalValue" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference.property.internalValue"></a>
-
-```typescript
-public readonly internalValue: IResolvable | BedrockdataautomationProjectStandardOutputConfigurationVideo;
-```
-
-- *Type:* cdktn.IResolvable | <a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideo">BedrockdataautomationProjectStandardOutputConfigurationVideo</a>
 
 ---
 

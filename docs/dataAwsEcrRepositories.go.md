@@ -4,12 +4,12 @@
 
 ### DataAwsEcrRepositories <a name="DataAwsEcrRepositories" id="@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ecr_repositories aws_ecr_repositories}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ecr_repositories aws_ecr_repositories}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsecrrepositories"
+import "github.com/cdktn-io/cdktn-provider-aws-go/ecr/v27/dataawsecrrepositories"
 
 dataawsecrrepositories.NewDataAwsEcrRepositories(scope Construct, id *string, config DataAwsEcrRepositoriesConfig) DataAwsEcrRepositories
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.toHclTerraform">ToHclTerraform</a></code> | Adds this resource to the terraform JSON output. |
 | <code><a href="#@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
@@ -67,6 +68,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.instanceFqn">InstanceFqn</a></code> | Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.resetRegion">ResetRegion</a></code> | *No description.* |
 
@@ -164,6 +166,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.getAnyMapAttribute"></a>
 
@@ -273,6 +289,25 @@ func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `data.type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.interpolationForAttribute"></a>
 
 ```go
@@ -305,7 +340,7 @@ func ResetRegion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsecrrepositories"
+import "github.com/cdktn-io/cdktn-provider-aws-go/ecr/v27/dataawsecrrepositories"
 
 dataawsecrrepositories.DataAwsEcrRepositories_IsConstruct(x interface{}) *bool
 ```
@@ -337,7 +372,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsecrrepositories"
+import "github.com/cdktn-io/cdktn-provider-aws-go/ecr/v27/dataawsecrrepositories"
 
 dataawsecrrepositories.DataAwsEcrRepositories_IsTerraformElement(x interface{}) *bool
 ```
@@ -351,7 +386,7 @@ dataawsecrrepositories.DataAwsEcrRepositories_IsTerraformElement(x interface{}) 
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsecrrepositories"
+import "github.com/cdktn-io/cdktn-provider-aws-go/ecr/v27/dataawsecrrepositories"
 
 dataawsecrrepositories.DataAwsEcrRepositories_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -365,7 +400,7 @@ dataawsecrrepositories.DataAwsEcrRepositories_IsTerraformDataSource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositories.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsecrrepositories"
+import "github.com/cdktn-io/cdktn-provider-aws-go/ecr/v27/dataawsecrrepositories"
 
 dataawsecrrepositories.DataAwsEcrRepositories_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -394,7 +429,7 @@ The construct id used in the generated config for the DataAwsEcrRepositories to 
 
 The id of the existing DataAwsEcrRepositories that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ecr_repositories#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ecr_repositories#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -616,7 +651,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.dataAwsEcrRepositories.DataAwsEcrRepositoriesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsecrrepositories"
+import "github.com/cdktn-io/cdktn-provider-aws-go/ecr/v27/dataawsecrrepositories"
 
 &dataawsecrrepositories.DataAwsEcrRepositoriesConfig {
 	Connection: interface{},
@@ -725,7 +760,7 @@ Region *string
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ecr_repositories#region DataAwsEcrRepositories#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ecr_repositories#region DataAwsEcrRepositories#region}
 
 ---
 

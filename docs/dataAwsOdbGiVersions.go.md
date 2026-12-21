@@ -4,12 +4,12 @@
 
 ### DataAwsOdbGiVersions <a name="DataAwsOdbGiVersions" id="@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/odb_gi_versions aws_odb_gi_versions}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/odb_gi_versions aws_odb_gi_versions}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsodbgiversions"
+import "github.com/cdktn-io/cdktn-provider-aws-go/odb/v27/dataawsodbgiversions"
 
 dataawsodbgiversions.NewDataAwsOdbGiVersions(scope Construct, id *string, config DataAwsOdbGiVersionsConfig) DataAwsOdbGiVersions
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.toHclTerraform">ToHclTerraform</a></code> | Adds this resource to the terraform JSON output. |
 | <code><a href="#@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
@@ -67,6 +68,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.instanceFqn">InstanceFqn</a></code> | Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.resetRegion">ResetRegion</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.resetShape">ResetShape</a></code> | *No description.* |
@@ -165,6 +167,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.getAnyMapAttribute"></a>
 
@@ -274,6 +290,25 @@ func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `data.type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.interpolationForAttribute"></a>
 
 ```go
@@ -312,7 +347,7 @@ func ResetShape()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsodbgiversions"
+import "github.com/cdktn-io/cdktn-provider-aws-go/odb/v27/dataawsodbgiversions"
 
 dataawsodbgiversions.DataAwsOdbGiVersions_IsConstruct(x interface{}) *bool
 ```
@@ -344,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsodbgiversions"
+import "github.com/cdktn-io/cdktn-provider-aws-go/odb/v27/dataawsodbgiversions"
 
 dataawsodbgiversions.DataAwsOdbGiVersions_IsTerraformElement(x interface{}) *bool
 ```
@@ -358,7 +393,7 @@ dataawsodbgiversions.DataAwsOdbGiVersions_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsodbgiversions"
+import "github.com/cdktn-io/cdktn-provider-aws-go/odb/v27/dataawsodbgiversions"
 
 dataawsodbgiversions.DataAwsOdbGiVersions_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -372,7 +407,7 @@ dataawsodbgiversions.DataAwsOdbGiVersions_IsTerraformDataSource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersions.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsodbgiversions"
+import "github.com/cdktn-io/cdktn-provider-aws-go/odb/v27/dataawsodbgiversions"
 
 dataawsodbgiversions.DataAwsOdbGiVersions_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -401,7 +436,7 @@ The construct id used in the generated config for the DataAwsOdbGiVersions to im
 
 The id of the existing DataAwsOdbGiVersions that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/odb_gi_versions#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/odb_gi_versions#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -634,7 +669,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersionsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsodbgiversions"
+import "github.com/cdktn-io/cdktn-provider-aws-go/odb/v27/dataawsodbgiversions"
 
 &dataawsodbgiversions.DataAwsOdbGiVersionsConfig {
 	Connection: interface{},
@@ -745,7 +780,7 @@ Region *string
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/odb_gi_versions#region DataAwsOdbGiVersions#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/odb_gi_versions#region DataAwsOdbGiVersions#region}
 
 ---
 
@@ -759,7 +794,7 @@ Shape *string
 
 The system shape.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/odb_gi_versions#shape DataAwsOdbGiVersions#shape}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/odb_gi_versions#shape DataAwsOdbGiVersions#shape}
 
 ---
 
@@ -768,7 +803,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersionsGiVersions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsodbgiversions"
+import "github.com/cdktn-io/cdktn-provider-aws-go/odb/v27/dataawsodbgiversions"
 
 &dataawsodbgiversions.DataAwsOdbGiVersionsGiVersions {
 
@@ -783,7 +818,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsodbgiversions"
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersionsGiVersionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsodbgiversions"
+import "github.com/cdktn-io/cdktn-provider-aws-go/odb/v27/dataawsodbgiversions"
 
 dataawsodbgiversions.NewDataAwsOdbGiVersionsGiVersionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsOdbGiVersionsGiVersionsList
 ```
@@ -932,7 +967,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsOdbGiVersions.DataAwsOdbGiVersionsGiVersionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsodbgiversions"
+import "github.com/cdktn-io/cdktn-provider-aws-go/odb/v27/dataawsodbgiversions"
 
 dataawsodbgiversions.NewDataAwsOdbGiVersionsGiVersionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsOdbGiVersionsGiVersionsOutputReference
 ```

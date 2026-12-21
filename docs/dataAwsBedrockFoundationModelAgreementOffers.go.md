@@ -4,12 +4,12 @@
 
 ### DataAwsBedrockFoundationModelAgreementOffers <a name="DataAwsBedrockFoundationModelAgreementOffers" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/bedrock_foundation_model_agreement_offers aws_bedrock_foundation_model_agreement_offers}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/bedrock_foundation_model_agreement_offers aws_bedrock_foundation_model_agreement_offers}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 dataawsbedrockfoundationmodelagreementoffers.NewDataAwsBedrockFoundationModelAgreementOffers(scope Construct, id *string, config DataAwsBedrockFoundationModelAgreementOffersConfig) DataAwsBedrockFoundationModelAgreementOffers
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.toHclTerraform">ToHclTerraform</a></code> | Adds this resource to the terraform JSON output. |
 | <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
@@ -67,6 +68,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.instanceFqn">InstanceFqn</a></code> | Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.resetOfferType">ResetOfferType</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.resetRegion">ResetRegion</a></code> | *No description.* |
@@ -165,6 +167,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.getAnyMapAttribute"></a>
 
@@ -274,6 +290,25 @@ func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `data.type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.interpolationForAttribute"></a>
 
 ```go
@@ -312,7 +347,7 @@ func ResetRegion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 dataawsbedrockfoundationmodelagreementoffers.DataAwsBedrockFoundationModelAgreementOffers_IsConstruct(x interface{}) *bool
 ```
@@ -344,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 dataawsbedrockfoundationmodelagreementoffers.DataAwsBedrockFoundationModelAgreementOffers_IsTerraformElement(x interface{}) *bool
 ```
@@ -358,7 +393,7 @@ dataawsbedrockfoundationmodelagreementoffers.DataAwsBedrockFoundationModelAgreem
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 dataawsbedrockfoundationmodelagreementoffers.DataAwsBedrockFoundationModelAgreementOffers_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -372,7 +407,7 @@ dataawsbedrockfoundationmodelagreementoffers.DataAwsBedrockFoundationModelAgreem
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffers.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 dataawsbedrockfoundationmodelagreementoffers.DataAwsBedrockFoundationModelAgreementOffers_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -401,7 +436,7 @@ The construct id used in the generated config for the DataAwsBedrockFoundationMo
 
 The id of the existing DataAwsBedrockFoundationModelAgreementOffers that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/bedrock_foundation_model_agreement_offers#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/bedrock_foundation_model_agreement_offers#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -656,7 +691,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 &dataawsbedrockfoundationmodelagreementoffers.DataAwsBedrockFoundationModelAgreementOffersConfig {
 	Connection: interface{},
@@ -683,8 +718,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundati
 | <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersConfig.property.modelId">ModelId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/bedrock_foundation_model_agreement_offers#model_id DataAwsBedrockFoundationModelAgreementOffers#model_id}. |
-| <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersConfig.property.offerType">OfferType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/bedrock_foundation_model_agreement_offers#offer_type DataAwsBedrockFoundationModelAgreementOffers#offer_type}. |
+| <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersConfig.property.modelId">ModelId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/bedrock_foundation_model_agreement_offers#model_id DataAwsBedrockFoundationModelAgreementOffers#model_id}. |
+| <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersConfig.property.offerType">OfferType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/bedrock_foundation_model_agreement_offers#offer_type DataAwsBedrockFoundationModelAgreementOffers#offer_type}. |
 | <code><a href="#@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersConfig.property.region">Region</a></code> | <code>*string</code> | Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference). |
 
 ---
@@ -767,7 +802,7 @@ ModelId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/bedrock_foundation_model_agreement_offers#model_id DataAwsBedrockFoundationModelAgreementOffers#model_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/bedrock_foundation_model_agreement_offers#model_id DataAwsBedrockFoundationModelAgreementOffers#model_id}.
 
 ---
 
@@ -779,7 +814,7 @@ OfferType *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/bedrock_foundation_model_agreement_offers#offer_type DataAwsBedrockFoundationModelAgreementOffers#offer_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/bedrock_foundation_model_agreement_offers#offer_type DataAwsBedrockFoundationModelAgreementOffers#offer_type}.
 
 ---
 
@@ -793,7 +828,7 @@ Region *string
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/bedrock_foundation_model_agreement_offers#region DataAwsBedrockFoundationModelAgreementOffers#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/bedrock_foundation_model_agreement_offers#region DataAwsBedrockFoundationModelAgreementOffers#region}
 
 ---
 
@@ -802,7 +837,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersOffers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 &dataawsbedrockfoundationmodelagreementoffers.DataAwsBedrockFoundationModelAgreementOffersOffers {
 
@@ -815,7 +850,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundati
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 &dataawsbedrockfoundationmodelagreementoffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetails {
 
@@ -828,7 +863,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundati
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsLegalTerm.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 &dataawsbedrockfoundationmodelagreementoffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsLegalTerm {
 
@@ -841,7 +876,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundati
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsSupportTerm.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 &dataawsbedrockfoundationmodelagreementoffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsSupportTerm {
 
@@ -854,7 +889,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundati
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsUsageBasedPricingTerm.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 &dataawsbedrockfoundationmodelagreementoffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsUsageBasedPricingTerm {
 
@@ -867,7 +902,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundati
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsUsageBasedPricingTermRateCard.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 &dataawsbedrockfoundationmodelagreementoffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsUsageBasedPricingTermRateCard {
 
@@ -880,7 +915,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundati
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsValidityTerm.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 &dataawsbedrockfoundationmodelagreementoffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsValidityTerm {
 
@@ -895,7 +930,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundati
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersOffersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 dataawsbedrockfoundationmodelagreementoffers.NewDataAwsBedrockFoundationModelAgreementOffersOffersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsBedrockFoundationModelAgreementOffersOffersList
 ```
@@ -1044,7 +1079,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersOffersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 dataawsbedrockfoundationmodelagreementoffers.NewDataAwsBedrockFoundationModelAgreementOffersOffersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsBedrockFoundationModelAgreementOffersOffersOutputReference
 ```
@@ -1344,7 +1379,7 @@ func InternalValue() DataAwsBedrockFoundationModelAgreementOffersOffers
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsLegalTermList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 dataawsbedrockfoundationmodelagreementoffers.NewDataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsLegalTermList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsLegalTermList
 ```
@@ -1493,7 +1528,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsLegalTermOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 dataawsbedrockfoundationmodelagreementoffers.NewDataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsLegalTermOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsLegalTermOutputReference
 ```
@@ -1771,7 +1806,7 @@ func InternalValue() DataAwsBedrockFoundationModelAgreementOffersOffersTermDetai
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 dataawsbedrockfoundationmodelagreementoffers.NewDataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsList
 ```
@@ -1920,7 +1955,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 dataawsbedrockfoundationmodelagreementoffers.NewDataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsOutputReference
 ```
@@ -2231,7 +2266,7 @@ func InternalValue() DataAwsBedrockFoundationModelAgreementOffersOffersTermDetai
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsSupportTermList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 dataawsbedrockfoundationmodelagreementoffers.NewDataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsSupportTermList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsSupportTermList
 ```
@@ -2380,7 +2415,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsSupportTermOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 dataawsbedrockfoundationmodelagreementoffers.NewDataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsSupportTermOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsSupportTermOutputReference
 ```
@@ -2658,7 +2693,7 @@ func InternalValue() DataAwsBedrockFoundationModelAgreementOffersOffersTermDetai
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsUsageBasedPricingTermList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 dataawsbedrockfoundationmodelagreementoffers.NewDataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsUsageBasedPricingTermList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsUsageBasedPricingTermList
 ```
@@ -2807,7 +2842,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsUsageBasedPricingTermOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 dataawsbedrockfoundationmodelagreementoffers.NewDataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsUsageBasedPricingTermOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsUsageBasedPricingTermOutputReference
 ```
@@ -3085,7 +3120,7 @@ func InternalValue() DataAwsBedrockFoundationModelAgreementOffersOffersTermDetai
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsUsageBasedPricingTermRateCardList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 dataawsbedrockfoundationmodelagreementoffers.NewDataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsUsageBasedPricingTermRateCardList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsUsageBasedPricingTermRateCardList
 ```
@@ -3234,7 +3269,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsUsageBasedPricingTermRateCardOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 dataawsbedrockfoundationmodelagreementoffers.NewDataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsUsageBasedPricingTermRateCardOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsUsageBasedPricingTermRateCardOutputReference
 ```
@@ -3545,7 +3580,7 @@ func InternalValue() DataAwsBedrockFoundationModelAgreementOffersOffersTermDetai
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsValidityTermList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 dataawsbedrockfoundationmodelagreementoffers.NewDataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsValidityTermList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsValidityTermList
 ```
@@ -3694,7 +3729,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsBedrockFoundationModelAgreementOffers.DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsValidityTermOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsbedrockfoundationmodelagreementoffers"
+import "github.com/cdktn-io/cdktn-provider-aws-go/bedrock/v27/dataawsbedrockfoundationmodelagreementoffers"
 
 dataawsbedrockfoundationmodelagreementoffers.NewDataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsValidityTermOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsBedrockFoundationModelAgreementOffersOffersTermDetailsValidityTermOutputReference
 ```

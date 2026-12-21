@@ -4,12 +4,12 @@
 
 ### DataAwsEksAccessPolicies <a name="DataAwsEksAccessPolicies" id="@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/eks_access_policies aws_eks_access_policies}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/eks_access_policies aws_eks_access_policies}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawseksaccesspolicies"
+import "github.com/cdktn-io/cdktn-provider-aws-go/eks/v27/dataawseksaccesspolicies"
 
 dataawseksaccesspolicies.NewDataAwsEksAccessPolicies(scope Construct, id *string, config DataAwsEksAccessPoliciesConfig) DataAwsEksAccessPolicies
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.toHclTerraform">ToHclTerraform</a></code> | Adds this resource to the terraform JSON output. |
 | <code><a href="#@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
@@ -67,6 +68,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.instanceFqn">InstanceFqn</a></code> | Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.resetRegion">ResetRegion</a></code> | *No description.* |
 
@@ -164,6 +166,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.getAnyMapAttribute"></a>
 
@@ -273,6 +289,25 @@ func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `data.type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.interpolationForAttribute"></a>
 
 ```go
@@ -305,7 +340,7 @@ func ResetRegion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawseksaccesspolicies"
+import "github.com/cdktn-io/cdktn-provider-aws-go/eks/v27/dataawseksaccesspolicies"
 
 dataawseksaccesspolicies.DataAwsEksAccessPolicies_IsConstruct(x interface{}) *bool
 ```
@@ -337,7 +372,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawseksaccesspolicies"
+import "github.com/cdktn-io/cdktn-provider-aws-go/eks/v27/dataawseksaccesspolicies"
 
 dataawseksaccesspolicies.DataAwsEksAccessPolicies_IsTerraformElement(x interface{}) *bool
 ```
@@ -351,7 +386,7 @@ dataawseksaccesspolicies.DataAwsEksAccessPolicies_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawseksaccesspolicies"
+import "github.com/cdktn-io/cdktn-provider-aws-go/eks/v27/dataawseksaccesspolicies"
 
 dataawseksaccesspolicies.DataAwsEksAccessPolicies_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -365,7 +400,7 @@ dataawseksaccesspolicies.DataAwsEksAccessPolicies_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPolicies.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawseksaccesspolicies"
+import "github.com/cdktn-io/cdktn-provider-aws-go/eks/v27/dataawseksaccesspolicies"
 
 dataawseksaccesspolicies.DataAwsEksAccessPolicies_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -394,7 +429,7 @@ The construct id used in the generated config for the DataAwsEksAccessPolicies t
 
 The id of the existing DataAwsEksAccessPolicies that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/eks_access_policies#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/eks_access_policies#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -605,7 +640,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPoliciesAccessPolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawseksaccesspolicies"
+import "github.com/cdktn-io/cdktn-provider-aws-go/eks/v27/dataawseksaccesspolicies"
 
 &dataawseksaccesspolicies.DataAwsEksAccessPoliciesAccessPolicies {
 
@@ -618,7 +653,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawseksaccesspolici
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPoliciesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawseksaccesspolicies"
+import "github.com/cdktn-io/cdktn-provider-aws-go/eks/v27/dataawseksaccesspolicies"
 
 &dataawseksaccesspolicies.DataAwsEksAccessPoliciesConfig {
 	Connection: interface{},
@@ -727,7 +762,7 @@ Region *string
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/eks_access_policies#region DataAwsEksAccessPolicies#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/eks_access_policies#region DataAwsEksAccessPolicies#region}
 
 ---
 
@@ -738,7 +773,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPoliciesAccessPoliciesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawseksaccesspolicies"
+import "github.com/cdktn-io/cdktn-provider-aws-go/eks/v27/dataawseksaccesspolicies"
 
 dataawseksaccesspolicies.NewDataAwsEksAccessPoliciesAccessPoliciesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsEksAccessPoliciesAccessPoliciesList
 ```
@@ -887,7 +922,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsEksAccessPolicies.DataAwsEksAccessPoliciesAccessPoliciesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawseksaccesspolicies"
+import "github.com/cdktn-io/cdktn-provider-aws-go/eks/v27/dataawseksaccesspolicies"
 
 dataawseksaccesspolicies.NewDataAwsEksAccessPoliciesAccessPoliciesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsEksAccessPoliciesAccessPoliciesOutputReference
 ```
