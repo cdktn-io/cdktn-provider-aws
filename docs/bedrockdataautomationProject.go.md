@@ -4,7 +4,7 @@
 
 ### BedrockdataautomationProject <a name="BedrockdataautomationProject" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project aws_bedrockdataautomation_project}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project aws_bedrockdataautomation_project}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -183,6 +185,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.addMoveTarget"></a>
 
@@ -329,6 +345,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.importFrom.parameter.provider"></a>
 
 - *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider
+
+---
+
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProject.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -637,7 +672,7 @@ The construct id used in the generated config for the BedrockdataautomationProje
 
 The id of the existing BedrockdataautomationProject that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1180,17 +1215,17 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#name BedrockdataautomationProject#name}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#name BedrockdataautomationProject#name}. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.customOutputConfiguration">CustomOutputConfiguration</a></code> | <code>interface{}</code> | custom_output_configuration block. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.dataAutomationLibraryConfiguration">DataAutomationLibraryConfiguration</a></code> | <code>interface{}</code> | data_automation_library_configuration block. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#description BedrockdataautomationProject#description}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#description BedrockdataautomationProject#description}. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.encryptionConfiguration">EncryptionConfiguration</a></code> | <code>interface{}</code> | encryption_configuration block. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.overrideConfiguration">OverrideConfiguration</a></code> | <code>interface{}</code> | override_configuration block. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.region">Region</a></code> | <code>*string</code> | Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference). |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.standardOutputConfiguration">StandardOutputConfiguration</a></code> | <code>interface{}</code> | standard_output_configuration block. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#tags BedrockdataautomationProject#tags}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#tags BedrockdataautomationProject#tags}. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectTimeouts">BedrockdataautomationProjectTimeouts</a></code> | timeouts block. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#type BedrockdataautomationProject#type}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectConfig.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#type BedrockdataautomationProject#type}. |
 
 ---
 
@@ -1272,7 +1307,7 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#name BedrockdataautomationProject#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#name BedrockdataautomationProject#name}.
 
 ---
 
@@ -1286,7 +1321,7 @@ CustomOutputConfiguration interface{}
 
 custom_output_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#custom_output_configuration BedrockdataautomationProject#custom_output_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#custom_output_configuration BedrockdataautomationProject#custom_output_configuration}
 
 ---
 
@@ -1300,7 +1335,7 @@ DataAutomationLibraryConfiguration interface{}
 
 data_automation_library_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#data_automation_library_configuration BedrockdataautomationProject#data_automation_library_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#data_automation_library_configuration BedrockdataautomationProject#data_automation_library_configuration}
 
 ---
 
@@ -1312,7 +1347,7 @@ Description *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#description BedrockdataautomationProject#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#description BedrockdataautomationProject#description}.
 
 ---
 
@@ -1326,7 +1361,7 @@ EncryptionConfiguration interface{}
 
 encryption_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#encryption_configuration BedrockdataautomationProject#encryption_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#encryption_configuration BedrockdataautomationProject#encryption_configuration}
 
 ---
 
@@ -1340,7 +1375,7 @@ OverrideConfiguration interface{}
 
 override_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#override_configuration BedrockdataautomationProject#override_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#override_configuration BedrockdataautomationProject#override_configuration}
 
 ---
 
@@ -1354,7 +1389,7 @@ Region *string
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#region BedrockdataautomationProject#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#region BedrockdataautomationProject#region}
 
 ---
 
@@ -1368,7 +1403,7 @@ StandardOutputConfiguration interface{}
 
 standard_output_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#standard_output_configuration BedrockdataautomationProject#standard_output_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#standard_output_configuration BedrockdataautomationProject#standard_output_configuration}
 
 ---
 
@@ -1380,7 +1415,7 @@ Tags *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#tags BedrockdataautomationProject#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#tags BedrockdataautomationProject#tags}.
 
 ---
 
@@ -1394,7 +1429,7 @@ Timeouts BedrockdataautomationProjectTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#timeouts BedrockdataautomationProject#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#timeouts BedrockdataautomationProject#timeouts}
 
 ---
 
@@ -1406,7 +1441,7 @@ Type *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#type BedrockdataautomationProject#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#type BedrockdataautomationProject#type}.
 
 ---
 
@@ -1442,7 +1477,7 @@ Blueprint interface{}
 
 blueprint block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint BedrockdataautomationProject#blueprint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint BedrockdataautomationProject#blueprint}
 
 ---
 
@@ -1456,7 +1491,7 @@ Document interface{}
 
 document block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
 
 ---
 
@@ -1478,9 +1513,9 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationBlueprint.property.blueprintArn">BlueprintArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationBlueprint.property.blueprintStage">BlueprintStage</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationBlueprint.property.blueprintVersion">BlueprintVersion</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationBlueprint.property.blueprintArn">BlueprintArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationBlueprint.property.blueprintStage">BlueprintStage</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationBlueprint.property.blueprintVersion">BlueprintVersion</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}. |
 
 ---
 
@@ -1492,7 +1527,7 @@ BlueprintArn *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}.
 
 ---
 
@@ -1504,7 +1539,7 @@ BlueprintStage *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}.
 
 ---
 
@@ -1516,7 +1551,7 @@ BlueprintVersion *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}.
 
 ---
 
@@ -1550,7 +1585,7 @@ FallbackBlueprint interface{}
 
 fallback_blueprint block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#fallback_blueprint BedrockdataautomationProject#fallback_blueprint}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#fallback_blueprint BedrockdataautomationProject#fallback_blueprint}
 
 ---
 
@@ -1572,9 +1607,9 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint.property.blueprintArn">BlueprintArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint.property.blueprintStage">BlueprintStage</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint.property.blueprintVersion">BlueprintVersion</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint.property.blueprintArn">BlueprintArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint.property.blueprintStage">BlueprintStage</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint.property.blueprintVersion">BlueprintVersion</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}. |
 
 ---
 
@@ -1586,7 +1621,7 @@ BlueprintArn *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}.
 
 ---
 
@@ -1598,7 +1633,7 @@ BlueprintStage *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}.
 
 ---
 
@@ -1610,7 +1645,7 @@ BlueprintVersion *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}.
 
 ---
 
@@ -1644,7 +1679,7 @@ Library interface{}
 
 library block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#library BedrockdataautomationProject#library}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#library BedrockdataautomationProject#library}
 
 ---
 
@@ -1664,7 +1699,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectDataAutomationLibraryConfigurationLibrary.property.libraryArn">LibraryArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#library_arn BedrockdataautomationProject#library_arn}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectDataAutomationLibraryConfigurationLibrary.property.libraryArn">LibraryArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#library_arn BedrockdataautomationProject#library_arn}. |
 
 ---
 
@@ -1676,7 +1711,7 @@ LibraryArn *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#library_arn BedrockdataautomationProject#library_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#library_arn BedrockdataautomationProject#library_arn}.
 
 ---
 
@@ -1697,8 +1732,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectEncryptionConfiguration.property.kmsKeyId">KmsKeyId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#kms_key_id BedrockdataautomationProject#kms_key_id}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectEncryptionConfiguration.property.kmsEncryptionContext">KmsEncryptionContext</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#kms_encryption_context BedrockdataautomationProject#kms_encryption_context}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectEncryptionConfiguration.property.kmsKeyId">KmsKeyId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#kms_key_id BedrockdataautomationProject#kms_key_id}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectEncryptionConfiguration.property.kmsEncryptionContext">KmsEncryptionContext</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#kms_encryption_context BedrockdataautomationProject#kms_encryption_context}. |
 
 ---
 
@@ -1710,7 +1745,7 @@ KmsKeyId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#kms_key_id BedrockdataautomationProject#kms_key_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#kms_key_id BedrockdataautomationProject#kms_key_id}.
 
 ---
 
@@ -1722,7 +1757,7 @@ KmsEncryptionContext *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#kms_encryption_context BedrockdataautomationProject#kms_encryption_context}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#kms_encryption_context BedrockdataautomationProject#kms_encryption_context}.
 
 ---
 
@@ -1764,7 +1799,7 @@ Audio interface{}
 
 audio block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#audio BedrockdataautomationProject#audio}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#audio BedrockdataautomationProject#audio}
 
 ---
 
@@ -1778,7 +1813,7 @@ Document interface{}
 
 document block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
 
 ---
 
@@ -1792,7 +1827,7 @@ Image interface{}
 
 image block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#image BedrockdataautomationProject#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#image BedrockdataautomationProject#image}
 
 ---
 
@@ -1806,7 +1841,7 @@ ModalityRouting interface{}
 
 modality_routing block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#modality_routing BedrockdataautomationProject#modality_routing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#modality_routing BedrockdataautomationProject#modality_routing}
 
 ---
 
@@ -1820,7 +1855,7 @@ Video interface{}
 
 video block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#video BedrockdataautomationProject#video}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#video BedrockdataautomationProject#video}
 
 ---
 
@@ -1858,7 +1893,7 @@ LanguageConfiguration interface{}
 
 language_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#language_configuration BedrockdataautomationProject#language_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#language_configuration BedrockdataautomationProject#language_configuration}
 
 ---
 
@@ -1872,7 +1907,7 @@ ModalityProcessing interface{}
 
 modality_processing block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
 
 ---
 
@@ -1886,7 +1921,7 @@ SensitiveDataConfiguration interface{}
 
 sensitive_data_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
 
 ---
 
@@ -1908,9 +1943,9 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfiguration.property.generativeOutputLanguage">GenerativeOutputLanguage</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_output_language BedrockdataautomationProject#generative_output_language}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfiguration.property.identifyMultipleLanguages">IdentifyMultipleLanguages</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#identify_multiple_languages BedrockdataautomationProject#identify_multiple_languages}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfiguration.property.inputLanguages">InputLanguages</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#input_languages BedrockdataautomationProject#input_languages}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfiguration.property.generativeOutputLanguage">GenerativeOutputLanguage</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_output_language BedrockdataautomationProject#generative_output_language}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfiguration.property.identifyMultipleLanguages">IdentifyMultipleLanguages</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#identify_multiple_languages BedrockdataautomationProject#identify_multiple_languages}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfiguration.property.inputLanguages">InputLanguages</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#input_languages BedrockdataautomationProject#input_languages}. |
 
 ---
 
@@ -1922,7 +1957,7 @@ GenerativeOutputLanguage *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_output_language BedrockdataautomationProject#generative_output_language}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_output_language BedrockdataautomationProject#generative_output_language}.
 
 ---
 
@@ -1934,7 +1969,7 @@ IdentifyMultipleLanguages interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#identify_multiple_languages BedrockdataautomationProject#identify_multiple_languages}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#identify_multiple_languages BedrockdataautomationProject#identify_multiple_languages}.
 
 ---
 
@@ -1946,7 +1981,7 @@ InputLanguages *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#input_languages BedrockdataautomationProject#input_languages}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#input_languages BedrockdataautomationProject#input_languages}.
 
 ---
 
@@ -1966,7 +2001,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -1978,7 +2013,7 @@ State *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -2000,8 +2035,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfiguration.property.detectionMode">DetectionMode</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfiguration.property.detectionScope">DetectionScope</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfiguration.property.detectionMode">DetectionMode</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfiguration.property.detectionScope">DetectionScope</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfiguration.property.piiEntitiesConfiguration">PiiEntitiesConfiguration</a></code> | <code>interface{}</code> | pii_entities_configuration block. |
 
 ---
@@ -2014,7 +2049,7 @@ DetectionMode *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}.
 
 ---
 
@@ -2026,7 +2061,7 @@ DetectionScope *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}.
 
 ---
 
@@ -2040,7 +2075,7 @@ PiiEntitiesConfiguration interface{}
 
 pii_entities_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
 
 ---
 
@@ -2061,8 +2096,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfiguration.property.piiEntityTypes">PiiEntityTypes</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfiguration.property.redactionMaskMode">RedactionMaskMode</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfiguration.property.piiEntityTypes">PiiEntityTypes</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfiguration.property.redactionMaskMode">RedactionMaskMode</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}. |
 
 ---
 
@@ -2074,7 +2109,7 @@ PiiEntityTypes *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}.
 
 ---
 
@@ -2086,7 +2121,7 @@ RedactionMaskMode *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}.
 
 ---
 
@@ -2124,7 +2159,7 @@ ModalityProcessing interface{}
 
 modality_processing block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
 
 ---
 
@@ -2138,7 +2173,7 @@ SensitiveDataConfiguration interface{}
 
 sensitive_data_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
 
 ---
 
@@ -2152,7 +2187,7 @@ Splitter interface{}
 
 splitter block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#splitter BedrockdataautomationProject#splitter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#splitter BedrockdataautomationProject#splitter}
 
 ---
 
@@ -2172,7 +2207,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -2184,7 +2219,7 @@ State *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -2206,8 +2241,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration.property.detectionMode">DetectionMode</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration.property.detectionScope">DetectionScope</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration.property.detectionMode">DetectionMode</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration.property.detectionScope">DetectionScope</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration.property.piiEntitiesConfiguration">PiiEntitiesConfiguration</a></code> | <code>interface{}</code> | pii_entities_configuration block. |
 
 ---
@@ -2220,7 +2255,7 @@ DetectionMode *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}.
 
 ---
 
@@ -2232,7 +2267,7 @@ DetectionScope *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}.
 
 ---
 
@@ -2246,7 +2281,7 @@ PiiEntitiesConfiguration interface{}
 
 pii_entities_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
 
 ---
 
@@ -2267,8 +2302,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration.property.piiEntityTypes">PiiEntityTypes</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration.property.redactionMaskMode">RedactionMaskMode</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration.property.piiEntityTypes">PiiEntityTypes</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration.property.redactionMaskMode">RedactionMaskMode</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}. |
 
 ---
 
@@ -2280,7 +2315,7 @@ PiiEntityTypes *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}.
 
 ---
 
@@ -2292,7 +2327,7 @@ RedactionMaskMode *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}.
 
 ---
 
@@ -2312,7 +2347,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitter.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationDocumentSplitter.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -2324,7 +2359,7 @@ State *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -2360,7 +2395,7 @@ ModalityProcessing interface{}
 
 modality_processing block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
 
 ---
 
@@ -2374,7 +2409,7 @@ SensitiveDataConfiguration interface{}
 
 sensitive_data_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
 
 ---
 
@@ -2394,7 +2429,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -2406,7 +2441,7 @@ State *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -2428,8 +2463,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration.property.detectionMode">DetectionMode</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration.property.detectionScope">DetectionScope</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration.property.detectionMode">DetectionMode</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration.property.detectionScope">DetectionScope</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration.property.piiEntitiesConfiguration">PiiEntitiesConfiguration</a></code> | <code>interface{}</code> | pii_entities_configuration block. |
 
 ---
@@ -2442,7 +2477,7 @@ DetectionMode *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}.
 
 ---
 
@@ -2454,7 +2489,7 @@ DetectionScope *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}.
 
 ---
 
@@ -2468,7 +2503,7 @@ PiiEntitiesConfiguration interface{}
 
 pii_entities_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
 
 ---
 
@@ -2489,8 +2524,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration.property.piiEntityTypes">PiiEntityTypes</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration.property.redactionMaskMode">RedactionMaskMode</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration.property.piiEntityTypes">PiiEntityTypes</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration.property.redactionMaskMode">RedactionMaskMode</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}. |
 
 ---
 
@@ -2502,7 +2537,7 @@ PiiEntityTypes *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}.
 
 ---
 
@@ -2514,7 +2549,7 @@ RedactionMaskMode *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}.
 
 ---
 
@@ -2537,10 +2572,10 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationModalityRouting.property.jpeg">Jpeg</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#jpeg BedrockdataautomationProject#jpeg}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationModalityRouting.property.mov">Mov</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#mov BedrockdataautomationProject#mov}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationModalityRouting.property.mp4">Mp4</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#mp4 BedrockdataautomationProject#mp4}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationModalityRouting.property.png">Png</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#png BedrockdataautomationProject#png}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationModalityRouting.property.jpeg">Jpeg</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#jpeg BedrockdataautomationProject#jpeg}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationModalityRouting.property.mov">Mov</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#mov BedrockdataautomationProject#mov}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationModalityRouting.property.mp4">Mp4</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#mp4 BedrockdataautomationProject#mp4}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationModalityRouting.property.png">Png</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#png BedrockdataautomationProject#png}. |
 
 ---
 
@@ -2552,7 +2587,7 @@ Jpeg *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#jpeg BedrockdataautomationProject#jpeg}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#jpeg BedrockdataautomationProject#jpeg}.
 
 ---
 
@@ -2564,7 +2599,7 @@ Mov *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#mov BedrockdataautomationProject#mov}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#mov BedrockdataautomationProject#mov}.
 
 ---
 
@@ -2576,7 +2611,7 @@ Mp4 *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#mp4 BedrockdataautomationProject#mp4}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#mp4 BedrockdataautomationProject#mp4}.
 
 ---
 
@@ -2588,7 +2623,7 @@ Png *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#png BedrockdataautomationProject#png}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#png BedrockdataautomationProject#png}.
 
 ---
 
@@ -2624,7 +2659,7 @@ ModalityProcessing interface{}
 
 modality_processing block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
 
 ---
 
@@ -2638,7 +2673,7 @@ SensitiveDataConfiguration interface{}
 
 sensitive_data_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
 
 ---
 
@@ -2658,7 +2693,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -2670,7 +2705,7 @@ State *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -2692,8 +2727,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration.property.detectionMode">DetectionMode</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration.property.detectionScope">DetectionScope</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration.property.detectionMode">DetectionMode</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration.property.detectionScope">DetectionScope</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration.property.piiEntitiesConfiguration">PiiEntitiesConfiguration</a></code> | <code>interface{}</code> | pii_entities_configuration block. |
 
 ---
@@ -2706,7 +2741,7 @@ DetectionMode *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}.
 
 ---
 
@@ -2718,7 +2753,7 @@ DetectionScope *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}.
 
 ---
 
@@ -2732,7 +2767,7 @@ PiiEntitiesConfiguration interface{}
 
 pii_entities_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
 
 ---
 
@@ -2753,8 +2788,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration.property.piiEntityTypes">PiiEntityTypes</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration.property.redactionMaskMode">RedactionMaskMode</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration.property.piiEntityTypes">PiiEntityTypes</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration.property.redactionMaskMode">RedactionMaskMode</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}. |
 
 ---
 
@@ -2766,7 +2801,7 @@ PiiEntityTypes *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}.
 
 ---
 
@@ -2778,7 +2813,7 @@ RedactionMaskMode *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}.
 
 ---
 
@@ -2818,7 +2853,7 @@ Audio interface{}
 
 audio block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#audio BedrockdataautomationProject#audio}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#audio BedrockdataautomationProject#audio}
 
 ---
 
@@ -2832,7 +2867,7 @@ Document interface{}
 
 document block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
 
 ---
 
@@ -2846,7 +2881,7 @@ Image interface{}
 
 image block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#image BedrockdataautomationProject#image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#image BedrockdataautomationProject#image}
 
 ---
 
@@ -2860,7 +2895,7 @@ Video interface{}
 
 video block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#video BedrockdataautomationProject#video}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#video BedrockdataautomationProject#video}
 
 ---
 
@@ -2896,7 +2931,7 @@ Extraction interface{}
 
 extraction block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
 
 ---
 
@@ -2910,7 +2945,7 @@ GenerativeField interface{}
 
 generative_field block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
 
 ---
 
@@ -2944,7 +2979,7 @@ Category interface{}
 
 category block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
 
 ---
 
@@ -2966,9 +3001,9 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategory.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategory.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 | <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategory.property.typeConfiguration">TypeConfiguration</a></code> | <code>interface{}</code> | type_configuration block. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategory.property.types">Types</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategory.property.types">Types</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
 
 ---
 
@@ -2980,7 +3015,7 @@ State *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -2994,7 +3029,7 @@ TypeConfiguration interface{}
 
 type_configuration block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#type_configuration BedrockdataautomationProject#type_configuration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#type_configuration BedrockdataautomationProject#type_configuration}
 
 ---
 
@@ -3006,7 +3041,7 @@ Types *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
 
 ---
 
@@ -3040,7 +3075,7 @@ Transcript interface{}
 
 transcript block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#transcript BedrockdataautomationProject#transcript}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#transcript BedrockdataautomationProject#transcript}
 
 ---
 
@@ -3076,7 +3111,7 @@ ChannelLabeling interface{}
 
 channel_labeling block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#channel_labeling BedrockdataautomationProject#channel_labeling}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#channel_labeling BedrockdataautomationProject#channel_labeling}
 
 ---
 
@@ -3090,7 +3125,7 @@ SpeakerLabeling interface{}
 
 speaker_labeling block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#speaker_labeling BedrockdataautomationProject#speaker_labeling}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#speaker_labeling BedrockdataautomationProject#speaker_labeling}
 
 ---
 
@@ -3110,7 +3145,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -3122,7 +3157,7 @@ State *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3142,7 +3177,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -3154,7 +3189,7 @@ State *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3175,8 +3210,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeField.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeField.property.types">Types</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeField.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeField.property.types">Types</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
 
 ---
 
@@ -3188,7 +3223,7 @@ State *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3200,7 +3235,7 @@ Types *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
 
 ---
 
@@ -3238,7 +3273,7 @@ Extraction interface{}
 
 extraction block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
 
 ---
 
@@ -3252,7 +3287,7 @@ GenerativeField interface{}
 
 generative_field block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
 
 ---
 
@@ -3266,7 +3301,7 @@ OutputFormat interface{}
 
 output_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#output_format BedrockdataautomationProject#output_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#output_format BedrockdataautomationProject#output_format}
 
 ---
 
@@ -3302,7 +3337,7 @@ BoundingBox interface{}
 
 bounding_box block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
 
 ---
 
@@ -3316,7 +3351,7 @@ Granularity interface{}
 
 granularity block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#granularity BedrockdataautomationProject#granularity}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#granularity BedrockdataautomationProject#granularity}
 
 ---
 
@@ -3336,7 +3371,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -3348,7 +3383,7 @@ State *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3368,7 +3403,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularity.property.types">Types</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularity.property.types">Types</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
 
 ---
 
@@ -3380,7 +3415,7 @@ Types *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
 
 ---
 
@@ -3400,7 +3435,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -3412,7 +3447,7 @@ State *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3448,7 +3483,7 @@ AdditionalFileFormat interface{}
 
 additional_file_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#additional_file_format BedrockdataautomationProject#additional_file_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#additional_file_format BedrockdataautomationProject#additional_file_format}
 
 ---
 
@@ -3462,7 +3497,7 @@ TextFormat interface{}
 
 text_format block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#text_format BedrockdataautomationProject#text_format}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#text_format BedrockdataautomationProject#text_format}
 
 ---
 
@@ -3482,7 +3517,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -3494,7 +3529,7 @@ State *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3514,7 +3549,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat.property.types">Types</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat.property.types">Types</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
 
 ---
 
@@ -3526,7 +3561,7 @@ Types *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
 
 ---
 
@@ -3562,7 +3597,7 @@ Extraction interface{}
 
 extraction block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
 
 ---
 
@@ -3576,7 +3611,7 @@ GenerativeField interface{}
 
 generative_field block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
 
 ---
 
@@ -3612,7 +3647,7 @@ BoundingBox interface{}
 
 bounding_box block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
 
 ---
 
@@ -3626,7 +3661,7 @@ Category interface{}
 
 category block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
 
 ---
 
@@ -3646,7 +3681,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -3658,7 +3693,7 @@ State *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3679,8 +3714,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory.property.types">Types</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory.property.types">Types</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
 
 ---
 
@@ -3692,7 +3727,7 @@ State *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3704,7 +3739,7 @@ Types *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
 
 ---
 
@@ -3725,8 +3760,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField.property.types">Types</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField.property.types">Types</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
 
 ---
 
@@ -3738,7 +3773,7 @@ State *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3750,7 +3785,7 @@ Types *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
 
 ---
 
@@ -3786,7 +3821,7 @@ Extraction interface{}
 
 extraction block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
 
 ---
 
@@ -3800,7 +3835,7 @@ GenerativeField interface{}
 
 generative_field block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
 
 ---
 
@@ -3836,7 +3871,7 @@ BoundingBox interface{}
 
 bounding_box block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
 
 ---
 
@@ -3850,7 +3885,7 @@ Category interface{}
 
 category block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
 
 ---
 
@@ -3870,7 +3905,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
 
 ---
 
@@ -3882,7 +3917,7 @@ State *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3903,8 +3938,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory.property.types">Types</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory.property.types">Types</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
 
 ---
 
@@ -3916,7 +3951,7 @@ State *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3928,7 +3963,7 @@ Types *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
 
 ---
 
@@ -3949,8 +3984,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/bedrockdataautomationp
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
-| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField.property.types">Types</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField.property.state">State</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}. |
+| <code><a href="#@cdktn/provider-aws.bedrockdataautomationProject.BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField.property.types">Types</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}. |
 
 ---
 
@@ -3962,7 +3997,7 @@ State *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}.
 
 ---
 
@@ -3974,7 +4009,7 @@ Types *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}.
 
 ---
 
@@ -4012,7 +4047,7 @@ Create *string
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#create BedrockdataautomationProject#create}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#create BedrockdataautomationProject#create}
 
 ---
 
@@ -4026,7 +4061,7 @@ Delete *string
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Setting a timeout for a Delete operation is only applicable if changes are saved into state before the destroy operation occurs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#delete BedrockdataautomationProject#delete}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#delete BedrockdataautomationProject#delete}
 
 ---
 
@@ -4040,7 +4075,7 @@ Update *string
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#update BedrockdataautomationProject#update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#update BedrockdataautomationProject#update}
 
 ---
 

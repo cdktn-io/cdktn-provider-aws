@@ -4,7 +4,7 @@
 
 ### AccountAlternateContact <a name="AccountAlternateContact" id="@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact aws_account_alternate_contact}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact aws_account_alternate_contact}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -171,6 +173,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact.addMoveTarget"></a>
 
@@ -317,6 +333,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact.importFrom.parameter.provider"></a>
 
 - *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider
+
+---
+
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-aws.accountAlternateContact.AccountAlternateContact.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -523,7 +558,7 @@ The construct id used in the generated config for the AccountAlternateContact to
 
 The id of the existing AccountAlternateContact that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -931,13 +966,13 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/accountalternatecontac
 | <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactConfig.property.alternateContactType">AlternateContactType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#alternate_contact_type AccountAlternateContact#alternate_contact_type}. |
-| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactConfig.property.emailAddress">EmailAddress</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#email_address AccountAlternateContact#email_address}. |
-| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#name AccountAlternateContact#name}. |
-| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactConfig.property.phoneNumber">PhoneNumber</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#phone_number AccountAlternateContact#phone_number}. |
-| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactConfig.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#title AccountAlternateContact#title}. |
-| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactConfig.property.accountId">AccountId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#account_id AccountAlternateContact#account_id}. |
-| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#id AccountAlternateContact#id}. |
+| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactConfig.property.alternateContactType">AlternateContactType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#alternate_contact_type AccountAlternateContact#alternate_contact_type}. |
+| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactConfig.property.emailAddress">EmailAddress</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#email_address AccountAlternateContact#email_address}. |
+| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#name AccountAlternateContact#name}. |
+| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactConfig.property.phoneNumber">PhoneNumber</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#phone_number AccountAlternateContact#phone_number}. |
+| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactConfig.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#title AccountAlternateContact#title}. |
+| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactConfig.property.accountId">AccountId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#account_id AccountAlternateContact#account_id}. |
+| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#id AccountAlternateContact#id}. |
 | <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactTimeouts">AccountAlternateContactTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1020,7 +1055,7 @@ AlternateContactType *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#alternate_contact_type AccountAlternateContact#alternate_contact_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#alternate_contact_type AccountAlternateContact#alternate_contact_type}.
 
 ---
 
@@ -1032,7 +1067,7 @@ EmailAddress *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#email_address AccountAlternateContact#email_address}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#email_address AccountAlternateContact#email_address}.
 
 ---
 
@@ -1044,7 +1079,7 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#name AccountAlternateContact#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#name AccountAlternateContact#name}.
 
 ---
 
@@ -1056,7 +1091,7 @@ PhoneNumber *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#phone_number AccountAlternateContact#phone_number}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#phone_number AccountAlternateContact#phone_number}.
 
 ---
 
@@ -1068,7 +1103,7 @@ Title *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#title AccountAlternateContact#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#title AccountAlternateContact#title}.
 
 ---
 
@@ -1080,7 +1115,7 @@ AccountId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#account_id AccountAlternateContact#account_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#account_id AccountAlternateContact#account_id}.
 
 ---
 
@@ -1092,7 +1127,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#id AccountAlternateContact#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#id AccountAlternateContact#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1109,7 +1144,7 @@ Timeouts AccountAlternateContactTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#timeouts AccountAlternateContact#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#timeouts AccountAlternateContact#timeouts}
 
 ---
 
@@ -1131,9 +1166,9 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/accountalternatecontac
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#create AccountAlternateContact#create}. |
-| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#delete AccountAlternateContact#delete}. |
-| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#update AccountAlternateContact#update}. |
+| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#create AccountAlternateContact#create}. |
+| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#delete AccountAlternateContact#delete}. |
+| <code><a href="#@cdktn/provider-aws.accountAlternateContact.AccountAlternateContactTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#update AccountAlternateContact#update}. |
 
 ---
 
@@ -1145,7 +1180,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#create AccountAlternateContact#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#create AccountAlternateContact#create}.
 
 ---
 
@@ -1157,7 +1192,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#delete AccountAlternateContact#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#delete AccountAlternateContact#delete}.
 
 ---
 
@@ -1169,7 +1204,7 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/account_alternate_contact#update AccountAlternateContact#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/account_alternate_contact#update AccountAlternateContact#update}.
 
 ---
 
