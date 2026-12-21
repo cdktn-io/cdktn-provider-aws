@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,19 +13,19 @@ import * as cdktn from 'cdktn';
 
 export interface OpensearchOutboundConnectionConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection#accept_connection OpensearchOutboundConnection#accept_connection}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection#accept_connection OpensearchOutboundConnection#accept_connection}
   */
   readonly acceptConnection?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection#connection_alias OpensearchOutboundConnection#connection_alias}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection#connection_alias OpensearchOutboundConnection#connection_alias}
   */
   readonly connectionAlias: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection#connection_mode OpensearchOutboundConnection#connection_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection#connection_mode OpensearchOutboundConnection#connection_mode}
   */
   readonly connectionMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection#id OpensearchOutboundConnection#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection#id OpensearchOutboundConnection#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -34,37 +34,37 @@ export interface OpensearchOutboundConnectionConfig extends cdktn.TerraformMetaA
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection#region OpensearchOutboundConnection#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection#region OpensearchOutboundConnection#region}
   */
   readonly region?: string;
   /**
   * connection_properties block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection#connection_properties OpensearchOutboundConnection#connection_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection#connection_properties OpensearchOutboundConnection#connection_properties}
   */
   readonly connectionProperties?: OpensearchOutboundConnectionConnectionProperties;
   /**
   * local_domain_info block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection#local_domain_info OpensearchOutboundConnection#local_domain_info}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection#local_domain_info OpensearchOutboundConnection#local_domain_info}
   */
   readonly localDomainInfo: OpensearchOutboundConnectionLocalDomainInfo;
   /**
   * remote_domain_info block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection#remote_domain_info OpensearchOutboundConnection#remote_domain_info}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection#remote_domain_info OpensearchOutboundConnection#remote_domain_info}
   */
   readonly remoteDomainInfo: OpensearchOutboundConnectionRemoteDomainInfo;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection#timeouts OpensearchOutboundConnection#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection#timeouts OpensearchOutboundConnection#timeouts}
   */
   readonly timeouts?: OpensearchOutboundConnectionTimeouts;
 }
 export interface OpensearchOutboundConnectionConnectionPropertiesCrossClusterSearch {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection#skip_unavailable OpensearchOutboundConnection#skip_unavailable}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection#skip_unavailable OpensearchOutboundConnection#skip_unavailable}
   */
   readonly skipUnavailable?: string;
 }
@@ -150,7 +150,7 @@ export interface OpensearchOutboundConnectionConnectionProperties {
   /**
   * cross_cluster_search block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection#cross_cluster_search OpensearchOutboundConnection#cross_cluster_search}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection#cross_cluster_search OpensearchOutboundConnection#cross_cluster_search}
   */
   readonly crossClusterSearch?: OpensearchOutboundConnectionConnectionPropertiesCrossClusterSearch;
 }
@@ -239,15 +239,15 @@ export class OpensearchOutboundConnectionConnectionPropertiesOutputReference ext
 }
 export interface OpensearchOutboundConnectionLocalDomainInfo {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection#domain_name OpensearchOutboundConnection#domain_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection#domain_name OpensearchOutboundConnection#domain_name}
   */
   readonly domainName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection#owner_id OpensearchOutboundConnection#owner_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection#owner_id OpensearchOutboundConnection#owner_id}
   */
   readonly ownerId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection#region OpensearchOutboundConnection#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection#region OpensearchOutboundConnection#region}
   */
   readonly region: string;
 }
@@ -380,152 +380,33 @@ export class OpensearchOutboundConnectionLocalDomainInfoOutputReference extends 
 }
 export interface OpensearchOutboundConnectionRemoteDomainInfo {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection#domain_name OpensearchOutboundConnection#domain_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection#domain_name OpensearchOutboundConnection#domain_name}
   */
   readonly domainName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection#owner_id OpensearchOutboundConnection#owner_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection#owner_id OpensearchOutboundConnection#owner_id}
   */
   readonly ownerId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection#region OpensearchOutboundConnection#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection#region OpensearchOutboundConnection#region}
   */
   readonly region: string;
 }
 
-export function opensearchOutboundConnectionRemoteDomainInfoToTerraform(struct?: OpensearchOutboundConnectionRemoteDomainInfoOutputReference | OpensearchOutboundConnectionRemoteDomainInfo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    domain_name: cdktn.stringToTerraform(struct!.domainName),
-    owner_id: cdktn.stringToTerraform(struct!.ownerId),
-    region: cdktn.stringToTerraform(struct!.region),
-  }
+export function opensearchOutboundConnectionRemoteDomainInfoToTerraform(struct?: OpensearchOutboundConnectionLocalDomainInfoOutputReference | OpensearchOutboundConnectionRemoteDomainInfo): any {
+  return opensearchOutboundConnectionLocalDomainInfoToTerraform(struct);
 }
 
-
-export function opensearchOutboundConnectionRemoteDomainInfoToHclTerraform(struct?: OpensearchOutboundConnectionRemoteDomainInfoOutputReference | OpensearchOutboundConnectionRemoteDomainInfo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    domain_name: {
-      value: cdktn.stringToHclTerraform(struct!.domainName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    owner_id: {
-      value: cdktn.stringToHclTerraform(struct!.ownerId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    region: {
-      value: cdktn.stringToHclTerraform(struct!.region),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OpensearchOutboundConnectionRemoteDomainInfoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OpensearchOutboundConnectionRemoteDomainInfo | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._domainName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.domainName = this._domainName;
-    }
-    if (this._ownerId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ownerId = this._ownerId;
-    }
-    if (this._region !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.region = this._region;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OpensearchOutboundConnectionRemoteDomainInfo | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._domainName = undefined;
-      this._ownerId = undefined;
-      this._region = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._domainName = value.domainName;
-      this._ownerId = value.ownerId;
-      this._region = value.region;
-    }
-  }
-
-  // domain_name - computed: false, optional: false, required: true
-  private _domainName?: string; 
-  public get domainName() {
-    return this.getStringAttribute('domain_name');
-  }
-  public set domainName(value: string) {
-    this._domainName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get domainNameInput() {
-    return this._domainName;
-  }
-
-  // owner_id - computed: false, optional: false, required: true
-  private _ownerId?: string; 
-  public get ownerId() {
-    return this.getStringAttribute('owner_id');
-  }
-  public set ownerId(value: string) {
-    this._ownerId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ownerIdInput() {
-    return this._ownerId;
-  }
-
-  // region - computed: false, optional: false, required: true
-  private _region?: string; 
-  public get region() {
-    return this.getStringAttribute('region');
-  }
-  public set region(value: string) {
-    this._region = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionInput() {
-    return this._region;
-  }
+export function opensearchOutboundConnectionRemoteDomainInfoToHclTerraform(struct?: OpensearchOutboundConnectionLocalDomainInfoOutputReference | OpensearchOutboundConnectionRemoteDomainInfo): any {
+  return opensearchOutboundConnectionLocalDomainInfoToHclTerraform(struct);
 }
 export interface OpensearchOutboundConnectionTimeouts {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection#create OpensearchOutboundConnection#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection#create OpensearchOutboundConnection#create}
   */
   readonly create?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection#delete OpensearchOutboundConnection#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection#delete OpensearchOutboundConnection#delete}
   */
   readonly delete?: string;
 }
@@ -648,7 +529,7 @@ export class OpensearchOutboundConnectionTimeoutsOutputReference extends cdktn.C
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection aws_opensearch_outbound_connection}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection aws_opensearch_outbound_connection}
 */
 export class OpensearchOutboundConnection extends cdktn.TerraformResource {
 
@@ -664,7 +545,7 @@ export class OpensearchOutboundConnection extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a OpensearchOutboundConnection resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the OpensearchOutboundConnection to import
-  * @param importFromId The id of the existing OpensearchOutboundConnection that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing OpensearchOutboundConnection that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the OpensearchOutboundConnection to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -676,7 +557,7 @@ export class OpensearchOutboundConnection extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/opensearch_outbound_connection aws_opensearch_outbound_connection} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_outbound_connection aws_opensearch_outbound_connection} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -687,7 +568,7 @@ export class OpensearchOutboundConnection extends cdktn.TerraformResource {
       terraformResourceType: 'aws_opensearch_outbound_connection',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -825,7 +706,7 @@ export class OpensearchOutboundConnection extends cdktn.TerraformResource {
   }
 
   // remote_domain_info - computed: false, optional: false, required: true
-  private _remoteDomainInfo = new OpensearchOutboundConnectionRemoteDomainInfoOutputReference(this, "remote_domain_info");
+  private _remoteDomainInfo = new OpensearchOutboundConnectionLocalDomainInfoOutputReference(this, "remote_domain_info");
   public get remoteDomainInfo() {
     return this._remoteDomainInfo;
   }
@@ -833,7 +714,7 @@ export class OpensearchOutboundConnection extends cdktn.TerraformResource {
     this._remoteDomainInfo.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get remoteDomainInfoInput() {
+  public get remoteDomainInfoInput(): OpensearchOutboundConnectionRemoteDomainInfo | undefined {
     return this._remoteDomainInfo.internalValue;
   }
 
@@ -866,7 +747,7 @@ export class OpensearchOutboundConnection extends cdktn.TerraformResource {
       region: cdktn.stringToTerraform(this._region),
       connection_properties: opensearchOutboundConnectionConnectionPropertiesToTerraform(this._connectionProperties.internalValue),
       local_domain_info: opensearchOutboundConnectionLocalDomainInfoToTerraform(this._localDomainInfo.internalValue),
-      remote_domain_info: opensearchOutboundConnectionRemoteDomainInfoToTerraform(this._remoteDomainInfo.internalValue),
+      remote_domain_info: opensearchOutboundConnectionLocalDomainInfoToTerraform(this._remoteDomainInfo.internalValue),
       timeouts: opensearchOutboundConnectionTimeoutsToTerraform(this._timeouts.internalValue),
     };
   }
@@ -916,10 +797,10 @@ export class OpensearchOutboundConnection extends cdktn.TerraformResource {
         storageClassType: "OpensearchOutboundConnectionLocalDomainInfoList",
       },
       remote_domain_info: {
-        value: opensearchOutboundConnectionRemoteDomainInfoToHclTerraform(this._remoteDomainInfo.internalValue),
+        value: opensearchOutboundConnectionLocalDomainInfoToHclTerraform(this._remoteDomainInfo.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "OpensearchOutboundConnectionRemoteDomainInfoList",
+        storageClassType: "OpensearchOutboundConnectionLocalDomainInfoList",
       },
       timeouts: {
         value: opensearchOutboundConnectionTimeoutsToHclTerraform(this._timeouts.internalValue),

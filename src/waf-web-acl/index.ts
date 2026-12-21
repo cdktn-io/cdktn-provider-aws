@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,135 +13,68 @@ import * as cdktn from 'cdktn';
 
 export interface WafWebAclConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#id WafWebAcl#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#id WafWebAcl#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#metric_name WafWebAcl#metric_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#metric_name WafWebAcl#metric_name}
   */
   readonly metricName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#name WafWebAcl#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#name WafWebAcl#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#tags WafWebAcl#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#tags WafWebAcl#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#tags_all WafWebAcl#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#tags_all WafWebAcl#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
   * default_action block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#default_action WafWebAcl#default_action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#default_action WafWebAcl#default_action}
   */
   readonly defaultAction: WafWebAclDefaultAction;
   /**
   * logging_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#logging_configuration WafWebAcl#logging_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#logging_configuration WafWebAcl#logging_configuration}
   */
   readonly loggingConfiguration?: WafWebAclLoggingConfiguration;
   /**
   * rules block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#rules WafWebAcl#rules}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#rules WafWebAcl#rules}
   */
   readonly rules?: WafWebAclRules[] | cdktn.IResolvable;
 }
 export interface WafWebAclDefaultAction {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#type WafWebAcl#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#type WafWebAcl#type}
   */
   readonly type: string;
 }
 
-export function wafWebAclDefaultActionToTerraform(struct?: WafWebAclDefaultActionOutputReference | WafWebAclDefaultAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+export function wafWebAclDefaultActionToTerraform(struct?: WafWebAclRulesActionOutputReference | WafWebAclDefaultAction): any {
+  return wafWebAclRulesActionToTerraform(struct);
 }
 
-
-export function wafWebAclDefaultActionToHclTerraform(struct?: WafWebAclDefaultActionOutputReference | WafWebAclDefaultAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class WafWebAclDefaultActionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): WafWebAclDefaultAction | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: WafWebAclDefaultAction | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._type = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._type = value.type;
-    }
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+export function wafWebAclDefaultActionToHclTerraform(struct?: WafWebAclRulesActionOutputReference | WafWebAclDefaultAction): any {
+  return wafWebAclRulesActionToHclTerraform(struct);
 }
 export interface WafWebAclLoggingConfigurationRedactedFieldsFieldToMatch {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#data WafWebAcl#data}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#data WafWebAcl#data}
   */
   readonly data?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#type WafWebAcl#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#type WafWebAcl#type}
   */
   readonly type: string;
 }
@@ -285,7 +218,7 @@ export interface WafWebAclLoggingConfigurationRedactedFields {
   /**
   * field_to_match block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#field_to_match WafWebAcl#field_to_match}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#field_to_match WafWebAcl#field_to_match}
   */
   readonly fieldToMatch: WafWebAclLoggingConfigurationRedactedFieldsFieldToMatch[] | cdktn.IResolvable;
 }
@@ -366,13 +299,13 @@ export class WafWebAclLoggingConfigurationRedactedFieldsOutputReference extends 
 }
 export interface WafWebAclLoggingConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#log_destination WafWebAcl#log_destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#log_destination WafWebAcl#log_destination}
   */
   readonly logDestination: string;
   /**
   * redacted_fields block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#redacted_fields WafWebAcl#redacted_fields}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#redacted_fields WafWebAcl#redacted_fields}
   */
   readonly redactedFields?: WafWebAclLoggingConfigurationRedactedFields;
 }
@@ -482,7 +415,7 @@ export class WafWebAclLoggingConfigurationOutputReference extends cdktn.ComplexO
 }
 export interface WafWebAclRulesAction {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#type WafWebAcl#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#type WafWebAcl#type}
   */
   readonly type: string;
 }
@@ -563,108 +496,41 @@ export class WafWebAclRulesActionOutputReference extends cdktn.ComplexObject {
 }
 export interface WafWebAclRulesOverrideAction {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#type WafWebAcl#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#type WafWebAcl#type}
   */
   readonly type: string;
 }
 
-export function wafWebAclRulesOverrideActionToTerraform(struct?: WafWebAclRulesOverrideActionOutputReference | WafWebAclRulesOverrideAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+export function wafWebAclRulesOverrideActionToTerraform(struct?: WafWebAclRulesActionOutputReference | WafWebAclRulesOverrideAction): any {
+  return wafWebAclRulesActionToTerraform(struct);
 }
 
-
-export function wafWebAclRulesOverrideActionToHclTerraform(struct?: WafWebAclRulesOverrideActionOutputReference | WafWebAclRulesOverrideAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class WafWebAclRulesOverrideActionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): WafWebAclRulesOverrideAction | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: WafWebAclRulesOverrideAction | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._type = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._type = value.type;
-    }
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+export function wafWebAclRulesOverrideActionToHclTerraform(struct?: WafWebAclRulesActionOutputReference | WafWebAclRulesOverrideAction): any {
+  return wafWebAclRulesActionToHclTerraform(struct);
 }
 export interface WafWebAclRules {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#priority WafWebAcl#priority}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#priority WafWebAcl#priority}
   */
   readonly priority: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#rule_id WafWebAcl#rule_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#rule_id WafWebAcl#rule_id}
   */
   readonly ruleId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#type WafWebAcl#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#type WafWebAcl#type}
   */
   readonly type?: string;
   /**
   * action block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#action WafWebAcl#action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#action WafWebAcl#action}
   */
   readonly action?: WafWebAclRulesAction;
   /**
   * override_action block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#override_action WafWebAcl#override_action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#override_action WafWebAcl#override_action}
   */
   readonly overrideAction?: WafWebAclRulesOverrideAction;
 }
@@ -679,7 +545,7 @@ export function wafWebAclRulesToTerraform(struct?: WafWebAclRules | cdktn.IResol
     rule_id: cdktn.stringToTerraform(struct!.ruleId),
     type: cdktn.stringToTerraform(struct!.type),
     action: wafWebAclRulesActionToTerraform(struct!.action),
-    override_action: wafWebAclRulesOverrideActionToTerraform(struct!.overrideAction),
+    override_action: wafWebAclRulesActionToTerraform(struct!.overrideAction),
   }
 }
 
@@ -715,10 +581,10 @@ export function wafWebAclRulesToHclTerraform(struct?: WafWebAclRules | cdktn.IRe
       storageClassType: "WafWebAclRulesActionList",
     },
     override_action: {
-      value: wafWebAclRulesOverrideActionToHclTerraform(struct!.overrideAction),
+      value: wafWebAclRulesActionToHclTerraform(struct!.overrideAction),
       isBlock: true,
       type: "list",
-      storageClassType: "WafWebAclRulesOverrideActionList",
+      storageClassType: "WafWebAclRulesActionList",
     },
   };
 
@@ -853,7 +719,7 @@ export class WafWebAclRulesOutputReference extends cdktn.ComplexObject {
   }
 
   // override_action - computed: false, optional: true, required: false
-  private _overrideAction = new WafWebAclRulesOverrideActionOutputReference(this, "override_action");
+  private _overrideAction = new WafWebAclRulesActionOutputReference(this, "override_action");
   public get overrideAction() {
     return this._overrideAction;
   }
@@ -864,7 +730,7 @@ export class WafWebAclRulesOutputReference extends cdktn.ComplexObject {
     this._overrideAction.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get overrideActionInput() {
+  public get overrideActionInput(): WafWebAclRulesOverrideAction | undefined {
     return this._overrideAction.internalValue;
   }
 }
@@ -890,7 +756,7 @@ export class WafWebAclRulesList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl aws_waf_web_acl}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl aws_waf_web_acl}
 */
 export class WafWebAcl extends cdktn.TerraformResource {
 
@@ -906,7 +772,7 @@ export class WafWebAcl extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a WafWebAcl resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the WafWebAcl to import
-  * @param importFromId The id of the existing WafWebAcl that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing WafWebAcl that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the WafWebAcl to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -918,7 +784,7 @@ export class WafWebAcl extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/waf_web_acl aws_waf_web_acl} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_web_acl aws_waf_web_acl} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -929,7 +795,7 @@ export class WafWebAcl extends cdktn.TerraformResource {
       terraformResourceType: 'aws_waf_web_acl',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -1034,7 +900,7 @@ export class WafWebAcl extends cdktn.TerraformResource {
   }
 
   // default_action - computed: false, optional: false, required: true
-  private _defaultAction = new WafWebAclDefaultActionOutputReference(this, "default_action");
+  private _defaultAction = new WafWebAclRulesActionOutputReference(this, "default_action");
   public get defaultAction() {
     return this._defaultAction;
   }
@@ -1042,7 +908,7 @@ export class WafWebAcl extends cdktn.TerraformResource {
     this._defaultAction.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get defaultActionInput() {
+  public get defaultActionInput(): WafWebAclDefaultAction | undefined {
     return this._defaultAction.internalValue;
   }
 
@@ -1089,7 +955,7 @@ export class WafWebAcl extends cdktn.TerraformResource {
       name: cdktn.stringToTerraform(this._name),
       tags: cdktn.hashMapper(cdktn.stringToTerraform)(this._tags),
       tags_all: cdktn.hashMapper(cdktn.stringToTerraform)(this._tagsAll),
-      default_action: wafWebAclDefaultActionToTerraform(this._defaultAction.internalValue),
+      default_action: wafWebAclRulesActionToTerraform(this._defaultAction.internalValue),
       logging_configuration: wafWebAclLoggingConfigurationToTerraform(this._loggingConfiguration.internalValue),
       rules: cdktn.listMapper(wafWebAclRulesToTerraform, true)(this._rules.internalValue),
     };
@@ -1128,10 +994,10 @@ export class WafWebAcl extends cdktn.TerraformResource {
         storageClassType: "stringMap",
       },
       default_action: {
-        value: wafWebAclDefaultActionToHclTerraform(this._defaultAction.internalValue),
+        value: wafWebAclRulesActionToHclTerraform(this._defaultAction.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "WafWebAclDefaultActionList",
+        storageClassType: "WafWebAclRulesActionList",
       },
       logging_configuration: {
         value: wafWebAclLoggingConfigurationToHclTerraform(this._loggingConfiguration.internalValue),

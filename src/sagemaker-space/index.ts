@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,11 +13,11 @@ import * as cdktn from 'cdktn';
 
 export interface SagemakerSpaceConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#domain_id SagemakerSpace#domain_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#domain_id SagemakerSpace#domain_id}
   */
   readonly domainId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#id SagemakerSpace#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#id SagemakerSpace#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -26,47 +26,47 @@ export interface SagemakerSpaceConfig extends cdktn.TerraformMetaArguments {
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#region SagemakerSpace#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#region SagemakerSpace#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#space_display_name SagemakerSpace#space_display_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#space_display_name SagemakerSpace#space_display_name}
   */
   readonly spaceDisplayName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#space_name SagemakerSpace#space_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#space_name SagemakerSpace#space_name}
   */
   readonly spaceName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#tags SagemakerSpace#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#tags SagemakerSpace#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#tags_all SagemakerSpace#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#tags_all SagemakerSpace#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
   * ownership_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#ownership_settings SagemakerSpace#ownership_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#ownership_settings SagemakerSpace#ownership_settings}
   */
   readonly ownershipSettings?: SagemakerSpaceOwnershipSettings;
   /**
   * space_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#space_settings SagemakerSpace#space_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#space_settings SagemakerSpace#space_settings}
   */
   readonly spaceSettings?: SagemakerSpaceSpaceSettings;
   /**
   * space_sharing_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#space_sharing_settings SagemakerSpace#space_sharing_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#space_sharing_settings SagemakerSpace#space_sharing_settings}
   */
   readonly spaceSharingSettings?: SagemakerSpaceSpaceSharingSettings;
 }
 export interface SagemakerSpaceOwnershipSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#owner_user_profile_name SagemakerSpace#owner_user_profile_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#owner_user_profile_name SagemakerSpace#owner_user_profile_name}
   */
   readonly ownerUserProfileName: string;
 }
@@ -147,7 +147,7 @@ export class SagemakerSpaceOwnershipSettingsOutputReference extends cdktn.Comple
 }
 export interface SagemakerSpaceSpaceSettingsCodeEditorAppSettingsAppLifecycleManagementIdleSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#idle_timeout_in_minutes SagemakerSpace#idle_timeout_in_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#idle_timeout_in_minutes SagemakerSpace#idle_timeout_in_minutes}
   */
   readonly idleTimeoutInMinutes?: number;
 }
@@ -233,7 +233,7 @@ export interface SagemakerSpaceSpaceSettingsCodeEditorAppSettingsAppLifecycleMan
   /**
   * idle_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#idle_settings SagemakerSpace#idle_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#idle_settings SagemakerSpace#idle_settings}
   */
   readonly idleSettings?: SagemakerSpaceSpaceSettingsCodeEditorAppSettingsAppLifecycleManagementIdleSettings;
 }
@@ -317,23 +317,23 @@ export class SagemakerSpaceSpaceSettingsCodeEditorAppSettingsAppLifecycleManagem
 }
 export interface SagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpec {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#instance_type SagemakerSpace#instance_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#instance_type SagemakerSpace#instance_type}
   */
   readonly instanceType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#lifecycle_config_arn SagemakerSpace#lifecycle_config_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#lifecycle_config_arn SagemakerSpace#lifecycle_config_arn}
   */
   readonly lifecycleConfigArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#sagemaker_image_arn SagemakerSpace#sagemaker_image_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#sagemaker_image_arn SagemakerSpace#sagemaker_image_arn}
   */
   readonly sagemakerImageArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#sagemaker_image_version_alias SagemakerSpace#sagemaker_image_version_alias}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#sagemaker_image_version_alias SagemakerSpace#sagemaker_image_version_alias}
   */
   readonly sagemakerImageVersionAlias?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#sagemaker_image_version_arn SagemakerSpace#sagemaker_image_version_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#sagemaker_image_version_arn SagemakerSpace#sagemaker_image_version_arn}
   */
   readonly sagemakerImageVersionArn?: string;
 }
@@ -535,13 +535,13 @@ export interface SagemakerSpaceSpaceSettingsCodeEditorAppSettings {
   /**
   * app_lifecycle_management block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#app_lifecycle_management SagemakerSpace#app_lifecycle_management}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#app_lifecycle_management SagemakerSpace#app_lifecycle_management}
   */
   readonly appLifecycleManagement?: SagemakerSpaceSpaceSettingsCodeEditorAppSettingsAppLifecycleManagement;
   /**
   * default_resource_spec block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#default_resource_spec SagemakerSpace#default_resource_spec}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#default_resource_spec SagemakerSpace#default_resource_spec}
   */
   readonly defaultResourceSpec: SagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpec;
 }
@@ -651,7 +651,7 @@ export class SagemakerSpaceSpaceSettingsCodeEditorAppSettingsOutputReference ext
 }
 export interface SagemakerSpaceSpaceSettingsCustomFileSystemEfsFileSystem {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#file_system_id SagemakerSpace#file_system_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#file_system_id SagemakerSpace#file_system_id}
   */
   readonly fileSystemId: string;
 }
@@ -734,7 +734,7 @@ export interface SagemakerSpaceSpaceSettingsCustomFileSystem {
   /**
   * efs_file_system block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#efs_file_system SagemakerSpace#efs_file_system}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#efs_file_system SagemakerSpace#efs_file_system}
   */
   readonly efsFileSystem: SagemakerSpaceSpaceSettingsCustomFileSystemEfsFileSystem;
 }
@@ -847,177 +847,37 @@ export class SagemakerSpaceSpaceSettingsCustomFileSystemList extends cdktn.Compl
 }
 export interface SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#idle_timeout_in_minutes SagemakerSpace#idle_timeout_in_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#idle_timeout_in_minutes SagemakerSpace#idle_timeout_in_minutes}
   */
   readonly idleTimeoutInMinutes?: number;
 }
 
-export function sagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsToTerraform(struct?: SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsOutputReference | SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    idle_timeout_in_minutes: cdktn.numberToTerraform(struct!.idleTimeoutInMinutes),
-  }
+export function sagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsToTerraform(struct?: SagemakerSpaceSpaceSettingsCodeEditorAppSettingsAppLifecycleManagementIdleSettingsOutputReference | SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings): any {
+  return sagemakerSpaceSpaceSettingsCodeEditorAppSettingsAppLifecycleManagementIdleSettingsToTerraform(struct);
 }
 
-
-export function sagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsToHclTerraform(struct?: SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsOutputReference | SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    idle_timeout_in_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.idleTimeoutInMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._idleTimeoutInMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.idleTimeoutInMinutes = this._idleTimeoutInMinutes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._idleTimeoutInMinutes = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._idleTimeoutInMinutes = value.idleTimeoutInMinutes;
-    }
-  }
-
-  // idle_timeout_in_minutes - computed: false, optional: true, required: false
-  private _idleTimeoutInMinutes?: number; 
-  public get idleTimeoutInMinutes() {
-    return this.getNumberAttribute('idle_timeout_in_minutes');
-  }
-  public set idleTimeoutInMinutes(value: number) {
-    this._idleTimeoutInMinutes = value;
-  }
-  public resetIdleTimeoutInMinutes() {
-    this._idleTimeoutInMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idleTimeoutInMinutesInput() {
-    return this._idleTimeoutInMinutes;
-  }
+export function sagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsToHclTerraform(struct?: SagemakerSpaceSpaceSettingsCodeEditorAppSettingsAppLifecycleManagementIdleSettingsOutputReference | SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings): any {
+  return sagemakerSpaceSpaceSettingsCodeEditorAppSettingsAppLifecycleManagementIdleSettingsToHclTerraform(struct);
 }
 export interface SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagement {
   /**
   * idle_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#idle_settings SagemakerSpace#idle_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#idle_settings SagemakerSpace#idle_settings}
   */
   readonly idleSettings?: SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings;
 }
 
-export function sagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementToTerraform(struct?: SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementOutputReference | SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagement): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    idle_settings: sagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsToTerraform(struct!.idleSettings),
-  }
+export function sagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementToTerraform(struct?: SagemakerSpaceSpaceSettingsCodeEditorAppSettingsAppLifecycleManagementOutputReference | SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagement): any {
+  return sagemakerSpaceSpaceSettingsCodeEditorAppSettingsAppLifecycleManagementToTerraform(struct);
 }
 
-
-export function sagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementToHclTerraform(struct?: SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementOutputReference | SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagement): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    idle_settings: {
-      value: sagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsToHclTerraform(struct!.idleSettings),
-      isBlock: true,
-      type: "list",
-      storageClassType: "SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagement | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._idleSettings?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.idleSettings = this._idleSettings?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagement | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._idleSettings.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._idleSettings.internalValue = value.idleSettings;
-    }
-  }
-
-  // idle_settings - computed: false, optional: true, required: false
-  private _idleSettings = new SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettingsOutputReference(this, "idle_settings");
-  public get idleSettings() {
-    return this._idleSettings;
-  }
-  public putIdleSettings(value: SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementIdleSettings) {
-    this._idleSettings.internalValue = value;
-  }
-  public resetIdleSettings() {
-    this._idleSettings.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idleSettingsInput() {
-    return this._idleSettings.internalValue;
-  }
+export function sagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementToHclTerraform(struct?: SagemakerSpaceSpaceSettingsCodeEditorAppSettingsAppLifecycleManagementOutputReference | SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagement): any {
+  return sagemakerSpaceSpaceSettingsCodeEditorAppSettingsAppLifecycleManagementToHclTerraform(struct);
 }
 export interface SagemakerSpaceSpaceSettingsJupyterLabAppSettingsCodeRepository {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#repository_url SagemakerSpace#repository_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#repository_url SagemakerSpace#repository_url}
   */
   readonly repositoryUrl: string;
 }
@@ -1130,237 +990,51 @@ export class SagemakerSpaceSpaceSettingsJupyterLabAppSettingsCodeRepositoryList 
 }
 export interface SagemakerSpaceSpaceSettingsJupyterLabAppSettingsDefaultResourceSpec {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#instance_type SagemakerSpace#instance_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#instance_type SagemakerSpace#instance_type}
   */
   readonly instanceType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#lifecycle_config_arn SagemakerSpace#lifecycle_config_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#lifecycle_config_arn SagemakerSpace#lifecycle_config_arn}
   */
   readonly lifecycleConfigArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#sagemaker_image_arn SagemakerSpace#sagemaker_image_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#sagemaker_image_arn SagemakerSpace#sagemaker_image_arn}
   */
   readonly sagemakerImageArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#sagemaker_image_version_alias SagemakerSpace#sagemaker_image_version_alias}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#sagemaker_image_version_alias SagemakerSpace#sagemaker_image_version_alias}
   */
   readonly sagemakerImageVersionAlias?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#sagemaker_image_version_arn SagemakerSpace#sagemaker_image_version_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#sagemaker_image_version_arn SagemakerSpace#sagemaker_image_version_arn}
   */
   readonly sagemakerImageVersionArn?: string;
 }
 
-export function sagemakerSpaceSpaceSettingsJupyterLabAppSettingsDefaultResourceSpecToTerraform(struct?: SagemakerSpaceSpaceSettingsJupyterLabAppSettingsDefaultResourceSpecOutputReference | SagemakerSpaceSpaceSettingsJupyterLabAppSettingsDefaultResourceSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_type: cdktn.stringToTerraform(struct!.instanceType),
-    lifecycle_config_arn: cdktn.stringToTerraform(struct!.lifecycleConfigArn),
-    sagemaker_image_arn: cdktn.stringToTerraform(struct!.sagemakerImageArn),
-    sagemaker_image_version_alias: cdktn.stringToTerraform(struct!.sagemakerImageVersionAlias),
-    sagemaker_image_version_arn: cdktn.stringToTerraform(struct!.sagemakerImageVersionArn),
-  }
+export function sagemakerSpaceSpaceSettingsJupyterLabAppSettingsDefaultResourceSpecToTerraform(struct?: SagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecOutputReference | SagemakerSpaceSpaceSettingsJupyterLabAppSettingsDefaultResourceSpec): any {
+  return sagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecToTerraform(struct);
 }
 
-
-export function sagemakerSpaceSpaceSettingsJupyterLabAppSettingsDefaultResourceSpecToHclTerraform(struct?: SagemakerSpaceSpaceSettingsJupyterLabAppSettingsDefaultResourceSpecOutputReference | SagemakerSpaceSpaceSettingsJupyterLabAppSettingsDefaultResourceSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_type: {
-      value: cdktn.stringToHclTerraform(struct!.instanceType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    lifecycle_config_arn: {
-      value: cdktn.stringToHclTerraform(struct!.lifecycleConfigArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sagemaker_image_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sagemakerImageArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sagemaker_image_version_alias: {
-      value: cdktn.stringToHclTerraform(struct!.sagemakerImageVersionAlias),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sagemaker_image_version_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sagemakerImageVersionArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerSpaceSpaceSettingsJupyterLabAppSettingsDefaultResourceSpecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SagemakerSpaceSpaceSettingsJupyterLabAppSettingsDefaultResourceSpec | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceType = this._instanceType;
-    }
-    if (this._lifecycleConfigArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lifecycleConfigArn = this._lifecycleConfigArn;
-    }
-    if (this._sagemakerImageArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sagemakerImageArn = this._sagemakerImageArn;
-    }
-    if (this._sagemakerImageVersionAlias !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sagemakerImageVersionAlias = this._sagemakerImageVersionAlias;
-    }
-    if (this._sagemakerImageVersionArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sagemakerImageVersionArn = this._sagemakerImageVersionArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerSpaceSpaceSettingsJupyterLabAppSettingsDefaultResourceSpec | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._instanceType = undefined;
-      this._lifecycleConfigArn = undefined;
-      this._sagemakerImageArn = undefined;
-      this._sagemakerImageVersionAlias = undefined;
-      this._sagemakerImageVersionArn = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._instanceType = value.instanceType;
-      this._lifecycleConfigArn = value.lifecycleConfigArn;
-      this._sagemakerImageArn = value.sagemakerImageArn;
-      this._sagemakerImageVersionAlias = value.sagemakerImageVersionAlias;
-      this._sagemakerImageVersionArn = value.sagemakerImageVersionArn;
-    }
-  }
-
-  // instance_type - computed: false, optional: true, required: false
-  private _instanceType?: string; 
-  public get instanceType() {
-    return this.getStringAttribute('instance_type');
-  }
-  public set instanceType(value: string) {
-    this._instanceType = value;
-  }
-  public resetInstanceType() {
-    this._instanceType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceTypeInput() {
-    return this._instanceType;
-  }
-
-  // lifecycle_config_arn - computed: false, optional: true, required: false
-  private _lifecycleConfigArn?: string; 
-  public get lifecycleConfigArn() {
-    return this.getStringAttribute('lifecycle_config_arn');
-  }
-  public set lifecycleConfigArn(value: string) {
-    this._lifecycleConfigArn = value;
-  }
-  public resetLifecycleConfigArn() {
-    this._lifecycleConfigArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lifecycleConfigArnInput() {
-    return this._lifecycleConfigArn;
-  }
-
-  // sagemaker_image_arn - computed: false, optional: true, required: false
-  private _sagemakerImageArn?: string; 
-  public get sagemakerImageArn() {
-    return this.getStringAttribute('sagemaker_image_arn');
-  }
-  public set sagemakerImageArn(value: string) {
-    this._sagemakerImageArn = value;
-  }
-  public resetSagemakerImageArn() {
-    this._sagemakerImageArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sagemakerImageArnInput() {
-    return this._sagemakerImageArn;
-  }
-
-  // sagemaker_image_version_alias - computed: false, optional: true, required: false
-  private _sagemakerImageVersionAlias?: string; 
-  public get sagemakerImageVersionAlias() {
-    return this.getStringAttribute('sagemaker_image_version_alias');
-  }
-  public set sagemakerImageVersionAlias(value: string) {
-    this._sagemakerImageVersionAlias = value;
-  }
-  public resetSagemakerImageVersionAlias() {
-    this._sagemakerImageVersionAlias = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sagemakerImageVersionAliasInput() {
-    return this._sagemakerImageVersionAlias;
-  }
-
-  // sagemaker_image_version_arn - computed: false, optional: true, required: false
-  private _sagemakerImageVersionArn?: string; 
-  public get sagemakerImageVersionArn() {
-    return this.getStringAttribute('sagemaker_image_version_arn');
-  }
-  public set sagemakerImageVersionArn(value: string) {
-    this._sagemakerImageVersionArn = value;
-  }
-  public resetSagemakerImageVersionArn() {
-    this._sagemakerImageVersionArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sagemakerImageVersionArnInput() {
-    return this._sagemakerImageVersionArn;
-  }
+export function sagemakerSpaceSpaceSettingsJupyterLabAppSettingsDefaultResourceSpecToHclTerraform(struct?: SagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecOutputReference | SagemakerSpaceSpaceSettingsJupyterLabAppSettingsDefaultResourceSpec): any {
+  return sagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecToHclTerraform(struct);
 }
 export interface SagemakerSpaceSpaceSettingsJupyterLabAppSettings {
   /**
   * app_lifecycle_management block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#app_lifecycle_management SagemakerSpace#app_lifecycle_management}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#app_lifecycle_management SagemakerSpace#app_lifecycle_management}
   */
   readonly appLifecycleManagement?: SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagement;
   /**
   * code_repository block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#code_repository SagemakerSpace#code_repository}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#code_repository SagemakerSpace#code_repository}
   */
   readonly codeRepository?: SagemakerSpaceSpaceSettingsJupyterLabAppSettingsCodeRepository[] | cdktn.IResolvable;
   /**
   * default_resource_spec block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#default_resource_spec SagemakerSpace#default_resource_spec}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#default_resource_spec SagemakerSpace#default_resource_spec}
   */
   readonly defaultResourceSpec: SagemakerSpaceSpaceSettingsJupyterLabAppSettingsDefaultResourceSpec;
 }
@@ -1371,9 +1045,9 @@ export function sagemakerSpaceSpaceSettingsJupyterLabAppSettingsToTerraform(stru
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    app_lifecycle_management: sagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementToTerraform(struct!.appLifecycleManagement),
+    app_lifecycle_management: sagemakerSpaceSpaceSettingsCodeEditorAppSettingsAppLifecycleManagementToTerraform(struct!.appLifecycleManagement),
     code_repository: cdktn.listMapper(sagemakerSpaceSpaceSettingsJupyterLabAppSettingsCodeRepositoryToTerraform, true)(struct!.codeRepository),
-    default_resource_spec: sagemakerSpaceSpaceSettingsJupyterLabAppSettingsDefaultResourceSpecToTerraform(struct!.defaultResourceSpec),
+    default_resource_spec: sagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecToTerraform(struct!.defaultResourceSpec),
   }
 }
 
@@ -1385,10 +1059,10 @@ export function sagemakerSpaceSpaceSettingsJupyterLabAppSettingsToHclTerraform(s
   }
   const attrs = {
     app_lifecycle_management: {
-      value: sagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementToHclTerraform(struct!.appLifecycleManagement),
+      value: sagemakerSpaceSpaceSettingsCodeEditorAppSettingsAppLifecycleManagementToHclTerraform(struct!.appLifecycleManagement),
       isBlock: true,
       type: "list",
-      storageClassType: "SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementList",
+      storageClassType: "SagemakerSpaceSpaceSettingsCodeEditorAppSettingsAppLifecycleManagementList",
     },
     code_repository: {
       value: cdktn.listMapperHcl(sagemakerSpaceSpaceSettingsJupyterLabAppSettingsCodeRepositoryToHclTerraform, true)(struct!.codeRepository),
@@ -1397,10 +1071,10 @@ export function sagemakerSpaceSpaceSettingsJupyterLabAppSettingsToHclTerraform(s
       storageClassType: "SagemakerSpaceSpaceSettingsJupyterLabAppSettingsCodeRepositoryList",
     },
     default_resource_spec: {
-      value: sagemakerSpaceSpaceSettingsJupyterLabAppSettingsDefaultResourceSpecToHclTerraform(struct!.defaultResourceSpec),
+      value: sagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecToHclTerraform(struct!.defaultResourceSpec),
       isBlock: true,
       type: "list",
-      storageClassType: "SagemakerSpaceSpaceSettingsJupyterLabAppSettingsDefaultResourceSpecList",
+      storageClassType: "SagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecList",
     },
   };
 
@@ -1453,7 +1127,7 @@ export class SagemakerSpaceSpaceSettingsJupyterLabAppSettingsOutputReference ext
   }
 
   // app_lifecycle_management - computed: false, optional: true, required: false
-  private _appLifecycleManagement = new SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagementOutputReference(this, "app_lifecycle_management");
+  private _appLifecycleManagement = new SagemakerSpaceSpaceSettingsCodeEditorAppSettingsAppLifecycleManagementOutputReference(this, "app_lifecycle_management");
   public get appLifecycleManagement() {
     return this._appLifecycleManagement;
   }
@@ -1464,7 +1138,7 @@ export class SagemakerSpaceSpaceSettingsJupyterLabAppSettingsOutputReference ext
     this._appLifecycleManagement.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get appLifecycleManagementInput() {
+  public get appLifecycleManagementInput(): SagemakerSpaceSpaceSettingsJupyterLabAppSettingsAppLifecycleManagement | undefined {
     return this._appLifecycleManagement.internalValue;
   }
 
@@ -1485,7 +1159,7 @@ export class SagemakerSpaceSpaceSettingsJupyterLabAppSettingsOutputReference ext
   }
 
   // default_resource_spec - computed: false, optional: false, required: true
-  private _defaultResourceSpec = new SagemakerSpaceSpaceSettingsJupyterLabAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
+  private _defaultResourceSpec = new SagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
   public get defaultResourceSpec() {
     return this._defaultResourceSpec;
   }
@@ -1493,354 +1167,69 @@ export class SagemakerSpaceSpaceSettingsJupyterLabAppSettingsOutputReference ext
     this._defaultResourceSpec.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get defaultResourceSpecInput() {
+  public get defaultResourceSpecInput(): SagemakerSpaceSpaceSettingsJupyterLabAppSettingsDefaultResourceSpec | undefined {
     return this._defaultResourceSpec.internalValue;
   }
 }
 export interface SagemakerSpaceSpaceSettingsJupyterServerAppSettingsCodeRepository {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#repository_url SagemakerSpace#repository_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#repository_url SagemakerSpace#repository_url}
   */
   readonly repositoryUrl: string;
 }
 
 export function sagemakerSpaceSpaceSettingsJupyterServerAppSettingsCodeRepositoryToTerraform(struct?: SagemakerSpaceSpaceSettingsJupyterServerAppSettingsCodeRepository | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    repository_url: cdktn.stringToTerraform(struct!.repositoryUrl),
-  }
+  return sagemakerSpaceSpaceSettingsJupyterLabAppSettingsCodeRepositoryToTerraform(struct);
 }
-
 
 export function sagemakerSpaceSpaceSettingsJupyterServerAppSettingsCodeRepositoryToHclTerraform(struct?: SagemakerSpaceSpaceSettingsJupyterServerAppSettingsCodeRepository | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    repository_url: {
-      value: cdktn.stringToHclTerraform(struct!.repositoryUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerSpaceSpaceSettingsJupyterServerAppSettingsCodeRepositoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SagemakerSpaceSpaceSettingsJupyterServerAppSettingsCodeRepository | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._repositoryUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.repositoryUrl = this._repositoryUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerSpaceSpaceSettingsJupyterServerAppSettingsCodeRepository | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._repositoryUrl = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._repositoryUrl = value.repositoryUrl;
-    }
-  }
-
-  // repository_url - computed: false, optional: false, required: true
-  private _repositoryUrl?: string; 
-  public get repositoryUrl() {
-    return this.getStringAttribute('repository_url');
-  }
-  public set repositoryUrl(value: string) {
-    this._repositoryUrl = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get repositoryUrlInput() {
-    return this._repositoryUrl;
-  }
-}
-
-export class SagemakerSpaceSpaceSettingsJupyterServerAppSettingsCodeRepositoryList extends cdktn.ComplexList {
-  public internalValue? : SagemakerSpaceSpaceSettingsJupyterServerAppSettingsCodeRepository[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SagemakerSpaceSpaceSettingsJupyterServerAppSettingsCodeRepositoryOutputReference {
-    return new SagemakerSpaceSpaceSettingsJupyterServerAppSettingsCodeRepositoryOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return sagemakerSpaceSpaceSettingsJupyterLabAppSettingsCodeRepositoryToHclTerraform(struct);
 }
 export interface SagemakerSpaceSpaceSettingsJupyterServerAppSettingsDefaultResourceSpec {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#instance_type SagemakerSpace#instance_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#instance_type SagemakerSpace#instance_type}
   */
   readonly instanceType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#lifecycle_config_arn SagemakerSpace#lifecycle_config_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#lifecycle_config_arn SagemakerSpace#lifecycle_config_arn}
   */
   readonly lifecycleConfigArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#sagemaker_image_arn SagemakerSpace#sagemaker_image_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#sagemaker_image_arn SagemakerSpace#sagemaker_image_arn}
   */
   readonly sagemakerImageArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#sagemaker_image_version_alias SagemakerSpace#sagemaker_image_version_alias}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#sagemaker_image_version_alias SagemakerSpace#sagemaker_image_version_alias}
   */
   readonly sagemakerImageVersionAlias?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#sagemaker_image_version_arn SagemakerSpace#sagemaker_image_version_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#sagemaker_image_version_arn SagemakerSpace#sagemaker_image_version_arn}
   */
   readonly sagemakerImageVersionArn?: string;
 }
 
-export function sagemakerSpaceSpaceSettingsJupyterServerAppSettingsDefaultResourceSpecToTerraform(struct?: SagemakerSpaceSpaceSettingsJupyterServerAppSettingsDefaultResourceSpecOutputReference | SagemakerSpaceSpaceSettingsJupyterServerAppSettingsDefaultResourceSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_type: cdktn.stringToTerraform(struct!.instanceType),
-    lifecycle_config_arn: cdktn.stringToTerraform(struct!.lifecycleConfigArn),
-    sagemaker_image_arn: cdktn.stringToTerraform(struct!.sagemakerImageArn),
-    sagemaker_image_version_alias: cdktn.stringToTerraform(struct!.sagemakerImageVersionAlias),
-    sagemaker_image_version_arn: cdktn.stringToTerraform(struct!.sagemakerImageVersionArn),
-  }
+export function sagemakerSpaceSpaceSettingsJupyterServerAppSettingsDefaultResourceSpecToTerraform(struct?: SagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecOutputReference | SagemakerSpaceSpaceSettingsJupyterServerAppSettingsDefaultResourceSpec): any {
+  return sagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecToTerraform(struct);
 }
 
-
-export function sagemakerSpaceSpaceSettingsJupyterServerAppSettingsDefaultResourceSpecToHclTerraform(struct?: SagemakerSpaceSpaceSettingsJupyterServerAppSettingsDefaultResourceSpecOutputReference | SagemakerSpaceSpaceSettingsJupyterServerAppSettingsDefaultResourceSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_type: {
-      value: cdktn.stringToHclTerraform(struct!.instanceType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    lifecycle_config_arn: {
-      value: cdktn.stringToHclTerraform(struct!.lifecycleConfigArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sagemaker_image_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sagemakerImageArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sagemaker_image_version_alias: {
-      value: cdktn.stringToHclTerraform(struct!.sagemakerImageVersionAlias),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sagemaker_image_version_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sagemakerImageVersionArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerSpaceSpaceSettingsJupyterServerAppSettingsDefaultResourceSpecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SagemakerSpaceSpaceSettingsJupyterServerAppSettingsDefaultResourceSpec | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceType = this._instanceType;
-    }
-    if (this._lifecycleConfigArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lifecycleConfigArn = this._lifecycleConfigArn;
-    }
-    if (this._sagemakerImageArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sagemakerImageArn = this._sagemakerImageArn;
-    }
-    if (this._sagemakerImageVersionAlias !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sagemakerImageVersionAlias = this._sagemakerImageVersionAlias;
-    }
-    if (this._sagemakerImageVersionArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sagemakerImageVersionArn = this._sagemakerImageVersionArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerSpaceSpaceSettingsJupyterServerAppSettingsDefaultResourceSpec | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._instanceType = undefined;
-      this._lifecycleConfigArn = undefined;
-      this._sagemakerImageArn = undefined;
-      this._sagemakerImageVersionAlias = undefined;
-      this._sagemakerImageVersionArn = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._instanceType = value.instanceType;
-      this._lifecycleConfigArn = value.lifecycleConfigArn;
-      this._sagemakerImageArn = value.sagemakerImageArn;
-      this._sagemakerImageVersionAlias = value.sagemakerImageVersionAlias;
-      this._sagemakerImageVersionArn = value.sagemakerImageVersionArn;
-    }
-  }
-
-  // instance_type - computed: false, optional: true, required: false
-  private _instanceType?: string; 
-  public get instanceType() {
-    return this.getStringAttribute('instance_type');
-  }
-  public set instanceType(value: string) {
-    this._instanceType = value;
-  }
-  public resetInstanceType() {
-    this._instanceType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceTypeInput() {
-    return this._instanceType;
-  }
-
-  // lifecycle_config_arn - computed: false, optional: true, required: false
-  private _lifecycleConfigArn?: string; 
-  public get lifecycleConfigArn() {
-    return this.getStringAttribute('lifecycle_config_arn');
-  }
-  public set lifecycleConfigArn(value: string) {
-    this._lifecycleConfigArn = value;
-  }
-  public resetLifecycleConfigArn() {
-    this._lifecycleConfigArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lifecycleConfigArnInput() {
-    return this._lifecycleConfigArn;
-  }
-
-  // sagemaker_image_arn - computed: false, optional: true, required: false
-  private _sagemakerImageArn?: string; 
-  public get sagemakerImageArn() {
-    return this.getStringAttribute('sagemaker_image_arn');
-  }
-  public set sagemakerImageArn(value: string) {
-    this._sagemakerImageArn = value;
-  }
-  public resetSagemakerImageArn() {
-    this._sagemakerImageArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sagemakerImageArnInput() {
-    return this._sagemakerImageArn;
-  }
-
-  // sagemaker_image_version_alias - computed: false, optional: true, required: false
-  private _sagemakerImageVersionAlias?: string; 
-  public get sagemakerImageVersionAlias() {
-    return this.getStringAttribute('sagemaker_image_version_alias');
-  }
-  public set sagemakerImageVersionAlias(value: string) {
-    this._sagemakerImageVersionAlias = value;
-  }
-  public resetSagemakerImageVersionAlias() {
-    this._sagemakerImageVersionAlias = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sagemakerImageVersionAliasInput() {
-    return this._sagemakerImageVersionAlias;
-  }
-
-  // sagemaker_image_version_arn - computed: false, optional: true, required: false
-  private _sagemakerImageVersionArn?: string; 
-  public get sagemakerImageVersionArn() {
-    return this.getStringAttribute('sagemaker_image_version_arn');
-  }
-  public set sagemakerImageVersionArn(value: string) {
-    this._sagemakerImageVersionArn = value;
-  }
-  public resetSagemakerImageVersionArn() {
-    this._sagemakerImageVersionArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sagemakerImageVersionArnInput() {
-    return this._sagemakerImageVersionArn;
-  }
+export function sagemakerSpaceSpaceSettingsJupyterServerAppSettingsDefaultResourceSpecToHclTerraform(struct?: SagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecOutputReference | SagemakerSpaceSpaceSettingsJupyterServerAppSettingsDefaultResourceSpec): any {
+  return sagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecToHclTerraform(struct);
 }
 export interface SagemakerSpaceSpaceSettingsJupyterServerAppSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#lifecycle_config_arns SagemakerSpace#lifecycle_config_arns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#lifecycle_config_arns SagemakerSpace#lifecycle_config_arns}
   */
   readonly lifecycleConfigArns?: string[];
   /**
   * code_repository block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#code_repository SagemakerSpace#code_repository}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#code_repository SagemakerSpace#code_repository}
   */
   readonly codeRepository?: SagemakerSpaceSpaceSettingsJupyterServerAppSettingsCodeRepository[] | cdktn.IResolvable;
   /**
   * default_resource_spec block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#default_resource_spec SagemakerSpace#default_resource_spec}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#default_resource_spec SagemakerSpace#default_resource_spec}
   */
   readonly defaultResourceSpec: SagemakerSpaceSpaceSettingsJupyterServerAppSettingsDefaultResourceSpec;
 }
@@ -1852,8 +1241,8 @@ export function sagemakerSpaceSpaceSettingsJupyterServerAppSettingsToTerraform(s
   }
   return {
     lifecycle_config_arns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.lifecycleConfigArns),
-    code_repository: cdktn.listMapper(sagemakerSpaceSpaceSettingsJupyterServerAppSettingsCodeRepositoryToTerraform, true)(struct!.codeRepository),
-    default_resource_spec: sagemakerSpaceSpaceSettingsJupyterServerAppSettingsDefaultResourceSpecToTerraform(struct!.defaultResourceSpec),
+    code_repository: cdktn.listMapper(sagemakerSpaceSpaceSettingsJupyterLabAppSettingsCodeRepositoryToTerraform, true)(struct!.codeRepository),
+    default_resource_spec: sagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecToTerraform(struct!.defaultResourceSpec),
   }
 }
 
@@ -1871,16 +1260,16 @@ export function sagemakerSpaceSpaceSettingsJupyterServerAppSettingsToHclTerrafor
       storageClassType: "stringList",
     },
     code_repository: {
-      value: cdktn.listMapperHcl(sagemakerSpaceSpaceSettingsJupyterServerAppSettingsCodeRepositoryToHclTerraform, true)(struct!.codeRepository),
+      value: cdktn.listMapperHcl(sagemakerSpaceSpaceSettingsJupyterLabAppSettingsCodeRepositoryToHclTerraform, true)(struct!.codeRepository),
       isBlock: true,
       type: "set",
-      storageClassType: "SagemakerSpaceSpaceSettingsJupyterServerAppSettingsCodeRepositoryList",
+      storageClassType: "SagemakerSpaceSpaceSettingsJupyterLabAppSettingsCodeRepositoryList",
     },
     default_resource_spec: {
-      value: sagemakerSpaceSpaceSettingsJupyterServerAppSettingsDefaultResourceSpecToHclTerraform(struct!.defaultResourceSpec),
+      value: sagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecToHclTerraform(struct!.defaultResourceSpec),
       isBlock: true,
       type: "list",
-      storageClassType: "SagemakerSpaceSpaceSettingsJupyterServerAppSettingsDefaultResourceSpecList",
+      storageClassType: "SagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecList",
     },
   };
 
@@ -1949,7 +1338,7 @@ export class SagemakerSpaceSpaceSettingsJupyterServerAppSettingsOutputReference 
   }
 
   // code_repository - computed: false, optional: true, required: false
-  private _codeRepository = new SagemakerSpaceSpaceSettingsJupyterServerAppSettingsCodeRepositoryList(this, "code_repository", true);
+  private _codeRepository = new SagemakerSpaceSpaceSettingsJupyterLabAppSettingsCodeRepositoryList(this, "code_repository", true);
   public get codeRepository() {
     return this._codeRepository;
   }
@@ -1960,12 +1349,12 @@ export class SagemakerSpaceSpaceSettingsJupyterServerAppSettingsOutputReference 
     this._codeRepository.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get codeRepositoryInput() {
+  public get codeRepositoryInput(): SagemakerSpaceSpaceSettingsJupyterServerAppSettingsCodeRepository[] | cdktn.IResolvable | undefined {
     return this._codeRepository.internalValue;
   }
 
   // default_resource_spec - computed: false, optional: false, required: true
-  private _defaultResourceSpec = new SagemakerSpaceSpaceSettingsJupyterServerAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
+  private _defaultResourceSpec = new SagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
   public get defaultResourceSpec() {
     return this._defaultResourceSpec;
   }
@@ -1973,21 +1362,21 @@ export class SagemakerSpaceSpaceSettingsJupyterServerAppSettingsOutputReference 
     this._defaultResourceSpec.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get defaultResourceSpecInput() {
+  public get defaultResourceSpecInput(): SagemakerSpaceSpaceSettingsJupyterServerAppSettingsDefaultResourceSpec | undefined {
     return this._defaultResourceSpec.internalValue;
   }
 }
 export interface SagemakerSpaceSpaceSettingsKernelGatewayAppSettingsCustomImage {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#app_image_config_name SagemakerSpace#app_image_config_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#app_image_config_name SagemakerSpace#app_image_config_name}
   */
   readonly appImageConfigName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#image_name SagemakerSpace#image_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#image_name SagemakerSpace#image_name}
   */
   readonly imageName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#image_version_number SagemakerSpace#image_version_number}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#image_version_number SagemakerSpace#image_version_number}
   */
   readonly imageVersionNumber?: number;
 }
@@ -2155,235 +1544,49 @@ export class SagemakerSpaceSpaceSettingsKernelGatewayAppSettingsCustomImageList 
 }
 export interface SagemakerSpaceSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpec {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#instance_type SagemakerSpace#instance_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#instance_type SagemakerSpace#instance_type}
   */
   readonly instanceType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#lifecycle_config_arn SagemakerSpace#lifecycle_config_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#lifecycle_config_arn SagemakerSpace#lifecycle_config_arn}
   */
   readonly lifecycleConfigArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#sagemaker_image_arn SagemakerSpace#sagemaker_image_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#sagemaker_image_arn SagemakerSpace#sagemaker_image_arn}
   */
   readonly sagemakerImageArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#sagemaker_image_version_alias SagemakerSpace#sagemaker_image_version_alias}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#sagemaker_image_version_alias SagemakerSpace#sagemaker_image_version_alias}
   */
   readonly sagemakerImageVersionAlias?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#sagemaker_image_version_arn SagemakerSpace#sagemaker_image_version_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#sagemaker_image_version_arn SagemakerSpace#sagemaker_image_version_arn}
   */
   readonly sagemakerImageVersionArn?: string;
 }
 
-export function sagemakerSpaceSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpecToTerraform(struct?: SagemakerSpaceSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpecOutputReference | SagemakerSpaceSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_type: cdktn.stringToTerraform(struct!.instanceType),
-    lifecycle_config_arn: cdktn.stringToTerraform(struct!.lifecycleConfigArn),
-    sagemaker_image_arn: cdktn.stringToTerraform(struct!.sagemakerImageArn),
-    sagemaker_image_version_alias: cdktn.stringToTerraform(struct!.sagemakerImageVersionAlias),
-    sagemaker_image_version_arn: cdktn.stringToTerraform(struct!.sagemakerImageVersionArn),
-  }
+export function sagemakerSpaceSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpecToTerraform(struct?: SagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecOutputReference | SagemakerSpaceSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpec): any {
+  return sagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecToTerraform(struct);
 }
 
-
-export function sagemakerSpaceSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpecToHclTerraform(struct?: SagemakerSpaceSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpecOutputReference | SagemakerSpaceSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_type: {
-      value: cdktn.stringToHclTerraform(struct!.instanceType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    lifecycle_config_arn: {
-      value: cdktn.stringToHclTerraform(struct!.lifecycleConfigArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sagemaker_image_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sagemakerImageArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sagemaker_image_version_alias: {
-      value: cdktn.stringToHclTerraform(struct!.sagemakerImageVersionAlias),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sagemaker_image_version_arn: {
-      value: cdktn.stringToHclTerraform(struct!.sagemakerImageVersionArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerSpaceSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SagemakerSpaceSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpec | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceType = this._instanceType;
-    }
-    if (this._lifecycleConfigArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lifecycleConfigArn = this._lifecycleConfigArn;
-    }
-    if (this._sagemakerImageArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sagemakerImageArn = this._sagemakerImageArn;
-    }
-    if (this._sagemakerImageVersionAlias !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sagemakerImageVersionAlias = this._sagemakerImageVersionAlias;
-    }
-    if (this._sagemakerImageVersionArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sagemakerImageVersionArn = this._sagemakerImageVersionArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerSpaceSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpec | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._instanceType = undefined;
-      this._lifecycleConfigArn = undefined;
-      this._sagemakerImageArn = undefined;
-      this._sagemakerImageVersionAlias = undefined;
-      this._sagemakerImageVersionArn = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._instanceType = value.instanceType;
-      this._lifecycleConfigArn = value.lifecycleConfigArn;
-      this._sagemakerImageArn = value.sagemakerImageArn;
-      this._sagemakerImageVersionAlias = value.sagemakerImageVersionAlias;
-      this._sagemakerImageVersionArn = value.sagemakerImageVersionArn;
-    }
-  }
-
-  // instance_type - computed: false, optional: true, required: false
-  private _instanceType?: string; 
-  public get instanceType() {
-    return this.getStringAttribute('instance_type');
-  }
-  public set instanceType(value: string) {
-    this._instanceType = value;
-  }
-  public resetInstanceType() {
-    this._instanceType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceTypeInput() {
-    return this._instanceType;
-  }
-
-  // lifecycle_config_arn - computed: false, optional: true, required: false
-  private _lifecycleConfigArn?: string; 
-  public get lifecycleConfigArn() {
-    return this.getStringAttribute('lifecycle_config_arn');
-  }
-  public set lifecycleConfigArn(value: string) {
-    this._lifecycleConfigArn = value;
-  }
-  public resetLifecycleConfigArn() {
-    this._lifecycleConfigArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lifecycleConfigArnInput() {
-    return this._lifecycleConfigArn;
-  }
-
-  // sagemaker_image_arn - computed: false, optional: true, required: false
-  private _sagemakerImageArn?: string; 
-  public get sagemakerImageArn() {
-    return this.getStringAttribute('sagemaker_image_arn');
-  }
-  public set sagemakerImageArn(value: string) {
-    this._sagemakerImageArn = value;
-  }
-  public resetSagemakerImageArn() {
-    this._sagemakerImageArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sagemakerImageArnInput() {
-    return this._sagemakerImageArn;
-  }
-
-  // sagemaker_image_version_alias - computed: false, optional: true, required: false
-  private _sagemakerImageVersionAlias?: string; 
-  public get sagemakerImageVersionAlias() {
-    return this.getStringAttribute('sagemaker_image_version_alias');
-  }
-  public set sagemakerImageVersionAlias(value: string) {
-    this._sagemakerImageVersionAlias = value;
-  }
-  public resetSagemakerImageVersionAlias() {
-    this._sagemakerImageVersionAlias = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sagemakerImageVersionAliasInput() {
-    return this._sagemakerImageVersionAlias;
-  }
-
-  // sagemaker_image_version_arn - computed: false, optional: true, required: false
-  private _sagemakerImageVersionArn?: string; 
-  public get sagemakerImageVersionArn() {
-    return this.getStringAttribute('sagemaker_image_version_arn');
-  }
-  public set sagemakerImageVersionArn(value: string) {
-    this._sagemakerImageVersionArn = value;
-  }
-  public resetSagemakerImageVersionArn() {
-    this._sagemakerImageVersionArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sagemakerImageVersionArnInput() {
-    return this._sagemakerImageVersionArn;
-  }
+export function sagemakerSpaceSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpecToHclTerraform(struct?: SagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecOutputReference | SagemakerSpaceSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpec): any {
+  return sagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecToHclTerraform(struct);
 }
 export interface SagemakerSpaceSpaceSettingsKernelGatewayAppSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#lifecycle_config_arns SagemakerSpace#lifecycle_config_arns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#lifecycle_config_arns SagemakerSpace#lifecycle_config_arns}
   */
   readonly lifecycleConfigArns?: string[];
   /**
   * custom_image block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#custom_image SagemakerSpace#custom_image}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#custom_image SagemakerSpace#custom_image}
   */
   readonly customImage?: SagemakerSpaceSpaceSettingsKernelGatewayAppSettingsCustomImage[] | cdktn.IResolvable;
   /**
   * default_resource_spec block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#default_resource_spec SagemakerSpace#default_resource_spec}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#default_resource_spec SagemakerSpace#default_resource_spec}
   */
   readonly defaultResourceSpec: SagemakerSpaceSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpec;
 }
@@ -2396,7 +1599,7 @@ export function sagemakerSpaceSpaceSettingsKernelGatewayAppSettingsToTerraform(s
   return {
     lifecycle_config_arns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.lifecycleConfigArns),
     custom_image: cdktn.listMapper(sagemakerSpaceSpaceSettingsKernelGatewayAppSettingsCustomImageToTerraform, true)(struct!.customImage),
-    default_resource_spec: sagemakerSpaceSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpecToTerraform(struct!.defaultResourceSpec),
+    default_resource_spec: sagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecToTerraform(struct!.defaultResourceSpec),
   }
 }
 
@@ -2420,10 +1623,10 @@ export function sagemakerSpaceSpaceSettingsKernelGatewayAppSettingsToHclTerrafor
       storageClassType: "SagemakerSpaceSpaceSettingsKernelGatewayAppSettingsCustomImageList",
     },
     default_resource_spec: {
-      value: sagemakerSpaceSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpecToHclTerraform(struct!.defaultResourceSpec),
+      value: sagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecToHclTerraform(struct!.defaultResourceSpec),
       isBlock: true,
       type: "list",
-      storageClassType: "SagemakerSpaceSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpecList",
+      storageClassType: "SagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecList",
     },
   };
 
@@ -2508,7 +1711,7 @@ export class SagemakerSpaceSpaceSettingsKernelGatewayAppSettingsOutputReference 
   }
 
   // default_resource_spec - computed: false, optional: false, required: true
-  private _defaultResourceSpec = new SagemakerSpaceSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
+  private _defaultResourceSpec = new SagemakerSpaceSpaceSettingsCodeEditorAppSettingsDefaultResourceSpecOutputReference(this, "default_resource_spec");
   public get defaultResourceSpec() {
     return this._defaultResourceSpec;
   }
@@ -2516,13 +1719,13 @@ export class SagemakerSpaceSpaceSettingsKernelGatewayAppSettingsOutputReference 
     this._defaultResourceSpec.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get defaultResourceSpecInput() {
+  public get defaultResourceSpecInput(): SagemakerSpaceSpaceSettingsKernelGatewayAppSettingsDefaultResourceSpec | undefined {
     return this._defaultResourceSpec.internalValue;
   }
 }
 export interface SagemakerSpaceSpaceSettingsSpaceStorageSettingsEbsStorageSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#ebs_volume_size_in_gb SagemakerSpace#ebs_volume_size_in_gb}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#ebs_volume_size_in_gb SagemakerSpace#ebs_volume_size_in_gb}
   */
   readonly ebsVolumeSizeInGb: number;
 }
@@ -2605,7 +1808,7 @@ export interface SagemakerSpaceSpaceSettingsSpaceStorageSettings {
   /**
   * ebs_storage_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#ebs_storage_settings SagemakerSpace#ebs_storage_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#ebs_storage_settings SagemakerSpace#ebs_storage_settings}
   */
   readonly ebsStorageSettings: SagemakerSpaceSpaceSettingsSpaceStorageSettingsEbsStorageSettings;
 }
@@ -2686,43 +1889,43 @@ export class SagemakerSpaceSpaceSettingsSpaceStorageSettingsOutputReference exte
 }
 export interface SagemakerSpaceSpaceSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#app_type SagemakerSpace#app_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#app_type SagemakerSpace#app_type}
   */
   readonly appType?: string;
   /**
   * code_editor_app_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#code_editor_app_settings SagemakerSpace#code_editor_app_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#code_editor_app_settings SagemakerSpace#code_editor_app_settings}
   */
   readonly codeEditorAppSettings?: SagemakerSpaceSpaceSettingsCodeEditorAppSettings;
   /**
   * custom_file_system block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#custom_file_system SagemakerSpace#custom_file_system}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#custom_file_system SagemakerSpace#custom_file_system}
   */
   readonly customFileSystem?: SagemakerSpaceSpaceSettingsCustomFileSystem[] | cdktn.IResolvable;
   /**
   * jupyter_lab_app_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#jupyter_lab_app_settings SagemakerSpace#jupyter_lab_app_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#jupyter_lab_app_settings SagemakerSpace#jupyter_lab_app_settings}
   */
   readonly jupyterLabAppSettings?: SagemakerSpaceSpaceSettingsJupyterLabAppSettings;
   /**
   * jupyter_server_app_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#jupyter_server_app_settings SagemakerSpace#jupyter_server_app_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#jupyter_server_app_settings SagemakerSpace#jupyter_server_app_settings}
   */
   readonly jupyterServerAppSettings?: SagemakerSpaceSpaceSettingsJupyterServerAppSettings;
   /**
   * kernel_gateway_app_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#kernel_gateway_app_settings SagemakerSpace#kernel_gateway_app_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#kernel_gateway_app_settings SagemakerSpace#kernel_gateway_app_settings}
   */
   readonly kernelGatewayAppSettings?: SagemakerSpaceSpaceSettingsKernelGatewayAppSettings;
   /**
   * space_storage_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#space_storage_settings SagemakerSpace#space_storage_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#space_storage_settings SagemakerSpace#space_storage_settings}
   */
   readonly spaceStorageSettings?: SagemakerSpaceSpaceSettingsSpaceStorageSettings;
 }
@@ -2980,7 +2183,7 @@ export class SagemakerSpaceSpaceSettingsOutputReference extends cdktn.ComplexObj
 }
 export interface SagemakerSpaceSpaceSharingSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#sharing_type SagemakerSpace#sharing_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#sharing_type SagemakerSpace#sharing_type}
   */
   readonly sharingType: string;
 }
@@ -3061,7 +2264,7 @@ export class SagemakerSpaceSpaceSharingSettingsOutputReference extends cdktn.Com
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space aws_sagemaker_space}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space aws_sagemaker_space}
 */
 export class SagemakerSpace extends cdktn.TerraformResource {
 
@@ -3077,7 +2280,7 @@ export class SagemakerSpace extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a SagemakerSpace resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the SagemakerSpace to import
-  * @param importFromId The id of the existing SagemakerSpace that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing SagemakerSpace that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the SagemakerSpace to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -3089,7 +2292,7 @@ export class SagemakerSpace extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_space aws_sagemaker_space} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_space aws_sagemaker_space} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -3100,7 +2303,7 @@ export class SagemakerSpace extends cdktn.TerraformResource {
       terraformResourceType: 'aws_sagemaker_space',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,33 +13,33 @@ import * as cdktn from 'cdktn';
 
 export interface MailmanagerRuleSetConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#name MailmanagerRuleSet#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#name MailmanagerRuleSet#name}
   */
   readonly name: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#region MailmanagerRuleSet#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#region MailmanagerRuleSet#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#tags MailmanagerRuleSet#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#tags MailmanagerRuleSet#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * rule block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#rule MailmanagerRuleSet#rule}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#rule MailmanagerRuleSet#rule}
   */
   readonly rule?: MailmanagerRuleSetRule[] | cdktn.IResolvable;
 }
 export interface MailmanagerRuleSetRuleActionAddHeader {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#header_name MailmanagerRuleSet#header_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#header_name MailmanagerRuleSet#header_name}
   */
   readonly headerName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#header_value MailmanagerRuleSet#header_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#header_value MailmanagerRuleSet#header_value}
   */
   readonly headerValue: string;
 }
@@ -178,11 +178,11 @@ export class MailmanagerRuleSetRuleActionAddHeaderList extends cdktn.ComplexList
 }
 export interface MailmanagerRuleSetRuleActionArchive {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#action_failure_policy MailmanagerRuleSet#action_failure_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#action_failure_policy MailmanagerRuleSet#action_failure_policy}
   */
   readonly actionFailurePolicy?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#target_archive MailmanagerRuleSet#target_archive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#target_archive MailmanagerRuleSet#target_archive}
   */
   readonly targetArchive: string;
 }
@@ -324,31 +324,31 @@ export class MailmanagerRuleSetRuleActionArchiveList extends cdktn.ComplexList {
 }
 export interface MailmanagerRuleSetRuleActionBounce {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#action_failure_policy MailmanagerRuleSet#action_failure_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#action_failure_policy MailmanagerRuleSet#action_failure_policy}
   */
   readonly actionFailurePolicy?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#diagnostic_message MailmanagerRuleSet#diagnostic_message}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#diagnostic_message MailmanagerRuleSet#diagnostic_message}
   */
   readonly diagnosticMessage: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#message MailmanagerRuleSet#message}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#message MailmanagerRuleSet#message}
   */
   readonly message?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#role_arn MailmanagerRuleSet#role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#role_arn MailmanagerRuleSet#role_arn}
   */
   readonly roleArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#sender MailmanagerRuleSet#sender}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#sender MailmanagerRuleSet#sender}
   */
   readonly sender: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#smtp_reply_code MailmanagerRuleSet#smtp_reply_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#smtp_reply_code MailmanagerRuleSet#smtp_reply_code}
   */
   readonly smtpReplyCode: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#status_code MailmanagerRuleSet#status_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#status_code MailmanagerRuleSet#status_code}
   */
   readonly statusCode: string;
 }
@@ -623,15 +623,15 @@ export class MailmanagerRuleSetRuleActionBounceList extends cdktn.ComplexList {
 }
 export interface MailmanagerRuleSetRuleActionDeliverToMailbox {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#action_failure_policy MailmanagerRuleSet#action_failure_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#action_failure_policy MailmanagerRuleSet#action_failure_policy}
   */
   readonly actionFailurePolicy?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#mailbox_arn MailmanagerRuleSet#mailbox_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#mailbox_arn MailmanagerRuleSet#mailbox_arn}
   */
   readonly mailboxArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#role_arn MailmanagerRuleSet#role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#role_arn MailmanagerRuleSet#role_arn}
   */
   readonly roleArn: string;
 }
@@ -799,19 +799,19 @@ export class MailmanagerRuleSetRuleActionDeliverToMailboxList extends cdktn.Comp
 }
 export interface MailmanagerRuleSetRuleActionDeliverToQBusiness {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#action_failure_policy MailmanagerRuleSet#action_failure_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#action_failure_policy MailmanagerRuleSet#action_failure_policy}
   */
   readonly actionFailurePolicy?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#application_id MailmanagerRuleSet#application_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#application_id MailmanagerRuleSet#application_id}
   */
   readonly applicationId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#index_id MailmanagerRuleSet#index_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#index_id MailmanagerRuleSet#index_id}
   */
   readonly indexId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#role_arn MailmanagerRuleSet#role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#role_arn MailmanagerRuleSet#role_arn}
   */
   readonly roleArn: string;
 }
@@ -1086,23 +1086,23 @@ export class MailmanagerRuleSetRuleActionDropList extends cdktn.ComplexList {
 }
 export interface MailmanagerRuleSetRuleActionInvokeLambda {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#action_failure_policy MailmanagerRuleSet#action_failure_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#action_failure_policy MailmanagerRuleSet#action_failure_policy}
   */
   readonly actionFailurePolicy?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#function_arn MailmanagerRuleSet#function_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#function_arn MailmanagerRuleSet#function_arn}
   */
   readonly functionArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#invocation_type MailmanagerRuleSet#invocation_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#invocation_type MailmanagerRuleSet#invocation_type}
   */
   readonly invocationType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#retry_time_minutes MailmanagerRuleSet#retry_time_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#retry_time_minutes MailmanagerRuleSet#retry_time_minutes}
   */
   readonly retryTimeMinutes?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#role_arn MailmanagerRuleSet#role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#role_arn MailmanagerRuleSet#role_arn}
   */
   readonly roleArn: string;
 }
@@ -1325,23 +1325,23 @@ export class MailmanagerRuleSetRuleActionInvokeLambdaList extends cdktn.ComplexL
 }
 export interface MailmanagerRuleSetRuleActionPublishToSns {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#action_failure_policy MailmanagerRuleSet#action_failure_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#action_failure_policy MailmanagerRuleSet#action_failure_policy}
   */
   readonly actionFailurePolicy?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#encoding MailmanagerRuleSet#encoding}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#encoding MailmanagerRuleSet#encoding}
   */
   readonly encoding?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#payload_type MailmanagerRuleSet#payload_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#payload_type MailmanagerRuleSet#payload_type}
   */
   readonly payloadType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#role_arn MailmanagerRuleSet#role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#role_arn MailmanagerRuleSet#role_arn}
   */
   readonly roleArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#topic_arn MailmanagerRuleSet#topic_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#topic_arn MailmanagerRuleSet#topic_arn}
   */
   readonly topicArn: string;
 }
@@ -1567,15 +1567,15 @@ export class MailmanagerRuleSetRuleActionPublishToSnsList extends cdktn.ComplexL
 }
 export interface MailmanagerRuleSetRuleActionRelay {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#action_failure_policy MailmanagerRuleSet#action_failure_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#action_failure_policy MailmanagerRuleSet#action_failure_policy}
   */
   readonly actionFailurePolicy?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#mail_from MailmanagerRuleSet#mail_from}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#mail_from MailmanagerRuleSet#mail_from}
   */
   readonly mailFrom?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#relay MailmanagerRuleSet#relay}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#relay MailmanagerRuleSet#relay}
   */
   readonly relay: string;
 }
@@ -1746,7 +1746,7 @@ export class MailmanagerRuleSetRuleActionRelayList extends cdktn.ComplexList {
 }
 export interface MailmanagerRuleSetRuleActionReplaceRecipient {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#replace_with MailmanagerRuleSet#replace_with}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#replace_with MailmanagerRuleSet#replace_with}
   */
   readonly replaceWith?: string[];
 }
@@ -1862,11 +1862,11 @@ export class MailmanagerRuleSetRuleActionReplaceRecipientList extends cdktn.Comp
 }
 export interface MailmanagerRuleSetRuleActionSend {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#action_failure_policy MailmanagerRuleSet#action_failure_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#action_failure_policy MailmanagerRuleSet#action_failure_policy}
   */
   readonly actionFailurePolicy?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#role_arn MailmanagerRuleSet#role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#role_arn MailmanagerRuleSet#role_arn}
   */
   readonly roleArn: string;
 }
@@ -2008,23 +2008,23 @@ export class MailmanagerRuleSetRuleActionSendList extends cdktn.ComplexList {
 }
 export interface MailmanagerRuleSetRuleActionWriteToS3 {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#action_failure_policy MailmanagerRuleSet#action_failure_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#action_failure_policy MailmanagerRuleSet#action_failure_policy}
   */
   readonly actionFailurePolicy?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#role_arn MailmanagerRuleSet#role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#role_arn MailmanagerRuleSet#role_arn}
   */
   readonly roleArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#s3_bucket MailmanagerRuleSet#s3_bucket}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#s3_bucket MailmanagerRuleSet#s3_bucket}
   */
   readonly s3Bucket: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#s3_prefix MailmanagerRuleSet#s3_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#s3_prefix MailmanagerRuleSet#s3_prefix}
   */
   readonly s3Prefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#s3_sse_kms_key_id MailmanagerRuleSet#s3_sse_kms_key_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#s3_sse_kms_key_id MailmanagerRuleSet#s3_sse_kms_key_id}
   */
   readonly s3SseKmsKeyId?: string;
 }
@@ -2252,73 +2252,73 @@ export interface MailmanagerRuleSetRuleAction {
   /**
   * add_header block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#add_header MailmanagerRuleSet#add_header}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#add_header MailmanagerRuleSet#add_header}
   */
   readonly addHeader?: MailmanagerRuleSetRuleActionAddHeader[] | cdktn.IResolvable;
   /**
   * archive block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#archive MailmanagerRuleSet#archive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#archive MailmanagerRuleSet#archive}
   */
   readonly archive?: MailmanagerRuleSetRuleActionArchive[] | cdktn.IResolvable;
   /**
   * bounce block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#bounce MailmanagerRuleSet#bounce}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#bounce MailmanagerRuleSet#bounce}
   */
   readonly bounce?: MailmanagerRuleSetRuleActionBounce[] | cdktn.IResolvable;
   /**
   * deliver_to_mailbox block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#deliver_to_mailbox MailmanagerRuleSet#deliver_to_mailbox}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#deliver_to_mailbox MailmanagerRuleSet#deliver_to_mailbox}
   */
   readonly deliverToMailbox?: MailmanagerRuleSetRuleActionDeliverToMailbox[] | cdktn.IResolvable;
   /**
   * deliver_to_q_business block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#deliver_to_q_business MailmanagerRuleSet#deliver_to_q_business}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#deliver_to_q_business MailmanagerRuleSet#deliver_to_q_business}
   */
   readonly deliverToQBusiness?: MailmanagerRuleSetRuleActionDeliverToQBusiness[] | cdktn.IResolvable;
   /**
   * drop block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#drop MailmanagerRuleSet#drop}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#drop MailmanagerRuleSet#drop}
   */
   readonly drop?: MailmanagerRuleSetRuleActionDrop[] | cdktn.IResolvable;
   /**
   * invoke_lambda block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#invoke_lambda MailmanagerRuleSet#invoke_lambda}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#invoke_lambda MailmanagerRuleSet#invoke_lambda}
   */
   readonly invokeLambda?: MailmanagerRuleSetRuleActionInvokeLambda[] | cdktn.IResolvable;
   /**
   * publish_to_sns block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#publish_to_sns MailmanagerRuleSet#publish_to_sns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#publish_to_sns MailmanagerRuleSet#publish_to_sns}
   */
   readonly publishToSns?: MailmanagerRuleSetRuleActionPublishToSns[] | cdktn.IResolvable;
   /**
   * relay block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#relay MailmanagerRuleSet#relay}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#relay MailmanagerRuleSet#relay}
   */
   readonly relay?: MailmanagerRuleSetRuleActionRelay[] | cdktn.IResolvable;
   /**
   * replace_recipient block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#replace_recipient MailmanagerRuleSet#replace_recipient}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#replace_recipient MailmanagerRuleSet#replace_recipient}
   */
   readonly replaceRecipient?: MailmanagerRuleSetRuleActionReplaceRecipient[] | cdktn.IResolvable;
   /**
   * send block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#send MailmanagerRuleSet#send}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#send MailmanagerRuleSet#send}
   */
   readonly send?: MailmanagerRuleSetRuleActionSend[] | cdktn.IResolvable;
   /**
   * write_to_s3 block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#write_to_s3 MailmanagerRuleSet#write_to_s3}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#write_to_s3 MailmanagerRuleSet#write_to_s3}
   */
   readonly writeToS3?: MailmanagerRuleSetRuleActionWriteToS3[] | cdktn.IResolvable;
 }
@@ -2753,2802 +2753,383 @@ export class MailmanagerRuleSetRuleActionList extends cdktn.ComplexList {
 }
 export interface MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateAnalysis {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#analyzer MailmanagerRuleSet#analyzer}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#analyzer MailmanagerRuleSet#analyzer}
   */
   readonly analyzer: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#result_field MailmanagerRuleSet#result_field}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#result_field MailmanagerRuleSet#result_field}
   */
   readonly resultField: string;
 }
 
 export function mailmanagerRuleSetRuleConditionBooleanExpressionEvaluateAnalysisToTerraform(struct?: MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    analyzer: cdktn.stringToTerraform(struct!.analyzer),
-    result_field: cdktn.stringToTerraform(struct!.resultField),
-  }
+  return mailmanagerRuleSetRuleUnlessStringExpressionEvaluateAnalysisToTerraform(struct);
 }
-
 
 export function mailmanagerRuleSetRuleConditionBooleanExpressionEvaluateAnalysisToHclTerraform(struct?: MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    analyzer: {
-      value: cdktn.stringToHclTerraform(struct!.analyzer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    result_field: {
-      value: cdktn.stringToHclTerraform(struct!.resultField),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateAnalysisOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateAnalysis | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._analyzer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.analyzer = this._analyzer;
-    }
-    if (this._resultField !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resultField = this._resultField;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateAnalysis | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._analyzer = undefined;
-      this._resultField = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._analyzer = value.analyzer;
-      this._resultField = value.resultField;
-    }
-  }
-
-  // analyzer - computed: false, optional: false, required: true
-  private _analyzer?: string; 
-  public get analyzer() {
-    return this.getStringAttribute('analyzer');
-  }
-  public set analyzer(value: string) {
-    this._analyzer = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get analyzerInput() {
-    return this._analyzer;
-  }
-
-  // result_field - computed: false, optional: false, required: true
-  private _resultField?: string; 
-  public get resultField() {
-    return this.getStringAttribute('result_field');
-  }
-  public set resultField(value: string) {
-    this._resultField = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resultFieldInput() {
-    return this._resultField;
-  }
-}
-
-export class MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateAnalysisList extends cdktn.ComplexList {
-  public internalValue? : MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateAnalysis[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateAnalysisOutputReference {
-    return new MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateAnalysisOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mailmanagerRuleSetRuleUnlessStringExpressionEvaluateAnalysisToHclTerraform(struct);
 }
 export interface MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateIsInAddressListStruct {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#address_lists MailmanagerRuleSet#address_lists}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#address_lists MailmanagerRuleSet#address_lists}
   */
   readonly addressLists: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
   */
   readonly attribute: string;
 }
 
 export function mailmanagerRuleSetRuleConditionBooleanExpressionEvaluateIsInAddressListStructToTerraform(struct?: MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateIsInAddressListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    address_lists: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.addressLists),
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-  }
+  return mailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateIsInAddressListStructToTerraform(struct);
 }
-
 
 export function mailmanagerRuleSetRuleConditionBooleanExpressionEvaluateIsInAddressListStructToHclTerraform(struct?: MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateIsInAddressListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    address_lists: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.addressLists),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateIsInAddressListStructOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateIsInAddressListStruct | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._addressLists !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.addressLists = this._addressLists;
-    }
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateIsInAddressListStruct | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._addressLists = undefined;
-      this._attribute = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._addressLists = value.addressLists;
-      this._attribute = value.attribute;
-    }
-  }
-
-  // address_lists - computed: false, optional: false, required: true
-  private _addressLists?: string[]; 
-  public get addressLists() {
-    return this.getListAttribute('address_lists');
-  }
-  public set addressLists(value: string[]) {
-    this._addressLists = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get addressListsInput() {
-    return this._addressLists;
-  }
-
-  // attribute - computed: false, optional: false, required: true
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
-}
-
-export class MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateIsInAddressListStructList extends cdktn.ComplexList {
-  public internalValue? : MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateIsInAddressListStruct[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateIsInAddressListStructOutputReference {
-    return new MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateIsInAddressListStructOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateIsInAddressListStructToHclTerraform(struct);
 }
 export interface MailmanagerRuleSetRuleConditionBooleanExpressionEvaluate {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
   */
   readonly attribute?: string;
   /**
   * analysis block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#analysis MailmanagerRuleSet#analysis}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#analysis MailmanagerRuleSet#analysis}
   */
   readonly analysis?: MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateAnalysis[] | cdktn.IResolvable;
   /**
   * is_in_address_list block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#is_in_address_list MailmanagerRuleSet#is_in_address_list}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#is_in_address_list MailmanagerRuleSet#is_in_address_list}
   */
   readonly isInAddressList?: MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateIsInAddressListStruct[] | cdktn.IResolvable;
 }
 
 export function mailmanagerRuleSetRuleConditionBooleanExpressionEvaluateToTerraform(struct?: MailmanagerRuleSetRuleConditionBooleanExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-    analysis: cdktn.listMapper(mailmanagerRuleSetRuleConditionBooleanExpressionEvaluateAnalysisToTerraform, true)(struct!.analysis),
-    is_in_address_list: cdktn.listMapper(mailmanagerRuleSetRuleConditionBooleanExpressionEvaluateIsInAddressListStructToTerraform, true)(struct!.isInAddressList),
-  }
+  return mailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateToTerraform(struct);
 }
-
 
 export function mailmanagerRuleSetRuleConditionBooleanExpressionEvaluateToHclTerraform(struct?: MailmanagerRuleSetRuleConditionBooleanExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    analysis: {
-      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleConditionBooleanExpressionEvaluateAnalysisToHclTerraform, true)(struct!.analysis),
-      isBlock: true,
-      type: "list",
-      storageClassType: "MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateAnalysisList",
-    },
-    is_in_address_list: {
-      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleConditionBooleanExpressionEvaluateIsInAddressListStructToHclTerraform, true)(struct!.isInAddressList),
-      isBlock: true,
-      type: "list",
-      storageClassType: "MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateIsInAddressListStructList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MailmanagerRuleSetRuleConditionBooleanExpressionEvaluate | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    if (this._analysis?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.analysis = this._analysis?.internalValue;
-    }
-    if (this._isInAddressList?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isInAddressList = this._isInAddressList?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MailmanagerRuleSetRuleConditionBooleanExpressionEvaluate | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._attribute = undefined;
-      this._analysis.internalValue = undefined;
-      this._isInAddressList.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._attribute = value.attribute;
-      this._analysis.internalValue = value.analysis;
-      this._isInAddressList.internalValue = value.isInAddressList;
-    }
-  }
-
-  // attribute - computed: false, optional: true, required: false
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  public resetAttribute() {
-    this._attribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
-
-  // analysis - computed: false, optional: true, required: false
-  private _analysis = new MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateAnalysisList(this, "analysis", false);
-  public get analysis() {
-    return this._analysis;
-  }
-  public putAnalysis(value: MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateAnalysis[] | cdktn.IResolvable) {
-    this._analysis.internalValue = value;
-  }
-  public resetAnalysis() {
-    this._analysis.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get analysisInput() {
-    return this._analysis.internalValue;
-  }
-
-  // is_in_address_list - computed: false, optional: true, required: false
-  private _isInAddressList = new MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateIsInAddressListStructList(this, "is_in_address_list", false);
-  public get isInAddressList() {
-    return this._isInAddressList;
-  }
-  public putIsInAddressList(value: MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateIsInAddressListStruct[] | cdktn.IResolvable) {
-    this._isInAddressList.internalValue = value;
-  }
-  public resetIsInAddressList() {
-    this._isInAddressList.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isInAddressListInput() {
-    return this._isInAddressList.internalValue;
-  }
-}
-
-export class MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateList extends cdktn.ComplexList {
-  public internalValue? : MailmanagerRuleSetRuleConditionBooleanExpressionEvaluate[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateOutputReference {
-    return new MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateToHclTerraform(struct);
 }
 export interface MailmanagerRuleSetRuleConditionBooleanExpression {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
   */
   readonly operator: string;
   /**
   * evaluate block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#evaluate MailmanagerRuleSet#evaluate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#evaluate MailmanagerRuleSet#evaluate}
   */
   readonly evaluate?: MailmanagerRuleSetRuleConditionBooleanExpressionEvaluate[] | cdktn.IResolvable;
 }
 
 export function mailmanagerRuleSetRuleConditionBooleanExpressionToTerraform(struct?: MailmanagerRuleSetRuleConditionBooleanExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    operator: cdktn.stringToTerraform(struct!.operator),
-    evaluate: cdktn.listMapper(mailmanagerRuleSetRuleConditionBooleanExpressionEvaluateToTerraform, true)(struct!.evaluate),
-  }
+  return mailmanagerRuleSetRuleUnlessBooleanExpressionToTerraform(struct);
 }
-
 
 export function mailmanagerRuleSetRuleConditionBooleanExpressionToHclTerraform(struct?: MailmanagerRuleSetRuleConditionBooleanExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    evaluate: {
-      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleConditionBooleanExpressionEvaluateToHclTerraform, true)(struct!.evaluate),
-      isBlock: true,
-      type: "list",
-      storageClassType: "MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MailmanagerRuleSetRuleConditionBooleanExpressionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MailmanagerRuleSetRuleConditionBooleanExpression | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._evaluate?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.evaluate = this._evaluate?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MailmanagerRuleSetRuleConditionBooleanExpression | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._operator = undefined;
-      this._evaluate.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._operator = value.operator;
-      this._evaluate.internalValue = value.evaluate;
-    }
-  }
-
-  // operator - computed: false, optional: false, required: true
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // evaluate - computed: false, optional: true, required: false
-  private _evaluate = new MailmanagerRuleSetRuleConditionBooleanExpressionEvaluateList(this, "evaluate", false);
-  public get evaluate() {
-    return this._evaluate;
-  }
-  public putEvaluate(value: MailmanagerRuleSetRuleConditionBooleanExpressionEvaluate[] | cdktn.IResolvable) {
-    this._evaluate.internalValue = value;
-  }
-  public resetEvaluate() {
-    this._evaluate.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get evaluateInput() {
-    return this._evaluate.internalValue;
-  }
-}
-
-export class MailmanagerRuleSetRuleConditionBooleanExpressionList extends cdktn.ComplexList {
-  public internalValue? : MailmanagerRuleSetRuleConditionBooleanExpression[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MailmanagerRuleSetRuleConditionBooleanExpressionOutputReference {
-    return new MailmanagerRuleSetRuleConditionBooleanExpressionOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mailmanagerRuleSetRuleUnlessBooleanExpressionToHclTerraform(struct);
 }
 export interface MailmanagerRuleSetRuleConditionDmarcExpression {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
   */
   readonly operator: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#values MailmanagerRuleSet#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#values MailmanagerRuleSet#values}
   */
   readonly values: string[];
 }
 
 export function mailmanagerRuleSetRuleConditionDmarcExpressionToTerraform(struct?: MailmanagerRuleSetRuleConditionDmarcExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    operator: cdktn.stringToTerraform(struct!.operator),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+  return mailmanagerRuleSetRuleUnlessDmarcExpressionToTerraform(struct);
 }
-
 
 export function mailmanagerRuleSetRuleConditionDmarcExpressionToHclTerraform(struct?: MailmanagerRuleSetRuleConditionDmarcExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MailmanagerRuleSetRuleConditionDmarcExpressionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MailmanagerRuleSetRuleConditionDmarcExpression | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MailmanagerRuleSetRuleConditionDmarcExpression | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._operator = undefined;
-      this._values = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._operator = value.operator;
-      this._values = value.values;
-    }
-  }
-
-  // operator - computed: false, optional: false, required: true
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // values - computed: false, optional: false, required: true
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
-}
-
-export class MailmanagerRuleSetRuleConditionDmarcExpressionList extends cdktn.ComplexList {
-  public internalValue? : MailmanagerRuleSetRuleConditionDmarcExpression[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MailmanagerRuleSetRuleConditionDmarcExpressionOutputReference {
-    return new MailmanagerRuleSetRuleConditionDmarcExpressionOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mailmanagerRuleSetRuleUnlessDmarcExpressionToHclTerraform(struct);
 }
 export interface MailmanagerRuleSetRuleConditionIpExpressionEvaluate {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
   */
   readonly attribute: string;
 }
 
 export function mailmanagerRuleSetRuleConditionIpExpressionEvaluateToTerraform(struct?: MailmanagerRuleSetRuleConditionIpExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-  }
+  return mailmanagerRuleSetRuleUnlessIpExpressionEvaluateToTerraform(struct);
 }
-
 
 export function mailmanagerRuleSetRuleConditionIpExpressionEvaluateToHclTerraform(struct?: MailmanagerRuleSetRuleConditionIpExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MailmanagerRuleSetRuleConditionIpExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MailmanagerRuleSetRuleConditionIpExpressionEvaluate | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MailmanagerRuleSetRuleConditionIpExpressionEvaluate | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._attribute = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._attribute = value.attribute;
-    }
-  }
-
-  // attribute - computed: false, optional: false, required: true
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
-}
-
-export class MailmanagerRuleSetRuleConditionIpExpressionEvaluateList extends cdktn.ComplexList {
-  public internalValue? : MailmanagerRuleSetRuleConditionIpExpressionEvaluate[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MailmanagerRuleSetRuleConditionIpExpressionEvaluateOutputReference {
-    return new MailmanagerRuleSetRuleConditionIpExpressionEvaluateOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mailmanagerRuleSetRuleUnlessIpExpressionEvaluateToHclTerraform(struct);
 }
 export interface MailmanagerRuleSetRuleConditionIpExpression {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
   */
   readonly operator: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#values MailmanagerRuleSet#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#values MailmanagerRuleSet#values}
   */
   readonly values: string[];
   /**
   * evaluate block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#evaluate MailmanagerRuleSet#evaluate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#evaluate MailmanagerRuleSet#evaluate}
   */
   readonly evaluate?: MailmanagerRuleSetRuleConditionIpExpressionEvaluate[] | cdktn.IResolvable;
 }
 
 export function mailmanagerRuleSetRuleConditionIpExpressionToTerraform(struct?: MailmanagerRuleSetRuleConditionIpExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    operator: cdktn.stringToTerraform(struct!.operator),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-    evaluate: cdktn.listMapper(mailmanagerRuleSetRuleConditionIpExpressionEvaluateToTerraform, true)(struct!.evaluate),
-  }
+  return mailmanagerRuleSetRuleUnlessIpExpressionToTerraform(struct);
 }
-
 
 export function mailmanagerRuleSetRuleConditionIpExpressionToHclTerraform(struct?: MailmanagerRuleSetRuleConditionIpExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    evaluate: {
-      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleConditionIpExpressionEvaluateToHclTerraform, true)(struct!.evaluate),
-      isBlock: true,
-      type: "list",
-      storageClassType: "MailmanagerRuleSetRuleConditionIpExpressionEvaluateList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MailmanagerRuleSetRuleConditionIpExpressionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MailmanagerRuleSetRuleConditionIpExpression | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    if (this._evaluate?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.evaluate = this._evaluate?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MailmanagerRuleSetRuleConditionIpExpression | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._operator = undefined;
-      this._values = undefined;
-      this._evaluate.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._operator = value.operator;
-      this._values = value.values;
-      this._evaluate.internalValue = value.evaluate;
-    }
-  }
-
-  // operator - computed: false, optional: false, required: true
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // values - computed: false, optional: false, required: true
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
-
-  // evaluate - computed: false, optional: true, required: false
-  private _evaluate = new MailmanagerRuleSetRuleConditionIpExpressionEvaluateList(this, "evaluate", false);
-  public get evaluate() {
-    return this._evaluate;
-  }
-  public putEvaluate(value: MailmanagerRuleSetRuleConditionIpExpressionEvaluate[] | cdktn.IResolvable) {
-    this._evaluate.internalValue = value;
-  }
-  public resetEvaluate() {
-    this._evaluate.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get evaluateInput() {
-    return this._evaluate.internalValue;
-  }
-}
-
-export class MailmanagerRuleSetRuleConditionIpExpressionList extends cdktn.ComplexList {
-  public internalValue? : MailmanagerRuleSetRuleConditionIpExpression[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MailmanagerRuleSetRuleConditionIpExpressionOutputReference {
-    return new MailmanagerRuleSetRuleConditionIpExpressionOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mailmanagerRuleSetRuleUnlessIpExpressionToHclTerraform(struct);
 }
 export interface MailmanagerRuleSetRuleConditionNumberExpressionEvaluate {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
   */
   readonly attribute: string;
 }
 
 export function mailmanagerRuleSetRuleConditionNumberExpressionEvaluateToTerraform(struct?: MailmanagerRuleSetRuleConditionNumberExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-  }
+  return mailmanagerRuleSetRuleUnlessIpExpressionEvaluateToTerraform(struct);
 }
-
 
 export function mailmanagerRuleSetRuleConditionNumberExpressionEvaluateToHclTerraform(struct?: MailmanagerRuleSetRuleConditionNumberExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MailmanagerRuleSetRuleConditionNumberExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MailmanagerRuleSetRuleConditionNumberExpressionEvaluate | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MailmanagerRuleSetRuleConditionNumberExpressionEvaluate | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._attribute = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._attribute = value.attribute;
-    }
-  }
-
-  // attribute - computed: false, optional: false, required: true
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
-}
-
-export class MailmanagerRuleSetRuleConditionNumberExpressionEvaluateList extends cdktn.ComplexList {
-  public internalValue? : MailmanagerRuleSetRuleConditionNumberExpressionEvaluate[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MailmanagerRuleSetRuleConditionNumberExpressionEvaluateOutputReference {
-    return new MailmanagerRuleSetRuleConditionNumberExpressionEvaluateOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mailmanagerRuleSetRuleUnlessIpExpressionEvaluateToHclTerraform(struct);
 }
 export interface MailmanagerRuleSetRuleConditionNumberExpression {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
   */
   readonly operator: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#value MailmanagerRuleSet#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#value MailmanagerRuleSet#value}
   */
   readonly value: number;
   /**
   * evaluate block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#evaluate MailmanagerRuleSet#evaluate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#evaluate MailmanagerRuleSet#evaluate}
   */
   readonly evaluate?: MailmanagerRuleSetRuleConditionNumberExpressionEvaluate[] | cdktn.IResolvable;
 }
 
 export function mailmanagerRuleSetRuleConditionNumberExpressionToTerraform(struct?: MailmanagerRuleSetRuleConditionNumberExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    operator: cdktn.stringToTerraform(struct!.operator),
-    value: cdktn.numberToTerraform(struct!.value),
-    evaluate: cdktn.listMapper(mailmanagerRuleSetRuleConditionNumberExpressionEvaluateToTerraform, true)(struct!.evaluate),
-  }
+  return mailmanagerRuleSetRuleUnlessNumberExpressionToTerraform(struct);
 }
-
 
 export function mailmanagerRuleSetRuleConditionNumberExpressionToHclTerraform(struct?: MailmanagerRuleSetRuleConditionNumberExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    evaluate: {
-      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleConditionNumberExpressionEvaluateToHclTerraform, true)(struct!.evaluate),
-      isBlock: true,
-      type: "list",
-      storageClassType: "MailmanagerRuleSetRuleConditionNumberExpressionEvaluateList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MailmanagerRuleSetRuleConditionNumberExpressionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MailmanagerRuleSetRuleConditionNumberExpression | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    if (this._evaluate?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.evaluate = this._evaluate?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MailmanagerRuleSetRuleConditionNumberExpression | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._operator = undefined;
-      this._value = undefined;
-      this._evaluate.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._operator = value.operator;
-      this._value = value.value;
-      this._evaluate.internalValue = value.evaluate;
-    }
-  }
-
-  // operator - computed: false, optional: false, required: true
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-
-  // evaluate - computed: false, optional: true, required: false
-  private _evaluate = new MailmanagerRuleSetRuleConditionNumberExpressionEvaluateList(this, "evaluate", false);
-  public get evaluate() {
-    return this._evaluate;
-  }
-  public putEvaluate(value: MailmanagerRuleSetRuleConditionNumberExpressionEvaluate[] | cdktn.IResolvable) {
-    this._evaluate.internalValue = value;
-  }
-  public resetEvaluate() {
-    this._evaluate.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get evaluateInput() {
-    return this._evaluate.internalValue;
-  }
-}
-
-export class MailmanagerRuleSetRuleConditionNumberExpressionList extends cdktn.ComplexList {
-  public internalValue? : MailmanagerRuleSetRuleConditionNumberExpression[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MailmanagerRuleSetRuleConditionNumberExpressionOutputReference {
-    return new MailmanagerRuleSetRuleConditionNumberExpressionOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mailmanagerRuleSetRuleUnlessNumberExpressionToHclTerraform(struct);
 }
 export interface MailmanagerRuleSetRuleConditionStringExpressionEvaluateAnalysis {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#analyzer MailmanagerRuleSet#analyzer}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#analyzer MailmanagerRuleSet#analyzer}
   */
   readonly analyzer: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#result_field MailmanagerRuleSet#result_field}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#result_field MailmanagerRuleSet#result_field}
   */
   readonly resultField: string;
 }
 
 export function mailmanagerRuleSetRuleConditionStringExpressionEvaluateAnalysisToTerraform(struct?: MailmanagerRuleSetRuleConditionStringExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    analyzer: cdktn.stringToTerraform(struct!.analyzer),
-    result_field: cdktn.stringToTerraform(struct!.resultField),
-  }
+  return mailmanagerRuleSetRuleUnlessStringExpressionEvaluateAnalysisToTerraform(struct);
 }
-
 
 export function mailmanagerRuleSetRuleConditionStringExpressionEvaluateAnalysisToHclTerraform(struct?: MailmanagerRuleSetRuleConditionStringExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    analyzer: {
-      value: cdktn.stringToHclTerraform(struct!.analyzer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    result_field: {
-      value: cdktn.stringToHclTerraform(struct!.resultField),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MailmanagerRuleSetRuleConditionStringExpressionEvaluateAnalysisOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MailmanagerRuleSetRuleConditionStringExpressionEvaluateAnalysis | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._analyzer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.analyzer = this._analyzer;
-    }
-    if (this._resultField !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resultField = this._resultField;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MailmanagerRuleSetRuleConditionStringExpressionEvaluateAnalysis | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._analyzer = undefined;
-      this._resultField = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._analyzer = value.analyzer;
-      this._resultField = value.resultField;
-    }
-  }
-
-  // analyzer - computed: false, optional: false, required: true
-  private _analyzer?: string; 
-  public get analyzer() {
-    return this.getStringAttribute('analyzer');
-  }
-  public set analyzer(value: string) {
-    this._analyzer = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get analyzerInput() {
-    return this._analyzer;
-  }
-
-  // result_field - computed: false, optional: false, required: true
-  private _resultField?: string; 
-  public get resultField() {
-    return this.getStringAttribute('result_field');
-  }
-  public set resultField(value: string) {
-    this._resultField = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resultFieldInput() {
-    return this._resultField;
-  }
-}
-
-export class MailmanagerRuleSetRuleConditionStringExpressionEvaluateAnalysisList extends cdktn.ComplexList {
-  public internalValue? : MailmanagerRuleSetRuleConditionStringExpressionEvaluateAnalysis[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MailmanagerRuleSetRuleConditionStringExpressionEvaluateAnalysisOutputReference {
-    return new MailmanagerRuleSetRuleConditionStringExpressionEvaluateAnalysisOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mailmanagerRuleSetRuleUnlessStringExpressionEvaluateAnalysisToHclTerraform(struct);
 }
 export interface MailmanagerRuleSetRuleConditionStringExpressionEvaluate {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
   */
   readonly attribute?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#client_certificate_attribute MailmanagerRuleSet#client_certificate_attribute}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#client_certificate_attribute MailmanagerRuleSet#client_certificate_attribute}
   */
   readonly clientCertificateAttribute?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#mime_header_attribute MailmanagerRuleSet#mime_header_attribute}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#mime_header_attribute MailmanagerRuleSet#mime_header_attribute}
   */
   readonly mimeHeaderAttribute?: string;
   /**
   * analysis block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#analysis MailmanagerRuleSet#analysis}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#analysis MailmanagerRuleSet#analysis}
   */
   readonly analysis?: MailmanagerRuleSetRuleConditionStringExpressionEvaluateAnalysis[] | cdktn.IResolvable;
 }
 
 export function mailmanagerRuleSetRuleConditionStringExpressionEvaluateToTerraform(struct?: MailmanagerRuleSetRuleConditionStringExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-    client_certificate_attribute: cdktn.stringToTerraform(struct!.clientCertificateAttribute),
-    mime_header_attribute: cdktn.stringToTerraform(struct!.mimeHeaderAttribute),
-    analysis: cdktn.listMapper(mailmanagerRuleSetRuleConditionStringExpressionEvaluateAnalysisToTerraform, true)(struct!.analysis),
-  }
+  return mailmanagerRuleSetRuleUnlessStringExpressionEvaluateToTerraform(struct);
 }
-
 
 export function mailmanagerRuleSetRuleConditionStringExpressionEvaluateToHclTerraform(struct?: MailmanagerRuleSetRuleConditionStringExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_certificate_attribute: {
-      value: cdktn.stringToHclTerraform(struct!.clientCertificateAttribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mime_header_attribute: {
-      value: cdktn.stringToHclTerraform(struct!.mimeHeaderAttribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    analysis: {
-      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleConditionStringExpressionEvaluateAnalysisToHclTerraform, true)(struct!.analysis),
-      isBlock: true,
-      type: "list",
-      storageClassType: "MailmanagerRuleSetRuleConditionStringExpressionEvaluateAnalysisList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MailmanagerRuleSetRuleConditionStringExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MailmanagerRuleSetRuleConditionStringExpressionEvaluate | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    if (this._clientCertificateAttribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientCertificateAttribute = this._clientCertificateAttribute;
-    }
-    if (this._mimeHeaderAttribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mimeHeaderAttribute = this._mimeHeaderAttribute;
-    }
-    if (this._analysis?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.analysis = this._analysis?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MailmanagerRuleSetRuleConditionStringExpressionEvaluate | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._attribute = undefined;
-      this._clientCertificateAttribute = undefined;
-      this._mimeHeaderAttribute = undefined;
-      this._analysis.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._attribute = value.attribute;
-      this._clientCertificateAttribute = value.clientCertificateAttribute;
-      this._mimeHeaderAttribute = value.mimeHeaderAttribute;
-      this._analysis.internalValue = value.analysis;
-    }
-  }
-
-  // attribute - computed: false, optional: true, required: false
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  public resetAttribute() {
-    this._attribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
-
-  // client_certificate_attribute - computed: false, optional: true, required: false
-  private _clientCertificateAttribute?: string; 
-  public get clientCertificateAttribute() {
-    return this.getStringAttribute('client_certificate_attribute');
-  }
-  public set clientCertificateAttribute(value: string) {
-    this._clientCertificateAttribute = value;
-  }
-  public resetClientCertificateAttribute() {
-    this._clientCertificateAttribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientCertificateAttributeInput() {
-    return this._clientCertificateAttribute;
-  }
-
-  // mime_header_attribute - computed: false, optional: true, required: false
-  private _mimeHeaderAttribute?: string; 
-  public get mimeHeaderAttribute() {
-    return this.getStringAttribute('mime_header_attribute');
-  }
-  public set mimeHeaderAttribute(value: string) {
-    this._mimeHeaderAttribute = value;
-  }
-  public resetMimeHeaderAttribute() {
-    this._mimeHeaderAttribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mimeHeaderAttributeInput() {
-    return this._mimeHeaderAttribute;
-  }
-
-  // analysis - computed: false, optional: true, required: false
-  private _analysis = new MailmanagerRuleSetRuleConditionStringExpressionEvaluateAnalysisList(this, "analysis", false);
-  public get analysis() {
-    return this._analysis;
-  }
-  public putAnalysis(value: MailmanagerRuleSetRuleConditionStringExpressionEvaluateAnalysis[] | cdktn.IResolvable) {
-    this._analysis.internalValue = value;
-  }
-  public resetAnalysis() {
-    this._analysis.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get analysisInput() {
-    return this._analysis.internalValue;
-  }
-}
-
-export class MailmanagerRuleSetRuleConditionStringExpressionEvaluateList extends cdktn.ComplexList {
-  public internalValue? : MailmanagerRuleSetRuleConditionStringExpressionEvaluate[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MailmanagerRuleSetRuleConditionStringExpressionEvaluateOutputReference {
-    return new MailmanagerRuleSetRuleConditionStringExpressionEvaluateOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mailmanagerRuleSetRuleUnlessStringExpressionEvaluateToHclTerraform(struct);
 }
 export interface MailmanagerRuleSetRuleConditionStringExpression {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
   */
   readonly operator: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#values MailmanagerRuleSet#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#values MailmanagerRuleSet#values}
   */
   readonly values: string[];
   /**
   * evaluate block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#evaluate MailmanagerRuleSet#evaluate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#evaluate MailmanagerRuleSet#evaluate}
   */
   readonly evaluate?: MailmanagerRuleSetRuleConditionStringExpressionEvaluate[] | cdktn.IResolvable;
 }
 
 export function mailmanagerRuleSetRuleConditionStringExpressionToTerraform(struct?: MailmanagerRuleSetRuleConditionStringExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    operator: cdktn.stringToTerraform(struct!.operator),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-    evaluate: cdktn.listMapper(mailmanagerRuleSetRuleConditionStringExpressionEvaluateToTerraform, true)(struct!.evaluate),
-  }
+  return mailmanagerRuleSetRuleUnlessStringExpressionToTerraform(struct);
 }
-
 
 export function mailmanagerRuleSetRuleConditionStringExpressionToHclTerraform(struct?: MailmanagerRuleSetRuleConditionStringExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    evaluate: {
-      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleConditionStringExpressionEvaluateToHclTerraform, true)(struct!.evaluate),
-      isBlock: true,
-      type: "list",
-      storageClassType: "MailmanagerRuleSetRuleConditionStringExpressionEvaluateList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MailmanagerRuleSetRuleConditionStringExpressionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MailmanagerRuleSetRuleConditionStringExpression | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    if (this._evaluate?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.evaluate = this._evaluate?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MailmanagerRuleSetRuleConditionStringExpression | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._operator = undefined;
-      this._values = undefined;
-      this._evaluate.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._operator = value.operator;
-      this._values = value.values;
-      this._evaluate.internalValue = value.evaluate;
-    }
-  }
-
-  // operator - computed: false, optional: false, required: true
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // values - computed: false, optional: false, required: true
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
-
-  // evaluate - computed: false, optional: true, required: false
-  private _evaluate = new MailmanagerRuleSetRuleConditionStringExpressionEvaluateList(this, "evaluate", false);
-  public get evaluate() {
-    return this._evaluate;
-  }
-  public putEvaluate(value: MailmanagerRuleSetRuleConditionStringExpressionEvaluate[] | cdktn.IResolvable) {
-    this._evaluate.internalValue = value;
-  }
-  public resetEvaluate() {
-    this._evaluate.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get evaluateInput() {
-    return this._evaluate.internalValue;
-  }
-}
-
-export class MailmanagerRuleSetRuleConditionStringExpressionList extends cdktn.ComplexList {
-  public internalValue? : MailmanagerRuleSetRuleConditionStringExpression[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MailmanagerRuleSetRuleConditionStringExpressionOutputReference {
-    return new MailmanagerRuleSetRuleConditionStringExpressionOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mailmanagerRuleSetRuleUnlessStringExpressionToHclTerraform(struct);
 }
 export interface MailmanagerRuleSetRuleConditionVerdictExpressionEvaluateAnalysis {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#analyzer MailmanagerRuleSet#analyzer}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#analyzer MailmanagerRuleSet#analyzer}
   */
   readonly analyzer: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#result_field MailmanagerRuleSet#result_field}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#result_field MailmanagerRuleSet#result_field}
   */
   readonly resultField: string;
 }
 
 export function mailmanagerRuleSetRuleConditionVerdictExpressionEvaluateAnalysisToTerraform(struct?: MailmanagerRuleSetRuleConditionVerdictExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    analyzer: cdktn.stringToTerraform(struct!.analyzer),
-    result_field: cdktn.stringToTerraform(struct!.resultField),
-  }
+  return mailmanagerRuleSetRuleUnlessStringExpressionEvaluateAnalysisToTerraform(struct);
 }
-
 
 export function mailmanagerRuleSetRuleConditionVerdictExpressionEvaluateAnalysisToHclTerraform(struct?: MailmanagerRuleSetRuleConditionVerdictExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    analyzer: {
-      value: cdktn.stringToHclTerraform(struct!.analyzer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    result_field: {
-      value: cdktn.stringToHclTerraform(struct!.resultField),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MailmanagerRuleSetRuleConditionVerdictExpressionEvaluateAnalysisOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MailmanagerRuleSetRuleConditionVerdictExpressionEvaluateAnalysis | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._analyzer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.analyzer = this._analyzer;
-    }
-    if (this._resultField !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resultField = this._resultField;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MailmanagerRuleSetRuleConditionVerdictExpressionEvaluateAnalysis | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._analyzer = undefined;
-      this._resultField = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._analyzer = value.analyzer;
-      this._resultField = value.resultField;
-    }
-  }
-
-  // analyzer - computed: false, optional: false, required: true
-  private _analyzer?: string; 
-  public get analyzer() {
-    return this.getStringAttribute('analyzer');
-  }
-  public set analyzer(value: string) {
-    this._analyzer = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get analyzerInput() {
-    return this._analyzer;
-  }
-
-  // result_field - computed: false, optional: false, required: true
-  private _resultField?: string; 
-  public get resultField() {
-    return this.getStringAttribute('result_field');
-  }
-  public set resultField(value: string) {
-    this._resultField = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resultFieldInput() {
-    return this._resultField;
-  }
-}
-
-export class MailmanagerRuleSetRuleConditionVerdictExpressionEvaluateAnalysisList extends cdktn.ComplexList {
-  public internalValue? : MailmanagerRuleSetRuleConditionVerdictExpressionEvaluateAnalysis[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MailmanagerRuleSetRuleConditionVerdictExpressionEvaluateAnalysisOutputReference {
-    return new MailmanagerRuleSetRuleConditionVerdictExpressionEvaluateAnalysisOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mailmanagerRuleSetRuleUnlessStringExpressionEvaluateAnalysisToHclTerraform(struct);
 }
 export interface MailmanagerRuleSetRuleConditionVerdictExpressionEvaluate {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
   */
   readonly attribute?: string;
   /**
   * analysis block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#analysis MailmanagerRuleSet#analysis}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#analysis MailmanagerRuleSet#analysis}
   */
   readonly analysis?: MailmanagerRuleSetRuleConditionVerdictExpressionEvaluateAnalysis[] | cdktn.IResolvable;
 }
 
 export function mailmanagerRuleSetRuleConditionVerdictExpressionEvaluateToTerraform(struct?: MailmanagerRuleSetRuleConditionVerdictExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-    analysis: cdktn.listMapper(mailmanagerRuleSetRuleConditionVerdictExpressionEvaluateAnalysisToTerraform, true)(struct!.analysis),
-  }
+  return mailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateToTerraform(struct);
 }
-
 
 export function mailmanagerRuleSetRuleConditionVerdictExpressionEvaluateToHclTerraform(struct?: MailmanagerRuleSetRuleConditionVerdictExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    analysis: {
-      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleConditionVerdictExpressionEvaluateAnalysisToHclTerraform, true)(struct!.analysis),
-      isBlock: true,
-      type: "list",
-      storageClassType: "MailmanagerRuleSetRuleConditionVerdictExpressionEvaluateAnalysisList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MailmanagerRuleSetRuleConditionVerdictExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MailmanagerRuleSetRuleConditionVerdictExpressionEvaluate | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    if (this._analysis?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.analysis = this._analysis?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MailmanagerRuleSetRuleConditionVerdictExpressionEvaluate | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._attribute = undefined;
-      this._analysis.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._attribute = value.attribute;
-      this._analysis.internalValue = value.analysis;
-    }
-  }
-
-  // attribute - computed: false, optional: true, required: false
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  public resetAttribute() {
-    this._attribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
-
-  // analysis - computed: false, optional: true, required: false
-  private _analysis = new MailmanagerRuleSetRuleConditionVerdictExpressionEvaluateAnalysisList(this, "analysis", false);
-  public get analysis() {
-    return this._analysis;
-  }
-  public putAnalysis(value: MailmanagerRuleSetRuleConditionVerdictExpressionEvaluateAnalysis[] | cdktn.IResolvable) {
-    this._analysis.internalValue = value;
-  }
-  public resetAnalysis() {
-    this._analysis.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get analysisInput() {
-    return this._analysis.internalValue;
-  }
-}
-
-export class MailmanagerRuleSetRuleConditionVerdictExpressionEvaluateList extends cdktn.ComplexList {
-  public internalValue? : MailmanagerRuleSetRuleConditionVerdictExpressionEvaluate[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MailmanagerRuleSetRuleConditionVerdictExpressionEvaluateOutputReference {
-    return new MailmanagerRuleSetRuleConditionVerdictExpressionEvaluateOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateToHclTerraform(struct);
 }
 export interface MailmanagerRuleSetRuleConditionVerdictExpression {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
   */
   readonly operator: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#values MailmanagerRuleSet#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#values MailmanagerRuleSet#values}
   */
   readonly values: string[];
   /**
   * evaluate block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#evaluate MailmanagerRuleSet#evaluate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#evaluate MailmanagerRuleSet#evaluate}
   */
   readonly evaluate?: MailmanagerRuleSetRuleConditionVerdictExpressionEvaluate[] | cdktn.IResolvable;
 }
 
 export function mailmanagerRuleSetRuleConditionVerdictExpressionToTerraform(struct?: MailmanagerRuleSetRuleConditionVerdictExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    operator: cdktn.stringToTerraform(struct!.operator),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-    evaluate: cdktn.listMapper(mailmanagerRuleSetRuleConditionVerdictExpressionEvaluateToTerraform, true)(struct!.evaluate),
-  }
+  return mailmanagerRuleSetRuleUnlessVerdictExpressionToTerraform(struct);
 }
-
 
 export function mailmanagerRuleSetRuleConditionVerdictExpressionToHclTerraform(struct?: MailmanagerRuleSetRuleConditionVerdictExpression | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    evaluate: {
-      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleConditionVerdictExpressionEvaluateToHclTerraform, true)(struct!.evaluate),
-      isBlock: true,
-      type: "list",
-      storageClassType: "MailmanagerRuleSetRuleConditionVerdictExpressionEvaluateList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MailmanagerRuleSetRuleConditionVerdictExpressionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MailmanagerRuleSetRuleConditionVerdictExpression | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    if (this._evaluate?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.evaluate = this._evaluate?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MailmanagerRuleSetRuleConditionVerdictExpression | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._operator = undefined;
-      this._values = undefined;
-      this._evaluate.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._operator = value.operator;
-      this._values = value.values;
-      this._evaluate.internalValue = value.evaluate;
-    }
-  }
-
-  // operator - computed: false, optional: false, required: true
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // values - computed: false, optional: false, required: true
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
-
-  // evaluate - computed: false, optional: true, required: false
-  private _evaluate = new MailmanagerRuleSetRuleConditionVerdictExpressionEvaluateList(this, "evaluate", false);
-  public get evaluate() {
-    return this._evaluate;
-  }
-  public putEvaluate(value: MailmanagerRuleSetRuleConditionVerdictExpressionEvaluate[] | cdktn.IResolvable) {
-    this._evaluate.internalValue = value;
-  }
-  public resetEvaluate() {
-    this._evaluate.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get evaluateInput() {
-    return this._evaluate.internalValue;
-  }
-}
-
-export class MailmanagerRuleSetRuleConditionVerdictExpressionList extends cdktn.ComplexList {
-  public internalValue? : MailmanagerRuleSetRuleConditionVerdictExpression[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MailmanagerRuleSetRuleConditionVerdictExpressionOutputReference {
-    return new MailmanagerRuleSetRuleConditionVerdictExpressionOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mailmanagerRuleSetRuleUnlessVerdictExpressionToHclTerraform(struct);
 }
 export interface MailmanagerRuleSetRuleCondition {
   /**
   * boolean_expression block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#boolean_expression MailmanagerRuleSet#boolean_expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#boolean_expression MailmanagerRuleSet#boolean_expression}
   */
   readonly booleanExpression?: MailmanagerRuleSetRuleConditionBooleanExpression[] | cdktn.IResolvable;
   /**
   * dmarc_expression block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#dmarc_expression MailmanagerRuleSet#dmarc_expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#dmarc_expression MailmanagerRuleSet#dmarc_expression}
   */
   readonly dmarcExpression?: MailmanagerRuleSetRuleConditionDmarcExpression[] | cdktn.IResolvable;
   /**
   * ip_expression block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#ip_expression MailmanagerRuleSet#ip_expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#ip_expression MailmanagerRuleSet#ip_expression}
   */
   readonly ipExpression?: MailmanagerRuleSetRuleConditionIpExpression[] | cdktn.IResolvable;
   /**
   * number_expression block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#number_expression MailmanagerRuleSet#number_expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#number_expression MailmanagerRuleSet#number_expression}
   */
   readonly numberExpression?: MailmanagerRuleSetRuleConditionNumberExpression[] | cdktn.IResolvable;
   /**
   * string_expression block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#string_expression MailmanagerRuleSet#string_expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#string_expression MailmanagerRuleSet#string_expression}
   */
   readonly stringExpression?: MailmanagerRuleSetRuleConditionStringExpression[] | cdktn.IResolvable;
   /**
   * verdict_expression block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#verdict_expression MailmanagerRuleSet#verdict_expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#verdict_expression MailmanagerRuleSet#verdict_expression}
   */
   readonly verdictExpression?: MailmanagerRuleSetRuleConditionVerdictExpression[] | cdktn.IResolvable;
 }
 
 export function mailmanagerRuleSetRuleConditionToTerraform(struct?: MailmanagerRuleSetRuleCondition | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    boolean_expression: cdktn.listMapper(mailmanagerRuleSetRuleConditionBooleanExpressionToTerraform, true)(struct!.booleanExpression),
-    dmarc_expression: cdktn.listMapper(mailmanagerRuleSetRuleConditionDmarcExpressionToTerraform, true)(struct!.dmarcExpression),
-    ip_expression: cdktn.listMapper(mailmanagerRuleSetRuleConditionIpExpressionToTerraform, true)(struct!.ipExpression),
-    number_expression: cdktn.listMapper(mailmanagerRuleSetRuleConditionNumberExpressionToTerraform, true)(struct!.numberExpression),
-    string_expression: cdktn.listMapper(mailmanagerRuleSetRuleConditionStringExpressionToTerraform, true)(struct!.stringExpression),
-    verdict_expression: cdktn.listMapper(mailmanagerRuleSetRuleConditionVerdictExpressionToTerraform, true)(struct!.verdictExpression),
-  }
+  return mailmanagerRuleSetRuleUnlessToTerraform(struct);
 }
-
 
 export function mailmanagerRuleSetRuleConditionToHclTerraform(struct?: MailmanagerRuleSetRuleCondition | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    boolean_expression: {
-      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleConditionBooleanExpressionToHclTerraform, true)(struct!.booleanExpression),
-      isBlock: true,
-      type: "list",
-      storageClassType: "MailmanagerRuleSetRuleConditionBooleanExpressionList",
-    },
-    dmarc_expression: {
-      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleConditionDmarcExpressionToHclTerraform, true)(struct!.dmarcExpression),
-      isBlock: true,
-      type: "list",
-      storageClassType: "MailmanagerRuleSetRuleConditionDmarcExpressionList",
-    },
-    ip_expression: {
-      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleConditionIpExpressionToHclTerraform, true)(struct!.ipExpression),
-      isBlock: true,
-      type: "list",
-      storageClassType: "MailmanagerRuleSetRuleConditionIpExpressionList",
-    },
-    number_expression: {
-      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleConditionNumberExpressionToHclTerraform, true)(struct!.numberExpression),
-      isBlock: true,
-      type: "list",
-      storageClassType: "MailmanagerRuleSetRuleConditionNumberExpressionList",
-    },
-    string_expression: {
-      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleConditionStringExpressionToHclTerraform, true)(struct!.stringExpression),
-      isBlock: true,
-      type: "list",
-      storageClassType: "MailmanagerRuleSetRuleConditionStringExpressionList",
-    },
-    verdict_expression: {
-      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleConditionVerdictExpressionToHclTerraform, true)(struct!.verdictExpression),
-      isBlock: true,
-      type: "list",
-      storageClassType: "MailmanagerRuleSetRuleConditionVerdictExpressionList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MailmanagerRuleSetRuleConditionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MailmanagerRuleSetRuleCondition | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._booleanExpression?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.booleanExpression = this._booleanExpression?.internalValue;
-    }
-    if (this._dmarcExpression?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dmarcExpression = this._dmarcExpression?.internalValue;
-    }
-    if (this._ipExpression?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipExpression = this._ipExpression?.internalValue;
-    }
-    if (this._numberExpression?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numberExpression = this._numberExpression?.internalValue;
-    }
-    if (this._stringExpression?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringExpression = this._stringExpression?.internalValue;
-    }
-    if (this._verdictExpression?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.verdictExpression = this._verdictExpression?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MailmanagerRuleSetRuleCondition | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._booleanExpression.internalValue = undefined;
-      this._dmarcExpression.internalValue = undefined;
-      this._ipExpression.internalValue = undefined;
-      this._numberExpression.internalValue = undefined;
-      this._stringExpression.internalValue = undefined;
-      this._verdictExpression.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._booleanExpression.internalValue = value.booleanExpression;
-      this._dmarcExpression.internalValue = value.dmarcExpression;
-      this._ipExpression.internalValue = value.ipExpression;
-      this._numberExpression.internalValue = value.numberExpression;
-      this._stringExpression.internalValue = value.stringExpression;
-      this._verdictExpression.internalValue = value.verdictExpression;
-    }
-  }
-
-  // boolean_expression - computed: false, optional: true, required: false
-  private _booleanExpression = new MailmanagerRuleSetRuleConditionBooleanExpressionList(this, "boolean_expression", false);
-  public get booleanExpression() {
-    return this._booleanExpression;
-  }
-  public putBooleanExpression(value: MailmanagerRuleSetRuleConditionBooleanExpression[] | cdktn.IResolvable) {
-    this._booleanExpression.internalValue = value;
-  }
-  public resetBooleanExpression() {
-    this._booleanExpression.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get booleanExpressionInput() {
-    return this._booleanExpression.internalValue;
-  }
-
-  // dmarc_expression - computed: false, optional: true, required: false
-  private _dmarcExpression = new MailmanagerRuleSetRuleConditionDmarcExpressionList(this, "dmarc_expression", false);
-  public get dmarcExpression() {
-    return this._dmarcExpression;
-  }
-  public putDmarcExpression(value: MailmanagerRuleSetRuleConditionDmarcExpression[] | cdktn.IResolvable) {
-    this._dmarcExpression.internalValue = value;
-  }
-  public resetDmarcExpression() {
-    this._dmarcExpression.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dmarcExpressionInput() {
-    return this._dmarcExpression.internalValue;
-  }
-
-  // ip_expression - computed: false, optional: true, required: false
-  private _ipExpression = new MailmanagerRuleSetRuleConditionIpExpressionList(this, "ip_expression", false);
-  public get ipExpression() {
-    return this._ipExpression;
-  }
-  public putIpExpression(value: MailmanagerRuleSetRuleConditionIpExpression[] | cdktn.IResolvable) {
-    this._ipExpression.internalValue = value;
-  }
-  public resetIpExpression() {
-    this._ipExpression.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipExpressionInput() {
-    return this._ipExpression.internalValue;
-  }
-
-  // number_expression - computed: false, optional: true, required: false
-  private _numberExpression = new MailmanagerRuleSetRuleConditionNumberExpressionList(this, "number_expression", false);
-  public get numberExpression() {
-    return this._numberExpression;
-  }
-  public putNumberExpression(value: MailmanagerRuleSetRuleConditionNumberExpression[] | cdktn.IResolvable) {
-    this._numberExpression.internalValue = value;
-  }
-  public resetNumberExpression() {
-    this._numberExpression.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numberExpressionInput() {
-    return this._numberExpression.internalValue;
-  }
-
-  // string_expression - computed: false, optional: true, required: false
-  private _stringExpression = new MailmanagerRuleSetRuleConditionStringExpressionList(this, "string_expression", false);
-  public get stringExpression() {
-    return this._stringExpression;
-  }
-  public putStringExpression(value: MailmanagerRuleSetRuleConditionStringExpression[] | cdktn.IResolvable) {
-    this._stringExpression.internalValue = value;
-  }
-  public resetStringExpression() {
-    this._stringExpression.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringExpressionInput() {
-    return this._stringExpression.internalValue;
-  }
-
-  // verdict_expression - computed: false, optional: true, required: false
-  private _verdictExpression = new MailmanagerRuleSetRuleConditionVerdictExpressionList(this, "verdict_expression", false);
-  public get verdictExpression() {
-    return this._verdictExpression;
-  }
-  public putVerdictExpression(value: MailmanagerRuleSetRuleConditionVerdictExpression[] | cdktn.IResolvable) {
-    this._verdictExpression.internalValue = value;
-  }
-  public resetVerdictExpression() {
-    this._verdictExpression.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get verdictExpressionInput() {
-    return this._verdictExpression.internalValue;
-  }
-}
-
-export class MailmanagerRuleSetRuleConditionList extends cdktn.ComplexList {
-  public internalValue? : MailmanagerRuleSetRuleCondition[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MailmanagerRuleSetRuleConditionOutputReference {
-    return new MailmanagerRuleSetRuleConditionOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mailmanagerRuleSetRuleUnlessToHclTerraform(struct);
 }
 export interface MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateAnalysis {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#analyzer MailmanagerRuleSet#analyzer}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#analyzer MailmanagerRuleSet#analyzer}
   */
   readonly analyzer: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#result_field MailmanagerRuleSet#result_field}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#result_field MailmanagerRuleSet#result_field}
   */
   readonly resultField: string;
 }
 
 export function mailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateAnalysisToTerraform(struct?: MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    analyzer: cdktn.stringToTerraform(struct!.analyzer),
-    result_field: cdktn.stringToTerraform(struct!.resultField),
-  }
+  return mailmanagerRuleSetRuleUnlessStringExpressionEvaluateAnalysisToTerraform(struct);
 }
-
 
 export function mailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateAnalysisToHclTerraform(struct?: MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    analyzer: {
-      value: cdktn.stringToHclTerraform(struct!.analyzer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    result_field: {
-      value: cdktn.stringToHclTerraform(struct!.resultField),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateAnalysisOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateAnalysis | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._analyzer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.analyzer = this._analyzer;
-    }
-    if (this._resultField !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resultField = this._resultField;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateAnalysis | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._analyzer = undefined;
-      this._resultField = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._analyzer = value.analyzer;
-      this._resultField = value.resultField;
-    }
-  }
-
-  // analyzer - computed: false, optional: false, required: true
-  private _analyzer?: string; 
-  public get analyzer() {
-    return this.getStringAttribute('analyzer');
-  }
-  public set analyzer(value: string) {
-    this._analyzer = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get analyzerInput() {
-    return this._analyzer;
-  }
-
-  // result_field - computed: false, optional: false, required: true
-  private _resultField?: string; 
-  public get resultField() {
-    return this.getStringAttribute('result_field');
-  }
-  public set resultField(value: string) {
-    this._resultField = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resultFieldInput() {
-    return this._resultField;
-  }
-}
-
-export class MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateAnalysisList extends cdktn.ComplexList {
-  public internalValue? : MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateAnalysis[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateAnalysisOutputReference {
-    return new MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateAnalysisOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mailmanagerRuleSetRuleUnlessStringExpressionEvaluateAnalysisToHclTerraform(struct);
 }
 export interface MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateIsInAddressListStruct {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#address_lists MailmanagerRuleSet#address_lists}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#address_lists MailmanagerRuleSet#address_lists}
   */
   readonly addressLists: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
   */
   readonly attribute: string;
 }
@@ -5687,19 +3268,19 @@ export class MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateIsInAddressLis
 }
 export interface MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluate {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
   */
   readonly attribute?: string;
   /**
   * analysis block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#analysis MailmanagerRuleSet#analysis}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#analysis MailmanagerRuleSet#analysis}
   */
   readonly analysis?: MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateAnalysis[] | cdktn.IResolvable;
   /**
   * is_in_address_list block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#is_in_address_list MailmanagerRuleSet#is_in_address_list}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#is_in_address_list MailmanagerRuleSet#is_in_address_list}
   */
   readonly isInAddressList?: MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateIsInAddressListStruct[] | cdktn.IResolvable;
 }
@@ -5711,7 +3292,7 @@ export function mailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateToTerraform
   }
   return {
     attribute: cdktn.stringToTerraform(struct!.attribute),
-    analysis: cdktn.listMapper(mailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateAnalysisToTerraform, true)(struct!.analysis),
+    analysis: cdktn.listMapper(mailmanagerRuleSetRuleUnlessStringExpressionEvaluateAnalysisToTerraform, true)(struct!.analysis),
     is_in_address_list: cdktn.listMapper(mailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateIsInAddressListStructToTerraform, true)(struct!.isInAddressList),
   }
 }
@@ -5730,10 +3311,10 @@ export function mailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateToHclTerraf
       storageClassType: "string",
     },
     analysis: {
-      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateAnalysisToHclTerraform, true)(struct!.analysis),
+      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleUnlessStringExpressionEvaluateAnalysisToHclTerraform, true)(struct!.analysis),
       isBlock: true,
       type: "list",
-      storageClassType: "MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateAnalysisList",
+      storageClassType: "MailmanagerRuleSetRuleUnlessStringExpressionEvaluateAnalysisList",
     },
     is_in_address_list: {
       value: cdktn.listMapperHcl(mailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateIsInAddressListStructToHclTerraform, true)(struct!.isInAddressList),
@@ -5820,7 +3401,7 @@ export class MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateOutputReferenc
   }
 
   // analysis - computed: false, optional: true, required: false
-  private _analysis = new MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateAnalysisList(this, "analysis", false);
+  private _analysis = new MailmanagerRuleSetRuleUnlessStringExpressionEvaluateAnalysisList(this, "analysis", false);
   public get analysis() {
     return this._analysis;
   }
@@ -5831,7 +3412,7 @@ export class MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateOutputReferenc
     this._analysis.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get analysisInput() {
+  public get analysisInput(): MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateAnalysis[] | cdktn.IResolvable | undefined {
     return this._analysis.internalValue;
   }
 
@@ -5873,13 +3454,13 @@ export class MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluateList extends c
 }
 export interface MailmanagerRuleSetRuleUnlessBooleanExpression {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
   */
   readonly operator: string;
   /**
   * evaluate block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#evaluate MailmanagerRuleSet#evaluate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#evaluate MailmanagerRuleSet#evaluate}
   */
   readonly evaluate?: MailmanagerRuleSetRuleUnlessBooleanExpressionEvaluate[] | cdktn.IResolvable;
 }
@@ -6021,11 +3602,11 @@ export class MailmanagerRuleSetRuleUnlessBooleanExpressionList extends cdktn.Com
 }
 export interface MailmanagerRuleSetRuleUnlessDmarcExpression {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
   */
   readonly operator: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#values MailmanagerRuleSet#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#values MailmanagerRuleSet#values}
   */
   readonly values: string[];
 }
@@ -6164,7 +3745,7 @@ export class MailmanagerRuleSetRuleUnlessDmarcExpressionList extends cdktn.Compl
 }
 export interface MailmanagerRuleSetRuleUnlessIpExpressionEvaluate {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
   */
   readonly attribute: string;
 }
@@ -6277,17 +3858,17 @@ export class MailmanagerRuleSetRuleUnlessIpExpressionEvaluateList extends cdktn.
 }
 export interface MailmanagerRuleSetRuleUnlessIpExpression {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
   */
   readonly operator: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#values MailmanagerRuleSet#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#values MailmanagerRuleSet#values}
   */
   readonly values: string[];
   /**
   * evaluate block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#evaluate MailmanagerRuleSet#evaluate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#evaluate MailmanagerRuleSet#evaluate}
   */
   readonly evaluate?: MailmanagerRuleSetRuleUnlessIpExpressionEvaluate[] | cdktn.IResolvable;
 }
@@ -6455,130 +4036,31 @@ export class MailmanagerRuleSetRuleUnlessIpExpressionList extends cdktn.ComplexL
 }
 export interface MailmanagerRuleSetRuleUnlessNumberExpressionEvaluate {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
   */
   readonly attribute: string;
 }
 
 export function mailmanagerRuleSetRuleUnlessNumberExpressionEvaluateToTerraform(struct?: MailmanagerRuleSetRuleUnlessNumberExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-  }
+  return mailmanagerRuleSetRuleUnlessIpExpressionEvaluateToTerraform(struct);
 }
-
 
 export function mailmanagerRuleSetRuleUnlessNumberExpressionEvaluateToHclTerraform(struct?: MailmanagerRuleSetRuleUnlessNumberExpressionEvaluate | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MailmanagerRuleSetRuleUnlessNumberExpressionEvaluateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MailmanagerRuleSetRuleUnlessNumberExpressionEvaluate | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MailmanagerRuleSetRuleUnlessNumberExpressionEvaluate | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._attribute = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._attribute = value.attribute;
-    }
-  }
-
-  // attribute - computed: false, optional: false, required: true
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
-}
-
-export class MailmanagerRuleSetRuleUnlessNumberExpressionEvaluateList extends cdktn.ComplexList {
-  public internalValue? : MailmanagerRuleSetRuleUnlessNumberExpressionEvaluate[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MailmanagerRuleSetRuleUnlessNumberExpressionEvaluateOutputReference {
-    return new MailmanagerRuleSetRuleUnlessNumberExpressionEvaluateOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mailmanagerRuleSetRuleUnlessIpExpressionEvaluateToHclTerraform(struct);
 }
 export interface MailmanagerRuleSetRuleUnlessNumberExpression {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
   */
   readonly operator: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#value MailmanagerRuleSet#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#value MailmanagerRuleSet#value}
   */
   readonly value: number;
   /**
   * evaluate block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#evaluate MailmanagerRuleSet#evaluate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#evaluate MailmanagerRuleSet#evaluate}
   */
   readonly evaluate?: MailmanagerRuleSetRuleUnlessNumberExpressionEvaluate[] | cdktn.IResolvable;
 }
@@ -6591,7 +4073,7 @@ export function mailmanagerRuleSetRuleUnlessNumberExpressionToTerraform(struct?:
   return {
     operator: cdktn.stringToTerraform(struct!.operator),
     value: cdktn.numberToTerraform(struct!.value),
-    evaluate: cdktn.listMapper(mailmanagerRuleSetRuleUnlessNumberExpressionEvaluateToTerraform, true)(struct!.evaluate),
+    evaluate: cdktn.listMapper(mailmanagerRuleSetRuleUnlessIpExpressionEvaluateToTerraform, true)(struct!.evaluate),
   }
 }
 
@@ -6615,10 +4097,10 @@ export function mailmanagerRuleSetRuleUnlessNumberExpressionToHclTerraform(struc
       storageClassType: "number",
     },
     evaluate: {
-      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleUnlessNumberExpressionEvaluateToHclTerraform, true)(struct!.evaluate),
+      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleUnlessIpExpressionEvaluateToHclTerraform, true)(struct!.evaluate),
       isBlock: true,
       type: "list",
-      storageClassType: "MailmanagerRuleSetRuleUnlessNumberExpressionEvaluateList",
+      storageClassType: "MailmanagerRuleSetRuleUnlessIpExpressionEvaluateList",
     },
   };
 
@@ -6709,7 +4191,7 @@ export class MailmanagerRuleSetRuleUnlessNumberExpressionOutputReference extends
   }
 
   // evaluate - computed: false, optional: true, required: false
-  private _evaluate = new MailmanagerRuleSetRuleUnlessNumberExpressionEvaluateList(this, "evaluate", false);
+  private _evaluate = new MailmanagerRuleSetRuleUnlessIpExpressionEvaluateList(this, "evaluate", false);
   public get evaluate() {
     return this._evaluate;
   }
@@ -6720,7 +4202,7 @@ export class MailmanagerRuleSetRuleUnlessNumberExpressionOutputReference extends
     this._evaluate.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get evaluateInput() {
+  public get evaluateInput(): MailmanagerRuleSetRuleUnlessNumberExpressionEvaluate[] | cdktn.IResolvable | undefined {
     return this._evaluate.internalValue;
   }
 }
@@ -6746,11 +4228,11 @@ export class MailmanagerRuleSetRuleUnlessNumberExpressionList extends cdktn.Comp
 }
 export interface MailmanagerRuleSetRuleUnlessStringExpressionEvaluateAnalysis {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#analyzer MailmanagerRuleSet#analyzer}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#analyzer MailmanagerRuleSet#analyzer}
   */
   readonly analyzer: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#result_field MailmanagerRuleSet#result_field}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#result_field MailmanagerRuleSet#result_field}
   */
   readonly resultField: string;
 }
@@ -6889,21 +4371,21 @@ export class MailmanagerRuleSetRuleUnlessStringExpressionEvaluateAnalysisList ex
 }
 export interface MailmanagerRuleSetRuleUnlessStringExpressionEvaluate {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
   */
   readonly attribute?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#client_certificate_attribute MailmanagerRuleSet#client_certificate_attribute}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#client_certificate_attribute MailmanagerRuleSet#client_certificate_attribute}
   */
   readonly clientCertificateAttribute?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#mime_header_attribute MailmanagerRuleSet#mime_header_attribute}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#mime_header_attribute MailmanagerRuleSet#mime_header_attribute}
   */
   readonly mimeHeaderAttribute?: string;
   /**
   * analysis block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#analysis MailmanagerRuleSet#analysis}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#analysis MailmanagerRuleSet#analysis}
   */
   readonly analysis?: MailmanagerRuleSetRuleUnlessStringExpressionEvaluateAnalysis[] | cdktn.IResolvable;
 }
@@ -7106,17 +4588,17 @@ export class MailmanagerRuleSetRuleUnlessStringExpressionEvaluateList extends cd
 }
 export interface MailmanagerRuleSetRuleUnlessStringExpression {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
   */
   readonly operator: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#values MailmanagerRuleSet#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#values MailmanagerRuleSet#values}
   */
   readonly values: string[];
   /**
   * evaluate block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#evaluate MailmanagerRuleSet#evaluate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#evaluate MailmanagerRuleSet#evaluate}
   */
   readonly evaluate?: MailmanagerRuleSetRuleUnlessStringExpressionEvaluate[] | cdktn.IResolvable;
 }
@@ -7284,156 +4766,31 @@ export class MailmanagerRuleSetRuleUnlessStringExpressionList extends cdktn.Comp
 }
 export interface MailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateAnalysis {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#analyzer MailmanagerRuleSet#analyzer}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#analyzer MailmanagerRuleSet#analyzer}
   */
   readonly analyzer: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#result_field MailmanagerRuleSet#result_field}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#result_field MailmanagerRuleSet#result_field}
   */
   readonly resultField: string;
 }
 
 export function mailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateAnalysisToTerraform(struct?: MailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    analyzer: cdktn.stringToTerraform(struct!.analyzer),
-    result_field: cdktn.stringToTerraform(struct!.resultField),
-  }
+  return mailmanagerRuleSetRuleUnlessStringExpressionEvaluateAnalysisToTerraform(struct);
 }
-
 
 export function mailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateAnalysisToHclTerraform(struct?: MailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateAnalysis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    analyzer: {
-      value: cdktn.stringToHclTerraform(struct!.analyzer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    result_field: {
-      value: cdktn.stringToHclTerraform(struct!.resultField),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateAnalysisOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateAnalysis | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._analyzer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.analyzer = this._analyzer;
-    }
-    if (this._resultField !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resultField = this._resultField;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateAnalysis | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._analyzer = undefined;
-      this._resultField = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._analyzer = value.analyzer;
-      this._resultField = value.resultField;
-    }
-  }
-
-  // analyzer - computed: false, optional: false, required: true
-  private _analyzer?: string; 
-  public get analyzer() {
-    return this.getStringAttribute('analyzer');
-  }
-  public set analyzer(value: string) {
-    this._analyzer = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get analyzerInput() {
-    return this._analyzer;
-  }
-
-  // result_field - computed: false, optional: false, required: true
-  private _resultField?: string; 
-  public get resultField() {
-    return this.getStringAttribute('result_field');
-  }
-  public set resultField(value: string) {
-    this._resultField = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resultFieldInput() {
-    return this._resultField;
-  }
-}
-
-export class MailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateAnalysisList extends cdktn.ComplexList {
-  public internalValue? : MailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateAnalysis[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateAnalysisOutputReference {
-    return new MailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateAnalysisOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mailmanagerRuleSetRuleUnlessStringExpressionEvaluateAnalysisToHclTerraform(struct);
 }
 export interface MailmanagerRuleSetRuleUnlessVerdictExpressionEvaluate {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#attribute MailmanagerRuleSet#attribute}
   */
   readonly attribute?: string;
   /**
   * analysis block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#analysis MailmanagerRuleSet#analysis}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#analysis MailmanagerRuleSet#analysis}
   */
   readonly analysis?: MailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateAnalysis[] | cdktn.IResolvable;
 }
@@ -7445,7 +4802,7 @@ export function mailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateToTerraform
   }
   return {
     attribute: cdktn.stringToTerraform(struct!.attribute),
-    analysis: cdktn.listMapper(mailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateAnalysisToTerraform, true)(struct!.analysis),
+    analysis: cdktn.listMapper(mailmanagerRuleSetRuleUnlessStringExpressionEvaluateAnalysisToTerraform, true)(struct!.analysis),
   }
 }
 
@@ -7463,10 +4820,10 @@ export function mailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateToHclTerraf
       storageClassType: "string",
     },
     analysis: {
-      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateAnalysisToHclTerraform, true)(struct!.analysis),
+      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleUnlessStringExpressionEvaluateAnalysisToHclTerraform, true)(struct!.analysis),
       isBlock: true,
       type: "list",
-      storageClassType: "MailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateAnalysisList",
+      storageClassType: "MailmanagerRuleSetRuleUnlessStringExpressionEvaluateAnalysisList",
     },
   };
 
@@ -7541,7 +4898,7 @@ export class MailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateOutputReferenc
   }
 
   // analysis - computed: false, optional: true, required: false
-  private _analysis = new MailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateAnalysisList(this, "analysis", false);
+  private _analysis = new MailmanagerRuleSetRuleUnlessStringExpressionEvaluateAnalysisList(this, "analysis", false);
   public get analysis() {
     return this._analysis;
   }
@@ -7552,7 +4909,7 @@ export class MailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateOutputReferenc
     this._analysis.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get analysisInput() {
+  public get analysisInput(): MailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateAnalysis[] | cdktn.IResolvable | undefined {
     return this._analysis.internalValue;
   }
 }
@@ -7578,17 +4935,17 @@ export class MailmanagerRuleSetRuleUnlessVerdictExpressionEvaluateList extends c
 }
 export interface MailmanagerRuleSetRuleUnlessVerdictExpression {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#operator MailmanagerRuleSet#operator}
   */
   readonly operator: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#values MailmanagerRuleSet#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#values MailmanagerRuleSet#values}
   */
   readonly values: string[];
   /**
   * evaluate block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#evaluate MailmanagerRuleSet#evaluate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#evaluate MailmanagerRuleSet#evaluate}
   */
   readonly evaluate?: MailmanagerRuleSetRuleUnlessVerdictExpressionEvaluate[] | cdktn.IResolvable;
 }
@@ -7758,37 +5115,37 @@ export interface MailmanagerRuleSetRuleUnless {
   /**
   * boolean_expression block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#boolean_expression MailmanagerRuleSet#boolean_expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#boolean_expression MailmanagerRuleSet#boolean_expression}
   */
   readonly booleanExpression?: MailmanagerRuleSetRuleUnlessBooleanExpression[] | cdktn.IResolvable;
   /**
   * dmarc_expression block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#dmarc_expression MailmanagerRuleSet#dmarc_expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#dmarc_expression MailmanagerRuleSet#dmarc_expression}
   */
   readonly dmarcExpression?: MailmanagerRuleSetRuleUnlessDmarcExpression[] | cdktn.IResolvable;
   /**
   * ip_expression block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#ip_expression MailmanagerRuleSet#ip_expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#ip_expression MailmanagerRuleSet#ip_expression}
   */
   readonly ipExpression?: MailmanagerRuleSetRuleUnlessIpExpression[] | cdktn.IResolvable;
   /**
   * number_expression block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#number_expression MailmanagerRuleSet#number_expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#number_expression MailmanagerRuleSet#number_expression}
   */
   readonly numberExpression?: MailmanagerRuleSetRuleUnlessNumberExpression[] | cdktn.IResolvable;
   /**
   * string_expression block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#string_expression MailmanagerRuleSet#string_expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#string_expression MailmanagerRuleSet#string_expression}
   */
   readonly stringExpression?: MailmanagerRuleSetRuleUnlessStringExpression[] | cdktn.IResolvable;
   /**
   * verdict_expression block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#verdict_expression MailmanagerRuleSet#verdict_expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#verdict_expression MailmanagerRuleSet#verdict_expression}
   */
   readonly verdictExpression?: MailmanagerRuleSetRuleUnlessVerdictExpression[] | cdktn.IResolvable;
 }
@@ -8049,25 +5406,25 @@ export class MailmanagerRuleSetRuleUnlessList extends cdktn.ComplexList {
 }
 export interface MailmanagerRuleSetRule {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#name MailmanagerRuleSet#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#name MailmanagerRuleSet#name}
   */
   readonly name?: string;
   /**
   * action block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#action MailmanagerRuleSet#action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#action MailmanagerRuleSet#action}
   */
   readonly action?: MailmanagerRuleSetRuleAction[] | cdktn.IResolvable;
   /**
   * condition block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#condition MailmanagerRuleSet#condition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#condition MailmanagerRuleSet#condition}
   */
   readonly condition?: MailmanagerRuleSetRuleCondition[] | cdktn.IResolvable;
   /**
   * unless block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#unless MailmanagerRuleSet#unless}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#unless MailmanagerRuleSet#unless}
   */
   readonly unless?: MailmanagerRuleSetRuleUnless[] | cdktn.IResolvable;
 }
@@ -8080,7 +5437,7 @@ export function mailmanagerRuleSetRuleToTerraform(struct?: MailmanagerRuleSetRul
   return {
     name: cdktn.stringToTerraform(struct!.name),
     action: cdktn.listMapper(mailmanagerRuleSetRuleActionToTerraform, true)(struct!.action),
-    condition: cdktn.listMapper(mailmanagerRuleSetRuleConditionToTerraform, true)(struct!.condition),
+    condition: cdktn.listMapper(mailmanagerRuleSetRuleUnlessToTerraform, true)(struct!.condition),
     unless: cdktn.listMapper(mailmanagerRuleSetRuleUnlessToTerraform, true)(struct!.unless),
   }
 }
@@ -8105,10 +5462,10 @@ export function mailmanagerRuleSetRuleToHclTerraform(struct?: MailmanagerRuleSet
       storageClassType: "MailmanagerRuleSetRuleActionList",
     },
     condition: {
-      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleConditionToHclTerraform, true)(struct!.condition),
+      value: cdktn.listMapperHcl(mailmanagerRuleSetRuleUnlessToHclTerraform, true)(struct!.condition),
       isBlock: true,
       type: "list",
-      storageClassType: "MailmanagerRuleSetRuleConditionList",
+      storageClassType: "MailmanagerRuleSetRuleUnlessList",
     },
     unless: {
       value: cdktn.listMapperHcl(mailmanagerRuleSetRuleUnlessToHclTerraform, true)(struct!.unless),
@@ -8217,7 +5574,7 @@ export class MailmanagerRuleSetRuleOutputReference extends cdktn.ComplexObject {
   }
 
   // condition - computed: false, optional: true, required: false
-  private _condition = new MailmanagerRuleSetRuleConditionList(this, "condition", false);
+  private _condition = new MailmanagerRuleSetRuleUnlessList(this, "condition", false);
   public get condition() {
     return this._condition;
   }
@@ -8228,7 +5585,7 @@ export class MailmanagerRuleSetRuleOutputReference extends cdktn.ComplexObject {
     this._condition.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get conditionInput() {
+  public get conditionInput(): MailmanagerRuleSetRuleCondition[] | cdktn.IResolvable | undefined {
     return this._condition.internalValue;
   }
 
@@ -8270,7 +5627,7 @@ export class MailmanagerRuleSetRuleList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set aws_mailmanager_rule_set}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set aws_mailmanager_rule_set}
 */
 export class MailmanagerRuleSet extends cdktn.TerraformResource {
 
@@ -8286,7 +5643,7 @@ export class MailmanagerRuleSet extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a MailmanagerRuleSet resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the MailmanagerRuleSet to import
-  * @param importFromId The id of the existing MailmanagerRuleSet that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing MailmanagerRuleSet that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the MailmanagerRuleSet to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -8298,7 +5655,7 @@ export class MailmanagerRuleSet extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mailmanager_rule_set aws_mailmanager_rule_set} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mailmanager_rule_set aws_mailmanager_rule_set} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -8309,7 +5666,7 @@ export class MailmanagerRuleSet extends cdktn.TerraformResource {
       terraformResourceType: 'aws_mailmanager_rule_set',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

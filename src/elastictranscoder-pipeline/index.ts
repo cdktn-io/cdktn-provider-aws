@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,76 +13,76 @@ import * as cdktn from 'cdktn';
 
 export interface ElastictranscoderPipelineConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#aws_kms_key_arn ElastictranscoderPipeline#aws_kms_key_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#aws_kms_key_arn ElastictranscoderPipeline#aws_kms_key_arn}
   */
   readonly awsKmsKeyArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#id ElastictranscoderPipeline#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#id ElastictranscoderPipeline#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#input_bucket ElastictranscoderPipeline#input_bucket}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#input_bucket ElastictranscoderPipeline#input_bucket}
   */
   readonly inputBucket: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#name ElastictranscoderPipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#name ElastictranscoderPipeline#name}
   */
   readonly name?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#output_bucket ElastictranscoderPipeline#output_bucket}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#output_bucket ElastictranscoderPipeline#output_bucket}
   */
   readonly outputBucket?: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#region ElastictranscoderPipeline#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#region ElastictranscoderPipeline#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#role ElastictranscoderPipeline#role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#role ElastictranscoderPipeline#role}
   */
   readonly role: string;
   /**
   * content_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#content_config ElastictranscoderPipeline#content_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#content_config ElastictranscoderPipeline#content_config}
   */
   readonly contentConfig?: ElastictranscoderPipelineContentConfig;
   /**
   * content_config_permissions block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#content_config_permissions ElastictranscoderPipeline#content_config_permissions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#content_config_permissions ElastictranscoderPipeline#content_config_permissions}
   */
   readonly contentConfigPermissions?: ElastictranscoderPipelineContentConfigPermissions[] | cdktn.IResolvable;
   /**
   * notifications block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#notifications ElastictranscoderPipeline#notifications}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#notifications ElastictranscoderPipeline#notifications}
   */
   readonly notifications?: ElastictranscoderPipelineNotifications;
   /**
   * thumbnail_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#thumbnail_config ElastictranscoderPipeline#thumbnail_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#thumbnail_config ElastictranscoderPipeline#thumbnail_config}
   */
   readonly thumbnailConfig?: ElastictranscoderPipelineThumbnailConfig;
   /**
   * thumbnail_config_permissions block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#thumbnail_config_permissions ElastictranscoderPipeline#thumbnail_config_permissions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#thumbnail_config_permissions ElastictranscoderPipeline#thumbnail_config_permissions}
   */
   readonly thumbnailConfigPermissions?: ElastictranscoderPipelineThumbnailConfigPermissions[] | cdktn.IResolvable;
 }
 export interface ElastictranscoderPipelineContentConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#bucket ElastictranscoderPipeline#bucket}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#bucket ElastictranscoderPipeline#bucket}
   */
   readonly bucket?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#storage_class ElastictranscoderPipeline#storage_class}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#storage_class ElastictranscoderPipeline#storage_class}
   */
   readonly storageClass?: string;
 }
@@ -195,15 +195,15 @@ export class ElastictranscoderPipelineContentConfigOutputReference extends cdktn
 }
 export interface ElastictranscoderPipelineContentConfigPermissions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#access ElastictranscoderPipeline#access}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#access ElastictranscoderPipeline#access}
   */
   readonly access?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#grantee ElastictranscoderPipeline#grantee}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#grantee ElastictranscoderPipeline#grantee}
   */
   readonly grantee?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#grantee_type ElastictranscoderPipeline#grantee_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#grantee_type ElastictranscoderPipeline#grantee_type}
   */
   readonly granteeType?: string;
 }
@@ -377,19 +377,19 @@ export class ElastictranscoderPipelineContentConfigPermissionsList extends cdktn
 }
 export interface ElastictranscoderPipelineNotifications {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#completed ElastictranscoderPipeline#completed}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#completed ElastictranscoderPipeline#completed}
   */
   readonly completed?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#error ElastictranscoderPipeline#error}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#error ElastictranscoderPipeline#error}
   */
   readonly error?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#progressing ElastictranscoderPipeline#progressing}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#progressing ElastictranscoderPipeline#progressing}
   */
   readonly progressing?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#warning ElastictranscoderPipeline#warning}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#warning ElastictranscoderPipeline#warning}
   */
   readonly warning?: string;
 }
@@ -560,306 +560,47 @@ export class ElastictranscoderPipelineNotificationsOutputReference extends cdktn
 }
 export interface ElastictranscoderPipelineThumbnailConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#bucket ElastictranscoderPipeline#bucket}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#bucket ElastictranscoderPipeline#bucket}
   */
   readonly bucket?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#storage_class ElastictranscoderPipeline#storage_class}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#storage_class ElastictranscoderPipeline#storage_class}
   */
   readonly storageClass?: string;
 }
 
-export function elastictranscoderPipelineThumbnailConfigToTerraform(struct?: ElastictranscoderPipelineThumbnailConfigOutputReference | ElastictranscoderPipelineThumbnailConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket: cdktn.stringToTerraform(struct!.bucket),
-    storage_class: cdktn.stringToTerraform(struct!.storageClass),
-  }
+export function elastictranscoderPipelineThumbnailConfigToTerraform(struct?: ElastictranscoderPipelineContentConfigOutputReference | ElastictranscoderPipelineThumbnailConfig): any {
+  return elastictranscoderPipelineContentConfigToTerraform(struct);
 }
 
-
-export function elastictranscoderPipelineThumbnailConfigToHclTerraform(struct?: ElastictranscoderPipelineThumbnailConfigOutputReference | ElastictranscoderPipelineThumbnailConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket: {
-      value: cdktn.stringToHclTerraform(struct!.bucket),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    storage_class: {
-      value: cdktn.stringToHclTerraform(struct!.storageClass),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ElastictranscoderPipelineThumbnailConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): ElastictranscoderPipelineThumbnailConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucket !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucket = this._bucket;
-    }
-    if (this._storageClass !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.storageClass = this._storageClass;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ElastictranscoderPipelineThumbnailConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucket = undefined;
-      this._storageClass = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucket = value.bucket;
-      this._storageClass = value.storageClass;
-    }
-  }
-
-  // bucket - computed: true, optional: true, required: false
-  private _bucket?: string; 
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-  public set bucket(value: string) {
-    this._bucket = value;
-  }
-  public resetBucket() {
-    this._bucket = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketInput() {
-    return this._bucket;
-  }
-
-  // storage_class - computed: false, optional: true, required: false
-  private _storageClass?: string; 
-  public get storageClass() {
-    return this.getStringAttribute('storage_class');
-  }
-  public set storageClass(value: string) {
-    this._storageClass = value;
-  }
-  public resetStorageClass() {
-    this._storageClass = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get storageClassInput() {
-    return this._storageClass;
-  }
+export function elastictranscoderPipelineThumbnailConfigToHclTerraform(struct?: ElastictranscoderPipelineContentConfigOutputReference | ElastictranscoderPipelineThumbnailConfig): any {
+  return elastictranscoderPipelineContentConfigToHclTerraform(struct);
 }
 export interface ElastictranscoderPipelineThumbnailConfigPermissions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#access ElastictranscoderPipeline#access}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#access ElastictranscoderPipeline#access}
   */
   readonly access?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#grantee ElastictranscoderPipeline#grantee}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#grantee ElastictranscoderPipeline#grantee}
   */
   readonly grantee?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#grantee_type ElastictranscoderPipeline#grantee_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#grantee_type ElastictranscoderPipeline#grantee_type}
   */
   readonly granteeType?: string;
 }
 
 export function elastictranscoderPipelineThumbnailConfigPermissionsToTerraform(struct?: ElastictranscoderPipelineThumbnailConfigPermissions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    access: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.access),
-    grantee: cdktn.stringToTerraform(struct!.grantee),
-    grantee_type: cdktn.stringToTerraform(struct!.granteeType),
-  }
+  return elastictranscoderPipelineContentConfigPermissionsToTerraform(struct);
 }
-
 
 export function elastictranscoderPipelineThumbnailConfigPermissionsToHclTerraform(struct?: ElastictranscoderPipelineThumbnailConfigPermissions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    access: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.access),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    grantee: {
-      value: cdktn.stringToHclTerraform(struct!.grantee),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    grantee_type: {
-      value: cdktn.stringToHclTerraform(struct!.granteeType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ElastictranscoderPipelineThumbnailConfigPermissionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ElastictranscoderPipelineThumbnailConfigPermissions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._access !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.access = this._access;
-    }
-    if (this._grantee !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.grantee = this._grantee;
-    }
-    if (this._granteeType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.granteeType = this._granteeType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ElastictranscoderPipelineThumbnailConfigPermissions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._access = undefined;
-      this._grantee = undefined;
-      this._granteeType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._access = value.access;
-      this._grantee = value.grantee;
-      this._granteeType = value.granteeType;
-    }
-  }
-
-  // access - computed: false, optional: true, required: false
-  private _access?: string[]; 
-  public get access() {
-    return this.getListAttribute('access');
-  }
-  public set access(value: string[]) {
-    this._access = value;
-  }
-  public resetAccess() {
-    this._access = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get accessInput() {
-    return this._access;
-  }
-
-  // grantee - computed: false, optional: true, required: false
-  private _grantee?: string; 
-  public get grantee() {
-    return this.getStringAttribute('grantee');
-  }
-  public set grantee(value: string) {
-    this._grantee = value;
-  }
-  public resetGrantee() {
-    this._grantee = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get granteeInput() {
-    return this._grantee;
-  }
-
-  // grantee_type - computed: false, optional: true, required: false
-  private _granteeType?: string; 
-  public get granteeType() {
-    return this.getStringAttribute('grantee_type');
-  }
-  public set granteeType(value: string) {
-    this._granteeType = value;
-  }
-  public resetGranteeType() {
-    this._granteeType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get granteeTypeInput() {
-    return this._granteeType;
-  }
-}
-
-export class ElastictranscoderPipelineThumbnailConfigPermissionsList extends cdktn.ComplexList {
-  public internalValue? : ElastictranscoderPipelineThumbnailConfigPermissions[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ElastictranscoderPipelineThumbnailConfigPermissionsOutputReference {
-    return new ElastictranscoderPipelineThumbnailConfigPermissionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return elastictranscoderPipelineContentConfigPermissionsToHclTerraform(struct);
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline aws_elastictranscoder_pipeline}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline aws_elastictranscoder_pipeline}
 */
 export class ElastictranscoderPipeline extends cdktn.TerraformResource {
 
@@ -875,7 +616,7 @@ export class ElastictranscoderPipeline extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a ElastictranscoderPipeline resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the ElastictranscoderPipeline to import
-  * @param importFromId The id of the existing ElastictranscoderPipeline that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing ElastictranscoderPipeline that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the ElastictranscoderPipeline to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -887,7 +628,7 @@ export class ElastictranscoderPipeline extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/elastictranscoder_pipeline aws_elastictranscoder_pipeline} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/elastictranscoder_pipeline aws_elastictranscoder_pipeline} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -898,7 +639,7 @@ export class ElastictranscoderPipeline extends cdktn.TerraformResource {
       terraformResourceType: 'aws_elastictranscoder_pipeline',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -1087,7 +828,7 @@ export class ElastictranscoderPipeline extends cdktn.TerraformResource {
   }
 
   // thumbnail_config - computed: false, optional: true, required: false
-  private _thumbnailConfig = new ElastictranscoderPipelineThumbnailConfigOutputReference(this, "thumbnail_config");
+  private _thumbnailConfig = new ElastictranscoderPipelineContentConfigOutputReference(this, "thumbnail_config");
   public get thumbnailConfig() {
     return this._thumbnailConfig;
   }
@@ -1098,12 +839,12 @@ export class ElastictranscoderPipeline extends cdktn.TerraformResource {
     this._thumbnailConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get thumbnailConfigInput() {
+  public get thumbnailConfigInput(): ElastictranscoderPipelineThumbnailConfig | undefined {
     return this._thumbnailConfig.internalValue;
   }
 
   // thumbnail_config_permissions - computed: false, optional: true, required: false
-  private _thumbnailConfigPermissions = new ElastictranscoderPipelineThumbnailConfigPermissionsList(this, "thumbnail_config_permissions", true);
+  private _thumbnailConfigPermissions = new ElastictranscoderPipelineContentConfigPermissionsList(this, "thumbnail_config_permissions", true);
   public get thumbnailConfigPermissions() {
     return this._thumbnailConfigPermissions;
   }
@@ -1114,7 +855,7 @@ export class ElastictranscoderPipeline extends cdktn.TerraformResource {
     this._thumbnailConfigPermissions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get thumbnailConfigPermissionsInput() {
+  public get thumbnailConfigPermissionsInput(): ElastictranscoderPipelineThumbnailConfigPermissions[] | cdktn.IResolvable | undefined {
     return this._thumbnailConfigPermissions.internalValue;
   }
 
@@ -1134,8 +875,8 @@ export class ElastictranscoderPipeline extends cdktn.TerraformResource {
       content_config: elastictranscoderPipelineContentConfigToTerraform(this._contentConfig.internalValue),
       content_config_permissions: cdktn.listMapper(elastictranscoderPipelineContentConfigPermissionsToTerraform, true)(this._contentConfigPermissions.internalValue),
       notifications: elastictranscoderPipelineNotificationsToTerraform(this._notifications.internalValue),
-      thumbnail_config: elastictranscoderPipelineThumbnailConfigToTerraform(this._thumbnailConfig.internalValue),
-      thumbnail_config_permissions: cdktn.listMapper(elastictranscoderPipelineThumbnailConfigPermissionsToTerraform, true)(this._thumbnailConfigPermissions.internalValue),
+      thumbnail_config: elastictranscoderPipelineContentConfigToTerraform(this._thumbnailConfig.internalValue),
+      thumbnail_config_permissions: cdktn.listMapper(elastictranscoderPipelineContentConfigPermissionsToTerraform, true)(this._thumbnailConfigPermissions.internalValue),
     };
   }
 
@@ -1202,16 +943,16 @@ export class ElastictranscoderPipeline extends cdktn.TerraformResource {
         storageClassType: "ElastictranscoderPipelineNotificationsList",
       },
       thumbnail_config: {
-        value: elastictranscoderPipelineThumbnailConfigToHclTerraform(this._thumbnailConfig.internalValue),
+        value: elastictranscoderPipelineContentConfigToHclTerraform(this._thumbnailConfig.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ElastictranscoderPipelineThumbnailConfigList",
+        storageClassType: "ElastictranscoderPipelineContentConfigList",
       },
       thumbnail_config_permissions: {
-        value: cdktn.listMapperHcl(elastictranscoderPipelineThumbnailConfigPermissionsToHclTerraform, true)(this._thumbnailConfigPermissions.internalValue),
+        value: cdktn.listMapperHcl(elastictranscoderPipelineContentConfigPermissionsToHclTerraform, true)(this._thumbnailConfigPermissions.internalValue),
         isBlock: true,
         type: "set",
-        storageClassType: "ElastictranscoderPipelineThumbnailConfigPermissionsList",
+        storageClassType: "ElastictranscoderPipelineContentConfigPermissionsList",
       },
     };
 

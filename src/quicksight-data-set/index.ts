@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,104 +13,104 @@ import * as cdktn from 'cdktn';
 
 export interface QuicksightDataSetConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#aws_account_id QuicksightDataSet#aws_account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#aws_account_id QuicksightDataSet#aws_account_id}
   */
   readonly awsAccountId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#data_set_id QuicksightDataSet#data_set_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#data_set_id QuicksightDataSet#data_set_id}
   */
   readonly dataSetId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#id QuicksightDataSet#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#id QuicksightDataSet#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#import_mode QuicksightDataSet#import_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#import_mode QuicksightDataSet#import_mode}
   */
   readonly importMode: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#name QuicksightDataSet#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#name QuicksightDataSet#name}
   */
   readonly name: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#region QuicksightDataSet#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#region QuicksightDataSet#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#tags QuicksightDataSet#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#tags QuicksightDataSet#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#tags_all QuicksightDataSet#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#tags_all QuicksightDataSet#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#use_as QuicksightDataSet#use_as}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#use_as QuicksightDataSet#use_as}
   */
   readonly useAs?: string;
   /**
   * column_groups block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#column_groups QuicksightDataSet#column_groups}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#column_groups QuicksightDataSet#column_groups}
   */
   readonly columnGroups?: QuicksightDataSetColumnGroups[] | cdktn.IResolvable;
   /**
   * column_level_permission_rules block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#column_level_permission_rules QuicksightDataSet#column_level_permission_rules}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#column_level_permission_rules QuicksightDataSet#column_level_permission_rules}
   */
   readonly columnLevelPermissionRules?: QuicksightDataSetColumnLevelPermissionRules[] | cdktn.IResolvable;
   /**
   * data_set_usage_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#data_set_usage_configuration QuicksightDataSet#data_set_usage_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#data_set_usage_configuration QuicksightDataSet#data_set_usage_configuration}
   */
   readonly dataSetUsageConfiguration?: QuicksightDataSetDataSetUsageConfiguration;
   /**
   * field_folders block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#field_folders QuicksightDataSet#field_folders}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#field_folders QuicksightDataSet#field_folders}
   */
   readonly fieldFolders?: QuicksightDataSetFieldFolders[] | cdktn.IResolvable;
   /**
   * logical_table_map block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#logical_table_map QuicksightDataSet#logical_table_map}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#logical_table_map QuicksightDataSet#logical_table_map}
   */
   readonly logicalTableMap?: QuicksightDataSetLogicalTableMap[] | cdktn.IResolvable;
   /**
   * permissions block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#permissions QuicksightDataSet#permissions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#permissions QuicksightDataSet#permissions}
   */
   readonly permissions?: QuicksightDataSetPermissions[] | cdktn.IResolvable;
   /**
   * physical_table_map block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#physical_table_map QuicksightDataSet#physical_table_map}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#physical_table_map QuicksightDataSet#physical_table_map}
   */
   readonly physicalTableMap?: QuicksightDataSetPhysicalTableMap[] | cdktn.IResolvable;
   /**
   * refresh_properties block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#refresh_properties QuicksightDataSet#refresh_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#refresh_properties QuicksightDataSet#refresh_properties}
   */
   readonly refreshProperties?: QuicksightDataSetRefreshProperties;
   /**
   * row_level_permission_data_set block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#row_level_permission_data_set QuicksightDataSet#row_level_permission_data_set}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#row_level_permission_data_set QuicksightDataSet#row_level_permission_data_set}
   */
   readonly rowLevelPermissionDataSet?: QuicksightDataSetRowLevelPermissionDataSet;
   /**
   * row_level_permission_tag_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#row_level_permission_tag_configuration QuicksightDataSet#row_level_permission_tag_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#row_level_permission_tag_configuration QuicksightDataSet#row_level_permission_tag_configuration}
   */
   readonly rowLevelPermissionTagConfiguration?: QuicksightDataSetRowLevelPermissionTagConfiguration;
 }
@@ -201,15 +201,15 @@ export class QuicksightDataSetOutputColumnsList extends cdktn.ComplexList {
 }
 export interface QuicksightDataSetColumnGroupsGeoSpatialColumnGroup {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#columns QuicksightDataSet#columns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#columns QuicksightDataSet#columns}
   */
   readonly columns: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#country_code QuicksightDataSet#country_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#country_code QuicksightDataSet#country_code}
   */
   readonly countryCode: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#name QuicksightDataSet#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#name QuicksightDataSet#name}
   */
   readonly name: string;
 }
@@ -344,7 +344,7 @@ export interface QuicksightDataSetColumnGroups {
   /**
   * geo_spatial_column_group block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#geo_spatial_column_group QuicksightDataSet#geo_spatial_column_group}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#geo_spatial_column_group QuicksightDataSet#geo_spatial_column_group}
   */
   readonly geoSpatialColumnGroup?: QuicksightDataSetColumnGroupsGeoSpatialColumnGroup;
 }
@@ -460,11 +460,11 @@ export class QuicksightDataSetColumnGroupsList extends cdktn.ComplexList {
 }
 export interface QuicksightDataSetColumnLevelPermissionRules {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#column_names QuicksightDataSet#column_names}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#column_names QuicksightDataSet#column_names}
   */
   readonly columnNames?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#principals QuicksightDataSet#principals}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#principals QuicksightDataSet#principals}
   */
   readonly principals?: string[];
 }
@@ -609,11 +609,11 @@ export class QuicksightDataSetColumnLevelPermissionRulesList extends cdktn.Compl
 }
 export interface QuicksightDataSetDataSetUsageConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#disable_use_as_direct_query_source QuicksightDataSet#disable_use_as_direct_query_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#disable_use_as_direct_query_source QuicksightDataSet#disable_use_as_direct_query_source}
   */
   readonly disableUseAsDirectQuerySource?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#disable_use_as_imported_source QuicksightDataSet#disable_use_as_imported_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#disable_use_as_imported_source QuicksightDataSet#disable_use_as_imported_source}
   */
   readonly disableUseAsImportedSource?: boolean | cdktn.IResolvable;
 }
@@ -726,15 +726,15 @@ export class QuicksightDataSetDataSetUsageConfigurationOutputReference extends c
 }
 export interface QuicksightDataSetFieldFolders {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#columns QuicksightDataSet#columns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#columns QuicksightDataSet#columns}
   */
   readonly columns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#description QuicksightDataSet#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#description QuicksightDataSet#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#field_folders_id QuicksightDataSet#field_folders_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#field_folders_id QuicksightDataSet#field_folders_id}
   */
   readonly fieldFoldersId: string;
 }
@@ -905,15 +905,15 @@ export class QuicksightDataSetFieldFoldersList extends cdktn.ComplexList {
 }
 export interface QuicksightDataSetLogicalTableMapDataTransformsCastColumnTypeOperation {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#column_name QuicksightDataSet#column_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#column_name QuicksightDataSet#column_name}
   */
   readonly columnName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#format QuicksightDataSet#format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#format QuicksightDataSet#format}
   */
   readonly format?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#new_column_type QuicksightDataSet#new_column_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#new_column_type QuicksightDataSet#new_column_type}
   */
   readonly newColumnType: string;
 }
@@ -1049,15 +1049,15 @@ export class QuicksightDataSetLogicalTableMapDataTransformsCastColumnTypeOperati
 }
 export interface QuicksightDataSetLogicalTableMapDataTransformsCreateColumnsOperationColumns {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#column_id QuicksightDataSet#column_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#column_id QuicksightDataSet#column_id}
   */
   readonly columnId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#column_name QuicksightDataSet#column_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#column_name QuicksightDataSet#column_name}
   */
   readonly columnName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#expression QuicksightDataSet#expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#expression QuicksightDataSet#expression}
   */
   readonly expression: string;
 }
@@ -1224,7 +1224,7 @@ export interface QuicksightDataSetLogicalTableMapDataTransformsCreateColumnsOper
   /**
   * columns block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#columns QuicksightDataSet#columns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#columns QuicksightDataSet#columns}
   */
   readonly columns: QuicksightDataSetLogicalTableMapDataTransformsCreateColumnsOperationColumns[] | cdktn.IResolvable;
 }
@@ -1305,7 +1305,7 @@ export class QuicksightDataSetLogicalTableMapDataTransformsCreateColumnsOperatio
 }
 export interface QuicksightDataSetLogicalTableMapDataTransformsFilterOperation {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#condition_expression QuicksightDataSet#condition_expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#condition_expression QuicksightDataSet#condition_expression}
   */
   readonly conditionExpression: string;
 }
@@ -1386,7 +1386,7 @@ export class QuicksightDataSetLogicalTableMapDataTransformsFilterOperationOutput
 }
 export interface QuicksightDataSetLogicalTableMapDataTransformsProjectOperation {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#projected_columns QuicksightDataSet#projected_columns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#projected_columns QuicksightDataSet#projected_columns}
   */
   readonly projectedColumns: string[];
 }
@@ -1467,11 +1467,11 @@ export class QuicksightDataSetLogicalTableMapDataTransformsProjectOperationOutpu
 }
 export interface QuicksightDataSetLogicalTableMapDataTransformsRenameColumnOperation {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#column_name QuicksightDataSet#column_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#column_name QuicksightDataSet#column_name}
   */
   readonly columnName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#new_column_name QuicksightDataSet#new_column_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#new_column_name QuicksightDataSet#new_column_name}
   */
   readonly newColumnName: string;
 }
@@ -1578,7 +1578,7 @@ export class QuicksightDataSetLogicalTableMapDataTransformsRenameColumnOperation
 }
 export interface QuicksightDataSetLogicalTableMapDataTransformsTagColumnOperationTagsColumnDescription {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#text QuicksightDataSet#text}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#text QuicksightDataSet#text}
   */
   readonly text?: string;
 }
@@ -1662,13 +1662,13 @@ export class QuicksightDataSetLogicalTableMapDataTransformsTagColumnOperationTag
 }
 export interface QuicksightDataSetLogicalTableMapDataTransformsTagColumnOperationTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#column_geographic_role QuicksightDataSet#column_geographic_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#column_geographic_role QuicksightDataSet#column_geographic_role}
   */
   readonly columnGeographicRole?: string;
   /**
   * column_description block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#column_description QuicksightDataSet#column_description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#column_description QuicksightDataSet#column_description}
   */
   readonly columnDescription?: QuicksightDataSetLogicalTableMapDataTransformsTagColumnOperationTagsColumnDescription;
 }
@@ -1813,13 +1813,13 @@ export class QuicksightDataSetLogicalTableMapDataTransformsTagColumnOperationTag
 }
 export interface QuicksightDataSetLogicalTableMapDataTransformsTagColumnOperation {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#column_name QuicksightDataSet#column_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#column_name QuicksightDataSet#column_name}
   */
   readonly columnName: string;
   /**
   * tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#tags QuicksightDataSet#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#tags QuicksightDataSet#tags}
   */
   readonly tags: QuicksightDataSetLogicalTableMapDataTransformsTagColumnOperationTags[] | cdktn.IResolvable;
 }
@@ -1926,11 +1926,11 @@ export class QuicksightDataSetLogicalTableMapDataTransformsTagColumnOperationOut
 }
 export interface QuicksightDataSetLogicalTableMapDataTransformsUntagColumnOperation {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#column_name QuicksightDataSet#column_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#column_name QuicksightDataSet#column_name}
   */
   readonly columnName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#tag_names QuicksightDataSet#tag_names}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#tag_names QuicksightDataSet#tag_names}
   */
   readonly tagNames: string[];
 }
@@ -2039,43 +2039,43 @@ export interface QuicksightDataSetLogicalTableMapDataTransforms {
   /**
   * cast_column_type_operation block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#cast_column_type_operation QuicksightDataSet#cast_column_type_operation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#cast_column_type_operation QuicksightDataSet#cast_column_type_operation}
   */
   readonly castColumnTypeOperation?: QuicksightDataSetLogicalTableMapDataTransformsCastColumnTypeOperation;
   /**
   * create_columns_operation block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#create_columns_operation QuicksightDataSet#create_columns_operation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#create_columns_operation QuicksightDataSet#create_columns_operation}
   */
   readonly createColumnsOperation?: QuicksightDataSetLogicalTableMapDataTransformsCreateColumnsOperation;
   /**
   * filter_operation block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#filter_operation QuicksightDataSet#filter_operation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#filter_operation QuicksightDataSet#filter_operation}
   */
   readonly filterOperation?: QuicksightDataSetLogicalTableMapDataTransformsFilterOperation;
   /**
   * project_operation block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#project_operation QuicksightDataSet#project_operation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#project_operation QuicksightDataSet#project_operation}
   */
   readonly projectOperation?: QuicksightDataSetLogicalTableMapDataTransformsProjectOperation;
   /**
   * rename_column_operation block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#rename_column_operation QuicksightDataSet#rename_column_operation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#rename_column_operation QuicksightDataSet#rename_column_operation}
   */
   readonly renameColumnOperation?: QuicksightDataSetLogicalTableMapDataTransformsRenameColumnOperation;
   /**
   * tag_column_operation block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#tag_column_operation QuicksightDataSet#tag_column_operation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#tag_column_operation QuicksightDataSet#tag_column_operation}
   */
   readonly tagColumnOperation?: QuicksightDataSetLogicalTableMapDataTransformsTagColumnOperation;
   /**
   * untag_column_operation block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#untag_column_operation QuicksightDataSet#untag_column_operation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#untag_column_operation QuicksightDataSet#untag_column_operation}
   */
   readonly untagColumnOperation?: QuicksightDataSetLogicalTableMapDataTransformsUntagColumnOperation;
 }
@@ -2365,7 +2365,7 @@ export class QuicksightDataSetLogicalTableMapDataTransformsList extends cdktn.Co
 }
 export interface QuicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyProperties {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#unique_key QuicksightDataSet#unique_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#unique_key QuicksightDataSet#unique_key}
   */
   readonly uniqueKey?: boolean | cdktn.IResolvable;
 }
@@ -2449,115 +2449,45 @@ export class QuicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyPro
 }
 export interface QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyProperties {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#unique_key QuicksightDataSet#unique_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#unique_key QuicksightDataSet#unique_key}
   */
   readonly uniqueKey?: boolean | cdktn.IResolvable;
 }
 
-export function quicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyPropertiesToTerraform(struct?: QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyPropertiesOutputReference | QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    unique_key: cdktn.booleanToTerraform(struct!.uniqueKey),
-  }
+export function quicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyPropertiesToTerraform(struct?: QuicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyPropertiesOutputReference | QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyProperties): any {
+  return quicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyPropertiesToTerraform(struct);
 }
 
-
-export function quicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyPropertiesToHclTerraform(struct?: QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyPropertiesOutputReference | QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    unique_key: {
-      value: cdktn.booleanToHclTerraform(struct!.uniqueKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyProperties | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._uniqueKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uniqueKey = this._uniqueKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyProperties | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._uniqueKey = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._uniqueKey = value.uniqueKey;
-    }
-  }
-
-  // unique_key - computed: true, optional: true, required: false
-  private _uniqueKey?: boolean | cdktn.IResolvable; 
-  public get uniqueKey() {
-    return this.getBooleanAttribute('unique_key');
-  }
-  public set uniqueKey(value: boolean | cdktn.IResolvable) {
-    this._uniqueKey = value;
-  }
-  public resetUniqueKey() {
-    this._uniqueKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uniqueKeyInput() {
-    return this._uniqueKey;
-  }
+export function quicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyPropertiesToHclTerraform(struct?: QuicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyPropertiesOutputReference | QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyProperties): any {
+  return quicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyPropertiesToHclTerraform(struct);
 }
 export interface QuicksightDataSetLogicalTableMapSourceJoinInstruction {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#left_operand QuicksightDataSet#left_operand}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#left_operand QuicksightDataSet#left_operand}
   */
   readonly leftOperand: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#on_clause QuicksightDataSet#on_clause}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#on_clause QuicksightDataSet#on_clause}
   */
   readonly onClause: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#right_operand QuicksightDataSet#right_operand}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#right_operand QuicksightDataSet#right_operand}
   */
   readonly rightOperand: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#type QuicksightDataSet#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#type QuicksightDataSet#type}
   */
   readonly type: string;
   /**
   * left_join_key_properties block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#left_join_key_properties QuicksightDataSet#left_join_key_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#left_join_key_properties QuicksightDataSet#left_join_key_properties}
   */
   readonly leftJoinKeyProperties?: QuicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyProperties;
   /**
   * right_join_key_properties block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#right_join_key_properties QuicksightDataSet#right_join_key_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#right_join_key_properties QuicksightDataSet#right_join_key_properties}
   */
   readonly rightJoinKeyProperties?: QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyProperties;
 }
@@ -2573,7 +2503,7 @@ export function quicksightDataSetLogicalTableMapSourceJoinInstructionToTerraform
     right_operand: cdktn.stringToTerraform(struct!.rightOperand),
     type: cdktn.stringToTerraform(struct!.type),
     left_join_key_properties: quicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyPropertiesToTerraform(struct!.leftJoinKeyProperties),
-    right_join_key_properties: quicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyPropertiesToTerraform(struct!.rightJoinKeyProperties),
+    right_join_key_properties: quicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyPropertiesToTerraform(struct!.rightJoinKeyProperties),
   }
 }
 
@@ -2615,10 +2545,10 @@ export function quicksightDataSetLogicalTableMapSourceJoinInstructionToHclTerraf
       storageClassType: "QuicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyPropertiesList",
     },
     right_join_key_properties: {
-      value: quicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyPropertiesToHclTerraform(struct!.rightJoinKeyProperties),
+      value: quicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyPropertiesToHclTerraform(struct!.rightJoinKeyProperties),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyPropertiesList",
+      storageClassType: "QuicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyPropertiesList",
     },
   };
 
@@ -2757,7 +2687,7 @@ export class QuicksightDataSetLogicalTableMapSourceJoinInstructionOutputReferenc
   }
 
   // right_join_key_properties - computed: false, optional: true, required: false
-  private _rightJoinKeyProperties = new QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyPropertiesOutputReference(this, "right_join_key_properties");
+  private _rightJoinKeyProperties = new QuicksightDataSetLogicalTableMapSourceJoinInstructionLeftJoinKeyPropertiesOutputReference(this, "right_join_key_properties");
   public get rightJoinKeyProperties() {
     return this._rightJoinKeyProperties;
   }
@@ -2768,23 +2698,23 @@ export class QuicksightDataSetLogicalTableMapSourceJoinInstructionOutputReferenc
     this._rightJoinKeyProperties.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rightJoinKeyPropertiesInput() {
+  public get rightJoinKeyPropertiesInput(): QuicksightDataSetLogicalTableMapSourceJoinInstructionRightJoinKeyProperties | undefined {
     return this._rightJoinKeyProperties.internalValue;
   }
 }
 export interface QuicksightDataSetLogicalTableMapSource {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#data_set_arn QuicksightDataSet#data_set_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#data_set_arn QuicksightDataSet#data_set_arn}
   */
   readonly dataSetArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#physical_table_id QuicksightDataSet#physical_table_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#physical_table_id QuicksightDataSet#physical_table_id}
   */
   readonly physicalTableId?: string;
   /**
   * join_instruction block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#join_instruction QuicksightDataSet#join_instruction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#join_instruction QuicksightDataSet#join_instruction}
   */
   readonly joinInstruction?: QuicksightDataSetLogicalTableMapSourceJoinInstruction;
 }
@@ -2926,23 +2856,23 @@ export class QuicksightDataSetLogicalTableMapSourceOutputReference extends cdktn
 }
 export interface QuicksightDataSetLogicalTableMap {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#alias QuicksightDataSet#alias}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#alias QuicksightDataSet#alias}
   */
   readonly alias: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#logical_table_map_id QuicksightDataSet#logical_table_map_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#logical_table_map_id QuicksightDataSet#logical_table_map_id}
   */
   readonly logicalTableMapId: string;
   /**
   * data_transforms block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#data_transforms QuicksightDataSet#data_transforms}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#data_transforms QuicksightDataSet#data_transforms}
   */
   readonly dataTransforms?: QuicksightDataSetLogicalTableMapDataTransforms[] | cdktn.IResolvable;
   /**
   * source block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#source QuicksightDataSet#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#source QuicksightDataSet#source}
   */
   readonly source: QuicksightDataSetLogicalTableMapSource;
 }
@@ -3136,11 +3066,11 @@ export class QuicksightDataSetLogicalTableMapList extends cdktn.ComplexList {
 }
 export interface QuicksightDataSetPermissions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#actions QuicksightDataSet#actions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#actions QuicksightDataSet#actions}
   */
   readonly actions: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#principal QuicksightDataSet#principal}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#principal QuicksightDataSet#principal}
   */
   readonly principal: string;
 }
@@ -3279,11 +3209,11 @@ export class QuicksightDataSetPermissionsList extends cdktn.ComplexList {
 }
 export interface QuicksightDataSetPhysicalTableMapCustomSqlColumns {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#name QuicksightDataSet#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#name QuicksightDataSet#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#type QuicksightDataSet#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#type QuicksightDataSet#type}
   */
   readonly type: string;
 }
@@ -3422,21 +3352,21 @@ export class QuicksightDataSetPhysicalTableMapCustomSqlColumnsList extends cdktn
 }
 export interface QuicksightDataSetPhysicalTableMapCustomSql {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#data_source_arn QuicksightDataSet#data_source_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#data_source_arn QuicksightDataSet#data_source_arn}
   */
   readonly dataSourceArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#name QuicksightDataSet#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#name QuicksightDataSet#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#sql_query QuicksightDataSet#sql_query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#sql_query QuicksightDataSet#sql_query}
   */
   readonly sqlQuery: string;
   /**
   * columns block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#columns QuicksightDataSet#columns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#columns QuicksightDataSet#columns}
   */
   readonly columns?: QuicksightDataSetPhysicalTableMapCustomSqlColumns[] | cdktn.IResolvable;
 }
@@ -3598,168 +3528,43 @@ export class QuicksightDataSetPhysicalTableMapCustomSqlOutputReference extends c
 }
 export interface QuicksightDataSetPhysicalTableMapRelationalTableInputColumns {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#name QuicksightDataSet#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#name QuicksightDataSet#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#type QuicksightDataSet#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#type QuicksightDataSet#type}
   */
   readonly type: string;
 }
 
 export function quicksightDataSetPhysicalTableMapRelationalTableInputColumnsToTerraform(struct?: QuicksightDataSetPhysicalTableMapRelationalTableInputColumns | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return quicksightDataSetPhysicalTableMapCustomSqlColumnsToTerraform(struct);
 }
-
 
 export function quicksightDataSetPhysicalTableMapRelationalTableInputColumnsToHclTerraform(struct?: QuicksightDataSetPhysicalTableMapRelationalTableInputColumns | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSetPhysicalTableMapRelationalTableInputColumnsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): QuicksightDataSetPhysicalTableMapRelationalTableInputColumns | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSetPhysicalTableMapRelationalTableInputColumns | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._type = value.type;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class QuicksightDataSetPhysicalTableMapRelationalTableInputColumnsList extends cdktn.ComplexList {
-  public internalValue? : QuicksightDataSetPhysicalTableMapRelationalTableInputColumns[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): QuicksightDataSetPhysicalTableMapRelationalTableInputColumnsOutputReference {
-    return new QuicksightDataSetPhysicalTableMapRelationalTableInputColumnsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return quicksightDataSetPhysicalTableMapCustomSqlColumnsToHclTerraform(struct);
 }
 export interface QuicksightDataSetPhysicalTableMapRelationalTable {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#catalog QuicksightDataSet#catalog}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#catalog QuicksightDataSet#catalog}
   */
   readonly catalog?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#data_source_arn QuicksightDataSet#data_source_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#data_source_arn QuicksightDataSet#data_source_arn}
   */
   readonly dataSourceArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#name QuicksightDataSet#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#name QuicksightDataSet#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#schema QuicksightDataSet#schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#schema QuicksightDataSet#schema}
   */
   readonly schema?: string;
   /**
   * input_columns block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#input_columns QuicksightDataSet#input_columns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#input_columns QuicksightDataSet#input_columns}
   */
   readonly inputColumns: QuicksightDataSetPhysicalTableMapRelationalTableInputColumns[] | cdktn.IResolvable;
 }
@@ -3774,7 +3579,7 @@ export function quicksightDataSetPhysicalTableMapRelationalTableToTerraform(stru
     data_source_arn: cdktn.stringToTerraform(struct!.dataSourceArn),
     name: cdktn.stringToTerraform(struct!.name),
     schema: cdktn.stringToTerraform(struct!.schema),
-    input_columns: cdktn.listMapper(quicksightDataSetPhysicalTableMapRelationalTableInputColumnsToTerraform, true)(struct!.inputColumns),
+    input_columns: cdktn.listMapper(quicksightDataSetPhysicalTableMapCustomSqlColumnsToTerraform, true)(struct!.inputColumns),
   }
 }
 
@@ -3810,10 +3615,10 @@ export function quicksightDataSetPhysicalTableMapRelationalTableToHclTerraform(s
       storageClassType: "string",
     },
     input_columns: {
-      value: cdktn.listMapperHcl(quicksightDataSetPhysicalTableMapRelationalTableInputColumnsToHclTerraform, true)(struct!.inputColumns),
+      value: cdktn.listMapperHcl(quicksightDataSetPhysicalTableMapCustomSqlColumnsToHclTerraform, true)(struct!.inputColumns),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDataSetPhysicalTableMapRelationalTableInputColumnsList",
+      storageClassType: "QuicksightDataSetPhysicalTableMapCustomSqlColumnsList",
     },
   };
 
@@ -3936,7 +3741,7 @@ export class QuicksightDataSetPhysicalTableMapRelationalTableOutputReference ext
   }
 
   // input_columns - computed: false, optional: false, required: true
-  private _inputColumns = new QuicksightDataSetPhysicalTableMapRelationalTableInputColumnsList(this, "input_columns", false);
+  private _inputColumns = new QuicksightDataSetPhysicalTableMapCustomSqlColumnsList(this, "input_columns", false);
   public get inputColumns() {
     return this._inputColumns;
   }
@@ -3944,172 +3749,47 @@ export class QuicksightDataSetPhysicalTableMapRelationalTableOutputReference ext
     this._inputColumns.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get inputColumnsInput() {
+  public get inputColumnsInput(): QuicksightDataSetPhysicalTableMapRelationalTableInputColumns[] | cdktn.IResolvable | undefined {
     return this._inputColumns.internalValue;
   }
 }
 export interface QuicksightDataSetPhysicalTableMapS3SourceInputColumns {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#name QuicksightDataSet#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#name QuicksightDataSet#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#type QuicksightDataSet#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#type QuicksightDataSet#type}
   */
   readonly type: string;
 }
 
 export function quicksightDataSetPhysicalTableMapS3SourceInputColumnsToTerraform(struct?: QuicksightDataSetPhysicalTableMapS3SourceInputColumns | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return quicksightDataSetPhysicalTableMapCustomSqlColumnsToTerraform(struct);
 }
-
 
 export function quicksightDataSetPhysicalTableMapS3SourceInputColumnsToHclTerraform(struct?: QuicksightDataSetPhysicalTableMapS3SourceInputColumns | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSetPhysicalTableMapS3SourceInputColumnsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): QuicksightDataSetPhysicalTableMapS3SourceInputColumns | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSetPhysicalTableMapS3SourceInputColumns | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._type = value.type;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class QuicksightDataSetPhysicalTableMapS3SourceInputColumnsList extends cdktn.ComplexList {
-  public internalValue? : QuicksightDataSetPhysicalTableMapS3SourceInputColumns[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): QuicksightDataSetPhysicalTableMapS3SourceInputColumnsOutputReference {
-    return new QuicksightDataSetPhysicalTableMapS3SourceInputColumnsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return quicksightDataSetPhysicalTableMapCustomSqlColumnsToHclTerraform(struct);
 }
 export interface QuicksightDataSetPhysicalTableMapS3SourceUploadSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#contains_header QuicksightDataSet#contains_header}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#contains_header QuicksightDataSet#contains_header}
   */
   readonly containsHeader?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#delimiter QuicksightDataSet#delimiter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#delimiter QuicksightDataSet#delimiter}
   */
   readonly delimiter?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#format QuicksightDataSet#format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#format QuicksightDataSet#format}
   */
   readonly format?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#start_from_row QuicksightDataSet#start_from_row}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#start_from_row QuicksightDataSet#start_from_row}
   */
   readonly startFromRow?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#text_qualifier QuicksightDataSet#text_qualifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#text_qualifier QuicksightDataSet#text_qualifier}
   */
   readonly textQualifier?: string;
 }
@@ -4309,19 +3989,19 @@ export class QuicksightDataSetPhysicalTableMapS3SourceUploadSettingsOutputRefere
 }
 export interface QuicksightDataSetPhysicalTableMapS3Source {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#data_source_arn QuicksightDataSet#data_source_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#data_source_arn QuicksightDataSet#data_source_arn}
   */
   readonly dataSourceArn: string;
   /**
   * input_columns block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#input_columns QuicksightDataSet#input_columns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#input_columns QuicksightDataSet#input_columns}
   */
   readonly inputColumns: QuicksightDataSetPhysicalTableMapS3SourceInputColumns[] | cdktn.IResolvable;
   /**
   * upload_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#upload_settings QuicksightDataSet#upload_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#upload_settings QuicksightDataSet#upload_settings}
   */
   readonly uploadSettings: QuicksightDataSetPhysicalTableMapS3SourceUploadSettings;
 }
@@ -4333,7 +4013,7 @@ export function quicksightDataSetPhysicalTableMapS3SourceToTerraform(struct?: Qu
   }
   return {
     data_source_arn: cdktn.stringToTerraform(struct!.dataSourceArn),
-    input_columns: cdktn.listMapper(quicksightDataSetPhysicalTableMapS3SourceInputColumnsToTerraform, true)(struct!.inputColumns),
+    input_columns: cdktn.listMapper(quicksightDataSetPhysicalTableMapCustomSqlColumnsToTerraform, true)(struct!.inputColumns),
     upload_settings: quicksightDataSetPhysicalTableMapS3SourceUploadSettingsToTerraform(struct!.uploadSettings),
   }
 }
@@ -4352,10 +4032,10 @@ export function quicksightDataSetPhysicalTableMapS3SourceToHclTerraform(struct?:
       storageClassType: "string",
     },
     input_columns: {
-      value: cdktn.listMapperHcl(quicksightDataSetPhysicalTableMapS3SourceInputColumnsToHclTerraform, true)(struct!.inputColumns),
+      value: cdktn.listMapperHcl(quicksightDataSetPhysicalTableMapCustomSqlColumnsToHclTerraform, true)(struct!.inputColumns),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDataSetPhysicalTableMapS3SourceInputColumnsList",
+      storageClassType: "QuicksightDataSetPhysicalTableMapCustomSqlColumnsList",
     },
     upload_settings: {
       value: quicksightDataSetPhysicalTableMapS3SourceUploadSettingsToHclTerraform(struct!.uploadSettings),
@@ -4427,7 +4107,7 @@ export class QuicksightDataSetPhysicalTableMapS3SourceOutputReference extends cd
   }
 
   // input_columns - computed: false, optional: false, required: true
-  private _inputColumns = new QuicksightDataSetPhysicalTableMapS3SourceInputColumnsList(this, "input_columns", false);
+  private _inputColumns = new QuicksightDataSetPhysicalTableMapCustomSqlColumnsList(this, "input_columns", false);
   public get inputColumns() {
     return this._inputColumns;
   }
@@ -4435,7 +4115,7 @@ export class QuicksightDataSetPhysicalTableMapS3SourceOutputReference extends cd
     this._inputColumns.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get inputColumnsInput() {
+  public get inputColumnsInput(): QuicksightDataSetPhysicalTableMapS3SourceInputColumns[] | cdktn.IResolvable | undefined {
     return this._inputColumns.internalValue;
   }
 
@@ -4454,25 +4134,25 @@ export class QuicksightDataSetPhysicalTableMapS3SourceOutputReference extends cd
 }
 export interface QuicksightDataSetPhysicalTableMap {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#physical_table_map_id QuicksightDataSet#physical_table_map_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#physical_table_map_id QuicksightDataSet#physical_table_map_id}
   */
   readonly physicalTableMapId: string;
   /**
   * custom_sql block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#custom_sql QuicksightDataSet#custom_sql}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#custom_sql QuicksightDataSet#custom_sql}
   */
   readonly customSql?: QuicksightDataSetPhysicalTableMapCustomSql;
   /**
   * relational_table block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#relational_table QuicksightDataSet#relational_table}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#relational_table QuicksightDataSet#relational_table}
   */
   readonly relationalTable?: QuicksightDataSetPhysicalTableMapRelationalTable;
   /**
   * s3_source block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#s3_source QuicksightDataSet#s3_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#s3_source QuicksightDataSet#s3_source}
   */
   readonly s3Source?: QuicksightDataSetPhysicalTableMapS3Source;
 }
@@ -4672,15 +4352,15 @@ export class QuicksightDataSetPhysicalTableMapList extends cdktn.ComplexList {
 }
 export interface QuicksightDataSetRefreshPropertiesRefreshConfigurationIncrementalRefreshLookbackWindow {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#column_name QuicksightDataSet#column_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#column_name QuicksightDataSet#column_name}
   */
   readonly columnName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#size QuicksightDataSet#size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#size QuicksightDataSet#size}
   */
   readonly size: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#size_unit QuicksightDataSet#size_unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#size_unit QuicksightDataSet#size_unit}
   */
   readonly sizeUnit: string;
 }
@@ -4815,7 +4495,7 @@ export interface QuicksightDataSetRefreshPropertiesRefreshConfigurationIncrement
   /**
   * lookback_window block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#lookback_window QuicksightDataSet#lookback_window}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#lookback_window QuicksightDataSet#lookback_window}
   */
   readonly lookbackWindow: QuicksightDataSetRefreshPropertiesRefreshConfigurationIncrementalRefreshLookbackWindow;
 }
@@ -4898,7 +4578,7 @@ export interface QuicksightDataSetRefreshPropertiesRefreshConfiguration {
   /**
   * incremental_refresh block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#incremental_refresh QuicksightDataSet#incremental_refresh}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#incremental_refresh QuicksightDataSet#incremental_refresh}
   */
   readonly incrementalRefresh: QuicksightDataSetRefreshPropertiesRefreshConfigurationIncrementalRefresh;
 }
@@ -4981,7 +4661,7 @@ export interface QuicksightDataSetRefreshProperties {
   /**
   * refresh_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#refresh_configuration QuicksightDataSet#refresh_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#refresh_configuration QuicksightDataSet#refresh_configuration}
   */
   readonly refreshConfiguration: QuicksightDataSetRefreshPropertiesRefreshConfiguration;
 }
@@ -5062,23 +4742,23 @@ export class QuicksightDataSetRefreshPropertiesOutputReference extends cdktn.Com
 }
 export interface QuicksightDataSetRowLevelPermissionDataSet {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#arn QuicksightDataSet#arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#arn QuicksightDataSet#arn}
   */
   readonly arn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#format_version QuicksightDataSet#format_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#format_version QuicksightDataSet#format_version}
   */
   readonly formatVersion?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#namespace QuicksightDataSet#namespace}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#namespace QuicksightDataSet#namespace}
   */
   readonly namespace?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#permission_policy QuicksightDataSet#permission_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#permission_policy QuicksightDataSet#permission_policy}
   */
   readonly permissionPolicy: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#status QuicksightDataSet#status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#status QuicksightDataSet#status}
   */
   readonly status?: string;
 }
@@ -5272,19 +4952,19 @@ export class QuicksightDataSetRowLevelPermissionDataSetOutputReference extends c
 }
 export interface QuicksightDataSetRowLevelPermissionTagConfigurationTagRules {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#column_name QuicksightDataSet#column_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#column_name QuicksightDataSet#column_name}
   */
   readonly columnName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#match_all_value QuicksightDataSet#match_all_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#match_all_value QuicksightDataSet#match_all_value}
   */
   readonly matchAllValue?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#tag_key QuicksightDataSet#tag_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#tag_key QuicksightDataSet#tag_key}
   */
   readonly tagKey: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#tag_multi_value_delimiter QuicksightDataSet#tag_multi_value_delimiter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#tag_multi_value_delimiter QuicksightDataSet#tag_multi_value_delimiter}
   */
   readonly tagMultiValueDelimiter?: string;
 }
@@ -5481,13 +5161,13 @@ export class QuicksightDataSetRowLevelPermissionTagConfigurationTagRulesList ext
 }
 export interface QuicksightDataSetRowLevelPermissionTagConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#status QuicksightDataSet#status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#status QuicksightDataSet#status}
   */
   readonly status?: string;
   /**
   * tag_rules block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#tag_rules QuicksightDataSet#tag_rules}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#tag_rules QuicksightDataSet#tag_rules}
   */
   readonly tagRules: QuicksightDataSetRowLevelPermissionTagConfigurationTagRules[] | cdktn.IResolvable;
 }
@@ -5597,7 +5277,7 @@ export class QuicksightDataSetRowLevelPermissionTagConfigurationOutputReference 
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set aws_quicksight_data_set}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set aws_quicksight_data_set}
 */
 export class QuicksightDataSet extends cdktn.TerraformResource {
 
@@ -5613,7 +5293,7 @@ export class QuicksightDataSet extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a QuicksightDataSet resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the QuicksightDataSet to import
-  * @param importFromId The id of the existing QuicksightDataSet that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing QuicksightDataSet that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the QuicksightDataSet to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -5625,7 +5305,7 @@ export class QuicksightDataSet extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_set aws_quicksight_data_set} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_set aws_quicksight_data_set} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -5636,7 +5316,7 @@ export class QuicksightDataSet extends cdktn.TerraformResource {
       terraformResourceType: 'aws_quicksight_data_set',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

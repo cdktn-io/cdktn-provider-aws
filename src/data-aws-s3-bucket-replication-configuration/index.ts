@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/s3_bucket_replication_configuration
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/s3_bucket_replication_configuration
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,13 +13,13 @@ import * as cdktn from 'cdktn';
 
 export interface DataAwsS3BucketReplicationConfigurationConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/s3_bucket_replication_configuration#bucket DataAwsS3BucketReplicationConfiguration#bucket}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/s3_bucket_replication_configuration#bucket DataAwsS3BucketReplicationConfiguration#bucket}
   */
   readonly bucket: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/s3_bucket_replication_configuration#region DataAwsS3BucketReplicationConfiguration#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/s3_bucket_replication_configuration#region DataAwsS3BucketReplicationConfiguration#region}
   */
   readonly region?: string;
 }
@@ -252,76 +252,11 @@ export interface DataAwsS3BucketReplicationConfigurationRuleDestinationMetricsEv
 }
 
 export function dataAwsS3BucketReplicationConfigurationRuleDestinationMetricsEventThresholdToTerraform(struct?: DataAwsS3BucketReplicationConfigurationRuleDestinationMetricsEventThreshold): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsS3BucketReplicationConfigurationRuleDestinationReplicationTimeTimeToTerraform(struct);
 }
-
 
 export function dataAwsS3BucketReplicationConfigurationRuleDestinationMetricsEventThresholdToHclTerraform(struct?: DataAwsS3BucketReplicationConfigurationRuleDestinationMetricsEventThreshold): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsS3BucketReplicationConfigurationRuleDestinationMetricsEventThresholdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsS3BucketReplicationConfigurationRuleDestinationMetricsEventThreshold | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsS3BucketReplicationConfigurationRuleDestinationMetricsEventThreshold | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // minutes - computed: true, optional: false, required: false
-  public get minutes() {
-    return this.getNumberAttribute('minutes');
-  }
-}
-
-export class DataAwsS3BucketReplicationConfigurationRuleDestinationMetricsEventThresholdList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsS3BucketReplicationConfigurationRuleDestinationMetricsEventThresholdOutputReference {
-    return new DataAwsS3BucketReplicationConfigurationRuleDestinationMetricsEventThresholdOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsS3BucketReplicationConfigurationRuleDestinationReplicationTimeTimeToHclTerraform(struct);
 }
 export interface DataAwsS3BucketReplicationConfigurationRuleDestinationMetrics {
 }
@@ -375,7 +310,7 @@ export class DataAwsS3BucketReplicationConfigurationRuleDestinationMetricsOutput
   }
 
   // event_threshold - computed: true, optional: false, required: false
-  private _eventThreshold = new DataAwsS3BucketReplicationConfigurationRuleDestinationMetricsEventThresholdList(this, "event_threshold", false);
+  private _eventThreshold = new DataAwsS3BucketReplicationConfigurationRuleDestinationReplicationTimeTimeList(this, "event_threshold", false);
   public get eventThreshold() {
     return this._eventThreshold;
   }
@@ -673,156 +608,21 @@ export interface DataAwsS3BucketReplicationConfigurationRuleExistingObjectReplic
 }
 
 export function dataAwsS3BucketReplicationConfigurationRuleExistingObjectReplicationToTerraform(struct?: DataAwsS3BucketReplicationConfigurationRuleExistingObjectReplication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsS3BucketReplicationConfigurationRuleDeleteMarkerReplicationToTerraform(struct);
 }
-
 
 export function dataAwsS3BucketReplicationConfigurationRuleExistingObjectReplicationToHclTerraform(struct?: DataAwsS3BucketReplicationConfigurationRuleExistingObjectReplication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsS3BucketReplicationConfigurationRuleExistingObjectReplicationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsS3BucketReplicationConfigurationRuleExistingObjectReplication | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsS3BucketReplicationConfigurationRuleExistingObjectReplication | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // status - computed: true, optional: false, required: false
-  public get status() {
-    return this.getStringAttribute('status');
-  }
-}
-
-export class DataAwsS3BucketReplicationConfigurationRuleExistingObjectReplicationList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsS3BucketReplicationConfigurationRuleExistingObjectReplicationOutputReference {
-    return new DataAwsS3BucketReplicationConfigurationRuleExistingObjectReplicationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsS3BucketReplicationConfigurationRuleDeleteMarkerReplicationToHclTerraform(struct);
 }
 export interface DataAwsS3BucketReplicationConfigurationRuleFilterAndTag {
 }
 
 export function dataAwsS3BucketReplicationConfigurationRuleFilterAndTagToTerraform(struct?: DataAwsS3BucketReplicationConfigurationRuleFilterAndTag): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsS3BucketReplicationConfigurationRuleFilterTagToTerraform(struct);
 }
-
 
 export function dataAwsS3BucketReplicationConfigurationRuleFilterAndTagToHclTerraform(struct?: DataAwsS3BucketReplicationConfigurationRuleFilterAndTag): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsS3BucketReplicationConfigurationRuleFilterAndTagOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsS3BucketReplicationConfigurationRuleFilterAndTag | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsS3BucketReplicationConfigurationRuleFilterAndTag | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // key - computed: true, optional: false, required: false
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-}
-
-export class DataAwsS3BucketReplicationConfigurationRuleFilterAndTagList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsS3BucketReplicationConfigurationRuleFilterAndTagOutputReference {
-    return new DataAwsS3BucketReplicationConfigurationRuleFilterAndTagOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsS3BucketReplicationConfigurationRuleFilterTagToHclTerraform(struct);
 }
 export interface DataAwsS3BucketReplicationConfigurationRuleFilterAnd {
 }
@@ -881,7 +681,7 @@ export class DataAwsS3BucketReplicationConfigurationRuleFilterAndOutputReference
   }
 
   // tag - computed: true, optional: false, required: false
-  private _tag = new DataAwsS3BucketReplicationConfigurationRuleFilterAndTagList(this, "tag", false);
+  private _tag = new DataAwsS3BucketReplicationConfigurationRuleFilterTagList(this, "tag", false);
   public get tag() {
     return this._tag;
   }
@@ -1076,151 +876,21 @@ export interface DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCrite
 }
 
 export function dataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaReplicaModificationsToTerraform(struct?: DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaReplicaModifications): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsS3BucketReplicationConfigurationRuleDeleteMarkerReplicationToTerraform(struct);
 }
-
 
 export function dataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaReplicaModificationsToHclTerraform(struct?: DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaReplicaModifications): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaReplicaModificationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaReplicaModifications | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaReplicaModifications | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // status - computed: true, optional: false, required: false
-  public get status() {
-    return this.getStringAttribute('status');
-  }
-}
-
-export class DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaReplicaModificationsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaReplicaModificationsOutputReference {
-    return new DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaReplicaModificationsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsS3BucketReplicationConfigurationRuleDeleteMarkerReplicationToHclTerraform(struct);
 }
 export interface DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaSseKmsEncryptedObjects {
 }
 
 export function dataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaSseKmsEncryptedObjectsToTerraform(struct?: DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaSseKmsEncryptedObjects): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsS3BucketReplicationConfigurationRuleDeleteMarkerReplicationToTerraform(struct);
 }
-
 
 export function dataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaSseKmsEncryptedObjectsToHclTerraform(struct?: DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaSseKmsEncryptedObjects): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaSseKmsEncryptedObjects | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaSseKmsEncryptedObjects | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // status - computed: true, optional: false, required: false
-  public get status() {
-    return this.getStringAttribute('status');
-  }
-}
-
-export class DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaSseKmsEncryptedObjectsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference {
-    return new DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaSseKmsEncryptedObjectsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsS3BucketReplicationConfigurationRuleDeleteMarkerReplicationToHclTerraform(struct);
 }
 export interface DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteria {
 }
@@ -1274,13 +944,13 @@ export class DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaO
   }
 
   // replica_modifications - computed: true, optional: false, required: false
-  private _replicaModifications = new DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaReplicaModificationsList(this, "replica_modifications", false);
+  private _replicaModifications = new DataAwsS3BucketReplicationConfigurationRuleDeleteMarkerReplicationList(this, "replica_modifications", false);
   public get replicaModifications() {
     return this._replicaModifications;
   }
 
   // sse_kms_encrypted_objects - computed: true, optional: false, required: false
-  private _sseKmsEncryptedObjects = new DataAwsS3BucketReplicationConfigurationRuleSourceSelectionCriteriaSseKmsEncryptedObjectsList(this, "sse_kms_encrypted_objects", false);
+  private _sseKmsEncryptedObjects = new DataAwsS3BucketReplicationConfigurationRuleDeleteMarkerReplicationList(this, "sse_kms_encrypted_objects", false);
   public get sseKmsEncryptedObjects() {
     return this._sseKmsEncryptedObjects;
   }
@@ -1368,7 +1038,7 @@ export class DataAwsS3BucketReplicationConfigurationRuleOutputReference extends 
   }
 
   // existing_object_replication - computed: true, optional: false, required: false
-  private _existingObjectReplication = new DataAwsS3BucketReplicationConfigurationRuleExistingObjectReplicationList(this, "existing_object_replication", false);
+  private _existingObjectReplication = new DataAwsS3BucketReplicationConfigurationRuleDeleteMarkerReplicationList(this, "existing_object_replication", false);
   public get existingObjectReplication() {
     return this._existingObjectReplication;
   }
@@ -1426,7 +1096,7 @@ export class DataAwsS3BucketReplicationConfigurationRuleList extends cdktn.Compl
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/s3_bucket_replication_configuration aws_s3_bucket_replication_configuration}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/s3_bucket_replication_configuration aws_s3_bucket_replication_configuration}
 */
 export class DataAwsS3BucketReplicationConfiguration extends cdktn.TerraformDataSource {
 
@@ -1442,7 +1112,7 @@ export class DataAwsS3BucketReplicationConfiguration extends cdktn.TerraformData
   * Generates CDKTN code for importing a DataAwsS3BucketReplicationConfiguration resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataAwsS3BucketReplicationConfiguration to import
-  * @param importFromId The id of the existing DataAwsS3BucketReplicationConfiguration that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/s3_bucket_replication_configuration#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataAwsS3BucketReplicationConfiguration that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/s3_bucket_replication_configuration#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataAwsS3BucketReplicationConfiguration to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1454,7 +1124,7 @@ export class DataAwsS3BucketReplicationConfiguration extends cdktn.TerraformData
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/s3_bucket_replication_configuration aws_s3_bucket_replication_configuration} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/s3_bucket_replication_configuration aws_s3_bucket_replication_configuration} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1465,7 +1135,7 @@ export class DataAwsS3BucketReplicationConfiguration extends cdktn.TerraformData
       terraformResourceType: 'aws_s3_bucket_replication_configuration',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

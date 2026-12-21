@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,71 +13,71 @@ import * as cdktn from 'cdktn';
 
 export interface BedrockCustomModelConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#base_model_identifier BedrockCustomModel#base_model_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#base_model_identifier BedrockCustomModel#base_model_identifier}
   */
   readonly baseModelIdentifier: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#custom_model_kms_key_id BedrockCustomModel#custom_model_kms_key_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#custom_model_kms_key_id BedrockCustomModel#custom_model_kms_key_id}
   */
   readonly customModelKmsKeyId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#custom_model_name BedrockCustomModel#custom_model_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#custom_model_name BedrockCustomModel#custom_model_name}
   */
   readonly customModelName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#customization_type BedrockCustomModel#customization_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#customization_type BedrockCustomModel#customization_type}
   */
   readonly customizationType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#hyperparameters BedrockCustomModel#hyperparameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#hyperparameters BedrockCustomModel#hyperparameters}
   */
   readonly hyperparameters: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#job_name BedrockCustomModel#job_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#job_name BedrockCustomModel#job_name}
   */
   readonly jobName: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#region BedrockCustomModel#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#region BedrockCustomModel#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#role_arn BedrockCustomModel#role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#role_arn BedrockCustomModel#role_arn}
   */
   readonly roleArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#tags BedrockCustomModel#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#tags BedrockCustomModel#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * output_data_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#output_data_config BedrockCustomModel#output_data_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#output_data_config BedrockCustomModel#output_data_config}
   */
   readonly outputDataConfig?: BedrockCustomModelOutputDataConfig[] | cdktn.IResolvable;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#timeouts BedrockCustomModel#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#timeouts BedrockCustomModel#timeouts}
   */
   readonly timeouts?: BedrockCustomModelTimeouts;
   /**
   * training_data_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#training_data_config BedrockCustomModel#training_data_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#training_data_config BedrockCustomModel#training_data_config}
   */
   readonly trainingDataConfig?: BedrockCustomModelTrainingDataConfig[] | cdktn.IResolvable;
   /**
   * validation_data_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#validation_data_config BedrockCustomModel#validation_data_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#validation_data_config BedrockCustomModel#validation_data_config}
   */
   readonly validationDataConfig?: BedrockCustomModelValidationDataConfig[] | cdktn.IResolvable;
   /**
   * vpc_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#vpc_config BedrockCustomModel#vpc_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#vpc_config BedrockCustomModel#vpc_config}
   */
   readonly vpcConfig?: BedrockCustomModelVpcConfig[] | cdktn.IResolvable;
 }
@@ -233,7 +233,7 @@ export class BedrockCustomModelValidationMetricsList extends cdktn.ComplexList {
 }
 export interface BedrockCustomModelOutputDataConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#s3_uri BedrockCustomModel#s3_uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#s3_uri BedrockCustomModel#s3_uri}
   */
   readonly s3Uri: string;
 }
@@ -348,13 +348,13 @@ export interface BedrockCustomModelTimeouts {
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#create BedrockCustomModel#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#create BedrockCustomModel#create}
   */
   readonly create?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Setting a timeout for a Delete operation is only applicable if changes are saved into state before the destroy operation occurs.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#delete BedrockCustomModel#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#delete BedrockCustomModel#delete}
   */
   readonly delete?: string;
 }
@@ -477,235 +477,37 @@ export class BedrockCustomModelTimeoutsOutputReference extends cdktn.ComplexObje
 }
 export interface BedrockCustomModelTrainingDataConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#s3_uri BedrockCustomModel#s3_uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#s3_uri BedrockCustomModel#s3_uri}
   */
   readonly s3Uri: string;
 }
 
 export function bedrockCustomModelTrainingDataConfigToTerraform(struct?: BedrockCustomModelTrainingDataConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    s3_uri: cdktn.stringToTerraform(struct!.s3Uri),
-  }
+  return bedrockCustomModelOutputDataConfigToTerraform(struct);
 }
-
 
 export function bedrockCustomModelTrainingDataConfigToHclTerraform(struct?: BedrockCustomModelTrainingDataConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    s3_uri: {
-      value: cdktn.stringToHclTerraform(struct!.s3Uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockCustomModelTrainingDataConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockCustomModelTrainingDataConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._s3Uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3Uri = this._s3Uri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockCustomModelTrainingDataConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._s3Uri = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._s3Uri = value.s3Uri;
-    }
-  }
-
-  // s3_uri - computed: false, optional: false, required: true
-  private _s3Uri?: string; 
-  public get s3Uri() {
-    return this.getStringAttribute('s3_uri');
-  }
-  public set s3Uri(value: string) {
-    this._s3Uri = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3UriInput() {
-    return this._s3Uri;
-  }
-}
-
-export class BedrockCustomModelTrainingDataConfigList extends cdktn.ComplexList {
-  public internalValue? : BedrockCustomModelTrainingDataConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockCustomModelTrainingDataConfigOutputReference {
-    return new BedrockCustomModelTrainingDataConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockCustomModelOutputDataConfigToHclTerraform(struct);
 }
 export interface BedrockCustomModelValidationDataConfigValidator {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#s3_uri BedrockCustomModel#s3_uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#s3_uri BedrockCustomModel#s3_uri}
   */
   readonly s3Uri: string;
 }
 
 export function bedrockCustomModelValidationDataConfigValidatorToTerraform(struct?: BedrockCustomModelValidationDataConfigValidator | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    s3_uri: cdktn.stringToTerraform(struct!.s3Uri),
-  }
+  return bedrockCustomModelOutputDataConfigToTerraform(struct);
 }
-
 
 export function bedrockCustomModelValidationDataConfigValidatorToHclTerraform(struct?: BedrockCustomModelValidationDataConfigValidator | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    s3_uri: {
-      value: cdktn.stringToHclTerraform(struct!.s3Uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockCustomModelValidationDataConfigValidatorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockCustomModelValidationDataConfigValidator | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._s3Uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3Uri = this._s3Uri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockCustomModelValidationDataConfigValidator | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._s3Uri = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._s3Uri = value.s3Uri;
-    }
-  }
-
-  // s3_uri - computed: false, optional: false, required: true
-  private _s3Uri?: string; 
-  public get s3Uri() {
-    return this.getStringAttribute('s3_uri');
-  }
-  public set s3Uri(value: string) {
-    this._s3Uri = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3UriInput() {
-    return this._s3Uri;
-  }
-}
-
-export class BedrockCustomModelValidationDataConfigValidatorList extends cdktn.ComplexList {
-  public internalValue? : BedrockCustomModelValidationDataConfigValidator[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockCustomModelValidationDataConfigValidatorOutputReference {
-    return new BedrockCustomModelValidationDataConfigValidatorOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockCustomModelOutputDataConfigToHclTerraform(struct);
 }
 export interface BedrockCustomModelValidationDataConfig {
   /**
   * validator block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#validator BedrockCustomModel#validator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#validator BedrockCustomModel#validator}
   */
   readonly validator?: BedrockCustomModelValidationDataConfigValidator[] | cdktn.IResolvable;
 }
@@ -716,7 +518,7 @@ export function bedrockCustomModelValidationDataConfigToTerraform(struct?: Bedro
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    validator: cdktn.listMapper(bedrockCustomModelValidationDataConfigValidatorToTerraform, true)(struct!.validator),
+    validator: cdktn.listMapper(bedrockCustomModelOutputDataConfigToTerraform, true)(struct!.validator),
   }
 }
 
@@ -728,10 +530,10 @@ export function bedrockCustomModelValidationDataConfigToHclTerraform(struct?: Be
   }
   const attrs = {
     validator: {
-      value: cdktn.listMapperHcl(bedrockCustomModelValidationDataConfigValidatorToHclTerraform, true)(struct!.validator),
+      value: cdktn.listMapperHcl(bedrockCustomModelOutputDataConfigToHclTerraform, true)(struct!.validator),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockCustomModelValidationDataConfigValidatorList",
+      storageClassType: "BedrockCustomModelOutputDataConfigList",
     },
   };
 
@@ -784,7 +586,7 @@ export class BedrockCustomModelValidationDataConfigOutputReference extends cdktn
   }
 
   // validator - computed: false, optional: true, required: false
-  private _validator = new BedrockCustomModelValidationDataConfigValidatorList(this, "validator", false);
+  private _validator = new BedrockCustomModelOutputDataConfigList(this, "validator", false);
   public get validator() {
     return this._validator;
   }
@@ -795,7 +597,7 @@ export class BedrockCustomModelValidationDataConfigOutputReference extends cdktn
     this._validator.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get validatorInput() {
+  public get validatorInput(): BedrockCustomModelValidationDataConfigValidator[] | cdktn.IResolvable | undefined {
     return this._validator.internalValue;
   }
 }
@@ -821,11 +623,11 @@ export class BedrockCustomModelValidationDataConfigList extends cdktn.ComplexLis
 }
 export interface BedrockCustomModelVpcConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#security_group_ids BedrockCustomModel#security_group_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#security_group_ids BedrockCustomModel#security_group_ids}
   */
   readonly securityGroupIds: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#subnet_ids BedrockCustomModel#subnet_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#subnet_ids BedrockCustomModel#subnet_ids}
   */
   readonly subnetIds: string[];
 }
@@ -964,7 +766,7 @@ export class BedrockCustomModelVpcConfigList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model aws_bedrock_custom_model}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model aws_bedrock_custom_model}
 */
 export class BedrockCustomModel extends cdktn.TerraformResource {
 
@@ -980,7 +782,7 @@ export class BedrockCustomModel extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a BedrockCustomModel resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the BedrockCustomModel to import
-  * @param importFromId The id of the existing BedrockCustomModel that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing BedrockCustomModel that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the BedrockCustomModel to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -992,7 +794,7 @@ export class BedrockCustomModel extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_custom_model aws_bedrock_custom_model} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_custom_model aws_bedrock_custom_model} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1003,7 +805,7 @@ export class BedrockCustomModel extends cdktn.TerraformResource {
       terraformResourceType: 'aws_bedrock_custom_model',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -1234,7 +1036,7 @@ export class BedrockCustomModel extends cdktn.TerraformResource {
   }
 
   // training_data_config - computed: false, optional: true, required: false
-  private _trainingDataConfig = new BedrockCustomModelTrainingDataConfigList(this, "training_data_config", false);
+  private _trainingDataConfig = new BedrockCustomModelOutputDataConfigList(this, "training_data_config", false);
   public get trainingDataConfig() {
     return this._trainingDataConfig;
   }
@@ -1245,7 +1047,7 @@ export class BedrockCustomModel extends cdktn.TerraformResource {
     this._trainingDataConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get trainingDataConfigInput() {
+  public get trainingDataConfigInput(): BedrockCustomModelTrainingDataConfig[] | cdktn.IResolvable | undefined {
     return this._trainingDataConfig.internalValue;
   }
 
@@ -1298,7 +1100,7 @@ export class BedrockCustomModel extends cdktn.TerraformResource {
       tags: cdktn.hashMapper(cdktn.stringToTerraform)(this._tags),
       output_data_config: cdktn.listMapper(bedrockCustomModelOutputDataConfigToTerraform, true)(this._outputDataConfig.internalValue),
       timeouts: bedrockCustomModelTimeoutsToTerraform(this._timeouts.internalValue),
-      training_data_config: cdktn.listMapper(bedrockCustomModelTrainingDataConfigToTerraform, true)(this._trainingDataConfig.internalValue),
+      training_data_config: cdktn.listMapper(bedrockCustomModelOutputDataConfigToTerraform, true)(this._trainingDataConfig.internalValue),
       validation_data_config: cdktn.listMapper(bedrockCustomModelValidationDataConfigToTerraform, true)(this._validationDataConfig.internalValue),
       vpc_config: cdktn.listMapper(bedrockCustomModelVpcConfigToTerraform, true)(this._vpcConfig.internalValue),
     };
@@ -1373,10 +1175,10 @@ export class BedrockCustomModel extends cdktn.TerraformResource {
         storageClassType: "BedrockCustomModelTimeouts",
       },
       training_data_config: {
-        value: cdktn.listMapperHcl(bedrockCustomModelTrainingDataConfigToHclTerraform, true)(this._trainingDataConfig.internalValue),
+        value: cdktn.listMapperHcl(bedrockCustomModelOutputDataConfigToHclTerraform, true)(this._trainingDataConfig.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "BedrockCustomModelTrainingDataConfigList",
+        storageClassType: "BedrockCustomModelOutputDataConfigList",
       },
       validation_data_config: {
         value: cdktn.listMapperHcl(bedrockCustomModelValidationDataConfigToHclTerraform, true)(this._validationDataConfig.internalValue),

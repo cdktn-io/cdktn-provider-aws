@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,56 +13,56 @@ import * as cdktn from 'cdktn';
 
 export interface CeCostCategoryConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#default_value CeCostCategory#default_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#default_value CeCostCategory#default_value}
   */
   readonly defaultValue?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#effective_start CeCostCategory#effective_start}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#effective_start CeCostCategory#effective_start}
   */
   readonly effectiveStart?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#id CeCostCategory#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#id CeCostCategory#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#name CeCostCategory#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#name CeCostCategory#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#rule_version CeCostCategory#rule_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#rule_version CeCostCategory#rule_version}
   */
   readonly ruleVersion: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#tags_all CeCostCategory#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#tags_all CeCostCategory#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
   * rule block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#rule CeCostCategory#rule}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#rule CeCostCategory#rule}
   */
   readonly rule: CeCostCategoryRule[] | cdktn.IResolvable;
   /**
   * split_charge_rule block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#split_charge_rule CeCostCategory#split_charge_rule}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#split_charge_rule CeCostCategory#split_charge_rule}
   */
   readonly splitChargeRule?: CeCostCategorySplitChargeRule[] | cdktn.IResolvable;
 }
 export interface CeCostCategoryRuleInheritedValue {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#dimension_key CeCostCategory#dimension_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#dimension_key CeCostCategory#dimension_key}
   */
   readonly dimensionKey?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#dimension_name CeCostCategory#dimension_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#dimension_name CeCostCategory#dimension_name}
   */
   readonly dimensionName?: string;
 }
@@ -175,5296 +175,825 @@ export class CeCostCategoryRuleInheritedValueOutputReference extends cdktn.Compl
 }
 export interface CeCostCategoryRuleRuleAndAndCostCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleAndAndCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleAndAndCostCategoryOutputReference | CeCostCategoryRuleRuleAndAndCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleAndAndCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndAndCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleAndAndCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleAndAndCostCategoryOutputReference | CeCostCategoryRuleRuleAndAndCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleAndAndCostCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleAndAndCostCategory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleAndAndCostCategory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleAndAndCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndAndCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleAndAndDimension {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleAndAndDimensionToTerraform(struct?: CeCostCategoryRuleRuleAndAndDimensionOutputReference | CeCostCategoryRuleRuleAndAndDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleAndAndDimensionToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndAndDimension): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleAndAndDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleAndAndDimensionOutputReference | CeCostCategoryRuleRuleAndAndDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleAndAndDimensionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleAndAndDimension | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleAndAndDimension | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleAndAndDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndAndDimension): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleAndAndTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleAndAndTagsToTerraform(struct?: CeCostCategoryRuleRuleAndAndTagsOutputReference | CeCostCategoryRuleRuleAndAndTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleAndAndTagsToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndAndTags): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleAndAndTagsToHclTerraform(struct?: CeCostCategoryRuleRuleAndAndTagsOutputReference | CeCostCategoryRuleRuleAndAndTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleAndAndTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleAndAndTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleAndAndTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleAndAndTagsToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndAndTags): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleAndAnd {
   /**
   * cost_category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
   */
   readonly costCategory?: CeCostCategoryRuleRuleAndAndCostCategory;
   /**
   * dimension block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
   */
   readonly dimension?: CeCostCategoryRuleRuleAndAndDimension;
   /**
   * tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
   */
   readonly tags?: CeCostCategoryRuleRuleAndAndTags;
 }
 
 export function ceCostCategoryRuleRuleAndAndToTerraform(struct?: CeCostCategoryRuleRuleAndAnd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cost_category: ceCostCategoryRuleRuleAndAndCostCategoryToTerraform(struct!.costCategory),
-    dimension: ceCostCategoryRuleRuleAndAndDimensionToTerraform(struct!.dimension),
-    tags: ceCostCategoryRuleRuleAndAndTagsToTerraform(struct!.tags),
-  }
+  return ceCostCategoryRuleRuleOrOrToTerraform(struct);
 }
-
 
 export function ceCostCategoryRuleRuleAndAndToHclTerraform(struct?: CeCostCategoryRuleRuleAndAnd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cost_category: {
-      value: ceCostCategoryRuleRuleAndAndCostCategoryToHclTerraform(struct!.costCategory),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleAndAndCostCategoryList",
-    },
-    dimension: {
-      value: ceCostCategoryRuleRuleAndAndDimensionToHclTerraform(struct!.dimension),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleAndAndDimensionList",
-    },
-    tags: {
-      value: ceCostCategoryRuleRuleAndAndTagsToHclTerraform(struct!.tags),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleAndAndTagsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleAndAndOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleAndAnd | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._costCategory?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.costCategory = this._costCategory?.internalValue;
-    }
-    if (this._dimension?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dimension = this._dimension?.internalValue;
-    }
-    if (this._tags?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tags = this._tags?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleAndAnd | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._costCategory.internalValue = undefined;
-      this._dimension.internalValue = undefined;
-      this._tags.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._costCategory.internalValue = value.costCategory;
-      this._dimension.internalValue = value.dimension;
-      this._tags.internalValue = value.tags;
-    }
-  }
-
-  // cost_category - computed: false, optional: true, required: false
-  private _costCategory = new CeCostCategoryRuleRuleAndAndCostCategoryOutputReference(this, "cost_category");
-  public get costCategory() {
-    return this._costCategory;
-  }
-  public putCostCategory(value: CeCostCategoryRuleRuleAndAndCostCategory) {
-    this._costCategory.internalValue = value;
-  }
-  public resetCostCategory() {
-    this._costCategory.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get costCategoryInput() {
-    return this._costCategory.internalValue;
-  }
-
-  // dimension - computed: false, optional: true, required: false
-  private _dimension = new CeCostCategoryRuleRuleAndAndDimensionOutputReference(this, "dimension");
-  public get dimension() {
-    return this._dimension;
-  }
-  public putDimension(value: CeCostCategoryRuleRuleAndAndDimension) {
-    this._dimension.internalValue = value;
-  }
-  public resetDimension() {
-    this._dimension.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dimensionInput() {
-    return this._dimension.internalValue;
-  }
-
-  // tags - computed: false, optional: true, required: false
-  private _tags = new CeCostCategoryRuleRuleAndAndTagsOutputReference(this, "tags");
-  public get tags() {
-    return this._tags;
-  }
-  public putTags(value: CeCostCategoryRuleRuleAndAndTags) {
-    this._tags.internalValue = value;
-  }
-  public resetTags() {
-    this._tags.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
-    return this._tags.internalValue;
-  }
-}
-
-export class CeCostCategoryRuleRuleAndAndList extends cdktn.ComplexList {
-  public internalValue? : CeCostCategoryRuleRuleAndAnd[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CeCostCategoryRuleRuleAndAndOutputReference {
-    return new CeCostCategoryRuleRuleAndAndOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ceCostCategoryRuleRuleOrOrToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleAndCostCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleAndCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleAndCostCategoryOutputReference | CeCostCategoryRuleRuleAndCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleAndCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleAndCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleAndCostCategoryOutputReference | CeCostCategoryRuleRuleAndCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleAndCostCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleAndCostCategory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleAndCostCategory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleAndCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleAndDimension {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleAndDimensionToTerraform(struct?: CeCostCategoryRuleRuleAndDimensionOutputReference | CeCostCategoryRuleRuleAndDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleAndDimensionToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndDimension): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleAndDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleAndDimensionOutputReference | CeCostCategoryRuleRuleAndDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleAndDimensionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleAndDimension | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleAndDimension | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleAndDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndDimension): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleAndNotCostCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleAndNotCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleAndNotCostCategoryOutputReference | CeCostCategoryRuleRuleAndNotCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleAndNotCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndNotCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleAndNotCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleAndNotCostCategoryOutputReference | CeCostCategoryRuleRuleAndNotCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleAndNotCostCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleAndNotCostCategory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleAndNotCostCategory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleAndNotCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndNotCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleAndNotDimension {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleAndNotDimensionToTerraform(struct?: CeCostCategoryRuleRuleAndNotDimensionOutputReference | CeCostCategoryRuleRuleAndNotDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleAndNotDimensionToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndNotDimension): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleAndNotDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleAndNotDimensionOutputReference | CeCostCategoryRuleRuleAndNotDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleAndNotDimensionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleAndNotDimension | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleAndNotDimension | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleAndNotDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndNotDimension): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleAndNotTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleAndNotTagsToTerraform(struct?: CeCostCategoryRuleRuleAndNotTagsOutputReference | CeCostCategoryRuleRuleAndNotTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleAndNotTagsToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndNotTags): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleAndNotTagsToHclTerraform(struct?: CeCostCategoryRuleRuleAndNotTagsOutputReference | CeCostCategoryRuleRuleAndNotTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleAndNotTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleAndNotTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleAndNotTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleAndNotTagsToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndNotTags): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleAndNot {
   /**
   * cost_category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
   */
   readonly costCategory?: CeCostCategoryRuleRuleAndNotCostCategory;
   /**
   * dimension block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
   */
   readonly dimension?: CeCostCategoryRuleRuleAndNotDimension;
   /**
   * tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
   */
   readonly tags?: CeCostCategoryRuleRuleAndNotTags;
 }
 
-export function ceCostCategoryRuleRuleAndNotToTerraform(struct?: CeCostCategoryRuleRuleAndNotOutputReference | CeCostCategoryRuleRuleAndNot): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cost_category: ceCostCategoryRuleRuleAndNotCostCategoryToTerraform(struct!.costCategory),
-    dimension: ceCostCategoryRuleRuleAndNotDimensionToTerraform(struct!.dimension),
-    tags: ceCostCategoryRuleRuleAndNotTagsToTerraform(struct!.tags),
-  }
+export function ceCostCategoryRuleRuleAndNotToTerraform(struct?: CeCostCategoryRuleRuleOrNotOutputReference | CeCostCategoryRuleRuleAndNot): any {
+  return ceCostCategoryRuleRuleOrNotToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleAndNotToHclTerraform(struct?: CeCostCategoryRuleRuleAndNotOutputReference | CeCostCategoryRuleRuleAndNot): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cost_category: {
-      value: ceCostCategoryRuleRuleAndNotCostCategoryToHclTerraform(struct!.costCategory),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleAndNotCostCategoryList",
-    },
-    dimension: {
-      value: ceCostCategoryRuleRuleAndNotDimensionToHclTerraform(struct!.dimension),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleAndNotDimensionList",
-    },
-    tags: {
-      value: ceCostCategoryRuleRuleAndNotTagsToHclTerraform(struct!.tags),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleAndNotTagsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleAndNotOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleAndNot | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._costCategory?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.costCategory = this._costCategory?.internalValue;
-    }
-    if (this._dimension?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dimension = this._dimension?.internalValue;
-    }
-    if (this._tags?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tags = this._tags?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleAndNot | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._costCategory.internalValue = undefined;
-      this._dimension.internalValue = undefined;
-      this._tags.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._costCategory.internalValue = value.costCategory;
-      this._dimension.internalValue = value.dimension;
-      this._tags.internalValue = value.tags;
-    }
-  }
-
-  // cost_category - computed: false, optional: true, required: false
-  private _costCategory = new CeCostCategoryRuleRuleAndNotCostCategoryOutputReference(this, "cost_category");
-  public get costCategory() {
-    return this._costCategory;
-  }
-  public putCostCategory(value: CeCostCategoryRuleRuleAndNotCostCategory) {
-    this._costCategory.internalValue = value;
-  }
-  public resetCostCategory() {
-    this._costCategory.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get costCategoryInput() {
-    return this._costCategory.internalValue;
-  }
-
-  // dimension - computed: false, optional: true, required: false
-  private _dimension = new CeCostCategoryRuleRuleAndNotDimensionOutputReference(this, "dimension");
-  public get dimension() {
-    return this._dimension;
-  }
-  public putDimension(value: CeCostCategoryRuleRuleAndNotDimension) {
-    this._dimension.internalValue = value;
-  }
-  public resetDimension() {
-    this._dimension.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dimensionInput() {
-    return this._dimension.internalValue;
-  }
-
-  // tags - computed: false, optional: true, required: false
-  private _tags = new CeCostCategoryRuleRuleAndNotTagsOutputReference(this, "tags");
-  public get tags() {
-    return this._tags;
-  }
-  public putTags(value: CeCostCategoryRuleRuleAndNotTags) {
-    this._tags.internalValue = value;
-  }
-  public resetTags() {
-    this._tags.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
-    return this._tags.internalValue;
-  }
+export function ceCostCategoryRuleRuleAndNotToHclTerraform(struct?: CeCostCategoryRuleRuleOrNotOutputReference | CeCostCategoryRuleRuleAndNot): any {
+  return ceCostCategoryRuleRuleOrNotToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleAndOrCostCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleAndOrCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleAndOrCostCategoryOutputReference | CeCostCategoryRuleRuleAndOrCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleAndOrCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndOrCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleAndOrCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleAndOrCostCategoryOutputReference | CeCostCategoryRuleRuleAndOrCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleAndOrCostCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleAndOrCostCategory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleAndOrCostCategory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleAndOrCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndOrCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleAndOrDimension {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleAndOrDimensionToTerraform(struct?: CeCostCategoryRuleRuleAndOrDimensionOutputReference | CeCostCategoryRuleRuleAndOrDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleAndOrDimensionToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndOrDimension): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleAndOrDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleAndOrDimensionOutputReference | CeCostCategoryRuleRuleAndOrDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleAndOrDimensionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleAndOrDimension | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleAndOrDimension | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleAndOrDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndOrDimension): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleAndOrTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleAndOrTagsToTerraform(struct?: CeCostCategoryRuleRuleAndOrTagsOutputReference | CeCostCategoryRuleRuleAndOrTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleAndOrTagsToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndOrTags): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleAndOrTagsToHclTerraform(struct?: CeCostCategoryRuleRuleAndOrTagsOutputReference | CeCostCategoryRuleRuleAndOrTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleAndOrTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleAndOrTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleAndOrTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleAndOrTagsToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndOrTags): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleAndOr {
   /**
   * cost_category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
   */
   readonly costCategory?: CeCostCategoryRuleRuleAndOrCostCategory;
   /**
   * dimension block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
   */
   readonly dimension?: CeCostCategoryRuleRuleAndOrDimension;
   /**
   * tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
   */
   readonly tags?: CeCostCategoryRuleRuleAndOrTags;
 }
 
 export function ceCostCategoryRuleRuleAndOrToTerraform(struct?: CeCostCategoryRuleRuleAndOr | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cost_category: ceCostCategoryRuleRuleAndOrCostCategoryToTerraform(struct!.costCategory),
-    dimension: ceCostCategoryRuleRuleAndOrDimensionToTerraform(struct!.dimension),
-    tags: ceCostCategoryRuleRuleAndOrTagsToTerraform(struct!.tags),
-  }
+  return ceCostCategoryRuleRuleOrOrToTerraform(struct);
 }
-
 
 export function ceCostCategoryRuleRuleAndOrToHclTerraform(struct?: CeCostCategoryRuleRuleAndOr | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cost_category: {
-      value: ceCostCategoryRuleRuleAndOrCostCategoryToHclTerraform(struct!.costCategory),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleAndOrCostCategoryList",
-    },
-    dimension: {
-      value: ceCostCategoryRuleRuleAndOrDimensionToHclTerraform(struct!.dimension),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleAndOrDimensionList",
-    },
-    tags: {
-      value: ceCostCategoryRuleRuleAndOrTagsToHclTerraform(struct!.tags),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleAndOrTagsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleAndOrOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleAndOr | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._costCategory?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.costCategory = this._costCategory?.internalValue;
-    }
-    if (this._dimension?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dimension = this._dimension?.internalValue;
-    }
-    if (this._tags?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tags = this._tags?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleAndOr | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._costCategory.internalValue = undefined;
-      this._dimension.internalValue = undefined;
-      this._tags.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._costCategory.internalValue = value.costCategory;
-      this._dimension.internalValue = value.dimension;
-      this._tags.internalValue = value.tags;
-    }
-  }
-
-  // cost_category - computed: false, optional: true, required: false
-  private _costCategory = new CeCostCategoryRuleRuleAndOrCostCategoryOutputReference(this, "cost_category");
-  public get costCategory() {
-    return this._costCategory;
-  }
-  public putCostCategory(value: CeCostCategoryRuleRuleAndOrCostCategory) {
-    this._costCategory.internalValue = value;
-  }
-  public resetCostCategory() {
-    this._costCategory.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get costCategoryInput() {
-    return this._costCategory.internalValue;
-  }
-
-  // dimension - computed: false, optional: true, required: false
-  private _dimension = new CeCostCategoryRuleRuleAndOrDimensionOutputReference(this, "dimension");
-  public get dimension() {
-    return this._dimension;
-  }
-  public putDimension(value: CeCostCategoryRuleRuleAndOrDimension) {
-    this._dimension.internalValue = value;
-  }
-  public resetDimension() {
-    this._dimension.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dimensionInput() {
-    return this._dimension.internalValue;
-  }
-
-  // tags - computed: false, optional: true, required: false
-  private _tags = new CeCostCategoryRuleRuleAndOrTagsOutputReference(this, "tags");
-  public get tags() {
-    return this._tags;
-  }
-  public putTags(value: CeCostCategoryRuleRuleAndOrTags) {
-    this._tags.internalValue = value;
-  }
-  public resetTags() {
-    this._tags.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
-    return this._tags.internalValue;
-  }
-}
-
-export class CeCostCategoryRuleRuleAndOrList extends cdktn.ComplexList {
-  public internalValue? : CeCostCategoryRuleRuleAndOr[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CeCostCategoryRuleRuleAndOrOutputReference {
-    return new CeCostCategoryRuleRuleAndOrOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ceCostCategoryRuleRuleOrOrToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleAndTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleAndTagsToTerraform(struct?: CeCostCategoryRuleRuleAndTagsOutputReference | CeCostCategoryRuleRuleAndTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleAndTagsToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndTags): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleAndTagsToHclTerraform(struct?: CeCostCategoryRuleRuleAndTagsOutputReference | CeCostCategoryRuleRuleAndTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleAndTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleAndTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleAndTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleAndTagsToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleAndTags): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleAnd {
   /**
   * and block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#and CeCostCategory#and}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#and CeCostCategory#and}
   */
   readonly and?: CeCostCategoryRuleRuleAndAnd[] | cdktn.IResolvable;
   /**
   * cost_category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
   */
   readonly costCategory?: CeCostCategoryRuleRuleAndCostCategory;
   /**
   * dimension block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
   */
   readonly dimension?: CeCostCategoryRuleRuleAndDimension;
   /**
   * not block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#not CeCostCategory#not}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#not CeCostCategory#not}
   */
   readonly not?: CeCostCategoryRuleRuleAndNot;
   /**
   * or block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#or CeCostCategory#or}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#or CeCostCategory#or}
   */
   readonly or?: CeCostCategoryRuleRuleAndOr[] | cdktn.IResolvable;
   /**
   * tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
   */
   readonly tags?: CeCostCategoryRuleRuleAndTags;
 }
 
 export function ceCostCategoryRuleRuleAndToTerraform(struct?: CeCostCategoryRuleRuleAnd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    and: cdktn.listMapper(ceCostCategoryRuleRuleAndAndToTerraform, true)(struct!.and),
-    cost_category: ceCostCategoryRuleRuleAndCostCategoryToTerraform(struct!.costCategory),
-    dimension: ceCostCategoryRuleRuleAndDimensionToTerraform(struct!.dimension),
-    not: ceCostCategoryRuleRuleAndNotToTerraform(struct!.not),
-    or: cdktn.listMapper(ceCostCategoryRuleRuleAndOrToTerraform, true)(struct!.or),
-    tags: ceCostCategoryRuleRuleAndTagsToTerraform(struct!.tags),
-  }
+  return ceCostCategoryRuleRuleOrToTerraform(struct);
 }
-
 
 export function ceCostCategoryRuleRuleAndToHclTerraform(struct?: CeCostCategoryRuleRuleAnd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    and: {
-      value: cdktn.listMapperHcl(ceCostCategoryRuleRuleAndAndToHclTerraform, true)(struct!.and),
-      isBlock: true,
-      type: "set",
-      storageClassType: "CeCostCategoryRuleRuleAndAndList",
-    },
-    cost_category: {
-      value: ceCostCategoryRuleRuleAndCostCategoryToHclTerraform(struct!.costCategory),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleAndCostCategoryList",
-    },
-    dimension: {
-      value: ceCostCategoryRuleRuleAndDimensionToHclTerraform(struct!.dimension),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleAndDimensionList",
-    },
-    not: {
-      value: ceCostCategoryRuleRuleAndNotToHclTerraform(struct!.not),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleAndNotList",
-    },
-    or: {
-      value: cdktn.listMapperHcl(ceCostCategoryRuleRuleAndOrToHclTerraform, true)(struct!.or),
-      isBlock: true,
-      type: "set",
-      storageClassType: "CeCostCategoryRuleRuleAndOrList",
-    },
-    tags: {
-      value: ceCostCategoryRuleRuleAndTagsToHclTerraform(struct!.tags),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleAndTagsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleAndOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleAnd | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._and?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.and = this._and?.internalValue;
-    }
-    if (this._costCategory?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.costCategory = this._costCategory?.internalValue;
-    }
-    if (this._dimension?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dimension = this._dimension?.internalValue;
-    }
-    if (this._not?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.not = this._not?.internalValue;
-    }
-    if (this._or?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.or = this._or?.internalValue;
-    }
-    if (this._tags?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tags = this._tags?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleAnd | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._and.internalValue = undefined;
-      this._costCategory.internalValue = undefined;
-      this._dimension.internalValue = undefined;
-      this._not.internalValue = undefined;
-      this._or.internalValue = undefined;
-      this._tags.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._and.internalValue = value.and;
-      this._costCategory.internalValue = value.costCategory;
-      this._dimension.internalValue = value.dimension;
-      this._not.internalValue = value.not;
-      this._or.internalValue = value.or;
-      this._tags.internalValue = value.tags;
-    }
-  }
-
-  // and - computed: false, optional: true, required: false
-  private _and = new CeCostCategoryRuleRuleAndAndList(this, "and", true);
-  public get and() {
-    return this._and;
-  }
-  public putAnd(value: CeCostCategoryRuleRuleAndAnd[] | cdktn.IResolvable) {
-    this._and.internalValue = value;
-  }
-  public resetAnd() {
-    this._and.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get andInput() {
-    return this._and.internalValue;
-  }
-
-  // cost_category - computed: false, optional: true, required: false
-  private _costCategory = new CeCostCategoryRuleRuleAndCostCategoryOutputReference(this, "cost_category");
-  public get costCategory() {
-    return this._costCategory;
-  }
-  public putCostCategory(value: CeCostCategoryRuleRuleAndCostCategory) {
-    this._costCategory.internalValue = value;
-  }
-  public resetCostCategory() {
-    this._costCategory.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get costCategoryInput() {
-    return this._costCategory.internalValue;
-  }
-
-  // dimension - computed: false, optional: true, required: false
-  private _dimension = new CeCostCategoryRuleRuleAndDimensionOutputReference(this, "dimension");
-  public get dimension() {
-    return this._dimension;
-  }
-  public putDimension(value: CeCostCategoryRuleRuleAndDimension) {
-    this._dimension.internalValue = value;
-  }
-  public resetDimension() {
-    this._dimension.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dimensionInput() {
-    return this._dimension.internalValue;
-  }
-
-  // not - computed: false, optional: true, required: false
-  private _not = new CeCostCategoryRuleRuleAndNotOutputReference(this, "not");
-  public get not() {
-    return this._not;
-  }
-  public putNot(value: CeCostCategoryRuleRuleAndNot) {
-    this._not.internalValue = value;
-  }
-  public resetNot() {
-    this._not.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get notInput() {
-    return this._not.internalValue;
-  }
-
-  // or - computed: false, optional: true, required: false
-  private _or = new CeCostCategoryRuleRuleAndOrList(this, "or", true);
-  public get or() {
-    return this._or;
-  }
-  public putOr(value: CeCostCategoryRuleRuleAndOr[] | cdktn.IResolvable) {
-    this._or.internalValue = value;
-  }
-  public resetOr() {
-    this._or.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get orInput() {
-    return this._or.internalValue;
-  }
-
-  // tags - computed: false, optional: true, required: false
-  private _tags = new CeCostCategoryRuleRuleAndTagsOutputReference(this, "tags");
-  public get tags() {
-    return this._tags;
-  }
-  public putTags(value: CeCostCategoryRuleRuleAndTags) {
-    this._tags.internalValue = value;
-  }
-  public resetTags() {
-    this._tags.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
-    return this._tags.internalValue;
-  }
-}
-
-export class CeCostCategoryRuleRuleAndList extends cdktn.ComplexList {
-  public internalValue? : CeCostCategoryRuleRuleAnd[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CeCostCategoryRuleRuleAndOutputReference {
-    return new CeCostCategoryRuleRuleAndOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ceCostCategoryRuleRuleOrToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleCostCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleCostCategoryOutputReference | CeCostCategoryRuleRuleCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleCostCategoryOutputReference | CeCostCategoryRuleRuleCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleCostCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleCostCategory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleCostCategory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleDimension {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleDimensionToTerraform(struct?: CeCostCategoryRuleRuleDimensionOutputReference | CeCostCategoryRuleRuleDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleDimensionToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleDimension): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleDimensionOutputReference | CeCostCategoryRuleRuleDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleDimensionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleDimension | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleDimension | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleDimension): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleNotAndCostCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleNotAndCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleNotAndCostCategoryOutputReference | CeCostCategoryRuleRuleNotAndCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleNotAndCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotAndCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleNotAndCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleNotAndCostCategoryOutputReference | CeCostCategoryRuleRuleNotAndCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleNotAndCostCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleNotAndCostCategory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleNotAndCostCategory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleNotAndCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotAndCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleNotAndDimension {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleNotAndDimensionToTerraform(struct?: CeCostCategoryRuleRuleNotAndDimensionOutputReference | CeCostCategoryRuleRuleNotAndDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleNotAndDimensionToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotAndDimension): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleNotAndDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleNotAndDimensionOutputReference | CeCostCategoryRuleRuleNotAndDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleNotAndDimensionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleNotAndDimension | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleNotAndDimension | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleNotAndDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotAndDimension): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleNotAndTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleNotAndTagsToTerraform(struct?: CeCostCategoryRuleRuleNotAndTagsOutputReference | CeCostCategoryRuleRuleNotAndTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleNotAndTagsToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotAndTags): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleNotAndTagsToHclTerraform(struct?: CeCostCategoryRuleRuleNotAndTagsOutputReference | CeCostCategoryRuleRuleNotAndTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleNotAndTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleNotAndTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleNotAndTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleNotAndTagsToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotAndTags): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleNotAnd {
   /**
   * cost_category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
   */
   readonly costCategory?: CeCostCategoryRuleRuleNotAndCostCategory;
   /**
   * dimension block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
   */
   readonly dimension?: CeCostCategoryRuleRuleNotAndDimension;
   /**
   * tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
   */
   readonly tags?: CeCostCategoryRuleRuleNotAndTags;
 }
 
 export function ceCostCategoryRuleRuleNotAndToTerraform(struct?: CeCostCategoryRuleRuleNotAnd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cost_category: ceCostCategoryRuleRuleNotAndCostCategoryToTerraform(struct!.costCategory),
-    dimension: ceCostCategoryRuleRuleNotAndDimensionToTerraform(struct!.dimension),
-    tags: ceCostCategoryRuleRuleNotAndTagsToTerraform(struct!.tags),
-  }
+  return ceCostCategoryRuleRuleOrOrToTerraform(struct);
 }
-
 
 export function ceCostCategoryRuleRuleNotAndToHclTerraform(struct?: CeCostCategoryRuleRuleNotAnd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cost_category: {
-      value: ceCostCategoryRuleRuleNotAndCostCategoryToHclTerraform(struct!.costCategory),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleNotAndCostCategoryList",
-    },
-    dimension: {
-      value: ceCostCategoryRuleRuleNotAndDimensionToHclTerraform(struct!.dimension),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleNotAndDimensionList",
-    },
-    tags: {
-      value: ceCostCategoryRuleRuleNotAndTagsToHclTerraform(struct!.tags),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleNotAndTagsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleNotAndOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleNotAnd | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._costCategory?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.costCategory = this._costCategory?.internalValue;
-    }
-    if (this._dimension?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dimension = this._dimension?.internalValue;
-    }
-    if (this._tags?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tags = this._tags?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleNotAnd | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._costCategory.internalValue = undefined;
-      this._dimension.internalValue = undefined;
-      this._tags.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._costCategory.internalValue = value.costCategory;
-      this._dimension.internalValue = value.dimension;
-      this._tags.internalValue = value.tags;
-    }
-  }
-
-  // cost_category - computed: false, optional: true, required: false
-  private _costCategory = new CeCostCategoryRuleRuleNotAndCostCategoryOutputReference(this, "cost_category");
-  public get costCategory() {
-    return this._costCategory;
-  }
-  public putCostCategory(value: CeCostCategoryRuleRuleNotAndCostCategory) {
-    this._costCategory.internalValue = value;
-  }
-  public resetCostCategory() {
-    this._costCategory.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get costCategoryInput() {
-    return this._costCategory.internalValue;
-  }
-
-  // dimension - computed: false, optional: true, required: false
-  private _dimension = new CeCostCategoryRuleRuleNotAndDimensionOutputReference(this, "dimension");
-  public get dimension() {
-    return this._dimension;
-  }
-  public putDimension(value: CeCostCategoryRuleRuleNotAndDimension) {
-    this._dimension.internalValue = value;
-  }
-  public resetDimension() {
-    this._dimension.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dimensionInput() {
-    return this._dimension.internalValue;
-  }
-
-  // tags - computed: false, optional: true, required: false
-  private _tags = new CeCostCategoryRuleRuleNotAndTagsOutputReference(this, "tags");
-  public get tags() {
-    return this._tags;
-  }
-  public putTags(value: CeCostCategoryRuleRuleNotAndTags) {
-    this._tags.internalValue = value;
-  }
-  public resetTags() {
-    this._tags.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
-    return this._tags.internalValue;
-  }
-}
-
-export class CeCostCategoryRuleRuleNotAndList extends cdktn.ComplexList {
-  public internalValue? : CeCostCategoryRuleRuleNotAnd[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CeCostCategoryRuleRuleNotAndOutputReference {
-    return new CeCostCategoryRuleRuleNotAndOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ceCostCategoryRuleRuleOrOrToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleNotCostCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleNotCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleNotCostCategoryOutputReference | CeCostCategoryRuleRuleNotCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleNotCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleNotCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleNotCostCategoryOutputReference | CeCostCategoryRuleRuleNotCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleNotCostCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleNotCostCategory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleNotCostCategory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleNotCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleNotDimension {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleNotDimensionToTerraform(struct?: CeCostCategoryRuleRuleNotDimensionOutputReference | CeCostCategoryRuleRuleNotDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleNotDimensionToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotDimension): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleNotDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleNotDimensionOutputReference | CeCostCategoryRuleRuleNotDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleNotDimensionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleNotDimension | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleNotDimension | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleNotDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotDimension): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleNotNotCostCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleNotNotCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleNotNotCostCategoryOutputReference | CeCostCategoryRuleRuleNotNotCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleNotNotCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotNotCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleNotNotCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleNotNotCostCategoryOutputReference | CeCostCategoryRuleRuleNotNotCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleNotNotCostCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleNotNotCostCategory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleNotNotCostCategory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleNotNotCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotNotCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleNotNotDimension {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleNotNotDimensionToTerraform(struct?: CeCostCategoryRuleRuleNotNotDimensionOutputReference | CeCostCategoryRuleRuleNotNotDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleNotNotDimensionToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotNotDimension): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleNotNotDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleNotNotDimensionOutputReference | CeCostCategoryRuleRuleNotNotDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleNotNotDimensionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleNotNotDimension | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleNotNotDimension | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleNotNotDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotNotDimension): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleNotNotTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleNotNotTagsToTerraform(struct?: CeCostCategoryRuleRuleNotNotTagsOutputReference | CeCostCategoryRuleRuleNotNotTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleNotNotTagsToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotNotTags): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleNotNotTagsToHclTerraform(struct?: CeCostCategoryRuleRuleNotNotTagsOutputReference | CeCostCategoryRuleRuleNotNotTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleNotNotTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleNotNotTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleNotNotTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleNotNotTagsToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotNotTags): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleNotNot {
   /**
   * cost_category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
   */
   readonly costCategory?: CeCostCategoryRuleRuleNotNotCostCategory;
   /**
   * dimension block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
   */
   readonly dimension?: CeCostCategoryRuleRuleNotNotDimension;
   /**
   * tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
   */
   readonly tags?: CeCostCategoryRuleRuleNotNotTags;
 }
 
-export function ceCostCategoryRuleRuleNotNotToTerraform(struct?: CeCostCategoryRuleRuleNotNotOutputReference | CeCostCategoryRuleRuleNotNot): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cost_category: ceCostCategoryRuleRuleNotNotCostCategoryToTerraform(struct!.costCategory),
-    dimension: ceCostCategoryRuleRuleNotNotDimensionToTerraform(struct!.dimension),
-    tags: ceCostCategoryRuleRuleNotNotTagsToTerraform(struct!.tags),
-  }
+export function ceCostCategoryRuleRuleNotNotToTerraform(struct?: CeCostCategoryRuleRuleOrNotOutputReference | CeCostCategoryRuleRuleNotNot): any {
+  return ceCostCategoryRuleRuleOrNotToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleNotNotToHclTerraform(struct?: CeCostCategoryRuleRuleNotNotOutputReference | CeCostCategoryRuleRuleNotNot): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cost_category: {
-      value: ceCostCategoryRuleRuleNotNotCostCategoryToHclTerraform(struct!.costCategory),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleNotNotCostCategoryList",
-    },
-    dimension: {
-      value: ceCostCategoryRuleRuleNotNotDimensionToHclTerraform(struct!.dimension),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleNotNotDimensionList",
-    },
-    tags: {
-      value: ceCostCategoryRuleRuleNotNotTagsToHclTerraform(struct!.tags),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleNotNotTagsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleNotNotOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleNotNot | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._costCategory?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.costCategory = this._costCategory?.internalValue;
-    }
-    if (this._dimension?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dimension = this._dimension?.internalValue;
-    }
-    if (this._tags?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tags = this._tags?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleNotNot | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._costCategory.internalValue = undefined;
-      this._dimension.internalValue = undefined;
-      this._tags.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._costCategory.internalValue = value.costCategory;
-      this._dimension.internalValue = value.dimension;
-      this._tags.internalValue = value.tags;
-    }
-  }
-
-  // cost_category - computed: false, optional: true, required: false
-  private _costCategory = new CeCostCategoryRuleRuleNotNotCostCategoryOutputReference(this, "cost_category");
-  public get costCategory() {
-    return this._costCategory;
-  }
-  public putCostCategory(value: CeCostCategoryRuleRuleNotNotCostCategory) {
-    this._costCategory.internalValue = value;
-  }
-  public resetCostCategory() {
-    this._costCategory.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get costCategoryInput() {
-    return this._costCategory.internalValue;
-  }
-
-  // dimension - computed: false, optional: true, required: false
-  private _dimension = new CeCostCategoryRuleRuleNotNotDimensionOutputReference(this, "dimension");
-  public get dimension() {
-    return this._dimension;
-  }
-  public putDimension(value: CeCostCategoryRuleRuleNotNotDimension) {
-    this._dimension.internalValue = value;
-  }
-  public resetDimension() {
-    this._dimension.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dimensionInput() {
-    return this._dimension.internalValue;
-  }
-
-  // tags - computed: false, optional: true, required: false
-  private _tags = new CeCostCategoryRuleRuleNotNotTagsOutputReference(this, "tags");
-  public get tags() {
-    return this._tags;
-  }
-  public putTags(value: CeCostCategoryRuleRuleNotNotTags) {
-    this._tags.internalValue = value;
-  }
-  public resetTags() {
-    this._tags.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
-    return this._tags.internalValue;
-  }
+export function ceCostCategoryRuleRuleNotNotToHclTerraform(struct?: CeCostCategoryRuleRuleOrNotOutputReference | CeCostCategoryRuleRuleNotNot): any {
+  return ceCostCategoryRuleRuleOrNotToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleNotOrCostCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleNotOrCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleNotOrCostCategoryOutputReference | CeCostCategoryRuleRuleNotOrCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleNotOrCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotOrCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleNotOrCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleNotOrCostCategoryOutputReference | CeCostCategoryRuleRuleNotOrCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleNotOrCostCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleNotOrCostCategory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleNotOrCostCategory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleNotOrCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotOrCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleNotOrDimension {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleNotOrDimensionToTerraform(struct?: CeCostCategoryRuleRuleNotOrDimensionOutputReference | CeCostCategoryRuleRuleNotOrDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleNotOrDimensionToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotOrDimension): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleNotOrDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleNotOrDimensionOutputReference | CeCostCategoryRuleRuleNotOrDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleNotOrDimensionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleNotOrDimension | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleNotOrDimension | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleNotOrDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotOrDimension): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleNotOrTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleNotOrTagsToTerraform(struct?: CeCostCategoryRuleRuleNotOrTagsOutputReference | CeCostCategoryRuleRuleNotOrTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleNotOrTagsToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotOrTags): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleNotOrTagsToHclTerraform(struct?: CeCostCategoryRuleRuleNotOrTagsOutputReference | CeCostCategoryRuleRuleNotOrTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleNotOrTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleNotOrTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleNotOrTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleNotOrTagsToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotOrTags): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleNotOr {
   /**
   * cost_category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
   */
   readonly costCategory?: CeCostCategoryRuleRuleNotOrCostCategory;
   /**
   * dimension block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
   */
   readonly dimension?: CeCostCategoryRuleRuleNotOrDimension;
   /**
   * tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
   */
   readonly tags?: CeCostCategoryRuleRuleNotOrTags;
 }
 
 export function ceCostCategoryRuleRuleNotOrToTerraform(struct?: CeCostCategoryRuleRuleNotOr | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cost_category: ceCostCategoryRuleRuleNotOrCostCategoryToTerraform(struct!.costCategory),
-    dimension: ceCostCategoryRuleRuleNotOrDimensionToTerraform(struct!.dimension),
-    tags: ceCostCategoryRuleRuleNotOrTagsToTerraform(struct!.tags),
-  }
+  return ceCostCategoryRuleRuleOrOrToTerraform(struct);
 }
-
 
 export function ceCostCategoryRuleRuleNotOrToHclTerraform(struct?: CeCostCategoryRuleRuleNotOr | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cost_category: {
-      value: ceCostCategoryRuleRuleNotOrCostCategoryToHclTerraform(struct!.costCategory),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleNotOrCostCategoryList",
-    },
-    dimension: {
-      value: ceCostCategoryRuleRuleNotOrDimensionToHclTerraform(struct!.dimension),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleNotOrDimensionList",
-    },
-    tags: {
-      value: ceCostCategoryRuleRuleNotOrTagsToHclTerraform(struct!.tags),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleNotOrTagsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleNotOrOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleNotOr | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._costCategory?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.costCategory = this._costCategory?.internalValue;
-    }
-    if (this._dimension?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dimension = this._dimension?.internalValue;
-    }
-    if (this._tags?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tags = this._tags?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleNotOr | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._costCategory.internalValue = undefined;
-      this._dimension.internalValue = undefined;
-      this._tags.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._costCategory.internalValue = value.costCategory;
-      this._dimension.internalValue = value.dimension;
-      this._tags.internalValue = value.tags;
-    }
-  }
-
-  // cost_category - computed: false, optional: true, required: false
-  private _costCategory = new CeCostCategoryRuleRuleNotOrCostCategoryOutputReference(this, "cost_category");
-  public get costCategory() {
-    return this._costCategory;
-  }
-  public putCostCategory(value: CeCostCategoryRuleRuleNotOrCostCategory) {
-    this._costCategory.internalValue = value;
-  }
-  public resetCostCategory() {
-    this._costCategory.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get costCategoryInput() {
-    return this._costCategory.internalValue;
-  }
-
-  // dimension - computed: false, optional: true, required: false
-  private _dimension = new CeCostCategoryRuleRuleNotOrDimensionOutputReference(this, "dimension");
-  public get dimension() {
-    return this._dimension;
-  }
-  public putDimension(value: CeCostCategoryRuleRuleNotOrDimension) {
-    this._dimension.internalValue = value;
-  }
-  public resetDimension() {
-    this._dimension.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dimensionInput() {
-    return this._dimension.internalValue;
-  }
-
-  // tags - computed: false, optional: true, required: false
-  private _tags = new CeCostCategoryRuleRuleNotOrTagsOutputReference(this, "tags");
-  public get tags() {
-    return this._tags;
-  }
-  public putTags(value: CeCostCategoryRuleRuleNotOrTags) {
-    this._tags.internalValue = value;
-  }
-  public resetTags() {
-    this._tags.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
-    return this._tags.internalValue;
-  }
-}
-
-export class CeCostCategoryRuleRuleNotOrList extends cdktn.ComplexList {
-  public internalValue? : CeCostCategoryRuleRuleNotOr[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CeCostCategoryRuleRuleNotOrOutputReference {
-    return new CeCostCategoryRuleRuleNotOrOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ceCostCategoryRuleRuleOrOrToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleNotTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleNotTagsToTerraform(struct?: CeCostCategoryRuleRuleNotTagsOutputReference | CeCostCategoryRuleRuleNotTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleNotTagsToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotTags): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleNotTagsToHclTerraform(struct?: CeCostCategoryRuleRuleNotTagsOutputReference | CeCostCategoryRuleRuleNotTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleNotTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleNotTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleNotTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleNotTagsToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleNotTags): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleNot {
   /**
   * and block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#and CeCostCategory#and}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#and CeCostCategory#and}
   */
   readonly and?: CeCostCategoryRuleRuleNotAnd[] | cdktn.IResolvable;
   /**
   * cost_category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
   */
   readonly costCategory?: CeCostCategoryRuleRuleNotCostCategory;
   /**
   * dimension block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
   */
   readonly dimension?: CeCostCategoryRuleRuleNotDimension;
   /**
   * not block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#not CeCostCategory#not}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#not CeCostCategory#not}
   */
   readonly not?: CeCostCategoryRuleRuleNotNot;
   /**
   * or block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#or CeCostCategory#or}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#or CeCostCategory#or}
   */
   readonly or?: CeCostCategoryRuleRuleNotOr[] | cdktn.IResolvable;
   /**
   * tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
   */
   readonly tags?: CeCostCategoryRuleRuleNotTags;
 }
@@ -5475,12 +1004,12 @@ export function ceCostCategoryRuleRuleNotToTerraform(struct?: CeCostCategoryRule
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    and: cdktn.listMapper(ceCostCategoryRuleRuleNotAndToTerraform, true)(struct!.and),
-    cost_category: ceCostCategoryRuleRuleNotCostCategoryToTerraform(struct!.costCategory),
-    dimension: ceCostCategoryRuleRuleNotDimensionToTerraform(struct!.dimension),
-    not: ceCostCategoryRuleRuleNotNotToTerraform(struct!.not),
-    or: cdktn.listMapper(ceCostCategoryRuleRuleNotOrToTerraform, true)(struct!.or),
-    tags: ceCostCategoryRuleRuleNotTagsToTerraform(struct!.tags),
+    and: cdktn.listMapper(ceCostCategoryRuleRuleOrOrToTerraform, true)(struct!.and),
+    cost_category: ceCostCategoryRuleRuleTagsToTerraform(struct!.costCategory),
+    dimension: ceCostCategoryRuleRuleTagsToTerraform(struct!.dimension),
+    not: ceCostCategoryRuleRuleOrNotToTerraform(struct!.not),
+    or: cdktn.listMapper(ceCostCategoryRuleRuleOrOrToTerraform, true)(struct!.or),
+    tags: ceCostCategoryRuleRuleTagsToTerraform(struct!.tags),
   }
 }
 
@@ -5492,40 +1021,40 @@ export function ceCostCategoryRuleRuleNotToHclTerraform(struct?: CeCostCategoryR
   }
   const attrs = {
     and: {
-      value: cdktn.listMapperHcl(ceCostCategoryRuleRuleNotAndToHclTerraform, true)(struct!.and),
+      value: cdktn.listMapperHcl(ceCostCategoryRuleRuleOrOrToHclTerraform, true)(struct!.and),
       isBlock: true,
       type: "set",
-      storageClassType: "CeCostCategoryRuleRuleNotAndList",
+      storageClassType: "CeCostCategoryRuleRuleOrOrList",
     },
     cost_category: {
-      value: ceCostCategoryRuleRuleNotCostCategoryToHclTerraform(struct!.costCategory),
+      value: ceCostCategoryRuleRuleTagsToHclTerraform(struct!.costCategory),
       isBlock: true,
       type: "list",
-      storageClassType: "CeCostCategoryRuleRuleNotCostCategoryList",
+      storageClassType: "CeCostCategoryRuleRuleTagsList",
     },
     dimension: {
-      value: ceCostCategoryRuleRuleNotDimensionToHclTerraform(struct!.dimension),
+      value: ceCostCategoryRuleRuleTagsToHclTerraform(struct!.dimension),
       isBlock: true,
       type: "list",
-      storageClassType: "CeCostCategoryRuleRuleNotDimensionList",
+      storageClassType: "CeCostCategoryRuleRuleTagsList",
     },
     not: {
-      value: ceCostCategoryRuleRuleNotNotToHclTerraform(struct!.not),
+      value: ceCostCategoryRuleRuleOrNotToHclTerraform(struct!.not),
       isBlock: true,
       type: "list",
-      storageClassType: "CeCostCategoryRuleRuleNotNotList",
+      storageClassType: "CeCostCategoryRuleRuleOrNotList",
     },
     or: {
-      value: cdktn.listMapperHcl(ceCostCategoryRuleRuleNotOrToHclTerraform, true)(struct!.or),
+      value: cdktn.listMapperHcl(ceCostCategoryRuleRuleOrOrToHclTerraform, true)(struct!.or),
       isBlock: true,
       type: "set",
-      storageClassType: "CeCostCategoryRuleRuleNotOrList",
+      storageClassType: "CeCostCategoryRuleRuleOrOrList",
     },
     tags: {
-      value: ceCostCategoryRuleRuleNotTagsToHclTerraform(struct!.tags),
+      value: ceCostCategoryRuleRuleTagsToHclTerraform(struct!.tags),
       isBlock: true,
       type: "list",
-      storageClassType: "CeCostCategoryRuleRuleNotTagsList",
+      storageClassType: "CeCostCategoryRuleRuleTagsList",
     },
   };
 
@@ -5596,7 +1125,7 @@ export class CeCostCategoryRuleRuleNotOutputReference extends cdktn.ComplexObjec
   }
 
   // and - computed: false, optional: true, required: false
-  private _and = new CeCostCategoryRuleRuleNotAndList(this, "and", true);
+  private _and = new CeCostCategoryRuleRuleOrOrList(this, "and", true);
   public get and() {
     return this._and;
   }
@@ -5607,12 +1136,12 @@ export class CeCostCategoryRuleRuleNotOutputReference extends cdktn.ComplexObjec
     this._and.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get andInput() {
+  public get andInput(): CeCostCategoryRuleRuleNotAnd[] | cdktn.IResolvable | undefined {
     return this._and.internalValue;
   }
 
   // cost_category - computed: false, optional: true, required: false
-  private _costCategory = new CeCostCategoryRuleRuleNotCostCategoryOutputReference(this, "cost_category");
+  private _costCategory = new CeCostCategoryRuleRuleTagsOutputReference(this, "cost_category");
   public get costCategory() {
     return this._costCategory;
   }
@@ -5623,12 +1152,12 @@ export class CeCostCategoryRuleRuleNotOutputReference extends cdktn.ComplexObjec
     this._costCategory.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get costCategoryInput() {
+  public get costCategoryInput(): CeCostCategoryRuleRuleNotCostCategory | undefined {
     return this._costCategory.internalValue;
   }
 
   // dimension - computed: false, optional: true, required: false
-  private _dimension = new CeCostCategoryRuleRuleNotDimensionOutputReference(this, "dimension");
+  private _dimension = new CeCostCategoryRuleRuleTagsOutputReference(this, "dimension");
   public get dimension() {
     return this._dimension;
   }
@@ -5639,12 +1168,12 @@ export class CeCostCategoryRuleRuleNotOutputReference extends cdktn.ComplexObjec
     this._dimension.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dimensionInput() {
+  public get dimensionInput(): CeCostCategoryRuleRuleNotDimension | undefined {
     return this._dimension.internalValue;
   }
 
   // not - computed: false, optional: true, required: false
-  private _not = new CeCostCategoryRuleRuleNotNotOutputReference(this, "not");
+  private _not = new CeCostCategoryRuleRuleOrNotOutputReference(this, "not");
   public get not() {
     return this._not;
   }
@@ -5655,12 +1184,12 @@ export class CeCostCategoryRuleRuleNotOutputReference extends cdktn.ComplexObjec
     this._not.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get notInput() {
+  public get notInput(): CeCostCategoryRuleRuleNotNot | undefined {
     return this._not.internalValue;
   }
 
   // or - computed: false, optional: true, required: false
-  private _or = new CeCostCategoryRuleRuleNotOrList(this, "or", true);
+  private _or = new CeCostCategoryRuleRuleOrOrList(this, "or", true);
   public get or() {
     return this._or;
   }
@@ -5671,12 +1200,12 @@ export class CeCostCategoryRuleRuleNotOutputReference extends cdktn.ComplexObjec
     this._or.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get orInput() {
+  public get orInput(): CeCostCategoryRuleRuleNotOr[] | cdktn.IResolvable | undefined {
     return this._or.internalValue;
   }
 
   // tags - computed: false, optional: true, required: false
-  private _tags = new CeCostCategoryRuleRuleNotTagsOutputReference(this, "tags");
+  private _tags = new CeCostCategoryRuleRuleTagsOutputReference(this, "tags");
   public get tags() {
     return this._tags;
   }
@@ -5687,1415 +1216,231 @@ export class CeCostCategoryRuleRuleNotOutputReference extends cdktn.ComplexObjec
     this._tags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
+  public get tagsInput(): CeCostCategoryRuleRuleNotTags | undefined {
     return this._tags.internalValue;
   }
 }
 export interface CeCostCategoryRuleRuleOrAndCostCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleOrAndCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleOrAndCostCategoryOutputReference | CeCostCategoryRuleRuleOrAndCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleOrAndCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrAndCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleOrAndCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleOrAndCostCategoryOutputReference | CeCostCategoryRuleRuleOrAndCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleOrAndCostCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleOrAndCostCategory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleOrAndCostCategory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleOrAndCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrAndCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleOrAndDimension {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleOrAndDimensionToTerraform(struct?: CeCostCategoryRuleRuleOrAndDimensionOutputReference | CeCostCategoryRuleRuleOrAndDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleOrAndDimensionToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrAndDimension): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleOrAndDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleOrAndDimensionOutputReference | CeCostCategoryRuleRuleOrAndDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleOrAndDimensionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleOrAndDimension | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleOrAndDimension | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleOrAndDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrAndDimension): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleOrAndTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleOrAndTagsToTerraform(struct?: CeCostCategoryRuleRuleOrAndTagsOutputReference | CeCostCategoryRuleRuleOrAndTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleOrAndTagsToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrAndTags): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleOrAndTagsToHclTerraform(struct?: CeCostCategoryRuleRuleOrAndTagsOutputReference | CeCostCategoryRuleRuleOrAndTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleOrAndTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleOrAndTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleOrAndTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleOrAndTagsToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrAndTags): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleOrAnd {
   /**
   * cost_category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
   */
   readonly costCategory?: CeCostCategoryRuleRuleOrAndCostCategory;
   /**
   * dimension block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
   */
   readonly dimension?: CeCostCategoryRuleRuleOrAndDimension;
   /**
   * tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
   */
   readonly tags?: CeCostCategoryRuleRuleOrAndTags;
 }
 
 export function ceCostCategoryRuleRuleOrAndToTerraform(struct?: CeCostCategoryRuleRuleOrAnd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cost_category: ceCostCategoryRuleRuleOrAndCostCategoryToTerraform(struct!.costCategory),
-    dimension: ceCostCategoryRuleRuleOrAndDimensionToTerraform(struct!.dimension),
-    tags: ceCostCategoryRuleRuleOrAndTagsToTerraform(struct!.tags),
-  }
+  return ceCostCategoryRuleRuleOrOrToTerraform(struct);
 }
-
 
 export function ceCostCategoryRuleRuleOrAndToHclTerraform(struct?: CeCostCategoryRuleRuleOrAnd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cost_category: {
-      value: ceCostCategoryRuleRuleOrAndCostCategoryToHclTerraform(struct!.costCategory),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleOrAndCostCategoryList",
-    },
-    dimension: {
-      value: ceCostCategoryRuleRuleOrAndDimensionToHclTerraform(struct!.dimension),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleOrAndDimensionList",
-    },
-    tags: {
-      value: ceCostCategoryRuleRuleOrAndTagsToHclTerraform(struct!.tags),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CeCostCategoryRuleRuleOrAndTagsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleOrAndOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleOrAnd | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._costCategory?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.costCategory = this._costCategory?.internalValue;
-    }
-    if (this._dimension?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dimension = this._dimension?.internalValue;
-    }
-    if (this._tags?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tags = this._tags?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleOrAnd | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._costCategory.internalValue = undefined;
-      this._dimension.internalValue = undefined;
-      this._tags.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._costCategory.internalValue = value.costCategory;
-      this._dimension.internalValue = value.dimension;
-      this._tags.internalValue = value.tags;
-    }
-  }
-
-  // cost_category - computed: false, optional: true, required: false
-  private _costCategory = new CeCostCategoryRuleRuleOrAndCostCategoryOutputReference(this, "cost_category");
-  public get costCategory() {
-    return this._costCategory;
-  }
-  public putCostCategory(value: CeCostCategoryRuleRuleOrAndCostCategory) {
-    this._costCategory.internalValue = value;
-  }
-  public resetCostCategory() {
-    this._costCategory.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get costCategoryInput() {
-    return this._costCategory.internalValue;
-  }
-
-  // dimension - computed: false, optional: true, required: false
-  private _dimension = new CeCostCategoryRuleRuleOrAndDimensionOutputReference(this, "dimension");
-  public get dimension() {
-    return this._dimension;
-  }
-  public putDimension(value: CeCostCategoryRuleRuleOrAndDimension) {
-    this._dimension.internalValue = value;
-  }
-  public resetDimension() {
-    this._dimension.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dimensionInput() {
-    return this._dimension.internalValue;
-  }
-
-  // tags - computed: false, optional: true, required: false
-  private _tags = new CeCostCategoryRuleRuleOrAndTagsOutputReference(this, "tags");
-  public get tags() {
-    return this._tags;
-  }
-  public putTags(value: CeCostCategoryRuleRuleOrAndTags) {
-    this._tags.internalValue = value;
-  }
-  public resetTags() {
-    this._tags.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
-    return this._tags.internalValue;
-  }
-}
-
-export class CeCostCategoryRuleRuleOrAndList extends cdktn.ComplexList {
-  public internalValue? : CeCostCategoryRuleRuleOrAnd[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CeCostCategoryRuleRuleOrAndOutputReference {
-    return new CeCostCategoryRuleRuleOrAndOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ceCostCategoryRuleRuleOrOrToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleOrCostCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleOrCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleOrCostCategoryOutputReference | CeCostCategoryRuleRuleOrCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleOrCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleOrCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleOrCostCategoryOutputReference | CeCostCategoryRuleRuleOrCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleOrCostCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleOrCostCategory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleOrCostCategory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleOrCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleOrDimension {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleOrDimensionToTerraform(struct?: CeCostCategoryRuleRuleOrDimensionOutputReference | CeCostCategoryRuleRuleOrDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleOrDimensionToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrDimension): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleOrDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleOrDimensionOutputReference | CeCostCategoryRuleRuleOrDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleOrDimensionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleOrDimension | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleOrDimension | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleOrDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrDimension): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleOrNotCostCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleOrNotCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleOrNotCostCategoryOutputReference | CeCostCategoryRuleRuleOrNotCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleOrNotCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrNotCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleOrNotCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleOrNotCostCategoryOutputReference | CeCostCategoryRuleRuleOrNotCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleOrNotCostCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleOrNotCostCategory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleOrNotCostCategory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleOrNotCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrNotCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleOrNotDimension {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleOrNotDimensionToTerraform(struct?: CeCostCategoryRuleRuleOrNotDimensionOutputReference | CeCostCategoryRuleRuleOrNotDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleOrNotDimensionToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrNotDimension): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleOrNotDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleOrNotDimensionOutputReference | CeCostCategoryRuleRuleOrNotDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleOrNotDimensionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleOrNotDimension | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleOrNotDimension | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleOrNotDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrNotDimension): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleOrNotTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleOrNotTagsToTerraform(struct?: CeCostCategoryRuleRuleOrNotTagsOutputReference | CeCostCategoryRuleRuleOrNotTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleOrNotTagsToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrNotTags): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleOrNotTagsToHclTerraform(struct?: CeCostCategoryRuleRuleOrNotTagsOutputReference | CeCostCategoryRuleRuleOrNotTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleOrNotTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleOrNotTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleOrNotTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleOrNotTagsToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrNotTags): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleOrNot {
   /**
   * cost_category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
   */
   readonly costCategory?: CeCostCategoryRuleRuleOrNotCostCategory;
   /**
   * dimension block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
   */
   readonly dimension?: CeCostCategoryRuleRuleOrNotDimension;
   /**
   * tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
   */
   readonly tags?: CeCostCategoryRuleRuleOrNotTags;
 }
@@ -7106,9 +1451,9 @@ export function ceCostCategoryRuleRuleOrNotToTerraform(struct?: CeCostCategoryRu
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    cost_category: ceCostCategoryRuleRuleOrNotCostCategoryToTerraform(struct!.costCategory),
-    dimension: ceCostCategoryRuleRuleOrNotDimensionToTerraform(struct!.dimension),
-    tags: ceCostCategoryRuleRuleOrNotTagsToTerraform(struct!.tags),
+    cost_category: ceCostCategoryRuleRuleTagsToTerraform(struct!.costCategory),
+    dimension: ceCostCategoryRuleRuleTagsToTerraform(struct!.dimension),
+    tags: ceCostCategoryRuleRuleTagsToTerraform(struct!.tags),
   }
 }
 
@@ -7120,22 +1465,22 @@ export function ceCostCategoryRuleRuleOrNotToHclTerraform(struct?: CeCostCategor
   }
   const attrs = {
     cost_category: {
-      value: ceCostCategoryRuleRuleOrNotCostCategoryToHclTerraform(struct!.costCategory),
+      value: ceCostCategoryRuleRuleTagsToHclTerraform(struct!.costCategory),
       isBlock: true,
       type: "list",
-      storageClassType: "CeCostCategoryRuleRuleOrNotCostCategoryList",
+      storageClassType: "CeCostCategoryRuleRuleTagsList",
     },
     dimension: {
-      value: ceCostCategoryRuleRuleOrNotDimensionToHclTerraform(struct!.dimension),
+      value: ceCostCategoryRuleRuleTagsToHclTerraform(struct!.dimension),
       isBlock: true,
       type: "list",
-      storageClassType: "CeCostCategoryRuleRuleOrNotDimensionList",
+      storageClassType: "CeCostCategoryRuleRuleTagsList",
     },
     tags: {
-      value: ceCostCategoryRuleRuleOrNotTagsToHclTerraform(struct!.tags),
+      value: ceCostCategoryRuleRuleTagsToHclTerraform(struct!.tags),
       isBlock: true,
       type: "list",
-      storageClassType: "CeCostCategoryRuleRuleOrNotTagsList",
+      storageClassType: "CeCostCategoryRuleRuleTagsList",
     },
   };
 
@@ -7188,7 +1533,7 @@ export class CeCostCategoryRuleRuleOrNotOutputReference extends cdktn.ComplexObj
   }
 
   // cost_category - computed: false, optional: true, required: false
-  private _costCategory = new CeCostCategoryRuleRuleOrNotCostCategoryOutputReference(this, "cost_category");
+  private _costCategory = new CeCostCategoryRuleRuleTagsOutputReference(this, "cost_category");
   public get costCategory() {
     return this._costCategory;
   }
@@ -7199,12 +1544,12 @@ export class CeCostCategoryRuleRuleOrNotOutputReference extends cdktn.ComplexObj
     this._costCategory.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get costCategoryInput() {
+  public get costCategoryInput(): CeCostCategoryRuleRuleOrNotCostCategory | undefined {
     return this._costCategory.internalValue;
   }
 
   // dimension - computed: false, optional: true, required: false
-  private _dimension = new CeCostCategoryRuleRuleOrNotDimensionOutputReference(this, "dimension");
+  private _dimension = new CeCostCategoryRuleRuleTagsOutputReference(this, "dimension");
   public get dimension() {
     return this._dimension;
   }
@@ -7215,12 +1560,12 @@ export class CeCostCategoryRuleRuleOrNotOutputReference extends cdktn.ComplexObj
     this._dimension.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dimensionInput() {
+  public get dimensionInput(): CeCostCategoryRuleRuleOrNotDimension | undefined {
     return this._dimension.internalValue;
   }
 
   // tags - computed: false, optional: true, required: false
-  private _tags = new CeCostCategoryRuleRuleOrNotTagsOutputReference(this, "tags");
+  private _tags = new CeCostCategoryRuleRuleTagsOutputReference(this, "tags");
   public get tags() {
     return this._tags;
   }
@@ -7231,477 +1576,93 @@ export class CeCostCategoryRuleRuleOrNotOutputReference extends cdktn.ComplexObj
     this._tags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
+  public get tagsInput(): CeCostCategoryRuleRuleOrNotTags | undefined {
     return this._tags.internalValue;
   }
 }
 export interface CeCostCategoryRuleRuleOrOrCostCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleOrOrCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleOrOrCostCategoryOutputReference | CeCostCategoryRuleRuleOrOrCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleOrOrCostCategoryToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrOrCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleOrOrCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleOrOrCostCategoryOutputReference | CeCostCategoryRuleRuleOrOrCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleOrOrCostCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleOrOrCostCategory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleOrOrCostCategory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleOrOrCostCategoryToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrOrCostCategory): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleOrOrDimension {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleOrOrDimensionToTerraform(struct?: CeCostCategoryRuleRuleOrOrDimensionOutputReference | CeCostCategoryRuleRuleOrOrDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleOrOrDimensionToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrOrDimension): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleOrOrDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleOrOrDimensionOutputReference | CeCostCategoryRuleRuleOrOrDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleOrOrDimensionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleOrOrDimension | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleOrOrDimension | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleOrOrDimensionToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrOrDimension): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleOrOrTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleOrOrTagsToTerraform(struct?: CeCostCategoryRuleRuleOrOrTagsOutputReference | CeCostCategoryRuleRuleOrOrTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleOrOrTagsToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrOrTags): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleOrOrTagsToHclTerraform(struct?: CeCostCategoryRuleRuleOrOrTagsOutputReference | CeCostCategoryRuleRuleOrOrTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleOrOrTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleOrOrTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleOrOrTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleOrOrTagsToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrOrTags): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleOrOr {
   /**
   * cost_category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
   */
   readonly costCategory?: CeCostCategoryRuleRuleOrOrCostCategory;
   /**
   * dimension block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
   */
   readonly dimension?: CeCostCategoryRuleRuleOrOrDimension;
   /**
   * tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
   */
   readonly tags?: CeCostCategoryRuleRuleOrOrTags;
 }
@@ -7712,9 +1673,9 @@ export function ceCostCategoryRuleRuleOrOrToTerraform(struct?: CeCostCategoryRul
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    cost_category: ceCostCategoryRuleRuleOrOrCostCategoryToTerraform(struct!.costCategory),
-    dimension: ceCostCategoryRuleRuleOrOrDimensionToTerraform(struct!.dimension),
-    tags: ceCostCategoryRuleRuleOrOrTagsToTerraform(struct!.tags),
+    cost_category: ceCostCategoryRuleRuleTagsToTerraform(struct!.costCategory),
+    dimension: ceCostCategoryRuleRuleTagsToTerraform(struct!.dimension),
+    tags: ceCostCategoryRuleRuleTagsToTerraform(struct!.tags),
   }
 }
 
@@ -7726,22 +1687,22 @@ export function ceCostCategoryRuleRuleOrOrToHclTerraform(struct?: CeCostCategory
   }
   const attrs = {
     cost_category: {
-      value: ceCostCategoryRuleRuleOrOrCostCategoryToHclTerraform(struct!.costCategory),
+      value: ceCostCategoryRuleRuleTagsToHclTerraform(struct!.costCategory),
       isBlock: true,
       type: "list",
-      storageClassType: "CeCostCategoryRuleRuleOrOrCostCategoryList",
+      storageClassType: "CeCostCategoryRuleRuleTagsList",
     },
     dimension: {
-      value: ceCostCategoryRuleRuleOrOrDimensionToHclTerraform(struct!.dimension),
+      value: ceCostCategoryRuleRuleTagsToHclTerraform(struct!.dimension),
       isBlock: true,
       type: "list",
-      storageClassType: "CeCostCategoryRuleRuleOrOrDimensionList",
+      storageClassType: "CeCostCategoryRuleRuleTagsList",
     },
     tags: {
-      value: ceCostCategoryRuleRuleOrOrTagsToHclTerraform(struct!.tags),
+      value: ceCostCategoryRuleRuleTagsToHclTerraform(struct!.tags),
       isBlock: true,
       type: "list",
-      storageClassType: "CeCostCategoryRuleRuleOrOrTagsList",
+      storageClassType: "CeCostCategoryRuleRuleTagsList",
     },
   };
 
@@ -7806,7 +1767,7 @@ export class CeCostCategoryRuleRuleOrOrOutputReference extends cdktn.ComplexObje
   }
 
   // cost_category - computed: false, optional: true, required: false
-  private _costCategory = new CeCostCategoryRuleRuleOrOrCostCategoryOutputReference(this, "cost_category");
+  private _costCategory = new CeCostCategoryRuleRuleTagsOutputReference(this, "cost_category");
   public get costCategory() {
     return this._costCategory;
   }
@@ -7817,12 +1778,12 @@ export class CeCostCategoryRuleRuleOrOrOutputReference extends cdktn.ComplexObje
     this._costCategory.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get costCategoryInput() {
+  public get costCategoryInput(): CeCostCategoryRuleRuleOrOrCostCategory | undefined {
     return this._costCategory.internalValue;
   }
 
   // dimension - computed: false, optional: true, required: false
-  private _dimension = new CeCostCategoryRuleRuleOrOrDimensionOutputReference(this, "dimension");
+  private _dimension = new CeCostCategoryRuleRuleTagsOutputReference(this, "dimension");
   public get dimension() {
     return this._dimension;
   }
@@ -7833,12 +1794,12 @@ export class CeCostCategoryRuleRuleOrOrOutputReference extends cdktn.ComplexObje
     this._dimension.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dimensionInput() {
+  public get dimensionInput(): CeCostCategoryRuleRuleOrOrDimension | undefined {
     return this._dimension.internalValue;
   }
 
   // tags - computed: false, optional: true, required: false
-  private _tags = new CeCostCategoryRuleRuleOrOrTagsOutputReference(this, "tags");
+  private _tags = new CeCostCategoryRuleRuleTagsOutputReference(this, "tags");
   public get tags() {
     return this._tags;
   }
@@ -7849,7 +1810,7 @@ export class CeCostCategoryRuleRuleOrOrOutputReference extends cdktn.ComplexObje
     this._tags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
+  public get tagsInput(): CeCostCategoryRuleRuleOrOrTags | undefined {
     return this._tags.internalValue;
   }
 }
@@ -7875,189 +1836,61 @@ export class CeCostCategoryRuleRuleOrOrList extends cdktn.ComplexList {
 }
 export interface CeCostCategoryRuleRuleOrTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
 
-export function ceCostCategoryRuleRuleOrTagsToTerraform(struct?: CeCostCategoryRuleRuleOrTagsOutputReference | CeCostCategoryRuleRuleOrTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function ceCostCategoryRuleRuleOrTagsToTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrTags): any {
+  return ceCostCategoryRuleRuleTagsToTerraform(struct);
 }
 
-
-export function ceCostCategoryRuleRuleOrTagsToHclTerraform(struct?: CeCostCategoryRuleRuleOrTagsOutputReference | CeCostCategoryRuleRuleOrTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CeCostCategoryRuleRuleOrTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CeCostCategoryRuleRuleOrTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CeCostCategoryRuleRuleOrTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function ceCostCategoryRuleRuleOrTagsToHclTerraform(struct?: CeCostCategoryRuleRuleTagsOutputReference | CeCostCategoryRuleRuleOrTags): any {
+  return ceCostCategoryRuleRuleTagsToHclTerraform(struct);
 }
 export interface CeCostCategoryRuleRuleOr {
   /**
   * and block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#and CeCostCategory#and}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#and CeCostCategory#and}
   */
   readonly and?: CeCostCategoryRuleRuleOrAnd[] | cdktn.IResolvable;
   /**
   * cost_category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
   */
   readonly costCategory?: CeCostCategoryRuleRuleOrCostCategory;
   /**
   * dimension block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
   */
   readonly dimension?: CeCostCategoryRuleRuleOrDimension;
   /**
   * not block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#not CeCostCategory#not}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#not CeCostCategory#not}
   */
   readonly not?: CeCostCategoryRuleRuleOrNot;
   /**
   * or block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#or CeCostCategory#or}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#or CeCostCategory#or}
   */
   readonly or?: CeCostCategoryRuleRuleOrOr[] | cdktn.IResolvable;
   /**
   * tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
   */
   readonly tags?: CeCostCategoryRuleRuleOrTags;
 }
@@ -8068,12 +1901,12 @@ export function ceCostCategoryRuleRuleOrToTerraform(struct?: CeCostCategoryRuleR
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    and: cdktn.listMapper(ceCostCategoryRuleRuleOrAndToTerraform, true)(struct!.and),
-    cost_category: ceCostCategoryRuleRuleOrCostCategoryToTerraform(struct!.costCategory),
-    dimension: ceCostCategoryRuleRuleOrDimensionToTerraform(struct!.dimension),
+    and: cdktn.listMapper(ceCostCategoryRuleRuleOrOrToTerraform, true)(struct!.and),
+    cost_category: ceCostCategoryRuleRuleTagsToTerraform(struct!.costCategory),
+    dimension: ceCostCategoryRuleRuleTagsToTerraform(struct!.dimension),
     not: ceCostCategoryRuleRuleOrNotToTerraform(struct!.not),
     or: cdktn.listMapper(ceCostCategoryRuleRuleOrOrToTerraform, true)(struct!.or),
-    tags: ceCostCategoryRuleRuleOrTagsToTerraform(struct!.tags),
+    tags: ceCostCategoryRuleRuleTagsToTerraform(struct!.tags),
   }
 }
 
@@ -8085,22 +1918,22 @@ export function ceCostCategoryRuleRuleOrToHclTerraform(struct?: CeCostCategoryRu
   }
   const attrs = {
     and: {
-      value: cdktn.listMapperHcl(ceCostCategoryRuleRuleOrAndToHclTerraform, true)(struct!.and),
+      value: cdktn.listMapperHcl(ceCostCategoryRuleRuleOrOrToHclTerraform, true)(struct!.and),
       isBlock: true,
       type: "set",
-      storageClassType: "CeCostCategoryRuleRuleOrAndList",
+      storageClassType: "CeCostCategoryRuleRuleOrOrList",
     },
     cost_category: {
-      value: ceCostCategoryRuleRuleOrCostCategoryToHclTerraform(struct!.costCategory),
+      value: ceCostCategoryRuleRuleTagsToHclTerraform(struct!.costCategory),
       isBlock: true,
       type: "list",
-      storageClassType: "CeCostCategoryRuleRuleOrCostCategoryList",
+      storageClassType: "CeCostCategoryRuleRuleTagsList",
     },
     dimension: {
-      value: ceCostCategoryRuleRuleOrDimensionToHclTerraform(struct!.dimension),
+      value: ceCostCategoryRuleRuleTagsToHclTerraform(struct!.dimension),
       isBlock: true,
       type: "list",
-      storageClassType: "CeCostCategoryRuleRuleOrDimensionList",
+      storageClassType: "CeCostCategoryRuleRuleTagsList",
     },
     not: {
       value: ceCostCategoryRuleRuleOrNotToHclTerraform(struct!.not),
@@ -8115,10 +1948,10 @@ export function ceCostCategoryRuleRuleOrToHclTerraform(struct?: CeCostCategoryRu
       storageClassType: "CeCostCategoryRuleRuleOrOrList",
     },
     tags: {
-      value: ceCostCategoryRuleRuleOrTagsToHclTerraform(struct!.tags),
+      value: ceCostCategoryRuleRuleTagsToHclTerraform(struct!.tags),
       isBlock: true,
       type: "list",
-      storageClassType: "CeCostCategoryRuleRuleOrTagsList",
+      storageClassType: "CeCostCategoryRuleRuleTagsList",
     },
   };
 
@@ -8201,7 +2034,7 @@ export class CeCostCategoryRuleRuleOrOutputReference extends cdktn.ComplexObject
   }
 
   // and - computed: false, optional: true, required: false
-  private _and = new CeCostCategoryRuleRuleOrAndList(this, "and", true);
+  private _and = new CeCostCategoryRuleRuleOrOrList(this, "and", true);
   public get and() {
     return this._and;
   }
@@ -8212,12 +2045,12 @@ export class CeCostCategoryRuleRuleOrOutputReference extends cdktn.ComplexObject
     this._and.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get andInput() {
+  public get andInput(): CeCostCategoryRuleRuleOrAnd[] | cdktn.IResolvable | undefined {
     return this._and.internalValue;
   }
 
   // cost_category - computed: false, optional: true, required: false
-  private _costCategory = new CeCostCategoryRuleRuleOrCostCategoryOutputReference(this, "cost_category");
+  private _costCategory = new CeCostCategoryRuleRuleTagsOutputReference(this, "cost_category");
   public get costCategory() {
     return this._costCategory;
   }
@@ -8228,12 +2061,12 @@ export class CeCostCategoryRuleRuleOrOutputReference extends cdktn.ComplexObject
     this._costCategory.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get costCategoryInput() {
+  public get costCategoryInput(): CeCostCategoryRuleRuleOrCostCategory | undefined {
     return this._costCategory.internalValue;
   }
 
   // dimension - computed: false, optional: true, required: false
-  private _dimension = new CeCostCategoryRuleRuleOrDimensionOutputReference(this, "dimension");
+  private _dimension = new CeCostCategoryRuleRuleTagsOutputReference(this, "dimension");
   public get dimension() {
     return this._dimension;
   }
@@ -8244,7 +2077,7 @@ export class CeCostCategoryRuleRuleOrOutputReference extends cdktn.ComplexObject
     this._dimension.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dimensionInput() {
+  public get dimensionInput(): CeCostCategoryRuleRuleOrDimension | undefined {
     return this._dimension.internalValue;
   }
 
@@ -8281,7 +2114,7 @@ export class CeCostCategoryRuleRuleOrOutputReference extends cdktn.ComplexObject
   }
 
   // tags - computed: false, optional: true, required: false
-  private _tags = new CeCostCategoryRuleRuleOrTagsOutputReference(this, "tags");
+  private _tags = new CeCostCategoryRuleRuleTagsOutputReference(this, "tags");
   public get tags() {
     return this._tags;
   }
@@ -8292,7 +2125,7 @@ export class CeCostCategoryRuleRuleOrOutputReference extends cdktn.ComplexObject
     this._tags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
+  public get tagsInput(): CeCostCategoryRuleRuleOrTags | undefined {
     return this._tags.internalValue;
   }
 }
@@ -8318,15 +2151,15 @@ export class CeCostCategoryRuleRuleOrList extends cdktn.ComplexList {
 }
 export interface CeCostCategoryRuleRuleTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#key CeCostCategory#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#key CeCostCategory#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#match_options CeCostCategory#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
@@ -8470,37 +2303,37 @@ export interface CeCostCategoryRuleRule {
   /**
   * and block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#and CeCostCategory#and}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#and CeCostCategory#and}
   */
   readonly and?: CeCostCategoryRuleRuleAnd[] | cdktn.IResolvable;
   /**
   * cost_category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#cost_category CeCostCategory#cost_category}
   */
   readonly costCategory?: CeCostCategoryRuleRuleCostCategory;
   /**
   * dimension block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#dimension CeCostCategory#dimension}
   */
   readonly dimension?: CeCostCategoryRuleRuleDimension;
   /**
   * not block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#not CeCostCategory#not}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#not CeCostCategory#not}
   */
   readonly not?: CeCostCategoryRuleRuleNot;
   /**
   * or block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#or CeCostCategory#or}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#or CeCostCategory#or}
   */
   readonly or?: CeCostCategoryRuleRuleOr[] | cdktn.IResolvable;
   /**
   * tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#tags CeCostCategory#tags}
   */
   readonly tags?: CeCostCategoryRuleRuleTags;
 }
@@ -8511,9 +2344,9 @@ export function ceCostCategoryRuleRuleToTerraform(struct?: CeCostCategoryRuleRul
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    and: cdktn.listMapper(ceCostCategoryRuleRuleAndToTerraform, true)(struct!.and),
-    cost_category: ceCostCategoryRuleRuleCostCategoryToTerraform(struct!.costCategory),
-    dimension: ceCostCategoryRuleRuleDimensionToTerraform(struct!.dimension),
+    and: cdktn.listMapper(ceCostCategoryRuleRuleOrToTerraform, true)(struct!.and),
+    cost_category: ceCostCategoryRuleRuleTagsToTerraform(struct!.costCategory),
+    dimension: ceCostCategoryRuleRuleTagsToTerraform(struct!.dimension),
     not: ceCostCategoryRuleRuleNotToTerraform(struct!.not),
     or: cdktn.listMapper(ceCostCategoryRuleRuleOrToTerraform, true)(struct!.or),
     tags: ceCostCategoryRuleRuleTagsToTerraform(struct!.tags),
@@ -8528,22 +2361,22 @@ export function ceCostCategoryRuleRuleToHclTerraform(struct?: CeCostCategoryRule
   }
   const attrs = {
     and: {
-      value: cdktn.listMapperHcl(ceCostCategoryRuleRuleAndToHclTerraform, true)(struct!.and),
+      value: cdktn.listMapperHcl(ceCostCategoryRuleRuleOrToHclTerraform, true)(struct!.and),
       isBlock: true,
       type: "set",
-      storageClassType: "CeCostCategoryRuleRuleAndList",
+      storageClassType: "CeCostCategoryRuleRuleOrList",
     },
     cost_category: {
-      value: ceCostCategoryRuleRuleCostCategoryToHclTerraform(struct!.costCategory),
+      value: ceCostCategoryRuleRuleTagsToHclTerraform(struct!.costCategory),
       isBlock: true,
       type: "list",
-      storageClassType: "CeCostCategoryRuleRuleCostCategoryList",
+      storageClassType: "CeCostCategoryRuleRuleTagsList",
     },
     dimension: {
-      value: ceCostCategoryRuleRuleDimensionToHclTerraform(struct!.dimension),
+      value: ceCostCategoryRuleRuleTagsToHclTerraform(struct!.dimension),
       isBlock: true,
       type: "list",
-      storageClassType: "CeCostCategoryRuleRuleDimensionList",
+      storageClassType: "CeCostCategoryRuleRuleTagsList",
     },
     not: {
       value: ceCostCategoryRuleRuleNotToHclTerraform(struct!.not),
@@ -8632,7 +2465,7 @@ export class CeCostCategoryRuleRuleOutputReference extends cdktn.ComplexObject {
   }
 
   // and - computed: false, optional: true, required: false
-  private _and = new CeCostCategoryRuleRuleAndList(this, "and", true);
+  private _and = new CeCostCategoryRuleRuleOrList(this, "and", true);
   public get and() {
     return this._and;
   }
@@ -8643,12 +2476,12 @@ export class CeCostCategoryRuleRuleOutputReference extends cdktn.ComplexObject {
     this._and.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get andInput() {
+  public get andInput(): CeCostCategoryRuleRuleAnd[] | cdktn.IResolvable | undefined {
     return this._and.internalValue;
   }
 
   // cost_category - computed: false, optional: true, required: false
-  private _costCategory = new CeCostCategoryRuleRuleCostCategoryOutputReference(this, "cost_category");
+  private _costCategory = new CeCostCategoryRuleRuleTagsOutputReference(this, "cost_category");
   public get costCategory() {
     return this._costCategory;
   }
@@ -8659,12 +2492,12 @@ export class CeCostCategoryRuleRuleOutputReference extends cdktn.ComplexObject {
     this._costCategory.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get costCategoryInput() {
+  public get costCategoryInput(): CeCostCategoryRuleRuleCostCategory | undefined {
     return this._costCategory.internalValue;
   }
 
   // dimension - computed: false, optional: true, required: false
-  private _dimension = new CeCostCategoryRuleRuleDimensionOutputReference(this, "dimension");
+  private _dimension = new CeCostCategoryRuleRuleTagsOutputReference(this, "dimension");
   public get dimension() {
     return this._dimension;
   }
@@ -8675,7 +2508,7 @@ export class CeCostCategoryRuleRuleOutputReference extends cdktn.ComplexObject {
     this._dimension.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dimensionInput() {
+  public get dimensionInput(): CeCostCategoryRuleRuleDimension | undefined {
     return this._dimension.internalValue;
   }
 
@@ -8729,23 +2562,23 @@ export class CeCostCategoryRuleRuleOutputReference extends cdktn.ComplexObject {
 }
 export interface CeCostCategoryRule {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#type CeCostCategory#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#type CeCostCategory#type}
   */
   readonly type?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#value CeCostCategory#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#value CeCostCategory#value}
   */
   readonly value?: string;
   /**
   * inherited_value block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#inherited_value CeCostCategory#inherited_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#inherited_value CeCostCategory#inherited_value}
   */
   readonly inheritedValue?: CeCostCategoryRuleInheritedValue;
   /**
   * rule block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#rule CeCostCategory#rule}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#rule CeCostCategory#rule}
   */
   readonly rule?: CeCostCategoryRuleRule;
 }
@@ -8948,11 +2781,11 @@ export class CeCostCategoryRuleList extends cdktn.ComplexList {
 }
 export interface CeCostCategorySplitChargeRuleParameter {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#type CeCostCategory#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#type CeCostCategory#type}
   */
   readonly type?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#values CeCostCategory#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#values CeCostCategory#values}
   */
   readonly values?: string[];
 }
@@ -9097,21 +2930,21 @@ export class CeCostCategorySplitChargeRuleParameterList extends cdktn.ComplexLis
 }
 export interface CeCostCategorySplitChargeRule {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#method CeCostCategory#method}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#method CeCostCategory#method}
   */
   readonly method: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#source CeCostCategory#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#source CeCostCategory#source}
   */
   readonly source: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#targets CeCostCategory#targets}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#targets CeCostCategory#targets}
   */
   readonly targets: string[];
   /**
   * parameter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#parameter CeCostCategory#parameter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#parameter CeCostCategory#parameter}
   */
   readonly parameter?: CeCostCategorySplitChargeRuleParameter[] | cdktn.IResolvable;
 }
@@ -9305,7 +3138,7 @@ export class CeCostCategorySplitChargeRuleList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category aws_ce_cost_category}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category aws_ce_cost_category}
 */
 export class CeCostCategory extends cdktn.TerraformResource {
 
@@ -9321,7 +3154,7 @@ export class CeCostCategory extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a CeCostCategory resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the CeCostCategory to import
-  * @param importFromId The id of the existing CeCostCategory that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing CeCostCategory that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the CeCostCategory to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -9333,7 +3166,7 @@ export class CeCostCategory extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ce_cost_category aws_ce_cost_category} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ce_cost_category aws_ce_cost_category} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -9344,7 +3177,7 @@ export class CeCostCategory extends cdktn.TerraformResource {
       terraformResourceType: 'aws_ce_cost_category',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

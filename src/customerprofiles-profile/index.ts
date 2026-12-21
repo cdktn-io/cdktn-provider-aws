@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,154 +13,154 @@ import * as cdktn from 'cdktn';
 
 export interface CustomerprofilesProfileConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#account_number CustomerprofilesProfile#account_number}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#account_number CustomerprofilesProfile#account_number}
   */
   readonly accountNumber?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#additional_information CustomerprofilesProfile#additional_information}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#additional_information CustomerprofilesProfile#additional_information}
   */
   readonly additionalInformation?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#attributes CustomerprofilesProfile#attributes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#attributes CustomerprofilesProfile#attributes}
   */
   readonly attributes?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#birth_date CustomerprofilesProfile#birth_date}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#birth_date CustomerprofilesProfile#birth_date}
   */
   readonly birthDate?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#business_email_address CustomerprofilesProfile#business_email_address}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#business_email_address CustomerprofilesProfile#business_email_address}
   */
   readonly businessEmailAddress?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#business_name CustomerprofilesProfile#business_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#business_name CustomerprofilesProfile#business_name}
   */
   readonly businessName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#business_phone_number CustomerprofilesProfile#business_phone_number}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#business_phone_number CustomerprofilesProfile#business_phone_number}
   */
   readonly businessPhoneNumber?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#domain_name CustomerprofilesProfile#domain_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#domain_name CustomerprofilesProfile#domain_name}
   */
   readonly domainName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#email_address CustomerprofilesProfile#email_address}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#email_address CustomerprofilesProfile#email_address}
   */
   readonly emailAddress?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#first_name CustomerprofilesProfile#first_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#first_name CustomerprofilesProfile#first_name}
   */
   readonly firstName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#gender_string CustomerprofilesProfile#gender_string}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#gender_string CustomerprofilesProfile#gender_string}
   */
   readonly genderString?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#home_phone_number CustomerprofilesProfile#home_phone_number}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#home_phone_number CustomerprofilesProfile#home_phone_number}
   */
   readonly homePhoneNumber?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#id CustomerprofilesProfile#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#id CustomerprofilesProfile#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#last_name CustomerprofilesProfile#last_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#last_name CustomerprofilesProfile#last_name}
   */
   readonly lastName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#middle_name CustomerprofilesProfile#middle_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#middle_name CustomerprofilesProfile#middle_name}
   */
   readonly middleName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#mobile_phone_number CustomerprofilesProfile#mobile_phone_number}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#mobile_phone_number CustomerprofilesProfile#mobile_phone_number}
   */
   readonly mobilePhoneNumber?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#party_type_string CustomerprofilesProfile#party_type_string}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#party_type_string CustomerprofilesProfile#party_type_string}
   */
   readonly partyTypeString?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#personal_email_address CustomerprofilesProfile#personal_email_address}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#personal_email_address CustomerprofilesProfile#personal_email_address}
   */
   readonly personalEmailAddress?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#phone_number CustomerprofilesProfile#phone_number}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#phone_number CustomerprofilesProfile#phone_number}
   */
   readonly phoneNumber?: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#region CustomerprofilesProfile#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#region CustomerprofilesProfile#region}
   */
   readonly region?: string;
   /**
   * address block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#address CustomerprofilesProfile#address}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#address CustomerprofilesProfile#address}
   */
   readonly address?: CustomerprofilesProfileAddress;
   /**
   * billing_address block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#billing_address CustomerprofilesProfile#billing_address}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#billing_address CustomerprofilesProfile#billing_address}
   */
   readonly billingAddress?: CustomerprofilesProfileBillingAddress;
   /**
   * mailing_address block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#mailing_address CustomerprofilesProfile#mailing_address}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#mailing_address CustomerprofilesProfile#mailing_address}
   */
   readonly mailingAddress?: CustomerprofilesProfileMailingAddress;
   /**
   * shipping_address block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#shipping_address CustomerprofilesProfile#shipping_address}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#shipping_address CustomerprofilesProfile#shipping_address}
   */
   readonly shippingAddress?: CustomerprofilesProfileShippingAddress;
 }
 export interface CustomerprofilesProfileAddress {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#address_1 CustomerprofilesProfile#address_1}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#address_1 CustomerprofilesProfile#address_1}
   */
   readonly address1?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#address_2 CustomerprofilesProfile#address_2}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#address_2 CustomerprofilesProfile#address_2}
   */
   readonly address2?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#address_3 CustomerprofilesProfile#address_3}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#address_3 CustomerprofilesProfile#address_3}
   */
   readonly address3?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#address_4 CustomerprofilesProfile#address_4}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#address_4 CustomerprofilesProfile#address_4}
   */
   readonly address4?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#city CustomerprofilesProfile#city}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#city CustomerprofilesProfile#city}
   */
   readonly city?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#country CustomerprofilesProfile#country}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#country CustomerprofilesProfile#country}
   */
   readonly country?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#county CustomerprofilesProfile#county}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#county CustomerprofilesProfile#county}
   */
   readonly county?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#postal_code CustomerprofilesProfile#postal_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#postal_code CustomerprofilesProfile#postal_code}
   */
   readonly postalCode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#province CustomerprofilesProfile#province}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#province CustomerprofilesProfile#province}
   */
   readonly province?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#state CustomerprofilesProfile#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#state CustomerprofilesProfile#state}
   */
   readonly state?: string;
 }
@@ -505,1150 +505,157 @@ export class CustomerprofilesProfileAddressOutputReference extends cdktn.Complex
 }
 export interface CustomerprofilesProfileBillingAddress {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#address_1 CustomerprofilesProfile#address_1}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#address_1 CustomerprofilesProfile#address_1}
   */
   readonly address1?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#address_2 CustomerprofilesProfile#address_2}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#address_2 CustomerprofilesProfile#address_2}
   */
   readonly address2?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#address_3 CustomerprofilesProfile#address_3}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#address_3 CustomerprofilesProfile#address_3}
   */
   readonly address3?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#address_4 CustomerprofilesProfile#address_4}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#address_4 CustomerprofilesProfile#address_4}
   */
   readonly address4?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#city CustomerprofilesProfile#city}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#city CustomerprofilesProfile#city}
   */
   readonly city?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#country CustomerprofilesProfile#country}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#country CustomerprofilesProfile#country}
   */
   readonly country?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#county CustomerprofilesProfile#county}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#county CustomerprofilesProfile#county}
   */
   readonly county?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#postal_code CustomerprofilesProfile#postal_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#postal_code CustomerprofilesProfile#postal_code}
   */
   readonly postalCode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#province CustomerprofilesProfile#province}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#province CustomerprofilesProfile#province}
   */
   readonly province?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#state CustomerprofilesProfile#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#state CustomerprofilesProfile#state}
   */
   readonly state?: string;
 }
 
-export function customerprofilesProfileBillingAddressToTerraform(struct?: CustomerprofilesProfileBillingAddressOutputReference | CustomerprofilesProfileBillingAddress): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    address_1: cdktn.stringToTerraform(struct!.address1),
-    address_2: cdktn.stringToTerraform(struct!.address2),
-    address_3: cdktn.stringToTerraform(struct!.address3),
-    address_4: cdktn.stringToTerraform(struct!.address4),
-    city: cdktn.stringToTerraform(struct!.city),
-    country: cdktn.stringToTerraform(struct!.country),
-    county: cdktn.stringToTerraform(struct!.county),
-    postal_code: cdktn.stringToTerraform(struct!.postalCode),
-    province: cdktn.stringToTerraform(struct!.province),
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+export function customerprofilesProfileBillingAddressToTerraform(struct?: CustomerprofilesProfileAddressOutputReference | CustomerprofilesProfileBillingAddress): any {
+  return customerprofilesProfileAddressToTerraform(struct);
 }
 
-
-export function customerprofilesProfileBillingAddressToHclTerraform(struct?: CustomerprofilesProfileBillingAddressOutputReference | CustomerprofilesProfileBillingAddress): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    address_1: {
-      value: cdktn.stringToHclTerraform(struct!.address1),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    address_2: {
-      value: cdktn.stringToHclTerraform(struct!.address2),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    address_3: {
-      value: cdktn.stringToHclTerraform(struct!.address3),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    address_4: {
-      value: cdktn.stringToHclTerraform(struct!.address4),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    city: {
-      value: cdktn.stringToHclTerraform(struct!.city),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    country: {
-      value: cdktn.stringToHclTerraform(struct!.country),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    county: {
-      value: cdktn.stringToHclTerraform(struct!.county),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    postal_code: {
-      value: cdktn.stringToHclTerraform(struct!.postalCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    province: {
-      value: cdktn.stringToHclTerraform(struct!.province),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CustomerprofilesProfileBillingAddressOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CustomerprofilesProfileBillingAddress | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._address1 !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.address1 = this._address1;
-    }
-    if (this._address2 !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.address2 = this._address2;
-    }
-    if (this._address3 !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.address3 = this._address3;
-    }
-    if (this._address4 !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.address4 = this._address4;
-    }
-    if (this._city !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.city = this._city;
-    }
-    if (this._country !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.country = this._country;
-    }
-    if (this._county !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.county = this._county;
-    }
-    if (this._postalCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.postalCode = this._postalCode;
-    }
-    if (this._province !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.province = this._province;
-    }
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CustomerprofilesProfileBillingAddress | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._address1 = undefined;
-      this._address2 = undefined;
-      this._address3 = undefined;
-      this._address4 = undefined;
-      this._city = undefined;
-      this._country = undefined;
-      this._county = undefined;
-      this._postalCode = undefined;
-      this._province = undefined;
-      this._state = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._address1 = value.address1;
-      this._address2 = value.address2;
-      this._address3 = value.address3;
-      this._address4 = value.address4;
-      this._city = value.city;
-      this._country = value.country;
-      this._county = value.county;
-      this._postalCode = value.postalCode;
-      this._province = value.province;
-      this._state = value.state;
-    }
-  }
-
-  // address_1 - computed: false, optional: true, required: false
-  private _address1?: string; 
-  public get address1() {
-    return this.getStringAttribute('address_1');
-  }
-  public set address1(value: string) {
-    this._address1 = value;
-  }
-  public resetAddress1() {
-    this._address1 = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get address1Input() {
-    return this._address1;
-  }
-
-  // address_2 - computed: false, optional: true, required: false
-  private _address2?: string; 
-  public get address2() {
-    return this.getStringAttribute('address_2');
-  }
-  public set address2(value: string) {
-    this._address2 = value;
-  }
-  public resetAddress2() {
-    this._address2 = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get address2Input() {
-    return this._address2;
-  }
-
-  // address_3 - computed: false, optional: true, required: false
-  private _address3?: string; 
-  public get address3() {
-    return this.getStringAttribute('address_3');
-  }
-  public set address3(value: string) {
-    this._address3 = value;
-  }
-  public resetAddress3() {
-    this._address3 = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get address3Input() {
-    return this._address3;
-  }
-
-  // address_4 - computed: false, optional: true, required: false
-  private _address4?: string; 
-  public get address4() {
-    return this.getStringAttribute('address_4');
-  }
-  public set address4(value: string) {
-    this._address4 = value;
-  }
-  public resetAddress4() {
-    this._address4 = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get address4Input() {
-    return this._address4;
-  }
-
-  // city - computed: false, optional: true, required: false
-  private _city?: string; 
-  public get city() {
-    return this.getStringAttribute('city');
-  }
-  public set city(value: string) {
-    this._city = value;
-  }
-  public resetCity() {
-    this._city = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cityInput() {
-    return this._city;
-  }
-
-  // country - computed: false, optional: true, required: false
-  private _country?: string; 
-  public get country() {
-    return this.getStringAttribute('country');
-  }
-  public set country(value: string) {
-    this._country = value;
-  }
-  public resetCountry() {
-    this._country = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countryInput() {
-    return this._country;
-  }
-
-  // county - computed: false, optional: true, required: false
-  private _county?: string; 
-  public get county() {
-    return this.getStringAttribute('county');
-  }
-  public set county(value: string) {
-    this._county = value;
-  }
-  public resetCounty() {
-    this._county = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countyInput() {
-    return this._county;
-  }
-
-  // postal_code - computed: false, optional: true, required: false
-  private _postalCode?: string; 
-  public get postalCode() {
-    return this.getStringAttribute('postal_code');
-  }
-  public set postalCode(value: string) {
-    this._postalCode = value;
-  }
-  public resetPostalCode() {
-    this._postalCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get postalCodeInput() {
-    return this._postalCode;
-  }
-
-  // province - computed: false, optional: true, required: false
-  private _province?: string; 
-  public get province() {
-    return this.getStringAttribute('province');
-  }
-  public set province(value: string) {
-    this._province = value;
-  }
-  public resetProvince() {
-    this._province = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provinceInput() {
-    return this._province;
-  }
-
-  // state - computed: false, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
+export function customerprofilesProfileBillingAddressToHclTerraform(struct?: CustomerprofilesProfileAddressOutputReference | CustomerprofilesProfileBillingAddress): any {
+  return customerprofilesProfileAddressToHclTerraform(struct);
 }
 export interface CustomerprofilesProfileMailingAddress {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#address_1 CustomerprofilesProfile#address_1}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#address_1 CustomerprofilesProfile#address_1}
   */
   readonly address1?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#address_2 CustomerprofilesProfile#address_2}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#address_2 CustomerprofilesProfile#address_2}
   */
   readonly address2?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#address_3 CustomerprofilesProfile#address_3}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#address_3 CustomerprofilesProfile#address_3}
   */
   readonly address3?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#address_4 CustomerprofilesProfile#address_4}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#address_4 CustomerprofilesProfile#address_4}
   */
   readonly address4?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#city CustomerprofilesProfile#city}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#city CustomerprofilesProfile#city}
   */
   readonly city?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#country CustomerprofilesProfile#country}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#country CustomerprofilesProfile#country}
   */
   readonly country?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#county CustomerprofilesProfile#county}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#county CustomerprofilesProfile#county}
   */
   readonly county?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#postal_code CustomerprofilesProfile#postal_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#postal_code CustomerprofilesProfile#postal_code}
   */
   readonly postalCode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#province CustomerprofilesProfile#province}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#province CustomerprofilesProfile#province}
   */
   readonly province?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#state CustomerprofilesProfile#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#state CustomerprofilesProfile#state}
   */
   readonly state?: string;
 }
 
-export function customerprofilesProfileMailingAddressToTerraform(struct?: CustomerprofilesProfileMailingAddressOutputReference | CustomerprofilesProfileMailingAddress): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    address_1: cdktn.stringToTerraform(struct!.address1),
-    address_2: cdktn.stringToTerraform(struct!.address2),
-    address_3: cdktn.stringToTerraform(struct!.address3),
-    address_4: cdktn.stringToTerraform(struct!.address4),
-    city: cdktn.stringToTerraform(struct!.city),
-    country: cdktn.stringToTerraform(struct!.country),
-    county: cdktn.stringToTerraform(struct!.county),
-    postal_code: cdktn.stringToTerraform(struct!.postalCode),
-    province: cdktn.stringToTerraform(struct!.province),
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+export function customerprofilesProfileMailingAddressToTerraform(struct?: CustomerprofilesProfileAddressOutputReference | CustomerprofilesProfileMailingAddress): any {
+  return customerprofilesProfileAddressToTerraform(struct);
 }
 
-
-export function customerprofilesProfileMailingAddressToHclTerraform(struct?: CustomerprofilesProfileMailingAddressOutputReference | CustomerprofilesProfileMailingAddress): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    address_1: {
-      value: cdktn.stringToHclTerraform(struct!.address1),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    address_2: {
-      value: cdktn.stringToHclTerraform(struct!.address2),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    address_3: {
-      value: cdktn.stringToHclTerraform(struct!.address3),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    address_4: {
-      value: cdktn.stringToHclTerraform(struct!.address4),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    city: {
-      value: cdktn.stringToHclTerraform(struct!.city),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    country: {
-      value: cdktn.stringToHclTerraform(struct!.country),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    county: {
-      value: cdktn.stringToHclTerraform(struct!.county),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    postal_code: {
-      value: cdktn.stringToHclTerraform(struct!.postalCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    province: {
-      value: cdktn.stringToHclTerraform(struct!.province),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CustomerprofilesProfileMailingAddressOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CustomerprofilesProfileMailingAddress | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._address1 !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.address1 = this._address1;
-    }
-    if (this._address2 !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.address2 = this._address2;
-    }
-    if (this._address3 !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.address3 = this._address3;
-    }
-    if (this._address4 !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.address4 = this._address4;
-    }
-    if (this._city !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.city = this._city;
-    }
-    if (this._country !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.country = this._country;
-    }
-    if (this._county !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.county = this._county;
-    }
-    if (this._postalCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.postalCode = this._postalCode;
-    }
-    if (this._province !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.province = this._province;
-    }
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CustomerprofilesProfileMailingAddress | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._address1 = undefined;
-      this._address2 = undefined;
-      this._address3 = undefined;
-      this._address4 = undefined;
-      this._city = undefined;
-      this._country = undefined;
-      this._county = undefined;
-      this._postalCode = undefined;
-      this._province = undefined;
-      this._state = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._address1 = value.address1;
-      this._address2 = value.address2;
-      this._address3 = value.address3;
-      this._address4 = value.address4;
-      this._city = value.city;
-      this._country = value.country;
-      this._county = value.county;
-      this._postalCode = value.postalCode;
-      this._province = value.province;
-      this._state = value.state;
-    }
-  }
-
-  // address_1 - computed: false, optional: true, required: false
-  private _address1?: string; 
-  public get address1() {
-    return this.getStringAttribute('address_1');
-  }
-  public set address1(value: string) {
-    this._address1 = value;
-  }
-  public resetAddress1() {
-    this._address1 = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get address1Input() {
-    return this._address1;
-  }
-
-  // address_2 - computed: false, optional: true, required: false
-  private _address2?: string; 
-  public get address2() {
-    return this.getStringAttribute('address_2');
-  }
-  public set address2(value: string) {
-    this._address2 = value;
-  }
-  public resetAddress2() {
-    this._address2 = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get address2Input() {
-    return this._address2;
-  }
-
-  // address_3 - computed: false, optional: true, required: false
-  private _address3?: string; 
-  public get address3() {
-    return this.getStringAttribute('address_3');
-  }
-  public set address3(value: string) {
-    this._address3 = value;
-  }
-  public resetAddress3() {
-    this._address3 = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get address3Input() {
-    return this._address3;
-  }
-
-  // address_4 - computed: false, optional: true, required: false
-  private _address4?: string; 
-  public get address4() {
-    return this.getStringAttribute('address_4');
-  }
-  public set address4(value: string) {
-    this._address4 = value;
-  }
-  public resetAddress4() {
-    this._address4 = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get address4Input() {
-    return this._address4;
-  }
-
-  // city - computed: false, optional: true, required: false
-  private _city?: string; 
-  public get city() {
-    return this.getStringAttribute('city');
-  }
-  public set city(value: string) {
-    this._city = value;
-  }
-  public resetCity() {
-    this._city = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cityInput() {
-    return this._city;
-  }
-
-  // country - computed: false, optional: true, required: false
-  private _country?: string; 
-  public get country() {
-    return this.getStringAttribute('country');
-  }
-  public set country(value: string) {
-    this._country = value;
-  }
-  public resetCountry() {
-    this._country = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countryInput() {
-    return this._country;
-  }
-
-  // county - computed: false, optional: true, required: false
-  private _county?: string; 
-  public get county() {
-    return this.getStringAttribute('county');
-  }
-  public set county(value: string) {
-    this._county = value;
-  }
-  public resetCounty() {
-    this._county = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countyInput() {
-    return this._county;
-  }
-
-  // postal_code - computed: false, optional: true, required: false
-  private _postalCode?: string; 
-  public get postalCode() {
-    return this.getStringAttribute('postal_code');
-  }
-  public set postalCode(value: string) {
-    this._postalCode = value;
-  }
-  public resetPostalCode() {
-    this._postalCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get postalCodeInput() {
-    return this._postalCode;
-  }
-
-  // province - computed: false, optional: true, required: false
-  private _province?: string; 
-  public get province() {
-    return this.getStringAttribute('province');
-  }
-  public set province(value: string) {
-    this._province = value;
-  }
-  public resetProvince() {
-    this._province = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provinceInput() {
-    return this._province;
-  }
-
-  // state - computed: false, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
+export function customerprofilesProfileMailingAddressToHclTerraform(struct?: CustomerprofilesProfileAddressOutputReference | CustomerprofilesProfileMailingAddress): any {
+  return customerprofilesProfileAddressToHclTerraform(struct);
 }
 export interface CustomerprofilesProfileShippingAddress {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#address_1 CustomerprofilesProfile#address_1}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#address_1 CustomerprofilesProfile#address_1}
   */
   readonly address1?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#address_2 CustomerprofilesProfile#address_2}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#address_2 CustomerprofilesProfile#address_2}
   */
   readonly address2?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#address_3 CustomerprofilesProfile#address_3}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#address_3 CustomerprofilesProfile#address_3}
   */
   readonly address3?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#address_4 CustomerprofilesProfile#address_4}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#address_4 CustomerprofilesProfile#address_4}
   */
   readonly address4?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#city CustomerprofilesProfile#city}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#city CustomerprofilesProfile#city}
   */
   readonly city?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#country CustomerprofilesProfile#country}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#country CustomerprofilesProfile#country}
   */
   readonly country?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#county CustomerprofilesProfile#county}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#county CustomerprofilesProfile#county}
   */
   readonly county?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#postal_code CustomerprofilesProfile#postal_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#postal_code CustomerprofilesProfile#postal_code}
   */
   readonly postalCode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#province CustomerprofilesProfile#province}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#province CustomerprofilesProfile#province}
   */
   readonly province?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#state CustomerprofilesProfile#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#state CustomerprofilesProfile#state}
   */
   readonly state?: string;
 }
 
-export function customerprofilesProfileShippingAddressToTerraform(struct?: CustomerprofilesProfileShippingAddressOutputReference | CustomerprofilesProfileShippingAddress): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    address_1: cdktn.stringToTerraform(struct!.address1),
-    address_2: cdktn.stringToTerraform(struct!.address2),
-    address_3: cdktn.stringToTerraform(struct!.address3),
-    address_4: cdktn.stringToTerraform(struct!.address4),
-    city: cdktn.stringToTerraform(struct!.city),
-    country: cdktn.stringToTerraform(struct!.country),
-    county: cdktn.stringToTerraform(struct!.county),
-    postal_code: cdktn.stringToTerraform(struct!.postalCode),
-    province: cdktn.stringToTerraform(struct!.province),
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+export function customerprofilesProfileShippingAddressToTerraform(struct?: CustomerprofilesProfileAddressOutputReference | CustomerprofilesProfileShippingAddress): any {
+  return customerprofilesProfileAddressToTerraform(struct);
 }
 
-
-export function customerprofilesProfileShippingAddressToHclTerraform(struct?: CustomerprofilesProfileShippingAddressOutputReference | CustomerprofilesProfileShippingAddress): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    address_1: {
-      value: cdktn.stringToHclTerraform(struct!.address1),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    address_2: {
-      value: cdktn.stringToHclTerraform(struct!.address2),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    address_3: {
-      value: cdktn.stringToHclTerraform(struct!.address3),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    address_4: {
-      value: cdktn.stringToHclTerraform(struct!.address4),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    city: {
-      value: cdktn.stringToHclTerraform(struct!.city),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    country: {
-      value: cdktn.stringToHclTerraform(struct!.country),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    county: {
-      value: cdktn.stringToHclTerraform(struct!.county),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    postal_code: {
-      value: cdktn.stringToHclTerraform(struct!.postalCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    province: {
-      value: cdktn.stringToHclTerraform(struct!.province),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CustomerprofilesProfileShippingAddressOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CustomerprofilesProfileShippingAddress | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._address1 !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.address1 = this._address1;
-    }
-    if (this._address2 !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.address2 = this._address2;
-    }
-    if (this._address3 !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.address3 = this._address3;
-    }
-    if (this._address4 !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.address4 = this._address4;
-    }
-    if (this._city !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.city = this._city;
-    }
-    if (this._country !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.country = this._country;
-    }
-    if (this._county !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.county = this._county;
-    }
-    if (this._postalCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.postalCode = this._postalCode;
-    }
-    if (this._province !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.province = this._province;
-    }
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CustomerprofilesProfileShippingAddress | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._address1 = undefined;
-      this._address2 = undefined;
-      this._address3 = undefined;
-      this._address4 = undefined;
-      this._city = undefined;
-      this._country = undefined;
-      this._county = undefined;
-      this._postalCode = undefined;
-      this._province = undefined;
-      this._state = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._address1 = value.address1;
-      this._address2 = value.address2;
-      this._address3 = value.address3;
-      this._address4 = value.address4;
-      this._city = value.city;
-      this._country = value.country;
-      this._county = value.county;
-      this._postalCode = value.postalCode;
-      this._province = value.province;
-      this._state = value.state;
-    }
-  }
-
-  // address_1 - computed: false, optional: true, required: false
-  private _address1?: string; 
-  public get address1() {
-    return this.getStringAttribute('address_1');
-  }
-  public set address1(value: string) {
-    this._address1 = value;
-  }
-  public resetAddress1() {
-    this._address1 = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get address1Input() {
-    return this._address1;
-  }
-
-  // address_2 - computed: false, optional: true, required: false
-  private _address2?: string; 
-  public get address2() {
-    return this.getStringAttribute('address_2');
-  }
-  public set address2(value: string) {
-    this._address2 = value;
-  }
-  public resetAddress2() {
-    this._address2 = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get address2Input() {
-    return this._address2;
-  }
-
-  // address_3 - computed: false, optional: true, required: false
-  private _address3?: string; 
-  public get address3() {
-    return this.getStringAttribute('address_3');
-  }
-  public set address3(value: string) {
-    this._address3 = value;
-  }
-  public resetAddress3() {
-    this._address3 = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get address3Input() {
-    return this._address3;
-  }
-
-  // address_4 - computed: false, optional: true, required: false
-  private _address4?: string; 
-  public get address4() {
-    return this.getStringAttribute('address_4');
-  }
-  public set address4(value: string) {
-    this._address4 = value;
-  }
-  public resetAddress4() {
-    this._address4 = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get address4Input() {
-    return this._address4;
-  }
-
-  // city - computed: false, optional: true, required: false
-  private _city?: string; 
-  public get city() {
-    return this.getStringAttribute('city');
-  }
-  public set city(value: string) {
-    this._city = value;
-  }
-  public resetCity() {
-    this._city = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cityInput() {
-    return this._city;
-  }
-
-  // country - computed: false, optional: true, required: false
-  private _country?: string; 
-  public get country() {
-    return this.getStringAttribute('country');
-  }
-  public set country(value: string) {
-    this._country = value;
-  }
-  public resetCountry() {
-    this._country = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countryInput() {
-    return this._country;
-  }
-
-  // county - computed: false, optional: true, required: false
-  private _county?: string; 
-  public get county() {
-    return this.getStringAttribute('county');
-  }
-  public set county(value: string) {
-    this._county = value;
-  }
-  public resetCounty() {
-    this._county = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countyInput() {
-    return this._county;
-  }
-
-  // postal_code - computed: false, optional: true, required: false
-  private _postalCode?: string; 
-  public get postalCode() {
-    return this.getStringAttribute('postal_code');
-  }
-  public set postalCode(value: string) {
-    this._postalCode = value;
-  }
-  public resetPostalCode() {
-    this._postalCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get postalCodeInput() {
-    return this._postalCode;
-  }
-
-  // province - computed: false, optional: true, required: false
-  private _province?: string; 
-  public get province() {
-    return this.getStringAttribute('province');
-  }
-  public set province(value: string) {
-    this._province = value;
-  }
-  public resetProvince() {
-    this._province = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provinceInput() {
-    return this._province;
-  }
-
-  // state - computed: false, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
+export function customerprofilesProfileShippingAddressToHclTerraform(struct?: CustomerprofilesProfileAddressOutputReference | CustomerprofilesProfileShippingAddress): any {
+  return customerprofilesProfileAddressToHclTerraform(struct);
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile aws_customerprofiles_profile}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile aws_customerprofiles_profile}
 */
 export class CustomerprofilesProfile extends cdktn.TerraformResource {
 
@@ -1664,7 +671,7 @@ export class CustomerprofilesProfile extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a CustomerprofilesProfile resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the CustomerprofilesProfile to import
-  * @param importFromId The id of the existing CustomerprofilesProfile that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing CustomerprofilesProfile that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the CustomerprofilesProfile to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1676,7 +683,7 @@ export class CustomerprofilesProfile extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_profile aws_customerprofiles_profile} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_profile aws_customerprofiles_profile} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1687,7 +694,7 @@ export class CustomerprofilesProfile extends cdktn.TerraformResource {
       terraformResourceType: 'aws_customerprofiles_profile',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -2062,7 +1069,7 @@ export class CustomerprofilesProfile extends cdktn.TerraformResource {
   }
 
   // billing_address - computed: false, optional: true, required: false
-  private _billingAddress = new CustomerprofilesProfileBillingAddressOutputReference(this, "billing_address");
+  private _billingAddress = new CustomerprofilesProfileAddressOutputReference(this, "billing_address");
   public get billingAddress() {
     return this._billingAddress;
   }
@@ -2073,12 +1080,12 @@ export class CustomerprofilesProfile extends cdktn.TerraformResource {
     this._billingAddress.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get billingAddressInput() {
+  public get billingAddressInput(): CustomerprofilesProfileBillingAddress | undefined {
     return this._billingAddress.internalValue;
   }
 
   // mailing_address - computed: false, optional: true, required: false
-  private _mailingAddress = new CustomerprofilesProfileMailingAddressOutputReference(this, "mailing_address");
+  private _mailingAddress = new CustomerprofilesProfileAddressOutputReference(this, "mailing_address");
   public get mailingAddress() {
     return this._mailingAddress;
   }
@@ -2089,12 +1096,12 @@ export class CustomerprofilesProfile extends cdktn.TerraformResource {
     this._mailingAddress.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get mailingAddressInput() {
+  public get mailingAddressInput(): CustomerprofilesProfileMailingAddress | undefined {
     return this._mailingAddress.internalValue;
   }
 
   // shipping_address - computed: false, optional: true, required: false
-  private _shippingAddress = new CustomerprofilesProfileShippingAddressOutputReference(this, "shipping_address");
+  private _shippingAddress = new CustomerprofilesProfileAddressOutputReference(this, "shipping_address");
   public get shippingAddress() {
     return this._shippingAddress;
   }
@@ -2105,7 +1112,7 @@ export class CustomerprofilesProfile extends cdktn.TerraformResource {
     this._shippingAddress.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get shippingAddressInput() {
+  public get shippingAddressInput(): CustomerprofilesProfileShippingAddress | undefined {
     return this._shippingAddress.internalValue;
   }
 
@@ -2136,9 +1143,9 @@ export class CustomerprofilesProfile extends cdktn.TerraformResource {
       phone_number: cdktn.stringToTerraform(this._phoneNumber),
       region: cdktn.stringToTerraform(this._region),
       address: customerprofilesProfileAddressToTerraform(this._address.internalValue),
-      billing_address: customerprofilesProfileBillingAddressToTerraform(this._billingAddress.internalValue),
-      mailing_address: customerprofilesProfileMailingAddressToTerraform(this._mailingAddress.internalValue),
-      shipping_address: customerprofilesProfileShippingAddressToTerraform(this._shippingAddress.internalValue),
+      billing_address: customerprofilesProfileAddressToTerraform(this._billingAddress.internalValue),
+      mailing_address: customerprofilesProfileAddressToTerraform(this._mailingAddress.internalValue),
+      shipping_address: customerprofilesProfileAddressToTerraform(this._shippingAddress.internalValue),
     };
   }
 
@@ -2271,22 +1278,22 @@ export class CustomerprofilesProfile extends cdktn.TerraformResource {
         storageClassType: "CustomerprofilesProfileAddressList",
       },
       billing_address: {
-        value: customerprofilesProfileBillingAddressToHclTerraform(this._billingAddress.internalValue),
+        value: customerprofilesProfileAddressToHclTerraform(this._billingAddress.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "CustomerprofilesProfileBillingAddressList",
+        storageClassType: "CustomerprofilesProfileAddressList",
       },
       mailing_address: {
-        value: customerprofilesProfileMailingAddressToHclTerraform(this._mailingAddress.internalValue),
+        value: customerprofilesProfileAddressToHclTerraform(this._mailingAddress.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "CustomerprofilesProfileMailingAddressList",
+        storageClassType: "CustomerprofilesProfileAddressList",
       },
       shipping_address: {
-        value: customerprofilesProfileShippingAddressToHclTerraform(this._shippingAddress.internalValue),
+        value: customerprofilesProfileAddressToHclTerraform(this._shippingAddress.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "CustomerprofilesProfileShippingAddressList",
+        storageClassType: "CustomerprofilesProfileAddressList",
       },
     };
 

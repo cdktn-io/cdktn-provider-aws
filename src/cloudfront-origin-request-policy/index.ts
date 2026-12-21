@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudfront_origin_request_policy
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudfront_origin_request_policy
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,42 +13,42 @@ import * as cdktn from 'cdktn';
 
 export interface CloudfrontOriginRequestPolicyConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudfront_origin_request_policy#comment CloudfrontOriginRequestPolicy#comment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudfront_origin_request_policy#comment CloudfrontOriginRequestPolicy#comment}
   */
   readonly comment?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudfront_origin_request_policy#id CloudfrontOriginRequestPolicy#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudfront_origin_request_policy#id CloudfrontOriginRequestPolicy#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudfront_origin_request_policy#name CloudfrontOriginRequestPolicy#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudfront_origin_request_policy#name CloudfrontOriginRequestPolicy#name}
   */
   readonly name: string;
   /**
   * cookies_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudfront_origin_request_policy#cookies_config CloudfrontOriginRequestPolicy#cookies_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudfront_origin_request_policy#cookies_config CloudfrontOriginRequestPolicy#cookies_config}
   */
   readonly cookiesConfig: CloudfrontOriginRequestPolicyCookiesConfig;
   /**
   * headers_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudfront_origin_request_policy#headers_config CloudfrontOriginRequestPolicy#headers_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudfront_origin_request_policy#headers_config CloudfrontOriginRequestPolicy#headers_config}
   */
   readonly headersConfig: CloudfrontOriginRequestPolicyHeadersConfig;
   /**
   * query_strings_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudfront_origin_request_policy#query_strings_config CloudfrontOriginRequestPolicy#query_strings_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudfront_origin_request_policy#query_strings_config CloudfrontOriginRequestPolicy#query_strings_config}
   */
   readonly queryStringsConfig: CloudfrontOriginRequestPolicyQueryStringsConfig;
 }
 export interface CloudfrontOriginRequestPolicyCookiesConfigCookies {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudfront_origin_request_policy#items CloudfrontOriginRequestPolicy#items}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudfront_origin_request_policy#items CloudfrontOriginRequestPolicy#items}
   */
   readonly items?: string[];
 }
@@ -132,13 +132,13 @@ export class CloudfrontOriginRequestPolicyCookiesConfigCookiesOutputReference ex
 }
 export interface CloudfrontOriginRequestPolicyCookiesConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudfront_origin_request_policy#cookie_behavior CloudfrontOriginRequestPolicy#cookie_behavior}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudfront_origin_request_policy#cookie_behavior CloudfrontOriginRequestPolicy#cookie_behavior}
   */
   readonly cookieBehavior: string;
   /**
   * cookies block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudfront_origin_request_policy#cookies CloudfrontOriginRequestPolicy#cookies}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudfront_origin_request_policy#cookies CloudfrontOriginRequestPolicy#cookies}
   */
   readonly cookies?: CloudfrontOriginRequestPolicyCookiesConfigCookies;
 }
@@ -248,97 +248,27 @@ export class CloudfrontOriginRequestPolicyCookiesConfigOutputReference extends c
 }
 export interface CloudfrontOriginRequestPolicyHeadersConfigHeaders {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudfront_origin_request_policy#items CloudfrontOriginRequestPolicy#items}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudfront_origin_request_policy#items CloudfrontOriginRequestPolicy#items}
   */
   readonly items?: string[];
 }
 
-export function cloudfrontOriginRequestPolicyHeadersConfigHeadersToTerraform(struct?: CloudfrontOriginRequestPolicyHeadersConfigHeadersOutputReference | CloudfrontOriginRequestPolicyHeadersConfigHeaders): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    items: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.items),
-  }
+export function cloudfrontOriginRequestPolicyHeadersConfigHeadersToTerraform(struct?: CloudfrontOriginRequestPolicyCookiesConfigCookiesOutputReference | CloudfrontOriginRequestPolicyHeadersConfigHeaders): any {
+  return cloudfrontOriginRequestPolicyCookiesConfigCookiesToTerraform(struct);
 }
 
-
-export function cloudfrontOriginRequestPolicyHeadersConfigHeadersToHclTerraform(struct?: CloudfrontOriginRequestPolicyHeadersConfigHeadersOutputReference | CloudfrontOriginRequestPolicyHeadersConfigHeaders): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    items: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.items),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudfrontOriginRequestPolicyHeadersConfigHeadersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CloudfrontOriginRequestPolicyHeadersConfigHeaders | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._items !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.items = this._items;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudfrontOriginRequestPolicyHeadersConfigHeaders | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._items = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._items = value.items;
-    }
-  }
-
-  // items - computed: false, optional: true, required: false
-  private _items?: string[]; 
-  public get items() {
-    return cdktn.Fn.tolist(this.getListAttribute('items'));
-  }
-  public set items(value: string[]) {
-    this._items = value;
-  }
-  public resetItems() {
-    this._items = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get itemsInput() {
-    return this._items;
-  }
+export function cloudfrontOriginRequestPolicyHeadersConfigHeadersToHclTerraform(struct?: CloudfrontOriginRequestPolicyCookiesConfigCookiesOutputReference | CloudfrontOriginRequestPolicyHeadersConfigHeaders): any {
+  return cloudfrontOriginRequestPolicyCookiesConfigCookiesToHclTerraform(struct);
 }
 export interface CloudfrontOriginRequestPolicyHeadersConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudfront_origin_request_policy#header_behavior CloudfrontOriginRequestPolicy#header_behavior}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudfront_origin_request_policy#header_behavior CloudfrontOriginRequestPolicy#header_behavior}
   */
   readonly headerBehavior?: string;
   /**
   * headers block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudfront_origin_request_policy#headers CloudfrontOriginRequestPolicy#headers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudfront_origin_request_policy#headers CloudfrontOriginRequestPolicy#headers}
   */
   readonly headers?: CloudfrontOriginRequestPolicyHeadersConfigHeaders;
 }
@@ -350,7 +280,7 @@ export function cloudfrontOriginRequestPolicyHeadersConfigToTerraform(struct?: C
   }
   return {
     header_behavior: cdktn.stringToTerraform(struct!.headerBehavior),
-    headers: cloudfrontOriginRequestPolicyHeadersConfigHeadersToTerraform(struct!.headers),
+    headers: cloudfrontOriginRequestPolicyCookiesConfigCookiesToTerraform(struct!.headers),
   }
 }
 
@@ -368,10 +298,10 @@ export function cloudfrontOriginRequestPolicyHeadersConfigToHclTerraform(struct?
       storageClassType: "string",
     },
     headers: {
-      value: cloudfrontOriginRequestPolicyHeadersConfigHeadersToHclTerraform(struct!.headers),
+      value: cloudfrontOriginRequestPolicyCookiesConfigCookiesToHclTerraform(struct!.headers),
       isBlock: true,
       type: "list",
-      storageClassType: "CloudfrontOriginRequestPolicyHeadersConfigHeadersList",
+      storageClassType: "CloudfrontOriginRequestPolicyCookiesConfigCookiesList",
     },
   };
 
@@ -434,7 +364,7 @@ export class CloudfrontOriginRequestPolicyHeadersConfigOutputReference extends c
   }
 
   // headers - computed: false, optional: true, required: false
-  private _headers = new CloudfrontOriginRequestPolicyHeadersConfigHeadersOutputReference(this, "headers");
+  private _headers = new CloudfrontOriginRequestPolicyCookiesConfigCookiesOutputReference(this, "headers");
   public get headers() {
     return this._headers;
   }
@@ -445,103 +375,33 @@ export class CloudfrontOriginRequestPolicyHeadersConfigOutputReference extends c
     this._headers.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get headersInput() {
+  public get headersInput(): CloudfrontOriginRequestPolicyHeadersConfigHeaders | undefined {
     return this._headers.internalValue;
   }
 }
 export interface CloudfrontOriginRequestPolicyQueryStringsConfigQueryStrings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudfront_origin_request_policy#items CloudfrontOriginRequestPolicy#items}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudfront_origin_request_policy#items CloudfrontOriginRequestPolicy#items}
   */
   readonly items?: string[];
 }
 
-export function cloudfrontOriginRequestPolicyQueryStringsConfigQueryStringsToTerraform(struct?: CloudfrontOriginRequestPolicyQueryStringsConfigQueryStringsOutputReference | CloudfrontOriginRequestPolicyQueryStringsConfigQueryStrings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    items: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.items),
-  }
+export function cloudfrontOriginRequestPolicyQueryStringsConfigQueryStringsToTerraform(struct?: CloudfrontOriginRequestPolicyCookiesConfigCookiesOutputReference | CloudfrontOriginRequestPolicyQueryStringsConfigQueryStrings): any {
+  return cloudfrontOriginRequestPolicyCookiesConfigCookiesToTerraform(struct);
 }
 
-
-export function cloudfrontOriginRequestPolicyQueryStringsConfigQueryStringsToHclTerraform(struct?: CloudfrontOriginRequestPolicyQueryStringsConfigQueryStringsOutputReference | CloudfrontOriginRequestPolicyQueryStringsConfigQueryStrings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    items: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.items),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudfrontOriginRequestPolicyQueryStringsConfigQueryStringsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CloudfrontOriginRequestPolicyQueryStringsConfigQueryStrings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._items !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.items = this._items;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudfrontOriginRequestPolicyQueryStringsConfigQueryStrings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._items = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._items = value.items;
-    }
-  }
-
-  // items - computed: false, optional: true, required: false
-  private _items?: string[]; 
-  public get items() {
-    return cdktn.Fn.tolist(this.getListAttribute('items'));
-  }
-  public set items(value: string[]) {
-    this._items = value;
-  }
-  public resetItems() {
-    this._items = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get itemsInput() {
-    return this._items;
-  }
+export function cloudfrontOriginRequestPolicyQueryStringsConfigQueryStringsToHclTerraform(struct?: CloudfrontOriginRequestPolicyCookiesConfigCookiesOutputReference | CloudfrontOriginRequestPolicyQueryStringsConfigQueryStrings): any {
+  return cloudfrontOriginRequestPolicyCookiesConfigCookiesToHclTerraform(struct);
 }
 export interface CloudfrontOriginRequestPolicyQueryStringsConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudfront_origin_request_policy#query_string_behavior CloudfrontOriginRequestPolicy#query_string_behavior}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudfront_origin_request_policy#query_string_behavior CloudfrontOriginRequestPolicy#query_string_behavior}
   */
   readonly queryStringBehavior: string;
   /**
   * query_strings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudfront_origin_request_policy#query_strings CloudfrontOriginRequestPolicy#query_strings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudfront_origin_request_policy#query_strings CloudfrontOriginRequestPolicy#query_strings}
   */
   readonly queryStrings?: CloudfrontOriginRequestPolicyQueryStringsConfigQueryStrings;
 }
@@ -553,7 +413,7 @@ export function cloudfrontOriginRequestPolicyQueryStringsConfigToTerraform(struc
   }
   return {
     query_string_behavior: cdktn.stringToTerraform(struct!.queryStringBehavior),
-    query_strings: cloudfrontOriginRequestPolicyQueryStringsConfigQueryStringsToTerraform(struct!.queryStrings),
+    query_strings: cloudfrontOriginRequestPolicyCookiesConfigCookiesToTerraform(struct!.queryStrings),
   }
 }
 
@@ -571,10 +431,10 @@ export function cloudfrontOriginRequestPolicyQueryStringsConfigToHclTerraform(st
       storageClassType: "string",
     },
     query_strings: {
-      value: cloudfrontOriginRequestPolicyQueryStringsConfigQueryStringsToHclTerraform(struct!.queryStrings),
+      value: cloudfrontOriginRequestPolicyCookiesConfigCookiesToHclTerraform(struct!.queryStrings),
       isBlock: true,
       type: "list",
-      storageClassType: "CloudfrontOriginRequestPolicyQueryStringsConfigQueryStringsList",
+      storageClassType: "CloudfrontOriginRequestPolicyCookiesConfigCookiesList",
     },
   };
 
@@ -634,7 +494,7 @@ export class CloudfrontOriginRequestPolicyQueryStringsConfigOutputReference exte
   }
 
   // query_strings - computed: false, optional: true, required: false
-  private _queryStrings = new CloudfrontOriginRequestPolicyQueryStringsConfigQueryStringsOutputReference(this, "query_strings");
+  private _queryStrings = new CloudfrontOriginRequestPolicyCookiesConfigCookiesOutputReference(this, "query_strings");
   public get queryStrings() {
     return this._queryStrings;
   }
@@ -645,13 +505,13 @@ export class CloudfrontOriginRequestPolicyQueryStringsConfigOutputReference exte
     this._queryStrings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get queryStringsInput() {
+  public get queryStringsInput(): CloudfrontOriginRequestPolicyQueryStringsConfigQueryStrings | undefined {
     return this._queryStrings.internalValue;
   }
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudfront_origin_request_policy aws_cloudfront_origin_request_policy}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudfront_origin_request_policy aws_cloudfront_origin_request_policy}
 */
 export class CloudfrontOriginRequestPolicy extends cdktn.TerraformResource {
 
@@ -667,7 +527,7 @@ export class CloudfrontOriginRequestPolicy extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a CloudfrontOriginRequestPolicy resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the CloudfrontOriginRequestPolicy to import
-  * @param importFromId The id of the existing CloudfrontOriginRequestPolicy that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudfront_origin_request_policy#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing CloudfrontOriginRequestPolicy that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudfront_origin_request_policy#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the CloudfrontOriginRequestPolicy to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -679,7 +539,7 @@ export class CloudfrontOriginRequestPolicy extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudfront_origin_request_policy aws_cloudfront_origin_request_policy} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudfront_origin_request_policy aws_cloudfront_origin_request_policy} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -690,7 +550,7 @@ export class CloudfrontOriginRequestPolicy extends cdktn.TerraformResource {
       terraformResourceType: 'aws_cloudfront_origin_request_policy',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

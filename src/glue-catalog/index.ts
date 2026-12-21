@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,87 +13,87 @@ import * as cdktn from 'cdktn';
 
 export interface GlueCatalogConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#allow_full_table_external_data_access GlueCatalog#allow_full_table_external_data_access}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#allow_full_table_external_data_access GlueCatalog#allow_full_table_external_data_access}
   */
   readonly allowFullTableExternalDataAccess?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#description GlueCatalog#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#description GlueCatalog#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#name GlueCatalog#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#name GlueCatalog#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#overwrite_child_resource_permissions_with_default GlueCatalog#overwrite_child_resource_permissions_with_default}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#overwrite_child_resource_permissions_with_default GlueCatalog#overwrite_child_resource_permissions_with_default}
   */
   readonly overwriteChildResourcePermissionsWithDefault?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#parameters GlueCatalog#parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#parameters GlueCatalog#parameters}
   */
   readonly parameters?: { [key: string]: string };
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#region GlueCatalog#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#region GlueCatalog#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#tags GlueCatalog#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#tags GlueCatalog#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * catalog_properties block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#catalog_properties GlueCatalog#catalog_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#catalog_properties GlueCatalog#catalog_properties}
   */
   readonly catalogProperties?: GlueCatalogCatalogProperties[] | cdktn.IResolvable;
   /**
   * create_database_default_permissions block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#create_database_default_permissions GlueCatalog#create_database_default_permissions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#create_database_default_permissions GlueCatalog#create_database_default_permissions}
   */
   readonly createDatabaseDefaultPermissions?: GlueCatalogCreateDatabaseDefaultPermissions[] | cdktn.IResolvable;
   /**
   * create_table_default_permissions block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#create_table_default_permissions GlueCatalog#create_table_default_permissions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#create_table_default_permissions GlueCatalog#create_table_default_permissions}
   */
   readonly createTableDefaultPermissions?: GlueCatalogCreateTableDefaultPermissions[] | cdktn.IResolvable;
   /**
   * federated_catalog block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#federated_catalog GlueCatalog#federated_catalog}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#federated_catalog GlueCatalog#federated_catalog}
   */
   readonly federatedCatalog?: GlueCatalogFederatedCatalog[] | cdktn.IResolvable;
   /**
   * target_redshift_catalog block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#target_redshift_catalog GlueCatalog#target_redshift_catalog}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#target_redshift_catalog GlueCatalog#target_redshift_catalog}
   */
   readonly targetRedshiftCatalog?: GlueCatalogTargetRedshiftCatalog[] | cdktn.IResolvable;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#timeouts GlueCatalog#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#timeouts GlueCatalog#timeouts}
   */
   readonly timeouts?: GlueCatalogTimeouts;
 }
 export interface GlueCatalogCatalogPropertiesDataLakeAccessProperties {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#catalog_type GlueCatalog#catalog_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#catalog_type GlueCatalog#catalog_type}
   */
   readonly catalogType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#data_lake_access GlueCatalog#data_lake_access}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#data_lake_access GlueCatalog#data_lake_access}
   */
   readonly dataLakeAccess?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#data_transfer_role GlueCatalog#data_transfer_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#data_transfer_role GlueCatalog#data_transfer_role}
   */
   readonly dataTransferRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#kms_key GlueCatalog#kms_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#kms_key GlueCatalog#kms_key}
   */
   readonly kmsKey?: string;
 }
@@ -316,19 +316,19 @@ export class GlueCatalogCatalogPropertiesDataLakeAccessPropertiesList extends cd
 }
 export interface GlueCatalogCatalogPropertiesIcebergOptimizationProperties {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#compaction GlueCatalog#compaction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#compaction GlueCatalog#compaction}
   */
   readonly compaction?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#orphan_file_deletion GlueCatalog#orphan_file_deletion}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#orphan_file_deletion GlueCatalog#orphan_file_deletion}
   */
   readonly orphanFileDeletion?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#retention GlueCatalog#retention}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#retention GlueCatalog#retention}
   */
   readonly retention?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#role_arn GlueCatalog#role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#role_arn GlueCatalog#role_arn}
   */
   readonly roleArn?: string;
 }
@@ -531,19 +531,19 @@ export class GlueCatalogCatalogPropertiesIcebergOptimizationPropertiesList exten
 }
 export interface GlueCatalogCatalogProperties {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#custom_properties GlueCatalog#custom_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#custom_properties GlueCatalog#custom_properties}
   */
   readonly customProperties?: { [key: string]: string };
   /**
   * data_lake_access_properties block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#data_lake_access_properties GlueCatalog#data_lake_access_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#data_lake_access_properties GlueCatalog#data_lake_access_properties}
   */
   readonly dataLakeAccessProperties?: GlueCatalogCatalogPropertiesDataLakeAccessProperties[] | cdktn.IResolvable;
   /**
   * iceberg_optimization_properties block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#iceberg_optimization_properties GlueCatalog#iceberg_optimization_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#iceberg_optimization_properties GlueCatalog#iceberg_optimization_properties}
   */
   readonly icebergOptimizationProperties?: GlueCatalogCatalogPropertiesIcebergOptimizationProperties[] | cdktn.IResolvable;
 }
@@ -717,274 +717,41 @@ export class GlueCatalogCatalogPropertiesList extends cdktn.ComplexList {
 }
 export interface GlueCatalogCreateDatabaseDefaultPermissionsPrincipal {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#data_lake_principal_identifier GlueCatalog#data_lake_principal_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#data_lake_principal_identifier GlueCatalog#data_lake_principal_identifier}
   */
   readonly dataLakePrincipalIdentifier?: string;
 }
 
 export function glueCatalogCreateDatabaseDefaultPermissionsPrincipalToTerraform(struct?: GlueCatalogCreateDatabaseDefaultPermissionsPrincipal | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data_lake_principal_identifier: cdktn.stringToTerraform(struct!.dataLakePrincipalIdentifier),
-  }
+  return glueCatalogCreateTableDefaultPermissionsPrincipalToTerraform(struct);
 }
-
 
 export function glueCatalogCreateDatabaseDefaultPermissionsPrincipalToHclTerraform(struct?: GlueCatalogCreateDatabaseDefaultPermissionsPrincipal | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data_lake_principal_identifier: {
-      value: cdktn.stringToHclTerraform(struct!.dataLakePrincipalIdentifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueCatalogCreateDatabaseDefaultPermissionsPrincipalOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GlueCatalogCreateDatabaseDefaultPermissionsPrincipal | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dataLakePrincipalIdentifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataLakePrincipalIdentifier = this._dataLakePrincipalIdentifier;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueCatalogCreateDatabaseDefaultPermissionsPrincipal | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dataLakePrincipalIdentifier = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dataLakePrincipalIdentifier = value.dataLakePrincipalIdentifier;
-    }
-  }
-
-  // data_lake_principal_identifier - computed: false, optional: true, required: false
-  private _dataLakePrincipalIdentifier?: string; 
-  public get dataLakePrincipalIdentifier() {
-    return this.getStringAttribute('data_lake_principal_identifier');
-  }
-  public set dataLakePrincipalIdentifier(value: string) {
-    this._dataLakePrincipalIdentifier = value;
-  }
-  public resetDataLakePrincipalIdentifier() {
-    this._dataLakePrincipalIdentifier = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataLakePrincipalIdentifierInput() {
-    return this._dataLakePrincipalIdentifier;
-  }
-}
-
-export class GlueCatalogCreateDatabaseDefaultPermissionsPrincipalList extends cdktn.ComplexList {
-  public internalValue? : GlueCatalogCreateDatabaseDefaultPermissionsPrincipal[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GlueCatalogCreateDatabaseDefaultPermissionsPrincipalOutputReference {
-    return new GlueCatalogCreateDatabaseDefaultPermissionsPrincipalOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return glueCatalogCreateTableDefaultPermissionsPrincipalToHclTerraform(struct);
 }
 export interface GlueCatalogCreateDatabaseDefaultPermissions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#permissions GlueCatalog#permissions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#permissions GlueCatalog#permissions}
   */
   readonly permissions?: string[];
   /**
   * principal block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#principal GlueCatalog#principal}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#principal GlueCatalog#principal}
   */
   readonly principal?: GlueCatalogCreateDatabaseDefaultPermissionsPrincipal[] | cdktn.IResolvable;
 }
 
 export function glueCatalogCreateDatabaseDefaultPermissionsToTerraform(struct?: GlueCatalogCreateDatabaseDefaultPermissions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    permissions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.permissions),
-    principal: cdktn.listMapper(glueCatalogCreateDatabaseDefaultPermissionsPrincipalToTerraform, true)(struct!.principal),
-  }
+  return glueCatalogCreateTableDefaultPermissionsToTerraform(struct);
 }
-
 
 export function glueCatalogCreateDatabaseDefaultPermissionsToHclTerraform(struct?: GlueCatalogCreateDatabaseDefaultPermissions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    permissions: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.permissions),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    principal: {
-      value: cdktn.listMapperHcl(glueCatalogCreateDatabaseDefaultPermissionsPrincipalToHclTerraform, true)(struct!.principal),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GlueCatalogCreateDatabaseDefaultPermissionsPrincipalList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GlueCatalogCreateDatabaseDefaultPermissionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GlueCatalogCreateDatabaseDefaultPermissions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._permissions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.permissions = this._permissions;
-    }
-    if (this._principal?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.principal = this._principal?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GlueCatalogCreateDatabaseDefaultPermissions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._permissions = undefined;
-      this._principal.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._permissions = value.permissions;
-      this._principal.internalValue = value.principal;
-    }
-  }
-
-  // permissions - computed: false, optional: true, required: false
-  private _permissions?: string[]; 
-  public get permissions() {
-    return this.getListAttribute('permissions');
-  }
-  public set permissions(value: string[]) {
-    this._permissions = value;
-  }
-  public resetPermissions() {
-    this._permissions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get permissionsInput() {
-    return this._permissions;
-  }
-
-  // principal - computed: false, optional: true, required: false
-  private _principal = new GlueCatalogCreateDatabaseDefaultPermissionsPrincipalList(this, "principal", false);
-  public get principal() {
-    return this._principal;
-  }
-  public putPrincipal(value: GlueCatalogCreateDatabaseDefaultPermissionsPrincipal[] | cdktn.IResolvable) {
-    this._principal.internalValue = value;
-  }
-  public resetPrincipal() {
-    this._principal.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get principalInput() {
-    return this._principal.internalValue;
-  }
-}
-
-export class GlueCatalogCreateDatabaseDefaultPermissionsList extends cdktn.ComplexList {
-  public internalValue? : GlueCatalogCreateDatabaseDefaultPermissions[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GlueCatalogCreateDatabaseDefaultPermissionsOutputReference {
-    return new GlueCatalogCreateDatabaseDefaultPermissionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return glueCatalogCreateTableDefaultPermissionsToHclTerraform(struct);
 }
 export interface GlueCatalogCreateTableDefaultPermissionsPrincipal {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#data_lake_principal_identifier GlueCatalog#data_lake_principal_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#data_lake_principal_identifier GlueCatalog#data_lake_principal_identifier}
   */
   readonly dataLakePrincipalIdentifier?: string;
 }
@@ -1100,13 +867,13 @@ export class GlueCatalogCreateTableDefaultPermissionsPrincipalList extends cdktn
 }
 export interface GlueCatalogCreateTableDefaultPermissions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#permissions GlueCatalog#permissions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#permissions GlueCatalog#permissions}
   */
   readonly permissions?: string[];
   /**
   * principal block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#principal GlueCatalog#principal}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#principal GlueCatalog#principal}
   */
   readonly principal?: GlueCatalogCreateTableDefaultPermissionsPrincipal[] | cdktn.IResolvable;
 }
@@ -1251,15 +1018,15 @@ export class GlueCatalogCreateTableDefaultPermissionsList extends cdktn.ComplexL
 }
 export interface GlueCatalogFederatedCatalog {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#connection_name GlueCatalog#connection_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#connection_name GlueCatalog#connection_name}
   */
   readonly connectionName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#connection_type GlueCatalog#connection_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#connection_type GlueCatalog#connection_type}
   */
   readonly connectionType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#identifier GlueCatalog#identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#identifier GlueCatalog#identifier}
   */
   readonly identifier?: string;
 }
@@ -1433,7 +1200,7 @@ export class GlueCatalogFederatedCatalogList extends cdktn.ComplexList {
 }
 export interface GlueCatalogTargetRedshiftCatalog {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#catalog_arn GlueCatalog#catalog_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#catalog_arn GlueCatalog#catalog_arn}
   */
   readonly catalogArn: string;
 }
@@ -1548,19 +1315,19 @@ export interface GlueCatalogTimeouts {
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#create GlueCatalog#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#create GlueCatalog#create}
   */
   readonly create?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Setting a timeout for a Delete operation is only applicable if changes are saved into state before the destroy operation occurs.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#delete GlueCatalog#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#delete GlueCatalog#delete}
   */
   readonly delete?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#update GlueCatalog#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#update GlueCatalog#update}
   */
   readonly update?: string;
 }
@@ -1712,7 +1479,7 @@ export class GlueCatalogTimeoutsOutputReference extends cdktn.ComplexObject {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog aws_glue_catalog}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog aws_glue_catalog}
 */
 export class GlueCatalog extends cdktn.TerraformResource {
 
@@ -1728,7 +1495,7 @@ export class GlueCatalog extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a GlueCatalog resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the GlueCatalog to import
-  * @param importFromId The id of the existing GlueCatalog that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing GlueCatalog that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the GlueCatalog to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1740,7 +1507,7 @@ export class GlueCatalog extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/glue_catalog aws_glue_catalog} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/glue_catalog aws_glue_catalog} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1751,7 +1518,7 @@ export class GlueCatalog extends cdktn.TerraformResource {
       terraformResourceType: 'aws_glue_catalog',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -1933,7 +1700,7 @@ export class GlueCatalog extends cdktn.TerraformResource {
   }
 
   // create_database_default_permissions - computed: false, optional: true, required: false
-  private _createDatabaseDefaultPermissions = new GlueCatalogCreateDatabaseDefaultPermissionsList(this, "create_database_default_permissions", false);
+  private _createDatabaseDefaultPermissions = new GlueCatalogCreateTableDefaultPermissionsList(this, "create_database_default_permissions", false);
   public get createDatabaseDefaultPermissions() {
     return this._createDatabaseDefaultPermissions;
   }
@@ -1944,7 +1711,7 @@ export class GlueCatalog extends cdktn.TerraformResource {
     this._createDatabaseDefaultPermissions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get createDatabaseDefaultPermissionsInput() {
+  public get createDatabaseDefaultPermissionsInput(): GlueCatalogCreateDatabaseDefaultPermissions[] | cdktn.IResolvable | undefined {
     return this._createDatabaseDefaultPermissions.internalValue;
   }
 
@@ -2026,7 +1793,7 @@ export class GlueCatalog extends cdktn.TerraformResource {
       region: cdktn.stringToTerraform(this._region),
       tags: cdktn.hashMapper(cdktn.stringToTerraform)(this._tags),
       catalog_properties: cdktn.listMapper(glueCatalogCatalogPropertiesToTerraform, true)(this._catalogProperties.internalValue),
-      create_database_default_permissions: cdktn.listMapper(glueCatalogCreateDatabaseDefaultPermissionsToTerraform, true)(this._createDatabaseDefaultPermissions.internalValue),
+      create_database_default_permissions: cdktn.listMapper(glueCatalogCreateTableDefaultPermissionsToTerraform, true)(this._createDatabaseDefaultPermissions.internalValue),
       create_table_default_permissions: cdktn.listMapper(glueCatalogCreateTableDefaultPermissionsToTerraform, true)(this._createTableDefaultPermissions.internalValue),
       federated_catalog: cdktn.listMapper(glueCatalogFederatedCatalogToTerraform, true)(this._federatedCatalog.internalValue),
       target_redshift_catalog: cdktn.listMapper(glueCatalogTargetRedshiftCatalogToTerraform, true)(this._targetRedshiftCatalog.internalValue),
@@ -2085,10 +1852,10 @@ export class GlueCatalog extends cdktn.TerraformResource {
         storageClassType: "GlueCatalogCatalogPropertiesList",
       },
       create_database_default_permissions: {
-        value: cdktn.listMapperHcl(glueCatalogCreateDatabaseDefaultPermissionsToHclTerraform, true)(this._createDatabaseDefaultPermissions.internalValue),
+        value: cdktn.listMapperHcl(glueCatalogCreateTableDefaultPermissionsToHclTerraform, true)(this._createDatabaseDefaultPermissions.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GlueCatalogCreateDatabaseDefaultPermissionsList",
+        storageClassType: "GlueCatalogCreateTableDefaultPermissionsList",
       },
       create_table_default_permissions: {
         value: cdktn.listMapperHcl(glueCatalogCreateTableDefaultPermissionsToHclTerraform, true)(this._createTableDefaultPermissions.internalValue),

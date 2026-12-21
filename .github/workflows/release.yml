@@ -553,6 +553,9 @@ jobs:
       - name: Copy the README file to the parent directory
         id: copy_the_readme_file_to_the_parent_directory
         run: cp .repo/dist/go/*/README.md .repo/dist/go/README.md
+      - name: Split into per-group Go modules
+        id: split_into_per-group_go_modules
+        run: node .repo/scripts/split-go-modules.js .repo/dist/go
       - name: Collect go Artifact
         id: collect_go_artifact
         run: mv .repo/dist dist
@@ -572,7 +575,7 @@ jobs:
           GIT_USER_EMAIL: github-team-cdk-terrain@cdktn.io
           GITHUB_TOKEN: ${{ steps.generate_token.outputs.token }}
           PUBLIB_DRYRUN: ${{ inputs.dry_run }}
-        run: npx '-p' 'publib@latest' 'publib-golang'
+        run: node .repo/scripts/publish-go-modules.js dist/go
       - name: Extract Version
         id: extract-version
         if: ${{ failure() }}

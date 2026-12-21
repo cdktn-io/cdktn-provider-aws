@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,47 +15,47 @@ export interface ResiliencehubResiliencyPolicyConfig extends cdktn.TerraformMeta
   /**
   * Specifies a high-level geographical location constraint for where resilience policy data can be stored.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#data_location_constraint ResiliencehubResiliencyPolicy#data_location_constraint}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#data_location_constraint ResiliencehubResiliencyPolicy#data_location_constraint}
   */
   readonly dataLocationConstraint?: string;
   /**
   * The description for the policy.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#description ResiliencehubResiliencyPolicy#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#description ResiliencehubResiliencyPolicy#description}
   */
   readonly description?: string;
   /**
   * The name of the policy.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#name ResiliencehubResiliencyPolicy#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#name ResiliencehubResiliencyPolicy#name}
   */
   readonly name: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#region ResiliencehubResiliencyPolicy#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#region ResiliencehubResiliencyPolicy#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#tags ResiliencehubResiliencyPolicy#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#tags ResiliencehubResiliencyPolicy#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * The tier for the resiliency policy, ranging from the highest severity (MissionCritical) to lowest (NonCritical).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#tier ResiliencehubResiliencyPolicy#tier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#tier ResiliencehubResiliencyPolicy#tier}
   */
   readonly tier: string;
   /**
   * policy block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#policy ResiliencehubResiliencyPolicy#policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#policy ResiliencehubResiliencyPolicy#policy}
   */
   readonly policy?: ResiliencehubResiliencyPolicyPolicy[] | cdktn.IResolvable;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#timeouts ResiliencehubResiliencyPolicy#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#timeouts ResiliencehubResiliencyPolicy#timeouts}
   */
   readonly timeouts?: ResiliencehubResiliencyPolicyTimeouts;
 }
@@ -63,13 +63,13 @@ export interface ResiliencehubResiliencyPolicyPolicyAz {
   /**
   * Recovery Point Objective (RPO) as a Go duration.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#rpo ResiliencehubResiliencyPolicy#rpo}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#rpo ResiliencehubResiliencyPolicy#rpo}
   */
   readonly rpo: string;
   /**
   * Recovery Time Objective (RTO) as a Go duration.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#rto ResiliencehubResiliencyPolicy#rto}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#rto ResiliencehubResiliencyPolicy#rto}
   */
   readonly rto: string;
 }
@@ -210,160 +210,35 @@ export interface ResiliencehubResiliencyPolicyPolicyHardware {
   /**
   * Recovery Point Objective (RPO) as a Go duration.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#rpo ResiliencehubResiliencyPolicy#rpo}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#rpo ResiliencehubResiliencyPolicy#rpo}
   */
   readonly rpo: string;
   /**
   * Recovery Time Objective (RTO) as a Go duration.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#rto ResiliencehubResiliencyPolicy#rto}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#rto ResiliencehubResiliencyPolicy#rto}
   */
   readonly rto: string;
 }
 
 export function resiliencehubResiliencyPolicyPolicyHardwareToTerraform(struct?: ResiliencehubResiliencyPolicyPolicyHardware | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    rpo: cdktn.stringToTerraform(struct!.rpo),
-    rto: cdktn.stringToTerraform(struct!.rto),
-  }
+  return resiliencehubResiliencyPolicyPolicyAzToTerraform(struct);
 }
-
 
 export function resiliencehubResiliencyPolicyPolicyHardwareToHclTerraform(struct?: ResiliencehubResiliencyPolicyPolicyHardware | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    rpo: {
-      value: cdktn.stringToHclTerraform(struct!.rpo),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rto: {
-      value: cdktn.stringToHclTerraform(struct!.rto),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ResiliencehubResiliencyPolicyPolicyHardwareOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ResiliencehubResiliencyPolicyPolicyHardware | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._rpo !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rpo = this._rpo;
-    }
-    if (this._rto !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rto = this._rto;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ResiliencehubResiliencyPolicyPolicyHardware | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._rpo = undefined;
-      this._rto = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._rpo = value.rpo;
-      this._rto = value.rto;
-    }
-  }
-
-  // rpo - computed: false, optional: false, required: true
-  private _rpo?: string; 
-  public get rpo() {
-    return this.getStringAttribute('rpo');
-  }
-  public set rpo(value: string) {
-    this._rpo = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rpoInput() {
-    return this._rpo;
-  }
-
-  // rto - computed: false, optional: false, required: true
-  private _rto?: string; 
-  public get rto() {
-    return this.getStringAttribute('rto');
-  }
-  public set rto(value: string) {
-    this._rto = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rtoInput() {
-    return this._rto;
-  }
-}
-
-export class ResiliencehubResiliencyPolicyPolicyHardwareList extends cdktn.ComplexList {
-  public internalValue? : ResiliencehubResiliencyPolicyPolicyHardware[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ResiliencehubResiliencyPolicyPolicyHardwareOutputReference {
-    return new ResiliencehubResiliencyPolicyPolicyHardwareOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return resiliencehubResiliencyPolicyPolicyAzToHclTerraform(struct);
 }
 export interface ResiliencehubResiliencyPolicyPolicyRegion {
   /**
   * Recovery Point Objective (RPO) as a Go duration.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#rpo ResiliencehubResiliencyPolicy#rpo}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#rpo ResiliencehubResiliencyPolicy#rpo}
   */
   readonly rpo?: string;
   /**
   * Recovery Time Objective (RTO) as a Go duration.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#rto ResiliencehubResiliencyPolicy#rto}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#rto ResiliencehubResiliencyPolicy#rto}
   */
   readonly rto?: string;
 }
@@ -510,172 +385,47 @@ export interface ResiliencehubResiliencyPolicyPolicySoftware {
   /**
   * Recovery Point Objective (RPO) as a Go duration.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#rpo ResiliencehubResiliencyPolicy#rpo}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#rpo ResiliencehubResiliencyPolicy#rpo}
   */
   readonly rpo: string;
   /**
   * Recovery Time Objective (RTO) as a Go duration.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#rto ResiliencehubResiliencyPolicy#rto}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#rto ResiliencehubResiliencyPolicy#rto}
   */
   readonly rto: string;
 }
 
 export function resiliencehubResiliencyPolicyPolicySoftwareToTerraform(struct?: ResiliencehubResiliencyPolicyPolicySoftware | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    rpo: cdktn.stringToTerraform(struct!.rpo),
-    rto: cdktn.stringToTerraform(struct!.rto),
-  }
+  return resiliencehubResiliencyPolicyPolicyAzToTerraform(struct);
 }
-
 
 export function resiliencehubResiliencyPolicyPolicySoftwareToHclTerraform(struct?: ResiliencehubResiliencyPolicyPolicySoftware | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    rpo: {
-      value: cdktn.stringToHclTerraform(struct!.rpo),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rto: {
-      value: cdktn.stringToHclTerraform(struct!.rto),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ResiliencehubResiliencyPolicyPolicySoftwareOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ResiliencehubResiliencyPolicyPolicySoftware | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._rpo !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rpo = this._rpo;
-    }
-    if (this._rto !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rto = this._rto;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ResiliencehubResiliencyPolicyPolicySoftware | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._rpo = undefined;
-      this._rto = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._rpo = value.rpo;
-      this._rto = value.rto;
-    }
-  }
-
-  // rpo - computed: false, optional: false, required: true
-  private _rpo?: string; 
-  public get rpo() {
-    return this.getStringAttribute('rpo');
-  }
-  public set rpo(value: string) {
-    this._rpo = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rpoInput() {
-    return this._rpo;
-  }
-
-  // rto - computed: false, optional: false, required: true
-  private _rto?: string; 
-  public get rto() {
-    return this.getStringAttribute('rto');
-  }
-  public set rto(value: string) {
-    this._rto = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rtoInput() {
-    return this._rto;
-  }
-}
-
-export class ResiliencehubResiliencyPolicyPolicySoftwareList extends cdktn.ComplexList {
-  public internalValue? : ResiliencehubResiliencyPolicyPolicySoftware[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ResiliencehubResiliencyPolicyPolicySoftwareOutputReference {
-    return new ResiliencehubResiliencyPolicyPolicySoftwareOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return resiliencehubResiliencyPolicyPolicyAzToHclTerraform(struct);
 }
 export interface ResiliencehubResiliencyPolicyPolicy {
   /**
   * az block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#az ResiliencehubResiliencyPolicy#az}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#az ResiliencehubResiliencyPolicy#az}
   */
   readonly az?: ResiliencehubResiliencyPolicyPolicyAz[] | cdktn.IResolvable;
   /**
   * hardware block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#hardware ResiliencehubResiliencyPolicy#hardware}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#hardware ResiliencehubResiliencyPolicy#hardware}
   */
   readonly hardware?: ResiliencehubResiliencyPolicyPolicyHardware[] | cdktn.IResolvable;
   /**
   * region block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#region ResiliencehubResiliencyPolicy#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#region ResiliencehubResiliencyPolicy#region}
   */
   readonly region?: ResiliencehubResiliencyPolicyPolicyRegion[] | cdktn.IResolvable;
   /**
   * software block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#software ResiliencehubResiliencyPolicy#software}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#software ResiliencehubResiliencyPolicy#software}
   */
   readonly softwareAttribute?: ResiliencehubResiliencyPolicyPolicySoftware[] | cdktn.IResolvable;
 }
@@ -687,9 +437,9 @@ export function resiliencehubResiliencyPolicyPolicyToTerraform(struct?: Resilien
   }
   return {
     az: cdktn.listMapper(resiliencehubResiliencyPolicyPolicyAzToTerraform, true)(struct!.az),
-    hardware: cdktn.listMapper(resiliencehubResiliencyPolicyPolicyHardwareToTerraform, true)(struct!.hardware),
+    hardware: cdktn.listMapper(resiliencehubResiliencyPolicyPolicyAzToTerraform, true)(struct!.hardware),
     region: cdktn.listMapper(resiliencehubResiliencyPolicyPolicyRegionToTerraform, true)(struct!.region),
-    software: cdktn.listMapper(resiliencehubResiliencyPolicyPolicySoftwareToTerraform, true)(struct!.softwareAttribute),
+    software: cdktn.listMapper(resiliencehubResiliencyPolicyPolicyAzToTerraform, true)(struct!.softwareAttribute),
   }
 }
 
@@ -707,10 +457,10 @@ export function resiliencehubResiliencyPolicyPolicyToHclTerraform(struct?: Resil
       storageClassType: "ResiliencehubResiliencyPolicyPolicyAzList",
     },
     hardware: {
-      value: cdktn.listMapperHcl(resiliencehubResiliencyPolicyPolicyHardwareToHclTerraform, true)(struct!.hardware),
+      value: cdktn.listMapperHcl(resiliencehubResiliencyPolicyPolicyAzToHclTerraform, true)(struct!.hardware),
       isBlock: true,
       type: "list",
-      storageClassType: "ResiliencehubResiliencyPolicyPolicyHardwareList",
+      storageClassType: "ResiliencehubResiliencyPolicyPolicyAzList",
     },
     region: {
       value: cdktn.listMapperHcl(resiliencehubResiliencyPolicyPolicyRegionToHclTerraform, true)(struct!.region),
@@ -719,10 +469,10 @@ export function resiliencehubResiliencyPolicyPolicyToHclTerraform(struct?: Resil
       storageClassType: "ResiliencehubResiliencyPolicyPolicyRegionList",
     },
     software: {
-      value: cdktn.listMapperHcl(resiliencehubResiliencyPolicyPolicySoftwareToHclTerraform, true)(struct!.softwareAttribute),
+      value: cdktn.listMapperHcl(resiliencehubResiliencyPolicyPolicyAzToHclTerraform, true)(struct!.softwareAttribute),
       isBlock: true,
       type: "list",
-      storageClassType: "ResiliencehubResiliencyPolicyPolicySoftwareList",
+      storageClassType: "ResiliencehubResiliencyPolicyPolicyAzList",
     },
   };
 
@@ -809,7 +559,7 @@ export class ResiliencehubResiliencyPolicyPolicyOutputReference extends cdktn.Co
   }
 
   // hardware - computed: false, optional: true, required: false
-  private _hardware = new ResiliencehubResiliencyPolicyPolicyHardwareList(this, "hardware", false);
+  private _hardware = new ResiliencehubResiliencyPolicyPolicyAzList(this, "hardware", false);
   public get hardware() {
     return this._hardware;
   }
@@ -820,7 +570,7 @@ export class ResiliencehubResiliencyPolicyPolicyOutputReference extends cdktn.Co
     this._hardware.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get hardwareInput() {
+  public get hardwareInput(): ResiliencehubResiliencyPolicyPolicyHardware[] | cdktn.IResolvable | undefined {
     return this._hardware.internalValue;
   }
 
@@ -841,7 +591,7 @@ export class ResiliencehubResiliencyPolicyPolicyOutputReference extends cdktn.Co
   }
 
   // software - computed: false, optional: true, required: false
-  private _software = new ResiliencehubResiliencyPolicyPolicySoftwareList(this, "software", false);
+  private _software = new ResiliencehubResiliencyPolicyPolicyAzList(this, "software", false);
   public get softwareAttribute() {
     return this._software;
   }
@@ -852,7 +602,7 @@ export class ResiliencehubResiliencyPolicyPolicyOutputReference extends cdktn.Co
     this._software.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get softwareAttributeInput() {
+  public get softwareAttributeInput(): ResiliencehubResiliencyPolicyPolicySoftware[] | cdktn.IResolvable | undefined {
     return this._software.internalValue;
   }
 }
@@ -880,19 +630,19 @@ export interface ResiliencehubResiliencyPolicyTimeouts {
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#create ResiliencehubResiliencyPolicy#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#create ResiliencehubResiliencyPolicy#create}
   */
   readonly create?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Setting a timeout for a Delete operation is only applicable if changes are saved into state before the destroy operation occurs.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#delete ResiliencehubResiliencyPolicy#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#delete ResiliencehubResiliencyPolicy#delete}
   */
   readonly delete?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#update ResiliencehubResiliencyPolicy#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#update ResiliencehubResiliencyPolicy#update}
   */
   readonly update?: string;
 }
@@ -1044,7 +794,7 @@ export class ResiliencehubResiliencyPolicyTimeoutsOutputReference extends cdktn.
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy aws_resiliencehub_resiliency_policy}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy aws_resiliencehub_resiliency_policy}
 */
 export class ResiliencehubResiliencyPolicy extends cdktn.TerraformResource {
 
@@ -1060,7 +810,7 @@ export class ResiliencehubResiliencyPolicy extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a ResiliencehubResiliencyPolicy resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the ResiliencehubResiliencyPolicy to import
-  * @param importFromId The id of the existing ResiliencehubResiliencyPolicy that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing ResiliencehubResiliencyPolicy that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the ResiliencehubResiliencyPolicy to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1072,7 +822,7 @@ export class ResiliencehubResiliencyPolicy extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/resiliencehub_resiliency_policy aws_resiliencehub_resiliency_policy} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/resiliencehub_resiliency_policy aws_resiliencehub_resiliency_policy} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1083,7 +833,7 @@ export class ResiliencehubResiliencyPolicy extends cdktn.TerraformResource {
       terraformResourceType: 'aws_resiliencehub_resiliency_policy',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

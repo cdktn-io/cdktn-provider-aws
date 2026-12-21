@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/verifiedpermissions_policy
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/verifiedpermissions_policy
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,29 +13,29 @@ import * as cdktn from 'cdktn';
 
 export interface VerifiedpermissionsPolicyConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/verifiedpermissions_policy#policy_store_id VerifiedpermissionsPolicy#policy_store_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/verifiedpermissions_policy#policy_store_id VerifiedpermissionsPolicy#policy_store_id}
   */
   readonly policyStoreId: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/verifiedpermissions_policy#region VerifiedpermissionsPolicy#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/verifiedpermissions_policy#region VerifiedpermissionsPolicy#region}
   */
   readonly region?: string;
   /**
   * definition block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/verifiedpermissions_policy#definition VerifiedpermissionsPolicy#definition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/verifiedpermissions_policy#definition VerifiedpermissionsPolicy#definition}
   */
   readonly definition?: VerifiedpermissionsPolicyDefinition[] | cdktn.IResolvable;
 }
 export interface VerifiedpermissionsPolicyDefinitionStatic {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/verifiedpermissions_policy#description VerifiedpermissionsPolicy#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/verifiedpermissions_policy#description VerifiedpermissionsPolicy#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/verifiedpermissions_policy#statement VerifiedpermissionsPolicy#statement}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/verifiedpermissions_policy#statement VerifiedpermissionsPolicy#statement}
   */
   readonly statement: string;
 }
@@ -177,154 +177,29 @@ export class VerifiedpermissionsPolicyDefinitionStaticList extends cdktn.Complex
 }
 export interface VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipal {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/verifiedpermissions_policy#entity_id VerifiedpermissionsPolicy#entity_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/verifiedpermissions_policy#entity_id VerifiedpermissionsPolicy#entity_id}
   */
   readonly entityId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/verifiedpermissions_policy#entity_type VerifiedpermissionsPolicy#entity_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/verifiedpermissions_policy#entity_type VerifiedpermissionsPolicy#entity_type}
   */
   readonly entityType: string;
 }
 
 export function verifiedpermissionsPolicyDefinitionTemplateLinkedPrincipalToTerraform(struct?: VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipal | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    entity_id: cdktn.stringToTerraform(struct!.entityId),
-    entity_type: cdktn.stringToTerraform(struct!.entityType),
-  }
+  return verifiedpermissionsPolicyDefinitionTemplateLinkedResourceToTerraform(struct);
 }
-
 
 export function verifiedpermissionsPolicyDefinitionTemplateLinkedPrincipalToHclTerraform(struct?: VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipal | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    entity_id: {
-      value: cdktn.stringToHclTerraform(struct!.entityId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    entity_type: {
-      value: cdktn.stringToHclTerraform(struct!.entityType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipalOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipal | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._entityId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.entityId = this._entityId;
-    }
-    if (this._entityType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.entityType = this._entityType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipal | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._entityId = undefined;
-      this._entityType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._entityId = value.entityId;
-      this._entityType = value.entityType;
-    }
-  }
-
-  // entity_id - computed: false, optional: false, required: true
-  private _entityId?: string; 
-  public get entityId() {
-    return this.getStringAttribute('entity_id');
-  }
-  public set entityId(value: string) {
-    this._entityId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get entityIdInput() {
-    return this._entityId;
-  }
-
-  // entity_type - computed: false, optional: false, required: true
-  private _entityType?: string; 
-  public get entityType() {
-    return this.getStringAttribute('entity_type');
-  }
-  public set entityType(value: string) {
-    this._entityType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get entityTypeInput() {
-    return this._entityType;
-  }
-}
-
-export class VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipalList extends cdktn.ComplexList {
-  public internalValue? : VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipal[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipalOutputReference {
-    return new VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipalOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return verifiedpermissionsPolicyDefinitionTemplateLinkedResourceToHclTerraform(struct);
 }
 export interface VerifiedpermissionsPolicyDefinitionTemplateLinkedResource {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/verifiedpermissions_policy#entity_id VerifiedpermissionsPolicy#entity_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/verifiedpermissions_policy#entity_id VerifiedpermissionsPolicy#entity_id}
   */
   readonly entityId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/verifiedpermissions_policy#entity_type VerifiedpermissionsPolicy#entity_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/verifiedpermissions_policy#entity_type VerifiedpermissionsPolicy#entity_type}
   */
   readonly entityType: string;
 }
@@ -463,19 +338,19 @@ export class VerifiedpermissionsPolicyDefinitionTemplateLinkedResourceList exten
 }
 export interface VerifiedpermissionsPolicyDefinitionTemplateLinked {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/verifiedpermissions_policy#policy_template_id VerifiedpermissionsPolicy#policy_template_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/verifiedpermissions_policy#policy_template_id VerifiedpermissionsPolicy#policy_template_id}
   */
   readonly policyTemplateId: string;
   /**
   * principal block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/verifiedpermissions_policy#principal VerifiedpermissionsPolicy#principal}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/verifiedpermissions_policy#principal VerifiedpermissionsPolicy#principal}
   */
   readonly principal?: VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipal[] | cdktn.IResolvable;
   /**
   * resource block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/verifiedpermissions_policy#resource VerifiedpermissionsPolicy#resource}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/verifiedpermissions_policy#resource VerifiedpermissionsPolicy#resource}
   */
   readonly resource?: VerifiedpermissionsPolicyDefinitionTemplateLinkedResource[] | cdktn.IResolvable;
 }
@@ -487,7 +362,7 @@ export function verifiedpermissionsPolicyDefinitionTemplateLinkedToTerraform(str
   }
   return {
     policy_template_id: cdktn.stringToTerraform(struct!.policyTemplateId),
-    principal: cdktn.listMapper(verifiedpermissionsPolicyDefinitionTemplateLinkedPrincipalToTerraform, true)(struct!.principal),
+    principal: cdktn.listMapper(verifiedpermissionsPolicyDefinitionTemplateLinkedResourceToTerraform, true)(struct!.principal),
     resource: cdktn.listMapper(verifiedpermissionsPolicyDefinitionTemplateLinkedResourceToTerraform, true)(struct!.resource),
   }
 }
@@ -506,10 +381,10 @@ export function verifiedpermissionsPolicyDefinitionTemplateLinkedToHclTerraform(
       storageClassType: "string",
     },
     principal: {
-      value: cdktn.listMapperHcl(verifiedpermissionsPolicyDefinitionTemplateLinkedPrincipalToHclTerraform, true)(struct!.principal),
+      value: cdktn.listMapperHcl(verifiedpermissionsPolicyDefinitionTemplateLinkedResourceToHclTerraform, true)(struct!.principal),
       isBlock: true,
       type: "list",
-      storageClassType: "VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipalList",
+      storageClassType: "VerifiedpermissionsPolicyDefinitionTemplateLinkedResourceList",
     },
     resource: {
       value: cdktn.listMapperHcl(verifiedpermissionsPolicyDefinitionTemplateLinkedResourceToHclTerraform, true)(struct!.resource),
@@ -593,7 +468,7 @@ export class VerifiedpermissionsPolicyDefinitionTemplateLinkedOutputReference ex
   }
 
   // principal - computed: false, optional: true, required: false
-  private _principal = new VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipalList(this, "principal", false);
+  private _principal = new VerifiedpermissionsPolicyDefinitionTemplateLinkedResourceList(this, "principal", false);
   public get principal() {
     return this._principal;
   }
@@ -604,7 +479,7 @@ export class VerifiedpermissionsPolicyDefinitionTemplateLinkedOutputReference ex
     this._principal.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get principalInput() {
+  public get principalInput(): VerifiedpermissionsPolicyDefinitionTemplateLinkedPrincipal[] | cdktn.IResolvable | undefined {
     return this._principal.internalValue;
   }
 
@@ -648,13 +523,13 @@ export interface VerifiedpermissionsPolicyDefinition {
   /**
   * static block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/verifiedpermissions_policy#static VerifiedpermissionsPolicy#static}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/verifiedpermissions_policy#static VerifiedpermissionsPolicy#static}
   */
   readonly static?: VerifiedpermissionsPolicyDefinitionStatic[] | cdktn.IResolvable;
   /**
   * template_linked block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/verifiedpermissions_policy#template_linked VerifiedpermissionsPolicy#template_linked}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/verifiedpermissions_policy#template_linked VerifiedpermissionsPolicy#template_linked}
   */
   readonly templateLinked?: VerifiedpermissionsPolicyDefinitionTemplateLinked[] | cdktn.IResolvable;
 }
@@ -799,7 +674,7 @@ export class VerifiedpermissionsPolicyDefinitionList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/verifiedpermissions_policy aws_verifiedpermissions_policy}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/verifiedpermissions_policy aws_verifiedpermissions_policy}
 */
 export class VerifiedpermissionsPolicy extends cdktn.TerraformResource {
 
@@ -815,7 +690,7 @@ export class VerifiedpermissionsPolicy extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a VerifiedpermissionsPolicy resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the VerifiedpermissionsPolicy to import
-  * @param importFromId The id of the existing VerifiedpermissionsPolicy that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/verifiedpermissions_policy#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing VerifiedpermissionsPolicy that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/verifiedpermissions_policy#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the VerifiedpermissionsPolicy to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -827,7 +702,7 @@ export class VerifiedpermissionsPolicy extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/verifiedpermissions_policy aws_verifiedpermissions_policy} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/verifiedpermissions_policy aws_verifiedpermissions_policy} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -838,7 +713,7 @@ export class VerifiedpermissionsPolicy extends cdktn.TerraformResource {
       terraformResourceType: 'aws_verifiedpermissions_policy',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

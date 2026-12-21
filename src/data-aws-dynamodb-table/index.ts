@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/dynamodb_table
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/dynamodb_table
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,30 +13,30 @@ import * as cdktn from 'cdktn';
 
 export interface DataAwsDynamodbTableConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/dynamodb_table#id DataAwsDynamodbTable#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/dynamodb_table#id DataAwsDynamodbTable#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/dynamodb_table#name DataAwsDynamodbTable#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/dynamodb_table#name DataAwsDynamodbTable#name}
   */
   readonly name: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/dynamodb_table#region DataAwsDynamodbTable#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/dynamodb_table#region DataAwsDynamodbTable#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/dynamodb_table#tags DataAwsDynamodbTable#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/dynamodb_table#tags DataAwsDynamodbTable#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * server_side_encryption block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/dynamodb_table#server_side_encryption DataAwsDynamodbTable#server_side_encryption}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/dynamodb_table#server_side_encryption DataAwsDynamodbTable#server_side_encryption}
   */
   readonly serverSideEncryption?: DataAwsDynamodbTableServerSideEncryption;
 }
@@ -204,161 +204,21 @@ export interface DataAwsDynamodbTableGlobalSecondaryIndexOnDemandThroughput {
 }
 
 export function dataAwsDynamodbTableGlobalSecondaryIndexOnDemandThroughputToTerraform(struct?: DataAwsDynamodbTableGlobalSecondaryIndexOnDemandThroughput): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsDynamodbTableOnDemandThroughputToTerraform(struct);
 }
-
 
 export function dataAwsDynamodbTableGlobalSecondaryIndexOnDemandThroughputToHclTerraform(struct?: DataAwsDynamodbTableGlobalSecondaryIndexOnDemandThroughput): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsDynamodbTableGlobalSecondaryIndexOnDemandThroughputOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsDynamodbTableGlobalSecondaryIndexOnDemandThroughput | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsDynamodbTableGlobalSecondaryIndexOnDemandThroughput | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // max_read_request_units - computed: true, optional: false, required: false
-  public get maxReadRequestUnits() {
-    return this.getNumberAttribute('max_read_request_units');
-  }
-
-  // max_write_request_units - computed: true, optional: false, required: false
-  public get maxWriteRequestUnits() {
-    return this.getNumberAttribute('max_write_request_units');
-  }
-}
-
-export class DataAwsDynamodbTableGlobalSecondaryIndexOnDemandThroughputList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsDynamodbTableGlobalSecondaryIndexOnDemandThroughputOutputReference {
-    return new DataAwsDynamodbTableGlobalSecondaryIndexOnDemandThroughputOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsDynamodbTableOnDemandThroughputToHclTerraform(struct);
 }
 export interface DataAwsDynamodbTableGlobalSecondaryIndexWarmThroughput {
 }
 
 export function dataAwsDynamodbTableGlobalSecondaryIndexWarmThroughputToTerraform(struct?: DataAwsDynamodbTableGlobalSecondaryIndexWarmThroughput): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsDynamodbTableWarmThroughputToTerraform(struct);
 }
-
 
 export function dataAwsDynamodbTableGlobalSecondaryIndexWarmThroughputToHclTerraform(struct?: DataAwsDynamodbTableGlobalSecondaryIndexWarmThroughput): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsDynamodbTableGlobalSecondaryIndexWarmThroughputOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsDynamodbTableGlobalSecondaryIndexWarmThroughput | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsDynamodbTableGlobalSecondaryIndexWarmThroughput | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // read_units_per_second - computed: true, optional: false, required: false
-  public get readUnitsPerSecond() {
-    return this.getNumberAttribute('read_units_per_second');
-  }
-
-  // write_units_per_second - computed: true, optional: false, required: false
-  public get writeUnitsPerSecond() {
-    return this.getNumberAttribute('write_units_per_second');
-  }
-}
-
-export class DataAwsDynamodbTableGlobalSecondaryIndexWarmThroughputList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsDynamodbTableGlobalSecondaryIndexWarmThroughputOutputReference {
-    return new DataAwsDynamodbTableGlobalSecondaryIndexWarmThroughputOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsDynamodbTableWarmThroughputToHclTerraform(struct);
 }
 export interface DataAwsDynamodbTableGlobalSecondaryIndex {
 }
@@ -433,7 +293,7 @@ export class DataAwsDynamodbTableGlobalSecondaryIndexOutputReference extends cdk
   }
 
   // on_demand_throughput - computed: true, optional: false, required: false
-  private _onDemandThroughput = new DataAwsDynamodbTableGlobalSecondaryIndexOnDemandThroughputList(this, "on_demand_throughput", false);
+  private _onDemandThroughput = new DataAwsDynamodbTableOnDemandThroughputList(this, "on_demand_throughput", false);
   public get onDemandThroughput() {
     return this._onDemandThroughput;
   }
@@ -454,7 +314,7 @@ export class DataAwsDynamodbTableGlobalSecondaryIndexOutputReference extends cdk
   }
 
   // warm_throughput - computed: true, optional: false, required: false
-  private _warmThroughput = new DataAwsDynamodbTableGlobalSecondaryIndexWarmThroughputList(this, "warm_throughput", false);
+  private _warmThroughput = new DataAwsDynamodbTableWarmThroughputList(this, "warm_throughput", false);
   public get warmThroughput() {
     return this._warmThroughput;
   }
@@ -1034,7 +894,7 @@ export class DataAwsDynamodbTableServerSideEncryptionOutputReference extends cdk
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/dynamodb_table aws_dynamodb_table}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/dynamodb_table aws_dynamodb_table}
 */
 export class DataAwsDynamodbTable extends cdktn.TerraformDataSource {
 
@@ -1050,7 +910,7 @@ export class DataAwsDynamodbTable extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataAwsDynamodbTable resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataAwsDynamodbTable to import
-  * @param importFromId The id of the existing DataAwsDynamodbTable that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/dynamodb_table#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataAwsDynamodbTable that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/dynamodb_table#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataAwsDynamodbTable to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1062,7 +922,7 @@ export class DataAwsDynamodbTable extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/dynamodb_table aws_dynamodb_table} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/dynamodb_table aws_dynamodb_table} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1073,7 +933,7 @@ export class DataAwsDynamodbTable extends cdktn.TerraformDataSource {
       terraformResourceType: 'aws_dynamodb_table',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

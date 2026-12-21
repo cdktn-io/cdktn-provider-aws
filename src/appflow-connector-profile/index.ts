@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,52 +13,52 @@ import * as cdktn from 'cdktn';
 
 export interface AppflowConnectorProfileConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#connection_mode AppflowConnectorProfile#connection_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#connection_mode AppflowConnectorProfile#connection_mode}
   */
   readonly connectionMode: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#connector_label AppflowConnectorProfile#connector_label}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#connector_label AppflowConnectorProfile#connector_label}
   */
   readonly connectorLabel?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#connector_type AppflowConnectorProfile#connector_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#connector_type AppflowConnectorProfile#connector_type}
   */
   readonly connectorType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#id AppflowConnectorProfile#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#id AppflowConnectorProfile#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#kms_arn AppflowConnectorProfile#kms_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#kms_arn AppflowConnectorProfile#kms_arn}
   */
   readonly kmsArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#name AppflowConnectorProfile#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#name AppflowConnectorProfile#name}
   */
   readonly name: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#region AppflowConnectorProfile#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#region AppflowConnectorProfile#region}
   */
   readonly region?: string;
   /**
   * connector_profile_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#connector_profile_config AppflowConnectorProfile#connector_profile_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#connector_profile_config AppflowConnectorProfile#connector_profile_config}
   */
   readonly connectorProfileConfig: AppflowConnectorProfileConnectorProfileConfig;
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsAmplitude {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#api_key AppflowConnectorProfile#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#api_key AppflowConnectorProfile#api_key}
   */
   readonly apiKey: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#secret_key AppflowConnectorProfile#secret_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#secret_key AppflowConnectorProfile#secret_key}
   */
   readonly secretKey: string;
 }
@@ -165,11 +165,11 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorApiKey {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#api_key AppflowConnectorProfile#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#api_key AppflowConnectorProfile#api_key}
   */
   readonly apiKey: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#api_secret_key AppflowConnectorProfile#api_secret_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#api_secret_key AppflowConnectorProfile#api_secret_key}
   */
   readonly apiSecretKey?: string;
 }
@@ -279,122 +279,29 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasic {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#password AppflowConnectorProfile#password}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#password AppflowConnectorProfile#password}
   */
   readonly password: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#username AppflowConnectorProfile#username}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#username AppflowConnectorProfile#username}
   */
   readonly username: string;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasicToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasicOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasic): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    password: cdktn.stringToTerraform(struct!.password),
-    username: cdktn.stringToTerraform(struct!.username),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasicToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasic): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasicToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasicOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasic): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    password: {
-      value: cdktn.stringToHclTerraform(struct!.password),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    username: {
-      value: cdktn.stringToHclTerraform(struct!.username),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasicOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasic | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._password !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.password = this._password;
-    }
-    if (this._username !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.username = this._username;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasic | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._password = undefined;
-      this._username = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._password = value.password;
-      this._username = value.username;
-    }
-  }
-
-  // password - computed: false, optional: false, required: true
-  private _password?: string; 
-  public get password() {
-    return this.getStringAttribute('password');
-  }
-  public set password(value: string) {
-    this._password = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get passwordInput() {
-    return this._password;
-  }
-
-  // username - computed: false, optional: false, required: true
-  private _username?: string; 
-  public get username() {
-    return this.getStringAttribute('username');
-  }
-  public set username(value: string) {
-    this._username = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get usernameInput() {
-    return this._username;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasicToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasic): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorCustom {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#credentials_map AppflowConnectorProfile#credentials_map}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#credentials_map AppflowConnectorProfile#credentials_map}
   */
   readonly credentialsMap?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#custom_authentication_type AppflowConnectorProfile#custom_authentication_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#custom_authentication_type AppflowConnectorProfile#custom_authentication_type}
   */
   readonly customAuthenticationType: string;
 }
@@ -504,142 +411,43 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OauthRequest {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#auth_code AppflowConnectorProfile#auth_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#auth_code AppflowConnectorProfile#auth_code}
   */
   readonly authCode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#redirect_uri AppflowConnectorProfile#redirect_uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#redirect_uri AppflowConnectorProfile#redirect_uri}
   */
   readonly redirectUri?: string;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OauthRequestToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OauthRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auth_code: cdktn.stringToTerraform(struct!.authCode),
-    redirect_uri: cdktn.stringToTerraform(struct!.redirectUri),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OauthRequestToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OauthRequest): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OauthRequestToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OauthRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auth_code: {
-      value: cdktn.stringToHclTerraform(struct!.authCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    redirect_uri: {
-      value: cdktn.stringToHclTerraform(struct!.redirectUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OauthRequestOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OauthRequest | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authCode = this._authCode;
-    }
-    if (this._redirectUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redirectUri = this._redirectUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OauthRequest | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._authCode = undefined;
-      this._redirectUri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._authCode = value.authCode;
-      this._redirectUri = value.redirectUri;
-    }
-  }
-
-  // auth_code - computed: false, optional: true, required: false
-  private _authCode?: string; 
-  public get authCode() {
-    return this.getStringAttribute('auth_code');
-  }
-  public set authCode(value: string) {
-    this._authCode = value;
-  }
-  public resetAuthCode() {
-    this._authCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authCodeInput() {
-    return this._authCode;
-  }
-
-  // redirect_uri - computed: false, optional: true, required: false
-  private _redirectUri?: string; 
-  public get redirectUri() {
-    return this.getStringAttribute('redirect_uri');
-  }
-  public set redirectUri(value: string) {
-    this._redirectUri = value;
-  }
-  public resetRedirectUri() {
-    this._redirectUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redirectUriInput() {
-    return this._redirectUri;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OauthRequestToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OauthRequest): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2 {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#access_token AppflowConnectorProfile#access_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#access_token AppflowConnectorProfile#access_token}
   */
   readonly accessToken?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#client_id AppflowConnectorProfile#client_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#client_id AppflowConnectorProfile#client_id}
   */
   readonly clientId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#client_secret AppflowConnectorProfile#client_secret}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#client_secret AppflowConnectorProfile#client_secret}
   */
   readonly clientSecret?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#refresh_token AppflowConnectorProfile#refresh_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#refresh_token AppflowConnectorProfile#refresh_token}
   */
   readonly refreshToken?: string;
   /**
   * oauth_request block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#oauth_request AppflowConnectorProfile#oauth_request}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#oauth_request AppflowConnectorProfile#oauth_request}
   */
   readonly oauthRequest?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OauthRequest;
 }
@@ -654,7 +462,7 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
     client_id: cdktn.stringToTerraform(struct!.clientId),
     client_secret: cdktn.stringToTerraform(struct!.clientSecret),
     refresh_token: cdktn.stringToTerraform(struct!.refreshToken),
-    oauth_request: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OauthRequestToTerraform(struct!.oauthRequest),
+    oauth_request: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToTerraform(struct!.oauthRequest),
   }
 }
 
@@ -690,10 +498,10 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
       storageClassType: "string",
     },
     oauth_request: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OauthRequestToHclTerraform(struct!.oauthRequest),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToHclTerraform(struct!.oauthRequest),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OauthRequestList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestList",
     },
   };
 
@@ -822,7 +630,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
   }
 
   // oauth_request - computed: false, optional: true, required: false
-  private _oauthRequest = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OauthRequestOutputReference(this, "oauth_request");
+  private _oauthRequest = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestOutputReference(this, "oauth_request");
   public get oauthRequest() {
     return this._oauthRequest;
   }
@@ -833,37 +641,37 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._oauthRequest.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get oauthRequestInput() {
+  public get oauthRequestInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2OauthRequest | undefined {
     return this._oauthRequest.internalValue;
   }
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnector {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#authentication_type AppflowConnectorProfile#authentication_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#authentication_type AppflowConnectorProfile#authentication_type}
   */
   readonly authenticationType: string;
   /**
   * api_key block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#api_key AppflowConnectorProfile#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#api_key AppflowConnectorProfile#api_key}
   */
   readonly apiKey?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorApiKey;
   /**
   * basic block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#basic AppflowConnectorProfile#basic}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#basic AppflowConnectorProfile#basic}
   */
   readonly basic?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasic;
   /**
   * custom block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#custom AppflowConnectorProfile#custom}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#custom AppflowConnectorProfile#custom}
   */
   readonly custom?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorCustom;
   /**
   * oauth2 block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#oauth2 AppflowConnectorProfile#oauth2}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#oauth2 AppflowConnectorProfile#oauth2}
   */
   readonly oauth2?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2;
 }
@@ -876,7 +684,7 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
   return {
     authentication_type: cdktn.stringToTerraform(struct!.authenticationType),
     api_key: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorApiKeyToTerraform(struct!.apiKey),
-    basic: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasicToTerraform(struct!.basic),
+    basic: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct!.basic),
     custom: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorCustomToTerraform(struct!.custom),
     oauth2: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorOauth2ToTerraform(struct!.oauth2),
   }
@@ -902,10 +710,10 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
       storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorApiKeyList",
     },
     basic: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasicToHclTerraform(struct!.basic),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToHclTerraform(struct!.basic),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasicList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaList",
     },
     custom: {
       value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorCustomToHclTerraform(struct!.custom),
@@ -1011,7 +819,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
   }
 
   // basic - computed: false, optional: true, required: false
-  private _basic = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasicOutputReference(this, "basic");
+  private _basic = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaOutputReference(this, "basic");
   public get basic() {
     return this._basic;
   }
@@ -1022,7 +830,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._basic.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get basicInput() {
+  public get basicInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnectorBasic | undefined {
     return this._basic.internalValue;
   }
 
@@ -1060,11 +868,11 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsDatadog {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#api_key AppflowConnectorProfile#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#api_key AppflowConnectorProfile#api_key}
   */
   readonly apiKey: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#application_key AppflowConnectorProfile#application_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#application_key AppflowConnectorProfile#application_key}
   */
   readonly applicationKey: string;
 }
@@ -1171,7 +979,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsDynatrace {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#api_token AppflowConnectorProfile#api_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#api_token AppflowConnectorProfile#api_token}
   */
   readonly apiToken: string;
 }
@@ -1252,142 +1060,43 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOauthRequest {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#auth_code AppflowConnectorProfile#auth_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#auth_code AppflowConnectorProfile#auth_code}
   */
   readonly authCode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#redirect_uri AppflowConnectorProfile#redirect_uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#redirect_uri AppflowConnectorProfile#redirect_uri}
   */
   readonly redirectUri?: string;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOauthRequestToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOauthRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auth_code: cdktn.stringToTerraform(struct!.authCode),
-    redirect_uri: cdktn.stringToTerraform(struct!.redirectUri),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOauthRequestToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOauthRequest): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOauthRequestToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOauthRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auth_code: {
-      value: cdktn.stringToHclTerraform(struct!.authCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    redirect_uri: {
-      value: cdktn.stringToHclTerraform(struct!.redirectUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOauthRequestOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOauthRequest | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authCode = this._authCode;
-    }
-    if (this._redirectUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redirectUri = this._redirectUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOauthRequest | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._authCode = undefined;
-      this._redirectUri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._authCode = value.authCode;
-      this._redirectUri = value.redirectUri;
-    }
-  }
-
-  // auth_code - computed: false, optional: true, required: false
-  private _authCode?: string; 
-  public get authCode() {
-    return this.getStringAttribute('auth_code');
-  }
-  public set authCode(value: string) {
-    this._authCode = value;
-  }
-  public resetAuthCode() {
-    this._authCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authCodeInput() {
-    return this._authCode;
-  }
-
-  // redirect_uri - computed: false, optional: true, required: false
-  private _redirectUri?: string; 
-  public get redirectUri() {
-    return this.getStringAttribute('redirect_uri');
-  }
-  public set redirectUri(value: string) {
-    this._redirectUri = value;
-  }
-  public resetRedirectUri() {
-    this._redirectUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redirectUriInput() {
-    return this._redirectUri;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOauthRequestToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOauthRequest): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalytics {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#access_token AppflowConnectorProfile#access_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#access_token AppflowConnectorProfile#access_token}
   */
   readonly accessToken?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#client_id AppflowConnectorProfile#client_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#client_id AppflowConnectorProfile#client_id}
   */
   readonly clientId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#client_secret AppflowConnectorProfile#client_secret}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#client_secret AppflowConnectorProfile#client_secret}
   */
   readonly clientSecret: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#refresh_token AppflowConnectorProfile#refresh_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#refresh_token AppflowConnectorProfile#refresh_token}
   */
   readonly refreshToken?: string;
   /**
   * oauth_request block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#oauth_request AppflowConnectorProfile#oauth_request}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#oauth_request AppflowConnectorProfile#oauth_request}
   */
   readonly oauthRequest?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOauthRequest;
 }
@@ -1402,7 +1111,7 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
     client_id: cdktn.stringToTerraform(struct!.clientId),
     client_secret: cdktn.stringToTerraform(struct!.clientSecret),
     refresh_token: cdktn.stringToTerraform(struct!.refreshToken),
-    oauth_request: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOauthRequestToTerraform(struct!.oauthRequest),
+    oauth_request: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToTerraform(struct!.oauthRequest),
   }
 }
 
@@ -1438,10 +1147,10 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
       storageClassType: "string",
     },
     oauth_request: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOauthRequestToHclTerraform(struct!.oauthRequest),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToHclTerraform(struct!.oauthRequest),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOauthRequestList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestList",
     },
   };
 
@@ -1564,7 +1273,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
   }
 
   // oauth_request - computed: false, optional: true, required: false
-  private _oauthRequest = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOauthRequestOutputReference(this, "oauth_request");
+  private _oauthRequest = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestOutputReference(this, "oauth_request");
   public get oauthRequest() {
     return this._oauthRequest;
   }
@@ -1575,140 +1284,41 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._oauthRequest.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get oauthRequestInput() {
+  public get oauthRequestInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOauthRequest | undefined {
     return this._oauthRequest.internalValue;
   }
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycodeOauthRequest {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#auth_code AppflowConnectorProfile#auth_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#auth_code AppflowConnectorProfile#auth_code}
   */
   readonly authCode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#redirect_uri AppflowConnectorProfile#redirect_uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#redirect_uri AppflowConnectorProfile#redirect_uri}
   */
   readonly redirectUri?: string;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycodeOauthRequestToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycodeOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycodeOauthRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auth_code: cdktn.stringToTerraform(struct!.authCode),
-    redirect_uri: cdktn.stringToTerraform(struct!.redirectUri),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycodeOauthRequestToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycodeOauthRequest): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycodeOauthRequestToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycodeOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycodeOauthRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auth_code: {
-      value: cdktn.stringToHclTerraform(struct!.authCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    redirect_uri: {
-      value: cdktn.stringToHclTerraform(struct!.redirectUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycodeOauthRequestOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycodeOauthRequest | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authCode = this._authCode;
-    }
-    if (this._redirectUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redirectUri = this._redirectUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycodeOauthRequest | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._authCode = undefined;
-      this._redirectUri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._authCode = value.authCode;
-      this._redirectUri = value.redirectUri;
-    }
-  }
-
-  // auth_code - computed: false, optional: true, required: false
-  private _authCode?: string; 
-  public get authCode() {
-    return this.getStringAttribute('auth_code');
-  }
-  public set authCode(value: string) {
-    this._authCode = value;
-  }
-  public resetAuthCode() {
-    this._authCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authCodeInput() {
-    return this._authCode;
-  }
-
-  // redirect_uri - computed: false, optional: true, required: false
-  private _redirectUri?: string; 
-  public get redirectUri() {
-    return this.getStringAttribute('redirect_uri');
-  }
-  public set redirectUri(value: string) {
-    this._redirectUri = value;
-  }
-  public resetRedirectUri() {
-    this._redirectUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redirectUriInput() {
-    return this._redirectUri;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycodeOauthRequestToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycodeOauthRequest): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycode {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#access_token AppflowConnectorProfile#access_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#access_token AppflowConnectorProfile#access_token}
   */
   readonly accessToken?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#refresh_token AppflowConnectorProfile#refresh_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#refresh_token AppflowConnectorProfile#refresh_token}
   */
   readonly refreshToken?: string;
   /**
   * oauth_request block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#oauth_request AppflowConnectorProfile#oauth_request}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#oauth_request AppflowConnectorProfile#oauth_request}
   */
   readonly oauthRequest?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycodeOauthRequest;
 }
@@ -1721,7 +1331,7 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
   return {
     access_token: cdktn.stringToTerraform(struct!.accessToken),
     refresh_token: cdktn.stringToTerraform(struct!.refreshToken),
-    oauth_request: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycodeOauthRequestToTerraform(struct!.oauthRequest),
+    oauth_request: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToTerraform(struct!.oauthRequest),
   }
 }
 
@@ -1745,10 +1355,10 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
       storageClassType: "string",
     },
     oauth_request: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycodeOauthRequestToHclTerraform(struct!.oauthRequest),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToHclTerraform(struct!.oauthRequest),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycodeOauthRequestList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestList",
     },
   };
 
@@ -1833,7 +1443,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
   }
 
   // oauth_request - computed: false, optional: true, required: false
-  private _oauthRequest = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycodeOauthRequestOutputReference(this, "oauth_request");
+  private _oauthRequest = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestOutputReference(this, "oauth_request");
   public get oauthRequest() {
     return this._oauthRequest;
   }
@@ -1844,25 +1454,25 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._oauthRequest.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get oauthRequestInput() {
+  public get oauthRequestInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycodeOauthRequest | undefined {
     return this._oauthRequest.internalValue;
   }
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsInforNexus {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#access_key_id AppflowConnectorProfile#access_key_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#access_key_id AppflowConnectorProfile#access_key_id}
   */
   readonly accessKeyId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#datakey AppflowConnectorProfile#datakey}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#datakey AppflowConnectorProfile#datakey}
   */
   readonly datakey: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#secret_access_key AppflowConnectorProfile#secret_access_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#secret_access_key AppflowConnectorProfile#secret_access_key}
   */
   readonly secretAccessKey: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#user_id AppflowConnectorProfile#user_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#user_id AppflowConnectorProfile#user_id}
   */
   readonly userId: string;
 }
@@ -2021,553 +1631,111 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOauthRequest {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#auth_code AppflowConnectorProfile#auth_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#auth_code AppflowConnectorProfile#auth_code}
   */
   readonly authCode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#redirect_uri AppflowConnectorProfile#redirect_uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#redirect_uri AppflowConnectorProfile#redirect_uri}
   */
   readonly redirectUri?: string;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOauthRequestToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOauthRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auth_code: cdktn.stringToTerraform(struct!.authCode),
-    redirect_uri: cdktn.stringToTerraform(struct!.redirectUri),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOauthRequestToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOauthRequest): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOauthRequestToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOauthRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auth_code: {
-      value: cdktn.stringToHclTerraform(struct!.authCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    redirect_uri: {
-      value: cdktn.stringToHclTerraform(struct!.redirectUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOauthRequestOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOauthRequest | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authCode = this._authCode;
-    }
-    if (this._redirectUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redirectUri = this._redirectUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOauthRequest | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._authCode = undefined;
-      this._redirectUri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._authCode = value.authCode;
-      this._redirectUri = value.redirectUri;
-    }
-  }
-
-  // auth_code - computed: false, optional: true, required: false
-  private _authCode?: string; 
-  public get authCode() {
-    return this.getStringAttribute('auth_code');
-  }
-  public set authCode(value: string) {
-    this._authCode = value;
-  }
-  public resetAuthCode() {
-    this._authCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authCodeInput() {
-    return this._authCode;
-  }
-
-  // redirect_uri - computed: false, optional: true, required: false
-  private _redirectUri?: string; 
-  public get redirectUri() {
-    return this.getStringAttribute('redirect_uri');
-  }
-  public set redirectUri(value: string) {
-    this._redirectUri = value;
-  }
-  public resetRedirectUri() {
-    this._redirectUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redirectUriInput() {
-    return this._redirectUri;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOauthRequestToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOauthRequest): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketo {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#access_token AppflowConnectorProfile#access_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#access_token AppflowConnectorProfile#access_token}
   */
   readonly accessToken?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#client_id AppflowConnectorProfile#client_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#client_id AppflowConnectorProfile#client_id}
   */
   readonly clientId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#client_secret AppflowConnectorProfile#client_secret}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#client_secret AppflowConnectorProfile#client_secret}
   */
   readonly clientSecret: string;
   /**
   * oauth_request block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#oauth_request AppflowConnectorProfile#oauth_request}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#oauth_request AppflowConnectorProfile#oauth_request}
   */
   readonly oauthRequest?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOauthRequest;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    access_token: cdktn.stringToTerraform(struct!.accessToken),
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    oauth_request: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOauthRequestToTerraform(struct!.oauthRequest),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketo): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    access_token: {
-      value: cdktn.stringToHclTerraform(struct!.accessToken),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    oauth_request: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOauthRequestToHclTerraform(struct!.oauthRequest),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOauthRequestList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketo | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._accessToken !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.accessToken = this._accessToken;
-    }
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._clientSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecret = this._clientSecret;
-    }
-    if (this._oauthRequest?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oauthRequest = this._oauthRequest?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketo | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._accessToken = undefined;
-      this._clientId = undefined;
-      this._clientSecret = undefined;
-      this._oauthRequest.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._accessToken = value.accessToken;
-      this._clientId = value.clientId;
-      this._clientSecret = value.clientSecret;
-      this._oauthRequest.internalValue = value.oauthRequest;
-    }
-  }
-
-  // access_token - computed: false, optional: true, required: false
-  private _accessToken?: string; 
-  public get accessToken() {
-    return this.getStringAttribute('access_token');
-  }
-  public set accessToken(value: string) {
-    this._accessToken = value;
-  }
-  public resetAccessToken() {
-    this._accessToken = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get accessTokenInput() {
-    return this._accessToken;
-  }
-
-  // client_id - computed: false, optional: false, required: true
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // client_secret - computed: false, optional: false, required: true
-  private _clientSecret?: string; 
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-  public set clientSecret(value: string) {
-    this._clientSecret = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
-    return this._clientSecret;
-  }
-
-  // oauth_request - computed: false, optional: true, required: false
-  private _oauthRequest = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOauthRequestOutputReference(this, "oauth_request");
-  public get oauthRequest() {
-    return this._oauthRequest;
-  }
-  public putOauthRequest(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOauthRequest) {
-    this._oauthRequest.internalValue = value;
-  }
-  public resetOauthRequest() {
-    this._oauthRequest.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oauthRequestInput() {
-    return this._oauthRequest.internalValue;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketo): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshift {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#password AppflowConnectorProfile#password}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#password AppflowConnectorProfile#password}
   */
   readonly password: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#username AppflowConnectorProfile#username}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#username AppflowConnectorProfile#username}
   */
   readonly username: string;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshiftToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshiftOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshift): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    password: cdktn.stringToTerraform(struct!.password),
-    username: cdktn.stringToTerraform(struct!.username),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshiftToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshift): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshiftToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshiftOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshift): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    password: {
-      value: cdktn.stringToHclTerraform(struct!.password),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    username: {
-      value: cdktn.stringToHclTerraform(struct!.username),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshiftOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshift | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._password !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.password = this._password;
-    }
-    if (this._username !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.username = this._username;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshift | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._password = undefined;
-      this._username = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._password = value.password;
-      this._username = value.username;
-    }
-  }
-
-  // password - computed: false, optional: false, required: true
-  private _password?: string; 
-  public get password() {
-    return this.getStringAttribute('password');
-  }
-  public set password(value: string) {
-    this._password = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get passwordInput() {
-    return this._password;
-  }
-
-  // username - computed: false, optional: false, required: true
-  private _username?: string; 
-  public get username() {
-    return this.getStringAttribute('username');
-  }
-  public set username(value: string) {
-    this._username = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get usernameInput() {
-    return this._username;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshiftToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshift): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOauthRequest {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#auth_code AppflowConnectorProfile#auth_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#auth_code AppflowConnectorProfile#auth_code}
   */
   readonly authCode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#redirect_uri AppflowConnectorProfile#redirect_uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#redirect_uri AppflowConnectorProfile#redirect_uri}
   */
   readonly redirectUri?: string;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOauthRequestToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOauthRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auth_code: cdktn.stringToTerraform(struct!.authCode),
-    redirect_uri: cdktn.stringToTerraform(struct!.redirectUri),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOauthRequestToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOauthRequest): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOauthRequestToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOauthRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auth_code: {
-      value: cdktn.stringToHclTerraform(struct!.authCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    redirect_uri: {
-      value: cdktn.stringToHclTerraform(struct!.redirectUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOauthRequestOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOauthRequest | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authCode = this._authCode;
-    }
-    if (this._redirectUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redirectUri = this._redirectUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOauthRequest | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._authCode = undefined;
-      this._redirectUri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._authCode = value.authCode;
-      this._redirectUri = value.redirectUri;
-    }
-  }
-
-  // auth_code - computed: false, optional: true, required: false
-  private _authCode?: string; 
-  public get authCode() {
-    return this.getStringAttribute('auth_code');
-  }
-  public set authCode(value: string) {
-    this._authCode = value;
-  }
-  public resetAuthCode() {
-    this._authCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authCodeInput() {
-    return this._authCode;
-  }
-
-  // redirect_uri - computed: false, optional: true, required: false
-  private _redirectUri?: string; 
-  public get redirectUri() {
-    return this.getStringAttribute('redirect_uri');
-  }
-  public set redirectUri(value: string) {
-    this._redirectUri = value;
-  }
-  public resetRedirectUri() {
-    this._redirectUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redirectUriInput() {
-    return this._redirectUri;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOauthRequestToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOauthRequest): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforce {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#access_token AppflowConnectorProfile#access_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#access_token AppflowConnectorProfile#access_token}
   */
   readonly accessToken?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#client_credentials_arn AppflowConnectorProfile#client_credentials_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#client_credentials_arn AppflowConnectorProfile#client_credentials_arn}
   */
   readonly clientCredentialsArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#jwt_token AppflowConnectorProfile#jwt_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#jwt_token AppflowConnectorProfile#jwt_token}
   */
   readonly jwtToken?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#oauth2_grant_type AppflowConnectorProfile#oauth2_grant_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#oauth2_grant_type AppflowConnectorProfile#oauth2_grant_type}
   */
   readonly oauth2GrantType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#refresh_token AppflowConnectorProfile#refresh_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#refresh_token AppflowConnectorProfile#refresh_token}
   */
   readonly refreshToken?: string;
   /**
   * oauth_request block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#oauth_request AppflowConnectorProfile#oauth_request}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#oauth_request AppflowConnectorProfile#oauth_request}
   */
   readonly oauthRequest?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOauthRequest;
 }
@@ -2583,7 +1751,7 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
     jwt_token: cdktn.stringToTerraform(struct!.jwtToken),
     oauth2_grant_type: cdktn.stringToTerraform(struct!.oauth2GrantType),
     refresh_token: cdktn.stringToTerraform(struct!.refreshToken),
-    oauth_request: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOauthRequestToTerraform(struct!.oauthRequest),
+    oauth_request: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToTerraform(struct!.oauthRequest),
   }
 }
 
@@ -2625,10 +1793,10 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
       storageClassType: "string",
     },
     oauth_request: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOauthRequestToHclTerraform(struct!.oauthRequest),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToHclTerraform(struct!.oauthRequest),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOauthRequestList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestList",
     },
   };
 
@@ -2779,7 +1947,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
   }
 
   // oauth_request - computed: false, optional: true, required: false
-  private _oauthRequest = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOauthRequestOutputReference(this, "oauth_request");
+  private _oauthRequest = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestOutputReference(this, "oauth_request");
   public get oauthRequest() {
     return this._oauthRequest;
   }
@@ -2790,461 +1958,89 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._oauthRequest.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get oauthRequestInput() {
+  public get oauthRequestInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceOauthRequest | undefined {
     return this._oauthRequest.internalValue;
   }
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentials {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#password AppflowConnectorProfile#password}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#password AppflowConnectorProfile#password}
   */
   readonly password: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#username AppflowConnectorProfile#username}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#username AppflowConnectorProfile#username}
   */
   readonly username: string;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentialsToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentialsOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    password: cdktn.stringToTerraform(struct!.password),
-    username: cdktn.stringToTerraform(struct!.username),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentialsToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentials): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentialsToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentialsOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    password: {
-      value: cdktn.stringToHclTerraform(struct!.password),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    username: {
-      value: cdktn.stringToHclTerraform(struct!.username),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentialsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentials | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._password !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.password = this._password;
-    }
-    if (this._username !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.username = this._username;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentials | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._password = undefined;
-      this._username = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._password = value.password;
-      this._username = value.username;
-    }
-  }
-
-  // password - computed: false, optional: false, required: true
-  private _password?: string; 
-  public get password() {
-    return this.getStringAttribute('password');
-  }
-  public set password(value: string) {
-    this._password = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get passwordInput() {
-    return this._password;
-  }
-
-  // username - computed: false, optional: false, required: true
-  private _username?: string; 
-  public get username() {
-    return this.getStringAttribute('username');
-  }
-  public set username(value: string) {
-    this._username = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get usernameInput() {
-    return this._username;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentialsToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentials): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOauthRequest {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#auth_code AppflowConnectorProfile#auth_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#auth_code AppflowConnectorProfile#auth_code}
   */
   readonly authCode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#redirect_uri AppflowConnectorProfile#redirect_uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#redirect_uri AppflowConnectorProfile#redirect_uri}
   */
   readonly redirectUri?: string;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOauthRequestToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOauthRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auth_code: cdktn.stringToTerraform(struct!.authCode),
-    redirect_uri: cdktn.stringToTerraform(struct!.redirectUri),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOauthRequestToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOauthRequest): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOauthRequestToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOauthRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auth_code: {
-      value: cdktn.stringToHclTerraform(struct!.authCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    redirect_uri: {
-      value: cdktn.stringToHclTerraform(struct!.redirectUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOauthRequestOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOauthRequest | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authCode = this._authCode;
-    }
-    if (this._redirectUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redirectUri = this._redirectUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOauthRequest | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._authCode = undefined;
-      this._redirectUri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._authCode = value.authCode;
-      this._redirectUri = value.redirectUri;
-    }
-  }
-
-  // auth_code - computed: false, optional: true, required: false
-  private _authCode?: string; 
-  public get authCode() {
-    return this.getStringAttribute('auth_code');
-  }
-  public set authCode(value: string) {
-    this._authCode = value;
-  }
-  public resetAuthCode() {
-    this._authCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authCodeInput() {
-    return this._authCode;
-  }
-
-  // redirect_uri - computed: false, optional: true, required: false
-  private _redirectUri?: string; 
-  public get redirectUri() {
-    return this.getStringAttribute('redirect_uri');
-  }
-  public set redirectUri(value: string) {
-    this._redirectUri = value;
-  }
-  public resetRedirectUri() {
-    this._redirectUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redirectUriInput() {
-    return this._redirectUri;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOauthRequestToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOauthRequest): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentials {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#access_token AppflowConnectorProfile#access_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#access_token AppflowConnectorProfile#access_token}
   */
   readonly accessToken?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#client_id AppflowConnectorProfile#client_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#client_id AppflowConnectorProfile#client_id}
   */
   readonly clientId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#client_secret AppflowConnectorProfile#client_secret}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#client_secret AppflowConnectorProfile#client_secret}
   */
   readonly clientSecret: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#refresh_token AppflowConnectorProfile#refresh_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#refresh_token AppflowConnectorProfile#refresh_token}
   */
   readonly refreshToken?: string;
   /**
   * oauth_request block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#oauth_request AppflowConnectorProfile#oauth_request}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#oauth_request AppflowConnectorProfile#oauth_request}
   */
   readonly oauthRequest?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOauthRequest;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    access_token: cdktn.stringToTerraform(struct!.accessToken),
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    refresh_token: cdktn.stringToTerraform(struct!.refreshToken),
-    oauth_request: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOauthRequestToTerraform(struct!.oauthRequest),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentials): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    access_token: {
-      value: cdktn.stringToHclTerraform(struct!.accessToken),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    refresh_token: {
-      value: cdktn.stringToHclTerraform(struct!.refreshToken),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    oauth_request: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOauthRequestToHclTerraform(struct!.oauthRequest),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOauthRequestList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentials | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._accessToken !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.accessToken = this._accessToken;
-    }
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._clientSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecret = this._clientSecret;
-    }
-    if (this._refreshToken !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.refreshToken = this._refreshToken;
-    }
-    if (this._oauthRequest?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oauthRequest = this._oauthRequest?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentials | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._accessToken = undefined;
-      this._clientId = undefined;
-      this._clientSecret = undefined;
-      this._refreshToken = undefined;
-      this._oauthRequest.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._accessToken = value.accessToken;
-      this._clientId = value.clientId;
-      this._clientSecret = value.clientSecret;
-      this._refreshToken = value.refreshToken;
-      this._oauthRequest.internalValue = value.oauthRequest;
-    }
-  }
-
-  // access_token - computed: false, optional: true, required: false
-  private _accessToken?: string; 
-  public get accessToken() {
-    return this.getStringAttribute('access_token');
-  }
-  public set accessToken(value: string) {
-    this._accessToken = value;
-  }
-  public resetAccessToken() {
-    this._accessToken = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get accessTokenInput() {
-    return this._accessToken;
-  }
-
-  // client_id - computed: false, optional: false, required: true
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // client_secret - computed: false, optional: false, required: true
-  private _clientSecret?: string; 
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-  public set clientSecret(value: string) {
-    this._clientSecret = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
-    return this._clientSecret;
-  }
-
-  // refresh_token - computed: false, optional: true, required: false
-  private _refreshToken?: string; 
-  public get refreshToken() {
-    return this.getStringAttribute('refresh_token');
-  }
-  public set refreshToken(value: string) {
-    this._refreshToken = value;
-  }
-  public resetRefreshToken() {
-    this._refreshToken = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get refreshTokenInput() {
-    return this._refreshToken;
-  }
-
-  // oauth_request - computed: false, optional: true, required: false
-  private _oauthRequest = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOauthRequestOutputReference(this, "oauth_request");
-  public get oauthRequest() {
-    return this._oauthRequest;
-  }
-  public putOauthRequest(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOauthRequest) {
-    this._oauthRequest.internalValue = value;
-  }
-  public resetOauthRequest() {
-    this._oauthRequest.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oauthRequestInput() {
-    return this._oauthRequest.internalValue;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentials): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoData {
   /**
   * basic_auth_credentials block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#basic_auth_credentials AppflowConnectorProfile#basic_auth_credentials}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#basic_auth_credentials AppflowConnectorProfile#basic_auth_credentials}
   */
   readonly basicAuthCredentials?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentials;
   /**
   * oauth_credentials block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#oauth_credentials AppflowConnectorProfile#oauth_credentials}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#oauth_credentials AppflowConnectorProfile#oauth_credentials}
   */
   readonly oauthCredentials?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentials;
 }
@@ -3255,8 +2051,8 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    basic_auth_credentials: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentialsToTerraform(struct!.basicAuthCredentials),
-    oauth_credentials: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsToTerraform(struct!.oauthCredentials),
+    basic_auth_credentials: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct!.basicAuthCredentials),
+    oauth_credentials: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsToTerraform(struct!.oauthCredentials),
   }
 }
 
@@ -3268,16 +2064,16 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
   }
   const attrs = {
     basic_auth_credentials: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentialsToHclTerraform(struct!.basicAuthCredentials),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToHclTerraform(struct!.basicAuthCredentials),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentialsList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaList",
     },
     oauth_credentials: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsToHclTerraform(struct!.oauthCredentials),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsToHclTerraform(struct!.oauthCredentials),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsList",
     },
   };
 
@@ -3324,7 +2120,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
   }
 
   // basic_auth_credentials - computed: false, optional: true, required: false
-  private _basicAuthCredentials = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentialsOutputReference(this, "basic_auth_credentials");
+  private _basicAuthCredentials = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaOutputReference(this, "basic_auth_credentials");
   public get basicAuthCredentials() {
     return this._basicAuthCredentials;
   }
@@ -3335,12 +2131,12 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._basicAuthCredentials.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get basicAuthCredentialsInput() {
+  public get basicAuthCredentialsInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataBasicAuthCredentials | undefined {
     return this._basicAuthCredentials.internalValue;
   }
 
   // oauth_credentials - computed: false, optional: true, required: false
-  private _oauthCredentials = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentialsOutputReference(this, "oauth_credentials");
+  private _oauthCredentials = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsOutputReference(this, "oauth_credentials");
   public get oauthCredentials() {
     return this._oauthCredentials;
   }
@@ -3351,124 +2147,31 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._oauthCredentials.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get oauthCredentialsInput() {
+  public get oauthCredentialsInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataOauthCredentials | undefined {
     return this._oauthCredentials.internalValue;
   }
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNow {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#password AppflowConnectorProfile#password}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#password AppflowConnectorProfile#password}
   */
   readonly password: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#username AppflowConnectorProfile#username}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#username AppflowConnectorProfile#username}
   */
   readonly username: string;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNowToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNowOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    password: cdktn.stringToTerraform(struct!.password),
-    username: cdktn.stringToTerraform(struct!.username),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNowToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNow): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNowToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNowOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    password: {
-      value: cdktn.stringToHclTerraform(struct!.password),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    username: {
-      value: cdktn.stringToHclTerraform(struct!.username),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNowOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNow | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._password !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.password = this._password;
-    }
-    if (this._username !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.username = this._username;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNow | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._password = undefined;
-      this._username = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._password = value.password;
-      this._username = value.username;
-    }
-  }
-
-  // password - computed: false, optional: false, required: true
-  private _password?: string; 
-  public get password() {
-    return this.getStringAttribute('password');
-  }
-  public set password(value: string) {
-    this._password = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get passwordInput() {
-    return this._password;
-  }
-
-  // username - computed: false, optional: false, required: true
-  private _username?: string; 
-  public get username() {
-    return this.getStringAttribute('username');
-  }
-  public set username(value: string) {
-    this._username = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get usernameInput() {
-    return this._username;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNowToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNow): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSingular {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#api_key AppflowConnectorProfile#api_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#api_key AppflowConnectorProfile#api_key}
   */
   readonly apiKey: string;
 }
@@ -3549,11 +2252,11 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequest {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#auth_code AppflowConnectorProfile#auth_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#auth_code AppflowConnectorProfile#auth_code}
   */
   readonly authCode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#redirect_uri AppflowConnectorProfile#redirect_uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#redirect_uri AppflowConnectorProfile#redirect_uri}
   */
   readonly redirectUri?: string;
 }
@@ -3666,21 +2369,21 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlack {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#access_token AppflowConnectorProfile#access_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#access_token AppflowConnectorProfile#access_token}
   */
   readonly accessToken?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#client_id AppflowConnectorProfile#client_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#client_id AppflowConnectorProfile#client_id}
   */
   readonly clientId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#client_secret AppflowConnectorProfile#client_secret}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#client_secret AppflowConnectorProfile#client_secret}
   */
   readonly clientSecret: string;
   /**
   * oauth_request block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#oauth_request AppflowConnectorProfile#oauth_request}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#oauth_request AppflowConnectorProfile#oauth_request}
   */
   readonly oauthRequest?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequest;
 }
@@ -3845,118 +2548,25 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflake {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#password AppflowConnectorProfile#password}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#password AppflowConnectorProfile#password}
   */
   readonly password: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#username AppflowConnectorProfile#username}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#username AppflowConnectorProfile#username}
   */
   readonly username: string;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflakeToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflakeOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflake): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    password: cdktn.stringToTerraform(struct!.password),
-    username: cdktn.stringToTerraform(struct!.username),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflakeToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflake): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflakeToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflakeOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflake): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    password: {
-      value: cdktn.stringToHclTerraform(struct!.password),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    username: {
-      value: cdktn.stringToHclTerraform(struct!.username),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflakeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflake | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._password !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.password = this._password;
-    }
-    if (this._username !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.username = this._username;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflake | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._password = undefined;
-      this._username = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._password = value.password;
-      this._username = value.username;
-    }
-  }
-
-  // password - computed: false, optional: false, required: true
-  private _password?: string; 
-  public get password() {
-    return this.getStringAttribute('password');
-  }
-  public set password(value: string) {
-    this._password = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get passwordInput() {
-    return this._password;
-  }
-
-  // username - computed: false, optional: false, required: true
-  private _username?: string; 
-  public get username() {
-    return this.getStringAttribute('username');
-  }
-  public set username(value: string) {
-    this._username = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get usernameInput() {
-    return this._username;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflakeToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflake): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsTrendmicro {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#api_secret_key AppflowConnectorProfile#api_secret_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#api_secret_key AppflowConnectorProfile#api_secret_key}
   */
   readonly apiSecretKey: string;
 }
@@ -4037,11 +2647,11 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeeva {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#password AppflowConnectorProfile#password}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#password AppflowConnectorProfile#password}
   */
   readonly password: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#username AppflowConnectorProfile#username}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#username AppflowConnectorProfile#username}
   */
   readonly username: string;
 }
@@ -4148,407 +2758,157 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOauthRequest {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#auth_code AppflowConnectorProfile#auth_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#auth_code AppflowConnectorProfile#auth_code}
   */
   readonly authCode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#redirect_uri AppflowConnectorProfile#redirect_uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#redirect_uri AppflowConnectorProfile#redirect_uri}
   */
   readonly redirectUri?: string;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOauthRequestToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOauthRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auth_code: cdktn.stringToTerraform(struct!.authCode),
-    redirect_uri: cdktn.stringToTerraform(struct!.redirectUri),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOauthRequestToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOauthRequest): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOauthRequestToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOauthRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auth_code: {
-      value: cdktn.stringToHclTerraform(struct!.authCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    redirect_uri: {
-      value: cdktn.stringToHclTerraform(struct!.redirectUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOauthRequestOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOauthRequest | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authCode = this._authCode;
-    }
-    if (this._redirectUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redirectUri = this._redirectUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOauthRequest | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._authCode = undefined;
-      this._redirectUri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._authCode = value.authCode;
-      this._redirectUri = value.redirectUri;
-    }
-  }
-
-  // auth_code - computed: false, optional: true, required: false
-  private _authCode?: string; 
-  public get authCode() {
-    return this.getStringAttribute('auth_code');
-  }
-  public set authCode(value: string) {
-    this._authCode = value;
-  }
-  public resetAuthCode() {
-    this._authCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authCodeInput() {
-    return this._authCode;
-  }
-
-  // redirect_uri - computed: false, optional: true, required: false
-  private _redirectUri?: string; 
-  public get redirectUri() {
-    return this.getStringAttribute('redirect_uri');
-  }
-  public set redirectUri(value: string) {
-    this._redirectUri = value;
-  }
-  public resetRedirectUri() {
-    this._redirectUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redirectUriInput() {
-    return this._redirectUri;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOauthRequestToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOauthRequest): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOauthRequestToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendesk {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#access_token AppflowConnectorProfile#access_token}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#access_token AppflowConnectorProfile#access_token}
   */
   readonly accessToken?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#client_id AppflowConnectorProfile#client_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#client_id AppflowConnectorProfile#client_id}
   */
   readonly clientId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#client_secret AppflowConnectorProfile#client_secret}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#client_secret AppflowConnectorProfile#client_secret}
   */
   readonly clientSecret: string;
   /**
   * oauth_request block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#oauth_request AppflowConnectorProfile#oauth_request}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#oauth_request AppflowConnectorProfile#oauth_request}
   */
   readonly oauthRequest?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOauthRequest;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendesk): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    access_token: cdktn.stringToTerraform(struct!.accessToken),
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    oauth_request: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOauthRequestToTerraform(struct!.oauthRequest),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendesk): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendesk): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    access_token: {
-      value: cdktn.stringToHclTerraform(struct!.accessToken),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    oauth_request: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOauthRequestToHclTerraform(struct!.oauthRequest),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOauthRequestList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendesk | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._accessToken !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.accessToken = this._accessToken;
-    }
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._clientSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecret = this._clientSecret;
-    }
-    if (this._oauthRequest?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oauthRequest = this._oauthRequest?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendesk | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._accessToken = undefined;
-      this._clientId = undefined;
-      this._clientSecret = undefined;
-      this._oauthRequest.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._accessToken = value.accessToken;
-      this._clientId = value.clientId;
-      this._clientSecret = value.clientSecret;
-      this._oauthRequest.internalValue = value.oauthRequest;
-    }
-  }
-
-  // access_token - computed: false, optional: true, required: false
-  private _accessToken?: string; 
-  public get accessToken() {
-    return this.getStringAttribute('access_token');
-  }
-  public set accessToken(value: string) {
-    this._accessToken = value;
-  }
-  public resetAccessToken() {
-    this._accessToken = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get accessTokenInput() {
-    return this._accessToken;
-  }
-
-  // client_id - computed: false, optional: false, required: true
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // client_secret - computed: false, optional: false, required: true
-  private _clientSecret?: string; 
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-  public set clientSecret(value: string) {
-    this._clientSecret = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
-    return this._clientSecret;
-  }
-
-  // oauth_request - computed: false, optional: true, required: false
-  private _oauthRequest = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOauthRequestOutputReference(this, "oauth_request");
-  public get oauthRequest() {
-    return this._oauthRequest;
-  }
-  public putOauthRequest(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOauthRequest) {
-    this._oauthRequest.internalValue = value;
-  }
-  public resetOauthRequest() {
-    this._oauthRequest.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oauthRequestInput() {
-    return this._oauthRequest.internalValue;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendesk): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentials {
   /**
   * amplitude block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#amplitude AppflowConnectorProfile#amplitude}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#amplitude AppflowConnectorProfile#amplitude}
   */
   readonly amplitude?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsAmplitude;
   /**
   * custom_connector block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#custom_connector AppflowConnectorProfile#custom_connector}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#custom_connector AppflowConnectorProfile#custom_connector}
   */
   readonly customConnector?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsCustomConnector;
   /**
   * datadog block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#datadog AppflowConnectorProfile#datadog}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#datadog AppflowConnectorProfile#datadog}
   */
   readonly datadog?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsDatadog;
   /**
   * dynatrace block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#dynatrace AppflowConnectorProfile#dynatrace}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#dynatrace AppflowConnectorProfile#dynatrace}
   */
   readonly dynatrace?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsDynatrace;
   /**
   * google_analytics block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#google_analytics AppflowConnectorProfile#google_analytics}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#google_analytics AppflowConnectorProfile#google_analytics}
   */
   readonly googleAnalytics?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalytics;
   /**
   * honeycode block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#honeycode AppflowConnectorProfile#honeycode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#honeycode AppflowConnectorProfile#honeycode}
   */
   readonly honeycode?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycode;
   /**
   * infor_nexus block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#infor_nexus AppflowConnectorProfile#infor_nexus}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#infor_nexus AppflowConnectorProfile#infor_nexus}
   */
   readonly inforNexus?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsInforNexus;
   /**
   * marketo block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#marketo AppflowConnectorProfile#marketo}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#marketo AppflowConnectorProfile#marketo}
   */
   readonly marketo?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketo;
   /**
   * redshift block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#redshift AppflowConnectorProfile#redshift}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#redshift AppflowConnectorProfile#redshift}
   */
   readonly redshift?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshift;
   /**
   * salesforce block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#salesforce AppflowConnectorProfile#salesforce}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#salesforce AppflowConnectorProfile#salesforce}
   */
   readonly salesforce?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforce;
   /**
   * sapo_data block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#sapo_data AppflowConnectorProfile#sapo_data}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#sapo_data AppflowConnectorProfile#sapo_data}
   */
   readonly sapoData?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoData;
   /**
   * service_now block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#service_now AppflowConnectorProfile#service_now}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#service_now AppflowConnectorProfile#service_now}
   */
   readonly serviceNow?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNow;
   /**
   * singular block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#singular AppflowConnectorProfile#singular}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#singular AppflowConnectorProfile#singular}
   */
   readonly singular?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSingular;
   /**
   * slack block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#slack AppflowConnectorProfile#slack}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#slack AppflowConnectorProfile#slack}
   */
   readonly slack?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlack;
   /**
   * snowflake block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#snowflake AppflowConnectorProfile#snowflake}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#snowflake AppflowConnectorProfile#snowflake}
   */
   readonly snowflake?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflake;
   /**
   * trendmicro block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#trendmicro AppflowConnectorProfile#trendmicro}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#trendmicro AppflowConnectorProfile#trendmicro}
   */
   readonly trendmicro?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsTrendmicro;
   /**
   * veeva block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#veeva AppflowConnectorProfile#veeva}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#veeva AppflowConnectorProfile#veeva}
   */
   readonly veeva?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeeva;
   /**
   * zendesk block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#zendesk AppflowConnectorProfile#zendesk}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#zendesk AppflowConnectorProfile#zendesk}
   */
   readonly zendesk?: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendesk;
 }
@@ -4566,17 +2926,17 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
     google_analytics: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsGoogleAnalyticsToTerraform(struct!.googleAnalytics),
     honeycode: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsHoneycodeToTerraform(struct!.honeycode),
     infor_nexus: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsInforNexusToTerraform(struct!.inforNexus),
-    marketo: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoToTerraform(struct!.marketo),
-    redshift: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshiftToTerraform(struct!.redshift),
+    marketo: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackToTerraform(struct!.marketo),
+    redshift: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct!.redshift),
     salesforce: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceToTerraform(struct!.salesforce),
     sapo_data: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataToTerraform(struct!.sapoData),
-    service_now: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNowToTerraform(struct!.serviceNow),
+    service_now: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct!.serviceNow),
     singular: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSingularToTerraform(struct!.singular),
     slack: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackToTerraform(struct!.slack),
-    snowflake: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflakeToTerraform(struct!.snowflake),
+    snowflake: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct!.snowflake),
     trendmicro: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsTrendmicroToTerraform(struct!.trendmicro),
     veeva: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToTerraform(struct!.veeva),
-    zendesk: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskToTerraform(struct!.zendesk),
+    zendesk: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackToTerraform(struct!.zendesk),
   }
 }
 
@@ -4630,16 +2990,16 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
       storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsInforNexusList",
     },
     marketo: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoToHclTerraform(struct!.marketo),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackToHclTerraform(struct!.marketo),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackList",
     },
     redshift: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshiftToHclTerraform(struct!.redshift),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToHclTerraform(struct!.redshift),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshiftList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaList",
     },
     salesforce: {
       value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSalesforceToHclTerraform(struct!.salesforce),
@@ -4654,10 +3014,10 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
       storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSapoDataList",
     },
     service_now: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNowToHclTerraform(struct!.serviceNow),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToHclTerraform(struct!.serviceNow),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNowList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaList",
     },
     singular: {
       value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSingularToHclTerraform(struct!.singular),
@@ -4672,10 +3032,10 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
       storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackList",
     },
     snowflake: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflakeToHclTerraform(struct!.snowflake),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaToHclTerraform(struct!.snowflake),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflakeList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaList",
     },
     trendmicro: {
       value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsTrendmicroToHclTerraform(struct!.trendmicro),
@@ -4690,10 +3050,10 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfileCre
       storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaList",
     },
     zendesk: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskToHclTerraform(struct!.zendesk),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackToHclTerraform(struct!.zendesk),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackList",
     },
   };
 
@@ -4948,7 +3308,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
   }
 
   // marketo - computed: false, optional: true, required: false
-  private _marketo = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketoOutputReference(this, "marketo");
+  private _marketo = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOutputReference(this, "marketo");
   public get marketo() {
     return this._marketo;
   }
@@ -4959,12 +3319,12 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._marketo.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get marketoInput() {
+  public get marketoInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsMarketo | undefined {
     return this._marketo.internalValue;
   }
 
   // redshift - computed: false, optional: true, required: false
-  private _redshift = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshiftOutputReference(this, "redshift");
+  private _redshift = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaOutputReference(this, "redshift");
   public get redshift() {
     return this._redshift;
   }
@@ -4975,7 +3335,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._redshift.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get redshiftInput() {
+  public get redshiftInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsRedshift | undefined {
     return this._redshift.internalValue;
   }
 
@@ -5012,7 +3372,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
   }
 
   // service_now - computed: false, optional: true, required: false
-  private _serviceNow = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNowOutputReference(this, "service_now");
+  private _serviceNow = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaOutputReference(this, "service_now");
   public get serviceNow() {
     return this._serviceNow;
   }
@@ -5023,7 +3383,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._serviceNow.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get serviceNowInput() {
+  public get serviceNowInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsServiceNow | undefined {
     return this._serviceNow.internalValue;
   }
 
@@ -5060,7 +3420,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
   }
 
   // snowflake - computed: false, optional: true, required: false
-  private _snowflake = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflakeOutputReference(this, "snowflake");
+  private _snowflake = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsVeevaOutputReference(this, "snowflake");
   public get snowflake() {
     return this._snowflake;
   }
@@ -5071,7 +3431,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._snowflake.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get snowflakeInput() {
+  public get snowflakeInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSnowflake | undefined {
     return this._snowflake.internalValue;
   }
 
@@ -5108,7 +3468,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
   }
 
   // zendesk - computed: false, optional: true, required: false
-  private _zendesk = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendeskOutputReference(this, "zendesk");
+  private _zendesk = new AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsSlackOutputReference(this, "zendesk");
   public get zendesk() {
     return this._zendesk;
   }
@@ -5119,70 +3479,31 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileCreden
     this._zendesk.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get zendeskInput() {
+  public get zendeskInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentialsZendesk | undefined {
     return this._zendesk.internalValue;
   }
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesAmplitude {
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesAmplitudeToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesAmplitudeOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesAmplitude): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesAmplitudeToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesAmplitude): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesAmplitudeToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesAmplitudeOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesAmplitude): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesAmplitudeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesAmplitude | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesAmplitude | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesAmplitudeToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesAmplitude): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesCustomConnectorOauth2Properties {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#oauth2_grant_type AppflowConnectorProfile#oauth2_grant_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#oauth2_grant_type AppflowConnectorProfile#oauth2_grant_type}
   */
   readonly oauth2GrantType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#token_url AppflowConnectorProfile#token_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#token_url AppflowConnectorProfile#token_url}
   */
   readonly tokenUrl: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#token_url_custom_properties AppflowConnectorProfile#token_url_custom_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#token_url_custom_properties AppflowConnectorProfile#token_url_custom_properties}
   */
   readonly tokenUrlCustomProperties?: { [key: string]: string };
 }
@@ -5318,13 +3639,13 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesCustomConnector {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#profile_properties AppflowConnectorProfile#profile_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#profile_properties AppflowConnectorProfile#profile_properties}
   */
   readonly profileProperties?: { [key: string]: string };
   /**
   * oauth2_properties block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#oauth2_properties AppflowConnectorProfile#oauth2_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#oauth2_properties AppflowConnectorProfile#oauth2_properties}
   */
   readonly oauth2Properties?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesCustomConnectorOauth2Properties;
 }
@@ -5437,453 +3758,107 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadog {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#instance_url AppflowConnectorProfile#instance_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#instance_url AppflowConnectorProfile#instance_url}
   */
   readonly instanceUrl: string;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadogToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadogOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadog): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_url: cdktn.stringToTerraform(struct!.instanceUrl),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadogToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadog): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadogToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadogOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadog): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_url: {
-      value: cdktn.stringToHclTerraform(struct!.instanceUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadogOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadog | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceUrl = this._instanceUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadog | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._instanceUrl = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._instanceUrl = value.instanceUrl;
-    }
-  }
-
-  // instance_url - computed: false, optional: false, required: true
-  private _instanceUrl?: string; 
-  public get instanceUrl() {
-    return this.getStringAttribute('instance_url');
-  }
-  public set instanceUrl(value: string) {
-    this._instanceUrl = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceUrlInput() {
-    return this._instanceUrl;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadogToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadog): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatrace {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#instance_url AppflowConnectorProfile#instance_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#instance_url AppflowConnectorProfile#instance_url}
   */
   readonly instanceUrl: string;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatraceToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatraceOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatrace): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_url: cdktn.stringToTerraform(struct!.instanceUrl),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatraceToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatrace): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatraceToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatraceOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatrace): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_url: {
-      value: cdktn.stringToHclTerraform(struct!.instanceUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatraceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatrace | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceUrl = this._instanceUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatrace | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._instanceUrl = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._instanceUrl = value.instanceUrl;
-    }
-  }
-
-  // instance_url - computed: false, optional: false, required: true
-  private _instanceUrl?: string; 
-  public get instanceUrl() {
-    return this.getStringAttribute('instance_url');
-  }
-  public set instanceUrl(value: string) {
-    this._instanceUrl = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceUrlInput() {
-    return this._instanceUrl;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatraceToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatrace): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesGoogleAnalytics {
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesGoogleAnalyticsToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesGoogleAnalyticsOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesGoogleAnalytics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesGoogleAnalyticsToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesGoogleAnalytics): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesGoogleAnalyticsToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesGoogleAnalyticsOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesGoogleAnalytics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesGoogleAnalyticsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesGoogleAnalytics | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesGoogleAnalytics | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesGoogleAnalyticsToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesGoogleAnalytics): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesHoneycode {
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesHoneycodeToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesHoneycodeOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesHoneycode): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesHoneycodeToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesHoneycode): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesHoneycodeToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesHoneycodeOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesHoneycode): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesHoneycodeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesHoneycode | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesHoneycode | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesHoneycodeToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesHoneycode): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexus {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#instance_url AppflowConnectorProfile#instance_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#instance_url AppflowConnectorProfile#instance_url}
   */
   readonly instanceUrl: string;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexusToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexusOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_url: cdktn.stringToTerraform(struct!.instanceUrl),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexusToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexus): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexusToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexusOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_url: {
-      value: cdktn.stringToHclTerraform(struct!.instanceUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexusOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexus | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceUrl = this._instanceUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexus | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._instanceUrl = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._instanceUrl = value.instanceUrl;
-    }
-  }
-
-  // instance_url - computed: false, optional: false, required: true
-  private _instanceUrl?: string; 
-  public get instanceUrl() {
-    return this.getStringAttribute('instance_url');
-  }
-  public set instanceUrl(value: string) {
-    this._instanceUrl = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceUrlInput() {
-    return this._instanceUrl;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexusToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexus): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketo {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#instance_url AppflowConnectorProfile#instance_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#instance_url AppflowConnectorProfile#instance_url}
   */
   readonly instanceUrl: string;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketoToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketoOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_url: cdktn.stringToTerraform(struct!.instanceUrl),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketoToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketo): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketoToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketoOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_url: {
-      value: cdktn.stringToHclTerraform(struct!.instanceUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketo | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceUrl = this._instanceUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketo | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._instanceUrl = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._instanceUrl = value.instanceUrl;
-    }
-  }
-
-  // instance_url - computed: false, optional: false, required: true
-  private _instanceUrl?: string; 
-  public get instanceUrl() {
-    return this.getStringAttribute('instance_url');
-  }
-  public set instanceUrl(value: string) {
-    this._instanceUrl = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceUrlInput() {
-    return this._instanceUrl;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketoToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketo): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesRedshift {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#bucket_name AppflowConnectorProfile#bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#bucket_name AppflowConnectorProfile#bucket_name}
   */
   readonly bucketName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#bucket_prefix AppflowConnectorProfile#bucket_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#bucket_prefix AppflowConnectorProfile#bucket_prefix}
   */
   readonly bucketPrefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#cluster_identifier AppflowConnectorProfile#cluster_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#cluster_identifier AppflowConnectorProfile#cluster_identifier}
   */
   readonly clusterIdentifier?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#data_api_role_arn AppflowConnectorProfile#data_api_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#data_api_role_arn AppflowConnectorProfile#data_api_role_arn}
   */
   readonly dataApiRoleArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#database_name AppflowConnectorProfile#database_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#database_name AppflowConnectorProfile#database_name}
   */
   readonly databaseName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#database_url AppflowConnectorProfile#database_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#database_url AppflowConnectorProfile#database_url}
   */
   readonly databaseUrl?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#role_arn AppflowConnectorProfile#role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#role_arn AppflowConnectorProfile#role_arn}
   */
   readonly roleArn: string;
 }
@@ -6135,15 +4110,15 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSalesforce {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#instance_url AppflowConnectorProfile#instance_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#instance_url AppflowConnectorProfile#instance_url}
   */
   readonly instanceUrl?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#is_sandbox_environment AppflowConnectorProfile#is_sandbox_environment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#is_sandbox_environment AppflowConnectorProfile#is_sandbox_environment}
   */
   readonly isSandboxEnvironment?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#use_privatelink_for_metadata_and_authorization AppflowConnectorProfile#use_privatelink_for_metadata_and_authorization}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#use_privatelink_for_metadata_and_authorization AppflowConnectorProfile#use_privatelink_for_metadata_and_authorization}
   */
   readonly usePrivatelinkForMetadataAndAuthorization?: boolean | cdktn.IResolvable;
 }
@@ -6285,15 +4260,15 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSapoDataOauthProperties {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#auth_code_url AppflowConnectorProfile#auth_code_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#auth_code_url AppflowConnectorProfile#auth_code_url}
   */
   readonly authCodeUrl: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#oauth_scopes AppflowConnectorProfile#oauth_scopes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#oauth_scopes AppflowConnectorProfile#oauth_scopes}
   */
   readonly oauthScopes: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#token_url AppflowConnectorProfile#token_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#token_url AppflowConnectorProfile#token_url}
   */
   readonly tokenUrl: string;
 }
@@ -6426,33 +4401,33 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSapoData {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#application_host_url AppflowConnectorProfile#application_host_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#application_host_url AppflowConnectorProfile#application_host_url}
   */
   readonly applicationHostUrl: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#application_service_path AppflowConnectorProfile#application_service_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#application_service_path AppflowConnectorProfile#application_service_path}
   */
   readonly applicationServicePath: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#client_number AppflowConnectorProfile#client_number}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#client_number AppflowConnectorProfile#client_number}
   */
   readonly clientNumber: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#logon_language AppflowConnectorProfile#logon_language}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#logon_language AppflowConnectorProfile#logon_language}
   */
   readonly logonLanguage?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#port_number AppflowConnectorProfile#port_number}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#port_number AppflowConnectorProfile#port_number}
   */
   readonly portNumber: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#private_link_service_name AppflowConnectorProfile#private_link_service_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#private_link_service_name AppflowConnectorProfile#private_link_service_name}
   */
   readonly privateLinkServiceName?: string;
   /**
   * oauth_properties block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#oauth_properties AppflowConnectorProfile#oauth_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#oauth_properties AppflowConnectorProfile#oauth_properties}
   */
   readonly oauthProperties?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSapoDataOauthProperties;
 }
@@ -6698,84 +4673,17 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNow {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#instance_url AppflowConnectorProfile#instance_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#instance_url AppflowConnectorProfile#instance_url}
   */
   readonly instanceUrl: string;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNowToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNowOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_url: cdktn.stringToTerraform(struct!.instanceUrl),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNowToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNow): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNowToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNowOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_url: {
-      value: cdktn.stringToHclTerraform(struct!.instanceUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNowOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNow | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceUrl = this._instanceUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNow | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._instanceUrl = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._instanceUrl = value.instanceUrl;
-    }
-  }
-
-  // instance_url - computed: false, optional: false, required: true
-  private _instanceUrl?: string; 
-  public get instanceUrl() {
-    return this.getStringAttribute('instance_url');
-  }
-  public set instanceUrl(value: string) {
-    this._instanceUrl = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceUrlInput() {
-    return this._instanceUrl;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNowToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNow): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingular {
 }
@@ -6828,7 +4736,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlack {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#instance_url AppflowConnectorProfile#instance_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#instance_url AppflowConnectorProfile#instance_url}
   */
   readonly instanceUrl: string;
 }
@@ -6909,31 +4817,31 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSnowflake {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#account_name AppflowConnectorProfile#account_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#account_name AppflowConnectorProfile#account_name}
   */
   readonly accountName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#bucket_name AppflowConnectorProfile#bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#bucket_name AppflowConnectorProfile#bucket_name}
   */
   readonly bucketName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#bucket_prefix AppflowConnectorProfile#bucket_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#bucket_prefix AppflowConnectorProfile#bucket_prefix}
   */
   readonly bucketPrefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#private_link_service_name AppflowConnectorProfile#private_link_service_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#private_link_service_name AppflowConnectorProfile#private_link_service_name}
   */
   readonly privateLinkServiceName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#region AppflowConnectorProfile#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#region AppflowConnectorProfile#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#stage AppflowConnectorProfile#stage}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#stage AppflowConnectorProfile#stage}
   */
   readonly stage: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#warehouse AppflowConnectorProfile#warehouse}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#warehouse AppflowConnectorProfile#warehouse}
   */
   readonly warehouse: string;
 }
@@ -7183,321 +5091,148 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesTrendmicro {
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesTrendmicroToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesTrendmicroOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesTrendmicro): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesTrendmicroToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesTrendmicro): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesTrendmicroToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesTrendmicroOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesTrendmicro): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesTrendmicroOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesTrendmicro | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesTrendmicro | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesTrendmicroToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesTrendmicro): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeeva {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#instance_url AppflowConnectorProfile#instance_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#instance_url AppflowConnectorProfile#instance_url}
   */
   readonly instanceUrl: string;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeevaToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeevaOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeeva): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_url: cdktn.stringToTerraform(struct!.instanceUrl),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeevaToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeeva): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeevaToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeevaOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeeva): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_url: {
-      value: cdktn.stringToHclTerraform(struct!.instanceUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeevaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeeva | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceUrl = this._instanceUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeeva | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._instanceUrl = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._instanceUrl = value.instanceUrl;
-    }
-  }
-
-  // instance_url - computed: false, optional: false, required: true
-  private _instanceUrl?: string; 
-  public get instanceUrl() {
-    return this.getStringAttribute('instance_url');
-  }
-  public set instanceUrl(value: string) {
-    this._instanceUrl = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceUrlInput() {
-    return this._instanceUrl;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeevaToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeeva): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendesk {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#instance_url AppflowConnectorProfile#instance_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#instance_url AppflowConnectorProfile#instance_url}
   */
   readonly instanceUrl: string;
 }
 
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendeskToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendeskOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendesk): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_url: cdktn.stringToTerraform(struct!.instanceUrl),
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendeskToTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendesk): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct);
 }
 
-
-export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendeskToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendeskOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendesk): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_url: {
-      value: cdktn.stringToHclTerraform(struct!.instanceUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendeskOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendesk | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceUrl = this._instanceUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendesk | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._instanceUrl = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._instanceUrl = value.instanceUrl;
-    }
-  }
-
-  // instance_url - computed: false, optional: false, required: true
-  private _instanceUrl?: string; 
-  public get instanceUrl() {
-    return this.getStringAttribute('instance_url');
-  }
-  public set instanceUrl(value: string) {
-    this._instanceUrl = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceUrlInput() {
-    return this._instanceUrl;
-  }
+export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendeskToHclTerraform(struct?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference | AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendesk): any {
+  return appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowConnectorProfileConnectorProfileConfigConnectorProfileProperties {
   /**
   * amplitude block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#amplitude AppflowConnectorProfile#amplitude}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#amplitude AppflowConnectorProfile#amplitude}
   */
   readonly amplitude?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesAmplitude;
   /**
   * custom_connector block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#custom_connector AppflowConnectorProfile#custom_connector}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#custom_connector AppflowConnectorProfile#custom_connector}
   */
   readonly customConnector?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesCustomConnector;
   /**
   * datadog block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#datadog AppflowConnectorProfile#datadog}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#datadog AppflowConnectorProfile#datadog}
   */
   readonly datadog?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadog;
   /**
   * dynatrace block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#dynatrace AppflowConnectorProfile#dynatrace}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#dynatrace AppflowConnectorProfile#dynatrace}
   */
   readonly dynatrace?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatrace;
   /**
   * google_analytics block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#google_analytics AppflowConnectorProfile#google_analytics}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#google_analytics AppflowConnectorProfile#google_analytics}
   */
   readonly googleAnalytics?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesGoogleAnalytics;
   /**
   * honeycode block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#honeycode AppflowConnectorProfile#honeycode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#honeycode AppflowConnectorProfile#honeycode}
   */
   readonly honeycode?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesHoneycode;
   /**
   * infor_nexus block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#infor_nexus AppflowConnectorProfile#infor_nexus}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#infor_nexus AppflowConnectorProfile#infor_nexus}
   */
   readonly inforNexus?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexus;
   /**
   * marketo block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#marketo AppflowConnectorProfile#marketo}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#marketo AppflowConnectorProfile#marketo}
   */
   readonly marketo?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketo;
   /**
   * redshift block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#redshift AppflowConnectorProfile#redshift}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#redshift AppflowConnectorProfile#redshift}
   */
   readonly redshift?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesRedshift;
   /**
   * salesforce block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#salesforce AppflowConnectorProfile#salesforce}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#salesforce AppflowConnectorProfile#salesforce}
   */
   readonly salesforce?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSalesforce;
   /**
   * sapo_data block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#sapo_data AppflowConnectorProfile#sapo_data}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#sapo_data AppflowConnectorProfile#sapo_data}
   */
   readonly sapoData?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSapoData;
   /**
   * service_now block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#service_now AppflowConnectorProfile#service_now}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#service_now AppflowConnectorProfile#service_now}
   */
   readonly serviceNow?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNow;
   /**
   * singular block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#singular AppflowConnectorProfile#singular}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#singular AppflowConnectorProfile#singular}
   */
   readonly singular?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingular;
   /**
   * slack block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#slack AppflowConnectorProfile#slack}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#slack AppflowConnectorProfile#slack}
   */
   readonly slack?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlack;
   /**
   * snowflake block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#snowflake AppflowConnectorProfile#snowflake}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#snowflake AppflowConnectorProfile#snowflake}
   */
   readonly snowflake?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSnowflake;
   /**
   * trendmicro block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#trendmicro AppflowConnectorProfile#trendmicro}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#trendmicro AppflowConnectorProfile#trendmicro}
   */
   readonly trendmicro?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesTrendmicro;
   /**
   * veeva block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#veeva AppflowConnectorProfile#veeva}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#veeva AppflowConnectorProfile#veeva}
   */
   readonly veeva?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeeva;
   /**
   * zendesk block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#zendesk AppflowConnectorProfile#zendesk}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#zendesk AppflowConnectorProfile#zendesk}
   */
   readonly zendesk?: AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendesk;
 }
@@ -7508,24 +5243,24 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePro
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    amplitude: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesAmplitudeToTerraform(struct!.amplitude),
+    amplitude: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularToTerraform(struct!.amplitude),
     custom_connector: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesCustomConnectorToTerraform(struct!.customConnector),
-    datadog: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadogToTerraform(struct!.datadog),
-    dynatrace: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatraceToTerraform(struct!.dynatrace),
-    google_analytics: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesGoogleAnalyticsToTerraform(struct!.googleAnalytics),
-    honeycode: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesHoneycodeToTerraform(struct!.honeycode),
-    infor_nexus: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexusToTerraform(struct!.inforNexus),
-    marketo: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketoToTerraform(struct!.marketo),
+    datadog: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct!.datadog),
+    dynatrace: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct!.dynatrace),
+    google_analytics: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularToTerraform(struct!.googleAnalytics),
+    honeycode: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularToTerraform(struct!.honeycode),
+    infor_nexus: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct!.inforNexus),
+    marketo: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct!.marketo),
     redshift: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesRedshiftToTerraform(struct!.redshift),
     salesforce: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSalesforceToTerraform(struct!.salesforce),
     sapo_data: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSapoDataToTerraform(struct!.sapoData),
-    service_now: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNowToTerraform(struct!.serviceNow),
+    service_now: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct!.serviceNow),
     singular: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularToTerraform(struct!.singular),
     slack: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct!.slack),
     snowflake: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSnowflakeToTerraform(struct!.snowflake),
-    trendmicro: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesTrendmicroToTerraform(struct!.trendmicro),
-    veeva: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeevaToTerraform(struct!.veeva),
-    zendesk: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendeskToTerraform(struct!.zendesk),
+    trendmicro: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularToTerraform(struct!.trendmicro),
+    veeva: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct!.veeva),
+    zendesk: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToTerraform(struct!.zendesk),
   }
 }
 
@@ -7537,10 +5272,10 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePro
   }
   const attrs = {
     amplitude: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesAmplitudeToHclTerraform(struct!.amplitude),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularToHclTerraform(struct!.amplitude),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesAmplitudeList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularList",
     },
     custom_connector: {
       value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesCustomConnectorToHclTerraform(struct!.customConnector),
@@ -7549,40 +5284,40 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePro
       storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesCustomConnectorList",
     },
     datadog: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadogToHclTerraform(struct!.datadog),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct!.datadog),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadogList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackList",
     },
     dynatrace: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatraceToHclTerraform(struct!.dynatrace),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct!.dynatrace),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatraceList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackList",
     },
     google_analytics: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesGoogleAnalyticsToHclTerraform(struct!.googleAnalytics),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularToHclTerraform(struct!.googleAnalytics),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesGoogleAnalyticsList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularList",
     },
     honeycode: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesHoneycodeToHclTerraform(struct!.honeycode),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularToHclTerraform(struct!.honeycode),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesHoneycodeList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularList",
     },
     infor_nexus: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexusToHclTerraform(struct!.inforNexus),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct!.inforNexus),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexusList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackList",
     },
     marketo: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketoToHclTerraform(struct!.marketo),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct!.marketo),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketoList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackList",
     },
     redshift: {
       value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesRedshiftToHclTerraform(struct!.redshift),
@@ -7603,10 +5338,10 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePro
       storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSapoDataList",
     },
     service_now: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNowToHclTerraform(struct!.serviceNow),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct!.serviceNow),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNowList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackList",
     },
     singular: {
       value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularToHclTerraform(struct!.singular),
@@ -7627,22 +5362,22 @@ export function appflowConnectorProfileConnectorProfileConfigConnectorProfilePro
       storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSnowflakeList",
     },
     trendmicro: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesTrendmicroToHclTerraform(struct!.trendmicro),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularToHclTerraform(struct!.trendmicro),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesTrendmicroList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularList",
     },
     veeva: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeevaToHclTerraform(struct!.veeva),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct!.veeva),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeevaList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackList",
     },
     zendesk: {
-      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendeskToHclTerraform(struct!.zendesk),
+      value: appflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackToHclTerraform(struct!.zendesk),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendeskList",
+      storageClassType: "AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackList",
     },
   };
 
@@ -7785,7 +5520,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
   }
 
   // amplitude - computed: false, optional: true, required: false
-  private _amplitude = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesAmplitudeOutputReference(this, "amplitude");
+  private _amplitude = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularOutputReference(this, "amplitude");
   public get amplitude() {
     return this._amplitude;
   }
@@ -7796,7 +5531,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
     this._amplitude.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get amplitudeInput() {
+  public get amplitudeInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesAmplitude | undefined {
     return this._amplitude.internalValue;
   }
 
@@ -7817,7 +5552,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
   }
 
   // datadog - computed: false, optional: true, required: false
-  private _datadog = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadogOutputReference(this, "datadog");
+  private _datadog = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference(this, "datadog");
   public get datadog() {
     return this._datadog;
   }
@@ -7828,12 +5563,12 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
     this._datadog.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get datadogInput() {
+  public get datadogInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDatadog | undefined {
     return this._datadog.internalValue;
   }
 
   // dynatrace - computed: false, optional: true, required: false
-  private _dynatrace = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatraceOutputReference(this, "dynatrace");
+  private _dynatrace = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference(this, "dynatrace");
   public get dynatrace() {
     return this._dynatrace;
   }
@@ -7844,12 +5579,12 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
     this._dynatrace.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dynatraceInput() {
+  public get dynatraceInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesDynatrace | undefined {
     return this._dynatrace.internalValue;
   }
 
   // google_analytics - computed: false, optional: true, required: false
-  private _googleAnalytics = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesGoogleAnalyticsOutputReference(this, "google_analytics");
+  private _googleAnalytics = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularOutputReference(this, "google_analytics");
   public get googleAnalytics() {
     return this._googleAnalytics;
   }
@@ -7860,12 +5595,12 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
     this._googleAnalytics.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get googleAnalyticsInput() {
+  public get googleAnalyticsInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesGoogleAnalytics | undefined {
     return this._googleAnalytics.internalValue;
   }
 
   // honeycode - computed: false, optional: true, required: false
-  private _honeycode = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesHoneycodeOutputReference(this, "honeycode");
+  private _honeycode = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularOutputReference(this, "honeycode");
   public get honeycode() {
     return this._honeycode;
   }
@@ -7876,12 +5611,12 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
     this._honeycode.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get honeycodeInput() {
+  public get honeycodeInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesHoneycode | undefined {
     return this._honeycode.internalValue;
   }
 
   // infor_nexus - computed: false, optional: true, required: false
-  private _inforNexus = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexusOutputReference(this, "infor_nexus");
+  private _inforNexus = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference(this, "infor_nexus");
   public get inforNexus() {
     return this._inforNexus;
   }
@@ -7892,12 +5627,12 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
     this._inforNexus.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get inforNexusInput() {
+  public get inforNexusInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesInforNexus | undefined {
     return this._inforNexus.internalValue;
   }
 
   // marketo - computed: false, optional: true, required: false
-  private _marketo = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketoOutputReference(this, "marketo");
+  private _marketo = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference(this, "marketo");
   public get marketo() {
     return this._marketo;
   }
@@ -7908,7 +5643,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
     this._marketo.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get marketoInput() {
+  public get marketoInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesMarketo | undefined {
     return this._marketo.internalValue;
   }
 
@@ -7961,7 +5696,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
   }
 
   // service_now - computed: false, optional: true, required: false
-  private _serviceNow = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNowOutputReference(this, "service_now");
+  private _serviceNow = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference(this, "service_now");
   public get serviceNow() {
     return this._serviceNow;
   }
@@ -7972,7 +5707,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
     this._serviceNow.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get serviceNowInput() {
+  public get serviceNowInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesServiceNow | undefined {
     return this._serviceNow.internalValue;
   }
 
@@ -8025,7 +5760,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
   }
 
   // trendmicro - computed: false, optional: true, required: false
-  private _trendmicro = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesTrendmicroOutputReference(this, "trendmicro");
+  private _trendmicro = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSingularOutputReference(this, "trendmicro");
   public get trendmicro() {
     return this._trendmicro;
   }
@@ -8036,12 +5771,12 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
     this._trendmicro.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get trendmicroInput() {
+  public get trendmicroInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesTrendmicro | undefined {
     return this._trendmicro.internalValue;
   }
 
   // veeva - computed: false, optional: true, required: false
-  private _veeva = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeevaOutputReference(this, "veeva");
+  private _veeva = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference(this, "veeva");
   public get veeva() {
     return this._veeva;
   }
@@ -8052,12 +5787,12 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
     this._veeva.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get veevaInput() {
+  public get veevaInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesVeeva | undefined {
     return this._veeva.internalValue;
   }
 
   // zendesk - computed: false, optional: true, required: false
-  private _zendesk = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendeskOutputReference(this, "zendesk");
+  private _zendesk = new AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesSlackOutputReference(this, "zendesk");
   public get zendesk() {
     return this._zendesk;
   }
@@ -8068,7 +5803,7 @@ export class AppflowConnectorProfileConnectorProfileConfigConnectorProfileProper
     this._zendesk.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get zendeskInput() {
+  public get zendeskInput(): AppflowConnectorProfileConnectorProfileConfigConnectorProfilePropertiesZendesk | undefined {
     return this._zendesk.internalValue;
   }
 }
@@ -8076,13 +5811,13 @@ export interface AppflowConnectorProfileConnectorProfileConfig {
   /**
   * connector_profile_credentials block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#connector_profile_credentials AppflowConnectorProfile#connector_profile_credentials}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#connector_profile_credentials AppflowConnectorProfile#connector_profile_credentials}
   */
   readonly connectorProfileCredentials: AppflowConnectorProfileConnectorProfileConfigConnectorProfileCredentials;
   /**
   * connector_profile_properties block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#connector_profile_properties AppflowConnectorProfile#connector_profile_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#connector_profile_properties AppflowConnectorProfile#connector_profile_properties}
   */
   readonly connectorProfileProperties: AppflowConnectorProfileConnectorProfileConfigConnectorProfileProperties;
 }
@@ -8189,7 +5924,7 @@ export class AppflowConnectorProfileConnectorProfileConfigOutputReference extend
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile aws_appflow_connector_profile}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile aws_appflow_connector_profile}
 */
 export class AppflowConnectorProfile extends cdktn.TerraformResource {
 
@@ -8205,7 +5940,7 @@ export class AppflowConnectorProfile extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a AppflowConnectorProfile resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the AppflowConnectorProfile to import
-  * @param importFromId The id of the existing AppflowConnectorProfile that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing AppflowConnectorProfile that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the AppflowConnectorProfile to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -8217,7 +5952,7 @@ export class AppflowConnectorProfile extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_connector_profile aws_appflow_connector_profile} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_connector_profile aws_appflow_connector_profile} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -8228,7 +5963,7 @@ export class AppflowConnectorProfile extends cdktn.TerraformResource {
       terraformResourceType: 'aws_appflow_connector_profile',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

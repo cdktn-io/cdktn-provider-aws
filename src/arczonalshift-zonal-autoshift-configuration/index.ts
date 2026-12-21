@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arczonalshift_zonal_autoshift_configuration
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arczonalshift_zonal_autoshift_configuration
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,49 +15,49 @@ export interface ArczonalshiftZonalAutoshiftConfigurationConfig extends cdktn.Te
   /**
   * List of time windows during which practice runs are allowed, in the format `Day:HH:MM-Day:HH:MM` (e.g., `Mon:09:00-Mon:17:00`). Cannot be used together with `blocked_windows`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arczonalshift_zonal_autoshift_configuration#allowed_windows ArczonalshiftZonalAutoshiftConfiguration#allowed_windows}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arczonalshift_zonal_autoshift_configuration#allowed_windows ArczonalshiftZonalAutoshiftConfiguration#allowed_windows}
   */
   readonly allowedWindows?: string[];
   /**
   * List of dates when practice runs should not be started, in the format `YYYY-MM-DD`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arczonalshift_zonal_autoshift_configuration#blocked_dates ArczonalshiftZonalAutoshiftConfiguration#blocked_dates}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arczonalshift_zonal_autoshift_configuration#blocked_dates ArczonalshiftZonalAutoshiftConfiguration#blocked_dates}
   */
   readonly blockedDates?: string[];
   /**
   * List of time windows during which practice runs should not be started, in the format `Day:HH:MM-Day:HH:MM` (e.g., `Mon:00:00-Mon:08:00`). Cannot be used together with `allowed_windows`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arczonalshift_zonal_autoshift_configuration#blocked_windows ArczonalshiftZonalAutoshiftConfiguration#blocked_windows}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arczonalshift_zonal_autoshift_configuration#blocked_windows ArczonalshiftZonalAutoshiftConfiguration#blocked_windows}
   */
   readonly blockedWindows?: string[];
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arczonalshift_zonal_autoshift_configuration#region ArczonalshiftZonalAutoshiftConfiguration#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arczonalshift_zonal_autoshift_configuration#region ArczonalshiftZonalAutoshiftConfiguration#region}
   */
   readonly region?: string;
   /**
   * The ARN of the managed resource to configure zonal autoshift for (e.g., an Application Load Balancer). Changing this creates a new resource.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arczonalshift_zonal_autoshift_configuration#resource_arn ArczonalshiftZonalAutoshiftConfiguration#resource_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arczonalshift_zonal_autoshift_configuration#resource_arn ArczonalshiftZonalAutoshiftConfiguration#resource_arn}
   */
   readonly resourceArn: string;
   /**
   * The status of zonal autoshift. Valid values: `ENABLED`, `DISABLED`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arczonalshift_zonal_autoshift_configuration#zonal_autoshift_status ArczonalshiftZonalAutoshiftConfiguration#zonal_autoshift_status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arczonalshift_zonal_autoshift_configuration#zonal_autoshift_status ArczonalshiftZonalAutoshiftConfiguration#zonal_autoshift_status}
   */
   readonly zonalAutoshiftStatus: string;
   /**
   * blocking_alarms block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arczonalshift_zonal_autoshift_configuration#blocking_alarms ArczonalshiftZonalAutoshiftConfiguration#blocking_alarms}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arczonalshift_zonal_autoshift_configuration#blocking_alarms ArczonalshiftZonalAutoshiftConfiguration#blocking_alarms}
   */
   readonly blockingAlarms?: ArczonalshiftZonalAutoshiftConfigurationBlockingAlarms[] | cdktn.IResolvable;
   /**
   * outcome_alarms block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arczonalshift_zonal_autoshift_configuration#outcome_alarms ArczonalshiftZonalAutoshiftConfiguration#outcome_alarms}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arczonalshift_zonal_autoshift_configuration#outcome_alarms ArczonalshiftZonalAutoshiftConfiguration#outcome_alarms}
   */
   readonly outcomeAlarms?: ArczonalshiftZonalAutoshiftConfigurationOutcomeAlarms[] | cdktn.IResolvable;
 }
@@ -65,160 +65,35 @@ export interface ArczonalshiftZonalAutoshiftConfigurationBlockingAlarms {
   /**
   * ARN of the CloudWatch alarm.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arczonalshift_zonal_autoshift_configuration#alarm_identifier ArczonalshiftZonalAutoshiftConfiguration#alarm_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arczonalshift_zonal_autoshift_configuration#alarm_identifier ArczonalshiftZonalAutoshiftConfiguration#alarm_identifier}
   */
   readonly alarmIdentifier: string;
   /**
   * Type of control condition. Valid value: `CLOUDWATCH`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arczonalshift_zonal_autoshift_configuration#type ArczonalshiftZonalAutoshiftConfiguration#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arczonalshift_zonal_autoshift_configuration#type ArczonalshiftZonalAutoshiftConfiguration#type}
   */
   readonly type: string;
 }
 
 export function arczonalshiftZonalAutoshiftConfigurationBlockingAlarmsToTerraform(struct?: ArczonalshiftZonalAutoshiftConfigurationBlockingAlarms | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    alarm_identifier: cdktn.stringToTerraform(struct!.alarmIdentifier),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return arczonalshiftZonalAutoshiftConfigurationOutcomeAlarmsToTerraform(struct);
 }
-
 
 export function arczonalshiftZonalAutoshiftConfigurationBlockingAlarmsToHclTerraform(struct?: ArczonalshiftZonalAutoshiftConfigurationBlockingAlarms | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    alarm_identifier: {
-      value: cdktn.stringToHclTerraform(struct!.alarmIdentifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArczonalshiftZonalAutoshiftConfigurationBlockingAlarmsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArczonalshiftZonalAutoshiftConfigurationBlockingAlarms | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._alarmIdentifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.alarmIdentifier = this._alarmIdentifier;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArczonalshiftZonalAutoshiftConfigurationBlockingAlarms | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._alarmIdentifier = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._alarmIdentifier = value.alarmIdentifier;
-      this._type = value.type;
-    }
-  }
-
-  // alarm_identifier - computed: false, optional: false, required: true
-  private _alarmIdentifier?: string; 
-  public get alarmIdentifier() {
-    return this.getStringAttribute('alarm_identifier');
-  }
-  public set alarmIdentifier(value: string) {
-    this._alarmIdentifier = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get alarmIdentifierInput() {
-    return this._alarmIdentifier;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class ArczonalshiftZonalAutoshiftConfigurationBlockingAlarmsList extends cdktn.ComplexList {
-  public internalValue? : ArczonalshiftZonalAutoshiftConfigurationBlockingAlarms[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArczonalshiftZonalAutoshiftConfigurationBlockingAlarmsOutputReference {
-    return new ArczonalshiftZonalAutoshiftConfigurationBlockingAlarmsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arczonalshiftZonalAutoshiftConfigurationOutcomeAlarmsToHclTerraform(struct);
 }
 export interface ArczonalshiftZonalAutoshiftConfigurationOutcomeAlarms {
   /**
   * ARN of the CloudWatch alarm.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arczonalshift_zonal_autoshift_configuration#alarm_identifier ArczonalshiftZonalAutoshiftConfiguration#alarm_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arczonalshift_zonal_autoshift_configuration#alarm_identifier ArczonalshiftZonalAutoshiftConfiguration#alarm_identifier}
   */
   readonly alarmIdentifier: string;
   /**
   * Type of control condition. Valid value: `CLOUDWATCH`.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arczonalshift_zonal_autoshift_configuration#type ArczonalshiftZonalAutoshiftConfiguration#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arczonalshift_zonal_autoshift_configuration#type ArczonalshiftZonalAutoshiftConfiguration#type}
   */
   readonly type: string;
 }
@@ -357,7 +232,7 @@ export class ArczonalshiftZonalAutoshiftConfigurationOutcomeAlarmsList extends c
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arczonalshift_zonal_autoshift_configuration aws_arczonalshift_zonal_autoshift_configuration}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arczonalshift_zonal_autoshift_configuration aws_arczonalshift_zonal_autoshift_configuration}
 */
 export class ArczonalshiftZonalAutoshiftConfiguration extends cdktn.TerraformResource {
 
@@ -373,7 +248,7 @@ export class ArczonalshiftZonalAutoshiftConfiguration extends cdktn.TerraformRes
   * Generates CDKTN code for importing a ArczonalshiftZonalAutoshiftConfiguration resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the ArczonalshiftZonalAutoshiftConfiguration to import
-  * @param importFromId The id of the existing ArczonalshiftZonalAutoshiftConfiguration that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arczonalshift_zonal_autoshift_configuration#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing ArczonalshiftZonalAutoshiftConfiguration that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arczonalshift_zonal_autoshift_configuration#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the ArczonalshiftZonalAutoshiftConfiguration to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -385,7 +260,7 @@ export class ArczonalshiftZonalAutoshiftConfiguration extends cdktn.TerraformRes
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arczonalshift_zonal_autoshift_configuration aws_arczonalshift_zonal_autoshift_configuration} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arczonalshift_zonal_autoshift_configuration aws_arczonalshift_zonal_autoshift_configuration} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -396,7 +271,7 @@ export class ArczonalshiftZonalAutoshiftConfiguration extends cdktn.TerraformRes
       terraformResourceType: 'aws_arczonalshift_zonal_autoshift_configuration',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -512,7 +387,7 @@ export class ArczonalshiftZonalAutoshiftConfiguration extends cdktn.TerraformRes
   }
 
   // blocking_alarms - computed: false, optional: true, required: false
-  private _blockingAlarms = new ArczonalshiftZonalAutoshiftConfigurationBlockingAlarmsList(this, "blocking_alarms", false);
+  private _blockingAlarms = new ArczonalshiftZonalAutoshiftConfigurationOutcomeAlarmsList(this, "blocking_alarms", false);
   public get blockingAlarms() {
     return this._blockingAlarms;
   }
@@ -523,7 +398,7 @@ export class ArczonalshiftZonalAutoshiftConfiguration extends cdktn.TerraformRes
     this._blockingAlarms.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get blockingAlarmsInput() {
+  public get blockingAlarmsInput(): ArczonalshiftZonalAutoshiftConfigurationBlockingAlarms[] | cdktn.IResolvable | undefined {
     return this._blockingAlarms.internalValue;
   }
 
@@ -555,7 +430,7 @@ export class ArczonalshiftZonalAutoshiftConfiguration extends cdktn.TerraformRes
       region: cdktn.stringToTerraform(this._region),
       resource_arn: cdktn.stringToTerraform(this._resourceArn),
       zonal_autoshift_status: cdktn.stringToTerraform(this._zonalAutoshiftStatus),
-      blocking_alarms: cdktn.listMapper(arczonalshiftZonalAutoshiftConfigurationBlockingAlarmsToTerraform, true)(this._blockingAlarms.internalValue),
+      blocking_alarms: cdktn.listMapper(arczonalshiftZonalAutoshiftConfigurationOutcomeAlarmsToTerraform, true)(this._blockingAlarms.internalValue),
       outcome_alarms: cdktn.listMapper(arczonalshiftZonalAutoshiftConfigurationOutcomeAlarmsToTerraform, true)(this._outcomeAlarms.internalValue),
     };
   }
@@ -599,10 +474,10 @@ export class ArczonalshiftZonalAutoshiftConfiguration extends cdktn.TerraformRes
         storageClassType: "string",
       },
       blocking_alarms: {
-        value: cdktn.listMapperHcl(arczonalshiftZonalAutoshiftConfigurationBlockingAlarmsToHclTerraform, true)(this._blockingAlarms.internalValue),
+        value: cdktn.listMapperHcl(arczonalshiftZonalAutoshiftConfigurationOutcomeAlarmsToHclTerraform, true)(this._blockingAlarms.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "ArczonalshiftZonalAutoshiftConfigurationBlockingAlarmsList",
+        storageClassType: "ArczonalshiftZonalAutoshiftConfigurationOutcomeAlarmsList",
       },
       outcome_alarms: {
         value: cdktn.listMapperHcl(arczonalshiftZonalAutoshiftConfigurationOutcomeAlarmsToHclTerraform, true)(this._outcomeAlarms.internalValue),

@@ -12,7 +12,7 @@ const project = new CdktnProviderProject({
   // every provider should use unless it has demonstrably OOMed on the default.
   nodeHeapSizeMb: undefined,
   terraformProvider: "hashicorp/aws@~> 6.0",
-  cdktnVersion: "^0.25.0",
+  cdktnVersion: "^0.25.3",
   // cdktn 0.24's constructs peer range verbatim -- NOT caret-style. cdk-terrain
   // disallows constructs 10.8 until support lands (open-constructs/cdk-terrain#363),
   // and a caret here would defeat that upper bound. upgrade-cdktf.yml blindly
@@ -45,10 +45,16 @@ const project = new CdktnProviderProject({
   workflowNodeVersion: "24.18.0",
   typescriptVersion: "~5.9.0", // JSII and TS should always use the same major/minor version range
   jsiiVersion: "~5.9.0", // JSII and TS should always use the same major/minor version range
-  devDeps: ["@cdktn/provider-project@^0.9.0"],
+  devDeps: ["@cdktn/provider-project@^0.9.32"],
   isDeprecated: false,
   npmTrustedPublishing: true,
   pypiTrustedPublishing: true,
+  // Per-provider Go module split from providersWithGoModuleSplit.json. It
+  // changes the Go import paths, so collect-changes.js treats it as breaking.
+  goModuleSplit: {"grouping":"aws-names-data"},
+  // Per-provider struct dedup from providersWithStructDedup.json. It changes
+  // the generated API, so collect-changes.js treats it as breaking.
+  structDedup: {"mode":"compat"},
 });
 
 project.synth();

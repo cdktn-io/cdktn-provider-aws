@@ -92,6 +92,15 @@
         }
       ]
     },
+    "check-struct-registry": {
+      "name": "check-struct-registry",
+      "description": "Check that struct-registry.txt covers src/ and only grows",
+      "steps": [
+        {
+          "exec": "node scripts/check-struct-registry.js"
+        }
+      ]
+    },
     "clobber": {
       "name": "clobber",
       "description": "hard resets to HEAD of origin and cleans the local repo",
@@ -175,6 +184,9 @@
       "steps": [
         {
           "exec": "rm -rf docs && rm -f API.md && mkdir docs && jsii-docgen --split-by-submodule -l typescript -l python -l java -l csharp -l go && mv *.*.md docs && cd docs && ls ./ | xargs sed -i '150000,$ d' $1"
+        },
+        {
+          "exec": "node scripts/rewrite-go-docs.js"
         }
       ]
     },
@@ -193,7 +205,9 @@
     "fetch": {
       "name": "fetch",
       "env": {
-        "CHECKPOINT_DISABLE": "1"
+        "CHECKPOINT_DISABLE": "1",
+        "CDKTN_STRUCT_DEDUP_MODE": "compat",
+        "CDKTN_STRUCT_DEDUP_REGISTRY": "struct-registry.txt"
       },
       "steps": [
         {
@@ -201,6 +215,9 @@
         },
         {
           "spawn": "default"
+        },
+        {
+          "exec": "node scripts/go-module-groups.js"
         }
       ]
     },
@@ -364,6 +381,9 @@
       "steps": [
         {
           "spawn": "audit"
+        },
+        {
+          "spawn": "check-struct-registry"
         },
         {
           "spawn": "unconditional-bump"

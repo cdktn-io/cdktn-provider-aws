@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/devopsguru_service_integration
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsguru_service_integration
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -15,39 +15,39 @@ export interface DevopsguruServiceIntegrationConfig extends cdktn.TerraformMetaA
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/devopsguru_service_integration#region DevopsguruServiceIntegration#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsguru_service_integration#region DevopsguruServiceIntegration#region}
   */
   readonly region?: string;
   /**
   * kms_server_side_encryption block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/devopsguru_service_integration#kms_server_side_encryption DevopsguruServiceIntegration#kms_server_side_encryption}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsguru_service_integration#kms_server_side_encryption DevopsguruServiceIntegration#kms_server_side_encryption}
   */
   readonly kmsServerSideEncryption?: DevopsguruServiceIntegrationKmsServerSideEncryption[] | cdktn.IResolvable;
   /**
   * logs_anomaly_detection block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/devopsguru_service_integration#logs_anomaly_detection DevopsguruServiceIntegration#logs_anomaly_detection}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsguru_service_integration#logs_anomaly_detection DevopsguruServiceIntegration#logs_anomaly_detection}
   */
   readonly logsAnomalyDetection?: DevopsguruServiceIntegrationLogsAnomalyDetection[] | cdktn.IResolvable;
   /**
   * ops_center block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/devopsguru_service_integration#ops_center DevopsguruServiceIntegration#ops_center}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsguru_service_integration#ops_center DevopsguruServiceIntegration#ops_center}
   */
   readonly opsCenter?: DevopsguruServiceIntegrationOpsCenter[] | cdktn.IResolvable;
 }
 export interface DevopsguruServiceIntegrationKmsServerSideEncryption {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/devopsguru_service_integration#kms_key_id DevopsguruServiceIntegration#kms_key_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsguru_service_integration#kms_key_id DevopsguruServiceIntegration#kms_key_id}
   */
   readonly kmsKeyId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/devopsguru_service_integration#opt_in_status DevopsguruServiceIntegration#opt_in_status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsguru_service_integration#opt_in_status DevopsguruServiceIntegration#opt_in_status}
   */
   readonly optInStatus?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/devopsguru_service_integration#type DevopsguruServiceIntegration#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsguru_service_integration#type DevopsguruServiceIntegration#type}
   */
   readonly type?: string;
 }
@@ -221,123 +221,21 @@ export class DevopsguruServiceIntegrationKmsServerSideEncryptionList extends cdk
 }
 export interface DevopsguruServiceIntegrationLogsAnomalyDetection {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/devopsguru_service_integration#opt_in_status DevopsguruServiceIntegration#opt_in_status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsguru_service_integration#opt_in_status DevopsguruServiceIntegration#opt_in_status}
   */
   readonly optInStatus?: string;
 }
 
 export function devopsguruServiceIntegrationLogsAnomalyDetectionToTerraform(struct?: DevopsguruServiceIntegrationLogsAnomalyDetection | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    opt_in_status: cdktn.stringToTerraform(struct!.optInStatus),
-  }
+  return devopsguruServiceIntegrationOpsCenterToTerraform(struct);
 }
-
 
 export function devopsguruServiceIntegrationLogsAnomalyDetectionToHclTerraform(struct?: DevopsguruServiceIntegrationLogsAnomalyDetection | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    opt_in_status: {
-      value: cdktn.stringToHclTerraform(struct!.optInStatus),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DevopsguruServiceIntegrationLogsAnomalyDetectionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DevopsguruServiceIntegrationLogsAnomalyDetection | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._optInStatus !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.optInStatus = this._optInStatus;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DevopsguruServiceIntegrationLogsAnomalyDetection | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._optInStatus = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._optInStatus = value.optInStatus;
-    }
-  }
-
-  // opt_in_status - computed: true, optional: true, required: false
-  private _optInStatus?: string; 
-  public get optInStatus() {
-    return this.getStringAttribute('opt_in_status');
-  }
-  public set optInStatus(value: string) {
-    this._optInStatus = value;
-  }
-  public resetOptInStatus() {
-    this._optInStatus = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get optInStatusInput() {
-    return this._optInStatus;
-  }
-}
-
-export class DevopsguruServiceIntegrationLogsAnomalyDetectionList extends cdktn.ComplexList {
-  public internalValue? : DevopsguruServiceIntegrationLogsAnomalyDetection[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DevopsguruServiceIntegrationLogsAnomalyDetectionOutputReference {
-    return new DevopsguruServiceIntegrationLogsAnomalyDetectionOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return devopsguruServiceIntegrationOpsCenterToHclTerraform(struct);
 }
 export interface DevopsguruServiceIntegrationOpsCenter {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/devopsguru_service_integration#opt_in_status DevopsguruServiceIntegration#opt_in_status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsguru_service_integration#opt_in_status DevopsguruServiceIntegration#opt_in_status}
   */
   readonly optInStatus?: string;
 }
@@ -453,7 +351,7 @@ export class DevopsguruServiceIntegrationOpsCenterList extends cdktn.ComplexList
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/devopsguru_service_integration aws_devopsguru_service_integration}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsguru_service_integration aws_devopsguru_service_integration}
 */
 export class DevopsguruServiceIntegration extends cdktn.TerraformResource {
 
@@ -469,7 +367,7 @@ export class DevopsguruServiceIntegration extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a DevopsguruServiceIntegration resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DevopsguruServiceIntegration to import
-  * @param importFromId The id of the existing DevopsguruServiceIntegration that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/devopsguru_service_integration#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DevopsguruServiceIntegration that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsguru_service_integration#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DevopsguruServiceIntegration to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -481,7 +379,7 @@ export class DevopsguruServiceIntegration extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/devopsguru_service_integration aws_devopsguru_service_integration} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsguru_service_integration aws_devopsguru_service_integration} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -492,7 +390,7 @@ export class DevopsguruServiceIntegration extends cdktn.TerraformResource {
       terraformResourceType: 'aws_devopsguru_service_integration',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -551,7 +449,7 @@ export class DevopsguruServiceIntegration extends cdktn.TerraformResource {
   }
 
   // logs_anomaly_detection - computed: false, optional: true, required: false
-  private _logsAnomalyDetection = new DevopsguruServiceIntegrationLogsAnomalyDetectionList(this, "logs_anomaly_detection", false);
+  private _logsAnomalyDetection = new DevopsguruServiceIntegrationOpsCenterList(this, "logs_anomaly_detection", false);
   public get logsAnomalyDetection() {
     return this._logsAnomalyDetection;
   }
@@ -562,7 +460,7 @@ export class DevopsguruServiceIntegration extends cdktn.TerraformResource {
     this._logsAnomalyDetection.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get logsAnomalyDetectionInput() {
+  public get logsAnomalyDetectionInput(): DevopsguruServiceIntegrationLogsAnomalyDetection[] | cdktn.IResolvable | undefined {
     return this._logsAnomalyDetection.internalValue;
   }
 
@@ -590,7 +488,7 @@ export class DevopsguruServiceIntegration extends cdktn.TerraformResource {
     return {
       region: cdktn.stringToTerraform(this._region),
       kms_server_side_encryption: cdktn.listMapper(devopsguruServiceIntegrationKmsServerSideEncryptionToTerraform, true)(this._kmsServerSideEncryption.internalValue),
-      logs_anomaly_detection: cdktn.listMapper(devopsguruServiceIntegrationLogsAnomalyDetectionToTerraform, true)(this._logsAnomalyDetection.internalValue),
+      logs_anomaly_detection: cdktn.listMapper(devopsguruServiceIntegrationOpsCenterToTerraform, true)(this._logsAnomalyDetection.internalValue),
       ops_center: cdktn.listMapper(devopsguruServiceIntegrationOpsCenterToTerraform, true)(this._opsCenter.internalValue),
     };
   }
@@ -610,10 +508,10 @@ export class DevopsguruServiceIntegration extends cdktn.TerraformResource {
         storageClassType: "DevopsguruServiceIntegrationKmsServerSideEncryptionList",
       },
       logs_anomaly_detection: {
-        value: cdktn.listMapperHcl(devopsguruServiceIntegrationLogsAnomalyDetectionToHclTerraform, true)(this._logsAnomalyDetection.internalValue),
+        value: cdktn.listMapperHcl(devopsguruServiceIntegrationOpsCenterToHclTerraform, true)(this._logsAnomalyDetection.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "DevopsguruServiceIntegrationLogsAnomalyDetectionList",
+        storageClassType: "DevopsguruServiceIntegrationOpsCenterList",
       },
       ops_center: {
         value: cdktn.listMapperHcl(devopsguruServiceIntegrationOpsCenterToHclTerraform, true)(this._opsCenter.internalValue),

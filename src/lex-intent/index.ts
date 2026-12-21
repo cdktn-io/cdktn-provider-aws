@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,390 +13,140 @@ import * as cdktn from 'cdktn';
 
 export interface LexIntentConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#create_version LexIntent#create_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#create_version LexIntent#create_version}
   */
   readonly createVersion?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#description LexIntent#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#description LexIntent#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#id LexIntent#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#id LexIntent#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#name LexIntent#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#name LexIntent#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#parent_intent_signature LexIntent#parent_intent_signature}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#parent_intent_signature LexIntent#parent_intent_signature}
   */
   readonly parentIntentSignature?: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#region LexIntent#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#region LexIntent#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#sample_utterances LexIntent#sample_utterances}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#sample_utterances LexIntent#sample_utterances}
   */
   readonly sampleUtterances?: string[];
   /**
   * conclusion_statement block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#conclusion_statement LexIntent#conclusion_statement}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#conclusion_statement LexIntent#conclusion_statement}
   */
   readonly conclusionStatement?: LexIntentConclusionStatement;
   /**
   * confirmation_prompt block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#confirmation_prompt LexIntent#confirmation_prompt}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#confirmation_prompt LexIntent#confirmation_prompt}
   */
   readonly confirmationPrompt?: LexIntentConfirmationPrompt;
   /**
   * dialog_code_hook block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#dialog_code_hook LexIntent#dialog_code_hook}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#dialog_code_hook LexIntent#dialog_code_hook}
   */
   readonly dialogCodeHook?: LexIntentDialogCodeHook;
   /**
   * follow_up_prompt block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#follow_up_prompt LexIntent#follow_up_prompt}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#follow_up_prompt LexIntent#follow_up_prompt}
   */
   readonly followUpPrompt?: LexIntentFollowUpPrompt;
   /**
   * fulfillment_activity block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#fulfillment_activity LexIntent#fulfillment_activity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#fulfillment_activity LexIntent#fulfillment_activity}
   */
   readonly fulfillmentActivity: LexIntentFulfillmentActivity;
   /**
   * rejection_statement block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#rejection_statement LexIntent#rejection_statement}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#rejection_statement LexIntent#rejection_statement}
   */
   readonly rejectionStatement?: LexIntentRejectionStatement;
   /**
   * slot block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#slot LexIntent#slot}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#slot LexIntent#slot}
   */
   readonly slot?: LexIntentSlot[] | cdktn.IResolvable;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#timeouts LexIntent#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#timeouts LexIntent#timeouts}
   */
   readonly timeouts?: LexIntentTimeouts;
 }
 export interface LexIntentConclusionStatementMessage {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#content LexIntent#content}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#content LexIntent#content}
   */
   readonly content: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#content_type LexIntent#content_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#content_type LexIntent#content_type}
   */
   readonly contentType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#group_number LexIntent#group_number}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#group_number LexIntent#group_number}
   */
   readonly groupNumber?: number;
 }
 
 export function lexIntentConclusionStatementMessageToTerraform(struct?: LexIntentConclusionStatementMessage | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content: cdktn.stringToTerraform(struct!.content),
-    content_type: cdktn.stringToTerraform(struct!.contentType),
-    group_number: cdktn.numberToTerraform(struct!.groupNumber),
-  }
+  return lexIntentConfirmationPromptMessageToTerraform(struct);
 }
-
 
 export function lexIntentConclusionStatementMessageToHclTerraform(struct?: LexIntentConclusionStatementMessage | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content: {
-      value: cdktn.stringToHclTerraform(struct!.content),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    content_type: {
-      value: cdktn.stringToHclTerraform(struct!.contentType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    group_number: {
-      value: cdktn.numberToHclTerraform(struct!.groupNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LexIntentConclusionStatementMessageOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): LexIntentConclusionStatementMessage | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._content !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.content = this._content;
-    }
-    if (this._contentType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contentType = this._contentType;
-    }
-    if (this._groupNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.groupNumber = this._groupNumber;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LexIntentConclusionStatementMessage | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._content = undefined;
-      this._contentType = undefined;
-      this._groupNumber = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._content = value.content;
-      this._contentType = value.contentType;
-      this._groupNumber = value.groupNumber;
-    }
-  }
-
-  // content - computed: false, optional: false, required: true
-  private _content?: string; 
-  public get content() {
-    return this.getStringAttribute('content');
-  }
-  public set content(value: string) {
-    this._content = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentInput() {
-    return this._content;
-  }
-
-  // content_type - computed: false, optional: false, required: true
-  private _contentType?: string; 
-  public get contentType() {
-    return this.getStringAttribute('content_type');
-  }
-  public set contentType(value: string) {
-    this._contentType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentTypeInput() {
-    return this._contentType;
-  }
-
-  // group_number - computed: false, optional: true, required: false
-  private _groupNumber?: number; 
-  public get groupNumber() {
-    return this.getNumberAttribute('group_number');
-  }
-  public set groupNumber(value: number) {
-    this._groupNumber = value;
-  }
-  public resetGroupNumber() {
-    this._groupNumber = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get groupNumberInput() {
-    return this._groupNumber;
-  }
-}
-
-export class LexIntentConclusionStatementMessageList extends cdktn.ComplexList {
-  public internalValue? : LexIntentConclusionStatementMessage[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): LexIntentConclusionStatementMessageOutputReference {
-    return new LexIntentConclusionStatementMessageOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return lexIntentConfirmationPromptMessageToHclTerraform(struct);
 }
 export interface LexIntentConclusionStatement {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#response_card LexIntent#response_card}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#response_card LexIntent#response_card}
   */
   readonly responseCard?: string;
   /**
   * message block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#message LexIntent#message}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#message LexIntent#message}
   */
   readonly message: LexIntentConclusionStatementMessage[] | cdktn.IResolvable;
 }
 
-export function lexIntentConclusionStatementToTerraform(struct?: LexIntentConclusionStatementOutputReference | LexIntentConclusionStatement): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    response_card: cdktn.stringToTerraform(struct!.responseCard),
-    message: cdktn.listMapper(lexIntentConclusionStatementMessageToTerraform, true)(struct!.message),
-  }
+export function lexIntentConclusionStatementToTerraform(struct?: LexIntentRejectionStatementOutputReference | LexIntentConclusionStatement): any {
+  return lexIntentRejectionStatementToTerraform(struct);
 }
 
-
-export function lexIntentConclusionStatementToHclTerraform(struct?: LexIntentConclusionStatementOutputReference | LexIntentConclusionStatement): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    response_card: {
-      value: cdktn.stringToHclTerraform(struct!.responseCard),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    message: {
-      value: cdktn.listMapperHcl(lexIntentConclusionStatementMessageToHclTerraform, true)(struct!.message),
-      isBlock: true,
-      type: "set",
-      storageClassType: "LexIntentConclusionStatementMessageList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LexIntentConclusionStatementOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LexIntentConclusionStatement | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._responseCard !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.responseCard = this._responseCard;
-    }
-    if (this._message?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.message = this._message?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LexIntentConclusionStatement | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._responseCard = undefined;
-      this._message.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._responseCard = value.responseCard;
-      this._message.internalValue = value.message;
-    }
-  }
-
-  // response_card - computed: false, optional: true, required: false
-  private _responseCard?: string; 
-  public get responseCard() {
-    return this.getStringAttribute('response_card');
-  }
-  public set responseCard(value: string) {
-    this._responseCard = value;
-  }
-  public resetResponseCard() {
-    this._responseCard = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseCardInput() {
-    return this._responseCard;
-  }
-
-  // message - computed: false, optional: false, required: true
-  private _message = new LexIntentConclusionStatementMessageList(this, "message", true);
-  public get message() {
-    return this._message;
-  }
-  public putMessage(value: LexIntentConclusionStatementMessage[] | cdktn.IResolvable) {
-    this._message.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get messageInput() {
-    return this._message.internalValue;
-  }
+export function lexIntentConclusionStatementToHclTerraform(struct?: LexIntentRejectionStatementOutputReference | LexIntentConclusionStatement): any {
+  return lexIntentRejectionStatementToHclTerraform(struct);
 }
 export interface LexIntentConfirmationPromptMessage {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#content LexIntent#content}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#content LexIntent#content}
   */
   readonly content: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#content_type LexIntent#content_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#content_type LexIntent#content_type}
   */
   readonly contentType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#group_number LexIntent#group_number}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#group_number LexIntent#group_number}
   */
   readonly groupNumber?: number;
 }
@@ -564,17 +314,17 @@ export class LexIntentConfirmationPromptMessageList extends cdktn.ComplexList {
 }
 export interface LexIntentConfirmationPrompt {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#max_attempts LexIntent#max_attempts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#max_attempts LexIntent#max_attempts}
   */
   readonly maxAttempts: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#response_card LexIntent#response_card}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#response_card LexIntent#response_card}
   */
   readonly responseCard?: string;
   /**
   * message block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#message LexIntent#message}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#message LexIntent#message}
   */
   readonly message: LexIntentConfirmationPromptMessage[] | cdktn.IResolvable;
 }
@@ -710,11 +460,11 @@ export class LexIntentConfirmationPromptOutputReference extends cdktn.ComplexObj
 }
 export interface LexIntentDialogCodeHook {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#message_version LexIntent#message_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#message_version LexIntent#message_version}
   */
   readonly messageVersion: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#uri LexIntent#uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#uri LexIntent#uri}
   */
   readonly uri: string;
 }
@@ -821,629 +571,103 @@ export class LexIntentDialogCodeHookOutputReference extends cdktn.ComplexObject 
 }
 export interface LexIntentFollowUpPromptPromptMessage {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#content LexIntent#content}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#content LexIntent#content}
   */
   readonly content: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#content_type LexIntent#content_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#content_type LexIntent#content_type}
   */
   readonly contentType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#group_number LexIntent#group_number}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#group_number LexIntent#group_number}
   */
   readonly groupNumber?: number;
 }
 
 export function lexIntentFollowUpPromptPromptMessageToTerraform(struct?: LexIntentFollowUpPromptPromptMessage | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content: cdktn.stringToTerraform(struct!.content),
-    content_type: cdktn.stringToTerraform(struct!.contentType),
-    group_number: cdktn.numberToTerraform(struct!.groupNumber),
-  }
+  return lexIntentConfirmationPromptMessageToTerraform(struct);
 }
-
 
 export function lexIntentFollowUpPromptPromptMessageToHclTerraform(struct?: LexIntentFollowUpPromptPromptMessage | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content: {
-      value: cdktn.stringToHclTerraform(struct!.content),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    content_type: {
-      value: cdktn.stringToHclTerraform(struct!.contentType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    group_number: {
-      value: cdktn.numberToHclTerraform(struct!.groupNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LexIntentFollowUpPromptPromptMessageOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): LexIntentFollowUpPromptPromptMessage | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._content !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.content = this._content;
-    }
-    if (this._contentType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contentType = this._contentType;
-    }
-    if (this._groupNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.groupNumber = this._groupNumber;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LexIntentFollowUpPromptPromptMessage | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._content = undefined;
-      this._contentType = undefined;
-      this._groupNumber = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._content = value.content;
-      this._contentType = value.contentType;
-      this._groupNumber = value.groupNumber;
-    }
-  }
-
-  // content - computed: false, optional: false, required: true
-  private _content?: string; 
-  public get content() {
-    return this.getStringAttribute('content');
-  }
-  public set content(value: string) {
-    this._content = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentInput() {
-    return this._content;
-  }
-
-  // content_type - computed: false, optional: false, required: true
-  private _contentType?: string; 
-  public get contentType() {
-    return this.getStringAttribute('content_type');
-  }
-  public set contentType(value: string) {
-    this._contentType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentTypeInput() {
-    return this._contentType;
-  }
-
-  // group_number - computed: false, optional: true, required: false
-  private _groupNumber?: number; 
-  public get groupNumber() {
-    return this.getNumberAttribute('group_number');
-  }
-  public set groupNumber(value: number) {
-    this._groupNumber = value;
-  }
-  public resetGroupNumber() {
-    this._groupNumber = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get groupNumberInput() {
-    return this._groupNumber;
-  }
-}
-
-export class LexIntentFollowUpPromptPromptMessageList extends cdktn.ComplexList {
-  public internalValue? : LexIntentFollowUpPromptPromptMessage[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): LexIntentFollowUpPromptPromptMessageOutputReference {
-    return new LexIntentFollowUpPromptPromptMessageOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return lexIntentConfirmationPromptMessageToHclTerraform(struct);
 }
 export interface LexIntentFollowUpPromptPrompt {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#max_attempts LexIntent#max_attempts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#max_attempts LexIntent#max_attempts}
   */
   readonly maxAttempts: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#response_card LexIntent#response_card}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#response_card LexIntent#response_card}
   */
   readonly responseCard?: string;
   /**
   * message block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#message LexIntent#message}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#message LexIntent#message}
   */
   readonly message: LexIntentFollowUpPromptPromptMessage[] | cdktn.IResolvable;
 }
 
-export function lexIntentFollowUpPromptPromptToTerraform(struct?: LexIntentFollowUpPromptPromptOutputReference | LexIntentFollowUpPromptPrompt): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_attempts: cdktn.numberToTerraform(struct!.maxAttempts),
-    response_card: cdktn.stringToTerraform(struct!.responseCard),
-    message: cdktn.listMapper(lexIntentFollowUpPromptPromptMessageToTerraform, true)(struct!.message),
-  }
+export function lexIntentFollowUpPromptPromptToTerraform(struct?: LexIntentConfirmationPromptOutputReference | LexIntentFollowUpPromptPrompt): any {
+  return lexIntentConfirmationPromptToTerraform(struct);
 }
 
-
-export function lexIntentFollowUpPromptPromptToHclTerraform(struct?: LexIntentFollowUpPromptPromptOutputReference | LexIntentFollowUpPromptPrompt): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_attempts: {
-      value: cdktn.numberToHclTerraform(struct!.maxAttempts),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    response_card: {
-      value: cdktn.stringToHclTerraform(struct!.responseCard),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    message: {
-      value: cdktn.listMapperHcl(lexIntentFollowUpPromptPromptMessageToHclTerraform, true)(struct!.message),
-      isBlock: true,
-      type: "set",
-      storageClassType: "LexIntentFollowUpPromptPromptMessageList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LexIntentFollowUpPromptPromptOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LexIntentFollowUpPromptPrompt | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxAttempts !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxAttempts = this._maxAttempts;
-    }
-    if (this._responseCard !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.responseCard = this._responseCard;
-    }
-    if (this._message?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.message = this._message?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LexIntentFollowUpPromptPrompt | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._maxAttempts = undefined;
-      this._responseCard = undefined;
-      this._message.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._maxAttempts = value.maxAttempts;
-      this._responseCard = value.responseCard;
-      this._message.internalValue = value.message;
-    }
-  }
-
-  // max_attempts - computed: false, optional: false, required: true
-  private _maxAttempts?: number; 
-  public get maxAttempts() {
-    return this.getNumberAttribute('max_attempts');
-  }
-  public set maxAttempts(value: number) {
-    this._maxAttempts = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxAttemptsInput() {
-    return this._maxAttempts;
-  }
-
-  // response_card - computed: false, optional: true, required: false
-  private _responseCard?: string; 
-  public get responseCard() {
-    return this.getStringAttribute('response_card');
-  }
-  public set responseCard(value: string) {
-    this._responseCard = value;
-  }
-  public resetResponseCard() {
-    this._responseCard = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseCardInput() {
-    return this._responseCard;
-  }
-
-  // message - computed: false, optional: false, required: true
-  private _message = new LexIntentFollowUpPromptPromptMessageList(this, "message", true);
-  public get message() {
-    return this._message;
-  }
-  public putMessage(value: LexIntentFollowUpPromptPromptMessage[] | cdktn.IResolvable) {
-    this._message.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get messageInput() {
-    return this._message.internalValue;
-  }
+export function lexIntentFollowUpPromptPromptToHclTerraform(struct?: LexIntentConfirmationPromptOutputReference | LexIntentFollowUpPromptPrompt): any {
+  return lexIntentConfirmationPromptToHclTerraform(struct);
 }
 export interface LexIntentFollowUpPromptRejectionStatementMessage {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#content LexIntent#content}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#content LexIntent#content}
   */
   readonly content: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#content_type LexIntent#content_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#content_type LexIntent#content_type}
   */
   readonly contentType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#group_number LexIntent#group_number}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#group_number LexIntent#group_number}
   */
   readonly groupNumber?: number;
 }
 
 export function lexIntentFollowUpPromptRejectionStatementMessageToTerraform(struct?: LexIntentFollowUpPromptRejectionStatementMessage | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content: cdktn.stringToTerraform(struct!.content),
-    content_type: cdktn.stringToTerraform(struct!.contentType),
-    group_number: cdktn.numberToTerraform(struct!.groupNumber),
-  }
+  return lexIntentConfirmationPromptMessageToTerraform(struct);
 }
-
 
 export function lexIntentFollowUpPromptRejectionStatementMessageToHclTerraform(struct?: LexIntentFollowUpPromptRejectionStatementMessage | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content: {
-      value: cdktn.stringToHclTerraform(struct!.content),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    content_type: {
-      value: cdktn.stringToHclTerraform(struct!.contentType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    group_number: {
-      value: cdktn.numberToHclTerraform(struct!.groupNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LexIntentFollowUpPromptRejectionStatementMessageOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): LexIntentFollowUpPromptRejectionStatementMessage | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._content !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.content = this._content;
-    }
-    if (this._contentType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contentType = this._contentType;
-    }
-    if (this._groupNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.groupNumber = this._groupNumber;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LexIntentFollowUpPromptRejectionStatementMessage | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._content = undefined;
-      this._contentType = undefined;
-      this._groupNumber = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._content = value.content;
-      this._contentType = value.contentType;
-      this._groupNumber = value.groupNumber;
-    }
-  }
-
-  // content - computed: false, optional: false, required: true
-  private _content?: string; 
-  public get content() {
-    return this.getStringAttribute('content');
-  }
-  public set content(value: string) {
-    this._content = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentInput() {
-    return this._content;
-  }
-
-  // content_type - computed: false, optional: false, required: true
-  private _contentType?: string; 
-  public get contentType() {
-    return this.getStringAttribute('content_type');
-  }
-  public set contentType(value: string) {
-    this._contentType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentTypeInput() {
-    return this._contentType;
-  }
-
-  // group_number - computed: false, optional: true, required: false
-  private _groupNumber?: number; 
-  public get groupNumber() {
-    return this.getNumberAttribute('group_number');
-  }
-  public set groupNumber(value: number) {
-    this._groupNumber = value;
-  }
-  public resetGroupNumber() {
-    this._groupNumber = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get groupNumberInput() {
-    return this._groupNumber;
-  }
-}
-
-export class LexIntentFollowUpPromptRejectionStatementMessageList extends cdktn.ComplexList {
-  public internalValue? : LexIntentFollowUpPromptRejectionStatementMessage[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): LexIntentFollowUpPromptRejectionStatementMessageOutputReference {
-    return new LexIntentFollowUpPromptRejectionStatementMessageOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return lexIntentConfirmationPromptMessageToHclTerraform(struct);
 }
 export interface LexIntentFollowUpPromptRejectionStatement {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#response_card LexIntent#response_card}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#response_card LexIntent#response_card}
   */
   readonly responseCard?: string;
   /**
   * message block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#message LexIntent#message}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#message LexIntent#message}
   */
   readonly message: LexIntentFollowUpPromptRejectionStatementMessage[] | cdktn.IResolvable;
 }
 
-export function lexIntentFollowUpPromptRejectionStatementToTerraform(struct?: LexIntentFollowUpPromptRejectionStatementOutputReference | LexIntentFollowUpPromptRejectionStatement): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    response_card: cdktn.stringToTerraform(struct!.responseCard),
-    message: cdktn.listMapper(lexIntentFollowUpPromptRejectionStatementMessageToTerraform, true)(struct!.message),
-  }
+export function lexIntentFollowUpPromptRejectionStatementToTerraform(struct?: LexIntentRejectionStatementOutputReference | LexIntentFollowUpPromptRejectionStatement): any {
+  return lexIntentRejectionStatementToTerraform(struct);
 }
 
-
-export function lexIntentFollowUpPromptRejectionStatementToHclTerraform(struct?: LexIntentFollowUpPromptRejectionStatementOutputReference | LexIntentFollowUpPromptRejectionStatement): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    response_card: {
-      value: cdktn.stringToHclTerraform(struct!.responseCard),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    message: {
-      value: cdktn.listMapperHcl(lexIntentFollowUpPromptRejectionStatementMessageToHclTerraform, true)(struct!.message),
-      isBlock: true,
-      type: "set",
-      storageClassType: "LexIntentFollowUpPromptRejectionStatementMessageList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LexIntentFollowUpPromptRejectionStatementOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LexIntentFollowUpPromptRejectionStatement | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._responseCard !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.responseCard = this._responseCard;
-    }
-    if (this._message?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.message = this._message?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LexIntentFollowUpPromptRejectionStatement | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._responseCard = undefined;
-      this._message.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._responseCard = value.responseCard;
-      this._message.internalValue = value.message;
-    }
-  }
-
-  // response_card - computed: false, optional: true, required: false
-  private _responseCard?: string; 
-  public get responseCard() {
-    return this.getStringAttribute('response_card');
-  }
-  public set responseCard(value: string) {
-    this._responseCard = value;
-  }
-  public resetResponseCard() {
-    this._responseCard = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseCardInput() {
-    return this._responseCard;
-  }
-
-  // message - computed: false, optional: false, required: true
-  private _message = new LexIntentFollowUpPromptRejectionStatementMessageList(this, "message", true);
-  public get message() {
-    return this._message;
-  }
-  public putMessage(value: LexIntentFollowUpPromptRejectionStatementMessage[] | cdktn.IResolvable) {
-    this._message.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get messageInput() {
-    return this._message.internalValue;
-  }
+export function lexIntentFollowUpPromptRejectionStatementToHclTerraform(struct?: LexIntentRejectionStatementOutputReference | LexIntentFollowUpPromptRejectionStatement): any {
+  return lexIntentRejectionStatementToHclTerraform(struct);
 }
 export interface LexIntentFollowUpPrompt {
   /**
   * prompt block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#prompt LexIntent#prompt}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#prompt LexIntent#prompt}
   */
   readonly prompt: LexIntentFollowUpPromptPrompt;
   /**
   * rejection_statement block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#rejection_statement LexIntent#rejection_statement}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#rejection_statement LexIntent#rejection_statement}
   */
   readonly rejectionStatement: LexIntentFollowUpPromptRejectionStatement;
 }
@@ -1454,8 +678,8 @@ export function lexIntentFollowUpPromptToTerraform(struct?: LexIntentFollowUpPro
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    prompt: lexIntentFollowUpPromptPromptToTerraform(struct!.prompt),
-    rejection_statement: lexIntentFollowUpPromptRejectionStatementToTerraform(struct!.rejectionStatement),
+    prompt: lexIntentConfirmationPromptToTerraform(struct!.prompt),
+    rejection_statement: lexIntentRejectionStatementToTerraform(struct!.rejectionStatement),
   }
 }
 
@@ -1467,16 +691,16 @@ export function lexIntentFollowUpPromptToHclTerraform(struct?: LexIntentFollowUp
   }
   const attrs = {
     prompt: {
-      value: lexIntentFollowUpPromptPromptToHclTerraform(struct!.prompt),
+      value: lexIntentConfirmationPromptToHclTerraform(struct!.prompt),
       isBlock: true,
       type: "list",
-      storageClassType: "LexIntentFollowUpPromptPromptList",
+      storageClassType: "LexIntentConfirmationPromptList",
     },
     rejection_statement: {
-      value: lexIntentFollowUpPromptRejectionStatementToHclTerraform(struct!.rejectionStatement),
+      value: lexIntentRejectionStatementToHclTerraform(struct!.rejectionStatement),
       isBlock: true,
       type: "list",
-      storageClassType: "LexIntentFollowUpPromptRejectionStatementList",
+      storageClassType: "LexIntentRejectionStatementList",
     },
   };
 
@@ -1523,7 +747,7 @@ export class LexIntentFollowUpPromptOutputReference extends cdktn.ComplexObject 
   }
 
   // prompt - computed: false, optional: false, required: true
-  private _prompt = new LexIntentFollowUpPromptPromptOutputReference(this, "prompt");
+  private _prompt = new LexIntentConfirmationPromptOutputReference(this, "prompt");
   public get prompt() {
     return this._prompt;
   }
@@ -1531,12 +755,12 @@ export class LexIntentFollowUpPromptOutputReference extends cdktn.ComplexObject 
     this._prompt.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get promptInput() {
+  public get promptInput(): LexIntentFollowUpPromptPrompt | undefined {
     return this._prompt.internalValue;
   }
 
   // rejection_statement - computed: false, optional: false, required: true
-  private _rejectionStatement = new LexIntentFollowUpPromptRejectionStatementOutputReference(this, "rejection_statement");
+  private _rejectionStatement = new LexIntentRejectionStatementOutputReference(this, "rejection_statement");
   public get rejectionStatement() {
     return this._rejectionStatement;
   }
@@ -1544,130 +768,37 @@ export class LexIntentFollowUpPromptOutputReference extends cdktn.ComplexObject 
     this._rejectionStatement.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get rejectionStatementInput() {
+  public get rejectionStatementInput(): LexIntentFollowUpPromptRejectionStatement | undefined {
     return this._rejectionStatement.internalValue;
   }
 }
 export interface LexIntentFulfillmentActivityCodeHook {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#message_version LexIntent#message_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#message_version LexIntent#message_version}
   */
   readonly messageVersion: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#uri LexIntent#uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#uri LexIntent#uri}
   */
   readonly uri: string;
 }
 
-export function lexIntentFulfillmentActivityCodeHookToTerraform(struct?: LexIntentFulfillmentActivityCodeHookOutputReference | LexIntentFulfillmentActivityCodeHook): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    message_version: cdktn.stringToTerraform(struct!.messageVersion),
-    uri: cdktn.stringToTerraform(struct!.uri),
-  }
+export function lexIntentFulfillmentActivityCodeHookToTerraform(struct?: LexIntentDialogCodeHookOutputReference | LexIntentFulfillmentActivityCodeHook): any {
+  return lexIntentDialogCodeHookToTerraform(struct);
 }
 
-
-export function lexIntentFulfillmentActivityCodeHookToHclTerraform(struct?: LexIntentFulfillmentActivityCodeHookOutputReference | LexIntentFulfillmentActivityCodeHook): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    message_version: {
-      value: cdktn.stringToHclTerraform(struct!.messageVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    uri: {
-      value: cdktn.stringToHclTerraform(struct!.uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LexIntentFulfillmentActivityCodeHookOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LexIntentFulfillmentActivityCodeHook | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._messageVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.messageVersion = this._messageVersion;
-    }
-    if (this._uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uri = this._uri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LexIntentFulfillmentActivityCodeHook | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._messageVersion = undefined;
-      this._uri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._messageVersion = value.messageVersion;
-      this._uri = value.uri;
-    }
-  }
-
-  // message_version - computed: false, optional: false, required: true
-  private _messageVersion?: string; 
-  public get messageVersion() {
-    return this.getStringAttribute('message_version');
-  }
-  public set messageVersion(value: string) {
-    this._messageVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get messageVersionInput() {
-    return this._messageVersion;
-  }
-
-  // uri - computed: false, optional: false, required: true
-  private _uri?: string; 
-  public get uri() {
-    return this.getStringAttribute('uri');
-  }
-  public set uri(value: string) {
-    this._uri = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uriInput() {
-    return this._uri;
-  }
+export function lexIntentFulfillmentActivityCodeHookToHclTerraform(struct?: LexIntentDialogCodeHookOutputReference | LexIntentFulfillmentActivityCodeHook): any {
+  return lexIntentDialogCodeHookToHclTerraform(struct);
 }
 export interface LexIntentFulfillmentActivity {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#type LexIntent#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#type LexIntent#type}
   */
   readonly type: string;
   /**
   * code_hook block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#code_hook LexIntent#code_hook}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#code_hook LexIntent#code_hook}
   */
   readonly codeHook?: LexIntentFulfillmentActivityCodeHook;
 }
@@ -1679,7 +810,7 @@ export function lexIntentFulfillmentActivityToTerraform(struct?: LexIntentFulfil
   }
   return {
     type: cdktn.stringToTerraform(struct!.type),
-    code_hook: lexIntentFulfillmentActivityCodeHookToTerraform(struct!.codeHook),
+    code_hook: lexIntentDialogCodeHookToTerraform(struct!.codeHook),
   }
 }
 
@@ -1697,10 +828,10 @@ export function lexIntentFulfillmentActivityToHclTerraform(struct?: LexIntentFul
       storageClassType: "string",
     },
     code_hook: {
-      value: lexIntentFulfillmentActivityCodeHookToHclTerraform(struct!.codeHook),
+      value: lexIntentDialogCodeHookToHclTerraform(struct!.codeHook),
       isBlock: true,
       type: "list",
-      storageClassType: "LexIntentFulfillmentActivityCodeHookList",
+      storageClassType: "LexIntentDialogCodeHookList",
     },
   };
 
@@ -1760,7 +891,7 @@ export class LexIntentFulfillmentActivityOutputReference extends cdktn.ComplexOb
   }
 
   // code_hook - computed: false, optional: true, required: false
-  private _codeHook = new LexIntentFulfillmentActivityCodeHookOutputReference(this, "code_hook");
+  private _codeHook = new LexIntentDialogCodeHookOutputReference(this, "code_hook");
   public get codeHook() {
     return this._codeHook;
   }
@@ -1771,195 +902,41 @@ export class LexIntentFulfillmentActivityOutputReference extends cdktn.ComplexOb
     this._codeHook.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get codeHookInput() {
+  public get codeHookInput(): LexIntentFulfillmentActivityCodeHook | undefined {
     return this._codeHook.internalValue;
   }
 }
 export interface LexIntentRejectionStatementMessage {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#content LexIntent#content}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#content LexIntent#content}
   */
   readonly content: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#content_type LexIntent#content_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#content_type LexIntent#content_type}
   */
   readonly contentType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#group_number LexIntent#group_number}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#group_number LexIntent#group_number}
   */
   readonly groupNumber?: number;
 }
 
 export function lexIntentRejectionStatementMessageToTerraform(struct?: LexIntentRejectionStatementMessage | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content: cdktn.stringToTerraform(struct!.content),
-    content_type: cdktn.stringToTerraform(struct!.contentType),
-    group_number: cdktn.numberToTerraform(struct!.groupNumber),
-  }
+  return lexIntentConfirmationPromptMessageToTerraform(struct);
 }
-
 
 export function lexIntentRejectionStatementMessageToHclTerraform(struct?: LexIntentRejectionStatementMessage | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content: {
-      value: cdktn.stringToHclTerraform(struct!.content),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    content_type: {
-      value: cdktn.stringToHclTerraform(struct!.contentType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    group_number: {
-      value: cdktn.numberToHclTerraform(struct!.groupNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LexIntentRejectionStatementMessageOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): LexIntentRejectionStatementMessage | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._content !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.content = this._content;
-    }
-    if (this._contentType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contentType = this._contentType;
-    }
-    if (this._groupNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.groupNumber = this._groupNumber;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LexIntentRejectionStatementMessage | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._content = undefined;
-      this._contentType = undefined;
-      this._groupNumber = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._content = value.content;
-      this._contentType = value.contentType;
-      this._groupNumber = value.groupNumber;
-    }
-  }
-
-  // content - computed: false, optional: false, required: true
-  private _content?: string; 
-  public get content() {
-    return this.getStringAttribute('content');
-  }
-  public set content(value: string) {
-    this._content = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentInput() {
-    return this._content;
-  }
-
-  // content_type - computed: false, optional: false, required: true
-  private _contentType?: string; 
-  public get contentType() {
-    return this.getStringAttribute('content_type');
-  }
-  public set contentType(value: string) {
-    this._contentType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentTypeInput() {
-    return this._contentType;
-  }
-
-  // group_number - computed: false, optional: true, required: false
-  private _groupNumber?: number; 
-  public get groupNumber() {
-    return this.getNumberAttribute('group_number');
-  }
-  public set groupNumber(value: number) {
-    this._groupNumber = value;
-  }
-  public resetGroupNumber() {
-    this._groupNumber = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get groupNumberInput() {
-    return this._groupNumber;
-  }
-}
-
-export class LexIntentRejectionStatementMessageList extends cdktn.ComplexList {
-  public internalValue? : LexIntentRejectionStatementMessage[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): LexIntentRejectionStatementMessageOutputReference {
-    return new LexIntentRejectionStatementMessageOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return lexIntentConfirmationPromptMessageToHclTerraform(struct);
 }
 export interface LexIntentRejectionStatement {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#response_card LexIntent#response_card}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#response_card LexIntent#response_card}
   */
   readonly responseCard?: string;
   /**
   * message block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#message LexIntent#message}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#message LexIntent#message}
   */
   readonly message: LexIntentRejectionStatementMessage[] | cdktn.IResolvable;
 }
@@ -1971,7 +948,7 @@ export function lexIntentRejectionStatementToTerraform(struct?: LexIntentRejecti
   }
   return {
     response_card: cdktn.stringToTerraform(struct!.responseCard),
-    message: cdktn.listMapper(lexIntentRejectionStatementMessageToTerraform, true)(struct!.message),
+    message: cdktn.listMapper(lexIntentConfirmationPromptMessageToTerraform, true)(struct!.message),
   }
 }
 
@@ -1989,10 +966,10 @@ export function lexIntentRejectionStatementToHclTerraform(struct?: LexIntentReje
       storageClassType: "string",
     },
     message: {
-      value: cdktn.listMapperHcl(lexIntentRejectionStatementMessageToHclTerraform, true)(struct!.message),
+      value: cdktn.listMapperHcl(lexIntentConfirmationPromptMessageToHclTerraform, true)(struct!.message),
       isBlock: true,
       type: "set",
-      storageClassType: "LexIntentRejectionStatementMessageList",
+      storageClassType: "LexIntentConfirmationPromptMessageList",
     },
   };
 
@@ -2055,7 +1032,7 @@ export class LexIntentRejectionStatementOutputReference extends cdktn.ComplexObj
   }
 
   // message - computed: false, optional: false, required: true
-  private _message = new LexIntentRejectionStatementMessageList(this, "message", true);
+  private _message = new LexIntentConfirmationPromptMessageList(this, "message", true);
   public get message() {
     return this._message;
   }
@@ -2063,369 +1040,93 @@ export class LexIntentRejectionStatementOutputReference extends cdktn.ComplexObj
     this._message.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get messageInput() {
+  public get messageInput(): LexIntentRejectionStatementMessage[] | cdktn.IResolvable | undefined {
     return this._message.internalValue;
   }
 }
 export interface LexIntentSlotValueElicitationPromptMessage {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#content LexIntent#content}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#content LexIntent#content}
   */
   readonly content: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#content_type LexIntent#content_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#content_type LexIntent#content_type}
   */
   readonly contentType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#group_number LexIntent#group_number}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#group_number LexIntent#group_number}
   */
   readonly groupNumber?: number;
 }
 
 export function lexIntentSlotValueElicitationPromptMessageToTerraform(struct?: LexIntentSlotValueElicitationPromptMessage | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content: cdktn.stringToTerraform(struct!.content),
-    content_type: cdktn.stringToTerraform(struct!.contentType),
-    group_number: cdktn.numberToTerraform(struct!.groupNumber),
-  }
+  return lexIntentConfirmationPromptMessageToTerraform(struct);
 }
-
 
 export function lexIntentSlotValueElicitationPromptMessageToHclTerraform(struct?: LexIntentSlotValueElicitationPromptMessage | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content: {
-      value: cdktn.stringToHclTerraform(struct!.content),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    content_type: {
-      value: cdktn.stringToHclTerraform(struct!.contentType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    group_number: {
-      value: cdktn.numberToHclTerraform(struct!.groupNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LexIntentSlotValueElicitationPromptMessageOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): LexIntentSlotValueElicitationPromptMessage | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._content !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.content = this._content;
-    }
-    if (this._contentType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contentType = this._contentType;
-    }
-    if (this._groupNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.groupNumber = this._groupNumber;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LexIntentSlotValueElicitationPromptMessage | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._content = undefined;
-      this._contentType = undefined;
-      this._groupNumber = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._content = value.content;
-      this._contentType = value.contentType;
-      this._groupNumber = value.groupNumber;
-    }
-  }
-
-  // content - computed: false, optional: false, required: true
-  private _content?: string; 
-  public get content() {
-    return this.getStringAttribute('content');
-  }
-  public set content(value: string) {
-    this._content = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentInput() {
-    return this._content;
-  }
-
-  // content_type - computed: false, optional: false, required: true
-  private _contentType?: string; 
-  public get contentType() {
-    return this.getStringAttribute('content_type');
-  }
-  public set contentType(value: string) {
-    this._contentType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentTypeInput() {
-    return this._contentType;
-  }
-
-  // group_number - computed: false, optional: true, required: false
-  private _groupNumber?: number; 
-  public get groupNumber() {
-    return this.getNumberAttribute('group_number');
-  }
-  public set groupNumber(value: number) {
-    this._groupNumber = value;
-  }
-  public resetGroupNumber() {
-    this._groupNumber = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get groupNumberInput() {
-    return this._groupNumber;
-  }
-}
-
-export class LexIntentSlotValueElicitationPromptMessageList extends cdktn.ComplexList {
-  public internalValue? : LexIntentSlotValueElicitationPromptMessage[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): LexIntentSlotValueElicitationPromptMessageOutputReference {
-    return new LexIntentSlotValueElicitationPromptMessageOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return lexIntentConfirmationPromptMessageToHclTerraform(struct);
 }
 export interface LexIntentSlotValueElicitationPrompt {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#max_attempts LexIntent#max_attempts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#max_attempts LexIntent#max_attempts}
   */
   readonly maxAttempts: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#response_card LexIntent#response_card}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#response_card LexIntent#response_card}
   */
   readonly responseCard?: string;
   /**
   * message block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#message LexIntent#message}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#message LexIntent#message}
   */
   readonly message: LexIntentSlotValueElicitationPromptMessage[] | cdktn.IResolvable;
 }
 
-export function lexIntentSlotValueElicitationPromptToTerraform(struct?: LexIntentSlotValueElicitationPromptOutputReference | LexIntentSlotValueElicitationPrompt): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_attempts: cdktn.numberToTerraform(struct!.maxAttempts),
-    response_card: cdktn.stringToTerraform(struct!.responseCard),
-    message: cdktn.listMapper(lexIntentSlotValueElicitationPromptMessageToTerraform, true)(struct!.message),
-  }
+export function lexIntentSlotValueElicitationPromptToTerraform(struct?: LexIntentConfirmationPromptOutputReference | LexIntentSlotValueElicitationPrompt): any {
+  return lexIntentConfirmationPromptToTerraform(struct);
 }
 
-
-export function lexIntentSlotValueElicitationPromptToHclTerraform(struct?: LexIntentSlotValueElicitationPromptOutputReference | LexIntentSlotValueElicitationPrompt): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_attempts: {
-      value: cdktn.numberToHclTerraform(struct!.maxAttempts),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    response_card: {
-      value: cdktn.stringToHclTerraform(struct!.responseCard),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    message: {
-      value: cdktn.listMapperHcl(lexIntentSlotValueElicitationPromptMessageToHclTerraform, true)(struct!.message),
-      isBlock: true,
-      type: "set",
-      storageClassType: "LexIntentSlotValueElicitationPromptMessageList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class LexIntentSlotValueElicitationPromptOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): LexIntentSlotValueElicitationPrompt | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxAttempts !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxAttempts = this._maxAttempts;
-    }
-    if (this._responseCard !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.responseCard = this._responseCard;
-    }
-    if (this._message?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.message = this._message?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: LexIntentSlotValueElicitationPrompt | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._maxAttempts = undefined;
-      this._responseCard = undefined;
-      this._message.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._maxAttempts = value.maxAttempts;
-      this._responseCard = value.responseCard;
-      this._message.internalValue = value.message;
-    }
-  }
-
-  // max_attempts - computed: false, optional: false, required: true
-  private _maxAttempts?: number; 
-  public get maxAttempts() {
-    return this.getNumberAttribute('max_attempts');
-  }
-  public set maxAttempts(value: number) {
-    this._maxAttempts = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxAttemptsInput() {
-    return this._maxAttempts;
-  }
-
-  // response_card - computed: false, optional: true, required: false
-  private _responseCard?: string; 
-  public get responseCard() {
-    return this.getStringAttribute('response_card');
-  }
-  public set responseCard(value: string) {
-    this._responseCard = value;
-  }
-  public resetResponseCard() {
-    this._responseCard = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseCardInput() {
-    return this._responseCard;
-  }
-
-  // message - computed: false, optional: false, required: true
-  private _message = new LexIntentSlotValueElicitationPromptMessageList(this, "message", true);
-  public get message() {
-    return this._message;
-  }
-  public putMessage(value: LexIntentSlotValueElicitationPromptMessage[] | cdktn.IResolvable) {
-    this._message.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get messageInput() {
-    return this._message.internalValue;
-  }
+export function lexIntentSlotValueElicitationPromptToHclTerraform(struct?: LexIntentConfirmationPromptOutputReference | LexIntentSlotValueElicitationPrompt): any {
+  return lexIntentConfirmationPromptToHclTerraform(struct);
 }
 export interface LexIntentSlot {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#description LexIntent#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#description LexIntent#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#name LexIntent#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#name LexIntent#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#priority LexIntent#priority}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#priority LexIntent#priority}
   */
   readonly priority?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#response_card LexIntent#response_card}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#response_card LexIntent#response_card}
   */
   readonly responseCard?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#sample_utterances LexIntent#sample_utterances}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#sample_utterances LexIntent#sample_utterances}
   */
   readonly sampleUtterances?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#slot_constraint LexIntent#slot_constraint}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#slot_constraint LexIntent#slot_constraint}
   */
   readonly slotConstraint: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#slot_type LexIntent#slot_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#slot_type LexIntent#slot_type}
   */
   readonly slotType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#slot_type_version LexIntent#slot_type_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#slot_type_version LexIntent#slot_type_version}
   */
   readonly slotTypeVersion?: string;
   /**
   * value_elicitation_prompt block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#value_elicitation_prompt LexIntent#value_elicitation_prompt}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#value_elicitation_prompt LexIntent#value_elicitation_prompt}
   */
   readonly valueElicitationPrompt?: LexIntentSlotValueElicitationPrompt;
 }
@@ -2444,7 +1145,7 @@ export function lexIntentSlotToTerraform(struct?: LexIntentSlot | cdktn.IResolva
     slot_constraint: cdktn.stringToTerraform(struct!.slotConstraint),
     slot_type: cdktn.stringToTerraform(struct!.slotType),
     slot_type_version: cdktn.stringToTerraform(struct!.slotTypeVersion),
-    value_elicitation_prompt: lexIntentSlotValueElicitationPromptToTerraform(struct!.valueElicitationPrompt),
+    value_elicitation_prompt: lexIntentConfirmationPromptToTerraform(struct!.valueElicitationPrompt),
   }
 }
 
@@ -2504,10 +1205,10 @@ export function lexIntentSlotToHclTerraform(struct?: LexIntentSlot | cdktn.IReso
       storageClassType: "string",
     },
     value_elicitation_prompt: {
-      value: lexIntentSlotValueElicitationPromptToHclTerraform(struct!.valueElicitationPrompt),
+      value: lexIntentConfirmationPromptToHclTerraform(struct!.valueElicitationPrompt),
       isBlock: true,
       type: "list",
-      storageClassType: "LexIntentSlotValueElicitationPromptList",
+      storageClassType: "LexIntentConfirmationPromptList",
     },
   };
 
@@ -2727,7 +1428,7 @@ export class LexIntentSlotOutputReference extends cdktn.ComplexObject {
   }
 
   // value_elicitation_prompt - computed: false, optional: true, required: false
-  private _valueElicitationPrompt = new LexIntentSlotValueElicitationPromptOutputReference(this, "value_elicitation_prompt");
+  private _valueElicitationPrompt = new LexIntentConfirmationPromptOutputReference(this, "value_elicitation_prompt");
   public get valueElicitationPrompt() {
     return this._valueElicitationPrompt;
   }
@@ -2738,7 +1439,7 @@ export class LexIntentSlotOutputReference extends cdktn.ComplexObject {
     this._valueElicitationPrompt.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get valueElicitationPromptInput() {
+  public get valueElicitationPromptInput(): LexIntentSlotValueElicitationPrompt | undefined {
     return this._valueElicitationPrompt.internalValue;
   }
 }
@@ -2764,15 +1465,15 @@ export class LexIntentSlotList extends cdktn.ComplexList {
 }
 export interface LexIntentTimeouts {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#create LexIntent#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#create LexIntent#create}
   */
   readonly create?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#delete LexIntent#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#delete LexIntent#delete}
   */
   readonly delete?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#update LexIntent#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#update LexIntent#update}
   */
   readonly update?: string;
 }
@@ -2924,7 +1625,7 @@ export class LexIntentTimeoutsOutputReference extends cdktn.ComplexObject {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent aws_lex_intent}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent aws_lex_intent}
 */
 export class LexIntent extends cdktn.TerraformResource {
 
@@ -2940,7 +1641,7 @@ export class LexIntent extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a LexIntent resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the LexIntent to import
-  * @param importFromId The id of the existing LexIntent that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing LexIntent that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the LexIntent to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -2952,7 +1653,7 @@ export class LexIntent extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lex_intent aws_lex_intent} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lex_intent aws_lex_intent} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -2963,7 +1664,7 @@ export class LexIntent extends cdktn.TerraformResource {
       terraformResourceType: 'aws_lex_intent',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -3130,7 +1831,7 @@ export class LexIntent extends cdktn.TerraformResource {
   }
 
   // conclusion_statement - computed: false, optional: true, required: false
-  private _conclusionStatement = new LexIntentConclusionStatementOutputReference(this, "conclusion_statement");
+  private _conclusionStatement = new LexIntentRejectionStatementOutputReference(this, "conclusion_statement");
   public get conclusionStatement() {
     return this._conclusionStatement;
   }
@@ -3141,7 +1842,7 @@ export class LexIntent extends cdktn.TerraformResource {
     this._conclusionStatement.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get conclusionStatementInput() {
+  public get conclusionStatementInput(): LexIntentConclusionStatement | undefined {
     return this._conclusionStatement.internalValue;
   }
 
@@ -3267,7 +1968,7 @@ export class LexIntent extends cdktn.TerraformResource {
       parent_intent_signature: cdktn.stringToTerraform(this._parentIntentSignature),
       region: cdktn.stringToTerraform(this._region),
       sample_utterances: cdktn.listMapper(cdktn.stringToTerraform, false)(this._sampleUtterances),
-      conclusion_statement: lexIntentConclusionStatementToTerraform(this._conclusionStatement.internalValue),
+      conclusion_statement: lexIntentRejectionStatementToTerraform(this._conclusionStatement.internalValue),
       confirmation_prompt: lexIntentConfirmationPromptToTerraform(this._confirmationPrompt.internalValue),
       dialog_code_hook: lexIntentDialogCodeHookToTerraform(this._dialogCodeHook.internalValue),
       follow_up_prompt: lexIntentFollowUpPromptToTerraform(this._followUpPrompt.internalValue),
@@ -3323,10 +2024,10 @@ export class LexIntent extends cdktn.TerraformResource {
         storageClassType: "stringList",
       },
       conclusion_statement: {
-        value: lexIntentConclusionStatementToHclTerraform(this._conclusionStatement.internalValue),
+        value: lexIntentRejectionStatementToHclTerraform(this._conclusionStatement.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "LexIntentConclusionStatementList",
+        storageClassType: "LexIntentRejectionStatementList",
       },
       confirmation_prompt: {
         value: lexIntentConfirmationPromptToHclTerraform(this._confirmationPrompt.internalValue),

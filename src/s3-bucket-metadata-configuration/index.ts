@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,29 +13,29 @@ import * as cdktn from 'cdktn';
 
 export interface S3BucketMetadataConfigurationConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration#bucket S3BucketMetadataConfiguration#bucket}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration#bucket S3BucketMetadataConfiguration#bucket}
   */
   readonly bucket: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration#expected_bucket_owner S3BucketMetadataConfiguration#expected_bucket_owner}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration#expected_bucket_owner S3BucketMetadataConfiguration#expected_bucket_owner}
   */
   readonly expectedBucketOwner?: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration#region S3BucketMetadataConfiguration#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration#region S3BucketMetadataConfiguration#region}
   */
   readonly region?: string;
   /**
   * metadata_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration#metadata_configuration S3BucketMetadataConfiguration#metadata_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration#metadata_configuration S3BucketMetadataConfiguration#metadata_configuration}
   */
   readonly metadataConfiguration?: S3BucketMetadataConfigurationMetadataConfiguration[] | cdktn.IResolvable;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration#timeouts S3BucketMetadataConfiguration#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration#timeouts S3BucketMetadataConfiguration#timeouts}
   */
   readonly timeouts?: S3BucketMetadataConfigurationTimeouts;
 }
@@ -126,159 +126,31 @@ export class S3BucketMetadataConfigurationMetadataConfigurationDestinationList e
 }
 export interface S3BucketMetadataConfigurationMetadataConfigurationInventoryTableConfigurationEncryptionConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration#kms_key_arn S3BucketMetadataConfiguration#kms_key_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration#kms_key_arn S3BucketMetadataConfiguration#kms_key_arn}
   */
   readonly kmsKeyArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration#sse_algorithm S3BucketMetadataConfiguration#sse_algorithm}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration#sse_algorithm S3BucketMetadataConfiguration#sse_algorithm}
   */
   readonly sseAlgorithm: string;
 }
 
 export function s3BucketMetadataConfigurationMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationToTerraform(struct?: S3BucketMetadataConfigurationMetadataConfigurationInventoryTableConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_arn: cdktn.stringToTerraform(struct!.kmsKeyArn),
-    sse_algorithm: cdktn.stringToTerraform(struct!.sseAlgorithm),
-  }
+  return s3BucketMetadataConfigurationMetadataConfigurationJournalTableConfigurationEncryptionConfigurationToTerraform(struct);
 }
-
 
 export function s3BucketMetadataConfigurationMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationToHclTerraform(struct?: S3BucketMetadataConfigurationMetadataConfigurationInventoryTableConfigurationEncryptionConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_arn: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sse_algorithm: {
-      value: cdktn.stringToHclTerraform(struct!.sseAlgorithm),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class S3BucketMetadataConfigurationMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): S3BucketMetadataConfigurationMetadataConfigurationInventoryTableConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeyArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyArn = this._kmsKeyArn;
-    }
-    if (this._sseAlgorithm !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sseAlgorithm = this._sseAlgorithm;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: S3BucketMetadataConfigurationMetadataConfigurationInventoryTableConfigurationEncryptionConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._kmsKeyArn = undefined;
-      this._sseAlgorithm = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._kmsKeyArn = value.kmsKeyArn;
-      this._sseAlgorithm = value.sseAlgorithm;
-    }
-  }
-
-  // kms_key_arn - computed: false, optional: true, required: false
-  private _kmsKeyArn?: string; 
-  public get kmsKeyArn() {
-    return this.getStringAttribute('kms_key_arn');
-  }
-  public set kmsKeyArn(value: string) {
-    this._kmsKeyArn = value;
-  }
-  public resetKmsKeyArn() {
-    this._kmsKeyArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyArnInput() {
-    return this._kmsKeyArn;
-  }
-
-  // sse_algorithm - computed: false, optional: false, required: true
-  private _sseAlgorithm?: string; 
-  public get sseAlgorithm() {
-    return this.getStringAttribute('sse_algorithm');
-  }
-  public set sseAlgorithm(value: string) {
-    this._sseAlgorithm = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sseAlgorithmInput() {
-    return this._sseAlgorithm;
-  }
-}
-
-export class S3BucketMetadataConfigurationMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationList extends cdktn.ComplexList {
-  public internalValue? : S3BucketMetadataConfigurationMetadataConfigurationInventoryTableConfigurationEncryptionConfiguration[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): S3BucketMetadataConfigurationMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference {
-    return new S3BucketMetadataConfigurationMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return s3BucketMetadataConfigurationMetadataConfigurationJournalTableConfigurationEncryptionConfigurationToHclTerraform(struct);
 }
 export interface S3BucketMetadataConfigurationMetadataConfigurationInventoryTableConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration#configuration_state S3BucketMetadataConfiguration#configuration_state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration#configuration_state S3BucketMetadataConfiguration#configuration_state}
   */
   readonly configurationState: string;
   /**
   * encryption_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration#encryption_configuration S3BucketMetadataConfiguration#encryption_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration#encryption_configuration S3BucketMetadataConfiguration#encryption_configuration}
   */
   readonly encryptionConfiguration?: S3BucketMetadataConfigurationMetadataConfigurationInventoryTableConfigurationEncryptionConfiguration[] | cdktn.IResolvable;
 }
@@ -290,7 +162,7 @@ export function s3BucketMetadataConfigurationMetadataConfigurationInventoryTable
   }
   return {
     configuration_state: cdktn.stringToTerraform(struct!.configurationState),
-    encryption_configuration: cdktn.listMapper(s3BucketMetadataConfigurationMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationToTerraform, true)(struct!.encryptionConfiguration),
+    encryption_configuration: cdktn.listMapper(s3BucketMetadataConfigurationMetadataConfigurationJournalTableConfigurationEncryptionConfigurationToTerraform, true)(struct!.encryptionConfiguration),
   }
 }
 
@@ -308,10 +180,10 @@ export function s3BucketMetadataConfigurationMetadataConfigurationInventoryTable
       storageClassType: "string",
     },
     encryption_configuration: {
-      value: cdktn.listMapperHcl(s3BucketMetadataConfigurationMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationToHclTerraform, true)(struct!.encryptionConfiguration),
+      value: cdktn.listMapperHcl(s3BucketMetadataConfigurationMetadataConfigurationJournalTableConfigurationEncryptionConfigurationToHclTerraform, true)(struct!.encryptionConfiguration),
       isBlock: true,
       type: "list",
-      storageClassType: "S3BucketMetadataConfigurationMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationList",
+      storageClassType: "S3BucketMetadataConfigurationMetadataConfigurationJournalTableConfigurationEncryptionConfigurationList",
     },
   };
 
@@ -393,7 +265,7 @@ export class S3BucketMetadataConfigurationMetadataConfigurationInventoryTableCon
   }
 
   // encryption_configuration - computed: false, optional: true, required: false
-  private _encryptionConfiguration = new S3BucketMetadataConfigurationMetadataConfigurationInventoryTableConfigurationEncryptionConfigurationList(this, "encryption_configuration", false);
+  private _encryptionConfiguration = new S3BucketMetadataConfigurationMetadataConfigurationJournalTableConfigurationEncryptionConfigurationList(this, "encryption_configuration", false);
   public get encryptionConfiguration() {
     return this._encryptionConfiguration;
   }
@@ -404,7 +276,7 @@ export class S3BucketMetadataConfigurationMetadataConfigurationInventoryTableCon
     this._encryptionConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get encryptionConfigurationInput() {
+  public get encryptionConfigurationInput(): S3BucketMetadataConfigurationMetadataConfigurationInventoryTableConfigurationEncryptionConfiguration[] | cdktn.IResolvable | undefined {
     return this._encryptionConfiguration.internalValue;
   }
 }
@@ -430,11 +302,11 @@ export class S3BucketMetadataConfigurationMetadataConfigurationInventoryTableCon
 }
 export interface S3BucketMetadataConfigurationMetadataConfigurationJournalTableConfigurationEncryptionConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration#kms_key_arn S3BucketMetadataConfiguration#kms_key_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration#kms_key_arn S3BucketMetadataConfiguration#kms_key_arn}
   */
   readonly kmsKeyArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration#sse_algorithm S3BucketMetadataConfiguration#sse_algorithm}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration#sse_algorithm S3BucketMetadataConfiguration#sse_algorithm}
   */
   readonly sseAlgorithm: string;
 }
@@ -576,11 +448,11 @@ export class S3BucketMetadataConfigurationMetadataConfigurationJournalTableConfi
 }
 export interface S3BucketMetadataConfigurationMetadataConfigurationJournalTableConfigurationRecordExpiration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration#days S3BucketMetadataConfiguration#days}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration#days S3BucketMetadataConfiguration#days}
   */
   readonly days?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration#expiration S3BucketMetadataConfiguration#expiration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration#expiration S3BucketMetadataConfiguration#expiration}
   */
   readonly expiration: string;
 }
@@ -724,13 +596,13 @@ export interface S3BucketMetadataConfigurationMetadataConfigurationJournalTableC
   /**
   * encryption_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration#encryption_configuration S3BucketMetadataConfiguration#encryption_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration#encryption_configuration S3BucketMetadataConfiguration#encryption_configuration}
   */
   readonly encryptionConfiguration?: S3BucketMetadataConfigurationMetadataConfigurationJournalTableConfigurationEncryptionConfiguration[] | cdktn.IResolvable;
   /**
   * record_expiration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration#record_expiration S3BucketMetadataConfiguration#record_expiration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration#record_expiration S3BucketMetadataConfiguration#record_expiration}
   */
   readonly recordExpiration?: S3BucketMetadataConfigurationMetadataConfigurationJournalTableConfigurationRecordExpiration[] | cdktn.IResolvable;
 }
@@ -887,13 +759,13 @@ export interface S3BucketMetadataConfigurationMetadataConfiguration {
   /**
   * inventory_table_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration#inventory_table_configuration S3BucketMetadataConfiguration#inventory_table_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration#inventory_table_configuration S3BucketMetadataConfiguration#inventory_table_configuration}
   */
   readonly inventoryTableConfiguration?: S3BucketMetadataConfigurationMetadataConfigurationInventoryTableConfiguration[] | cdktn.IResolvable;
   /**
   * journal_table_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration#journal_table_configuration S3BucketMetadataConfiguration#journal_table_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration#journal_table_configuration S3BucketMetadataConfiguration#journal_table_configuration}
   */
   readonly journalTableConfiguration?: S3BucketMetadataConfigurationMetadataConfigurationJournalTableConfiguration[] | cdktn.IResolvable;
 }
@@ -1046,7 +918,7 @@ export interface S3BucketMetadataConfigurationTimeouts {
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration#create S3BucketMetadataConfiguration#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration#create S3BucketMetadataConfiguration#create}
   */
   readonly create?: string;
 }
@@ -1140,7 +1012,7 @@ export class S3BucketMetadataConfigurationTimeoutsOutputReference extends cdktn.
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration aws_s3_bucket_metadata_configuration}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration aws_s3_bucket_metadata_configuration}
 */
 export class S3BucketMetadataConfiguration extends cdktn.TerraformResource {
 
@@ -1156,7 +1028,7 @@ export class S3BucketMetadataConfiguration extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a S3BucketMetadataConfiguration resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the S3BucketMetadataConfiguration to import
-  * @param importFromId The id of the existing S3BucketMetadataConfiguration that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing S3BucketMetadataConfiguration that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the S3BucketMetadataConfiguration to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1168,7 +1040,7 @@ export class S3BucketMetadataConfiguration extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/s3_bucket_metadata_configuration aws_s3_bucket_metadata_configuration} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/s3_bucket_metadata_configuration aws_s3_bucket_metadata_configuration} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1179,7 +1051,7 @@ export class S3BucketMetadataConfiguration extends cdktn.TerraformResource {
       terraformResourceType: 'aws_s3_bucket_metadata_configuration',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

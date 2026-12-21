@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/oam_link
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_link
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,135 +13,68 @@ import * as cdktn from 'cdktn';
 
 export interface OamLinkConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/oam_link#id OamLink#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_link#id OamLink#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/oam_link#label_template OamLink#label_template}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_link#label_template OamLink#label_template}
   */
   readonly labelTemplate: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/oam_link#region OamLink#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_link#region OamLink#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/oam_link#resource_types OamLink#resource_types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_link#resource_types OamLink#resource_types}
   */
   readonly resourceTypes: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/oam_link#sink_identifier OamLink#sink_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_link#sink_identifier OamLink#sink_identifier}
   */
   readonly sinkIdentifier: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/oam_link#tags OamLink#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_link#tags OamLink#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/oam_link#tags_all OamLink#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_link#tags_all OamLink#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
   * link_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/oam_link#link_configuration OamLink#link_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_link#link_configuration OamLink#link_configuration}
   */
   readonly linkConfiguration?: OamLinkLinkConfiguration;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/oam_link#timeouts OamLink#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_link#timeouts OamLink#timeouts}
   */
   readonly timeouts?: OamLinkTimeouts;
 }
 export interface OamLinkLinkConfigurationLogGroupConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/oam_link#filter OamLink#filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_link#filter OamLink#filter}
   */
   readonly filter: string;
 }
 
-export function oamLinkLinkConfigurationLogGroupConfigurationToTerraform(struct?: OamLinkLinkConfigurationLogGroupConfigurationOutputReference | OamLinkLinkConfigurationLogGroupConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    filter: cdktn.stringToTerraform(struct!.filter),
-  }
+export function oamLinkLinkConfigurationLogGroupConfigurationToTerraform(struct?: OamLinkLinkConfigurationMetricConfigurationOutputReference | OamLinkLinkConfigurationLogGroupConfiguration): any {
+  return oamLinkLinkConfigurationMetricConfigurationToTerraform(struct);
 }
 
-
-export function oamLinkLinkConfigurationLogGroupConfigurationToHclTerraform(struct?: OamLinkLinkConfigurationLogGroupConfigurationOutputReference | OamLinkLinkConfigurationLogGroupConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    filter: {
-      value: cdktn.stringToHclTerraform(struct!.filter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class OamLinkLinkConfigurationLogGroupConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): OamLinkLinkConfigurationLogGroupConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._filter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filter = this._filter;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: OamLinkLinkConfigurationLogGroupConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._filter = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._filter = value.filter;
-    }
-  }
-
-  // filter - computed: false, optional: false, required: true
-  private _filter?: string; 
-  public get filter() {
-    return this.getStringAttribute('filter');
-  }
-  public set filter(value: string) {
-    this._filter = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filterInput() {
-    return this._filter;
-  }
+export function oamLinkLinkConfigurationLogGroupConfigurationToHclTerraform(struct?: OamLinkLinkConfigurationMetricConfigurationOutputReference | OamLinkLinkConfigurationLogGroupConfiguration): any {
+  return oamLinkLinkConfigurationMetricConfigurationToHclTerraform(struct);
 }
 export interface OamLinkLinkConfigurationMetricConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/oam_link#filter OamLink#filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_link#filter OamLink#filter}
   */
   readonly filter: string;
 }
@@ -224,13 +157,13 @@ export interface OamLinkLinkConfiguration {
   /**
   * log_group_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/oam_link#log_group_configuration OamLink#log_group_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_link#log_group_configuration OamLink#log_group_configuration}
   */
   readonly logGroupConfiguration?: OamLinkLinkConfigurationLogGroupConfiguration;
   /**
   * metric_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/oam_link#metric_configuration OamLink#metric_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_link#metric_configuration OamLink#metric_configuration}
   */
   readonly metricConfiguration?: OamLinkLinkConfigurationMetricConfiguration;
 }
@@ -241,7 +174,7 @@ export function oamLinkLinkConfigurationToTerraform(struct?: OamLinkLinkConfigur
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    log_group_configuration: oamLinkLinkConfigurationLogGroupConfigurationToTerraform(struct!.logGroupConfiguration),
+    log_group_configuration: oamLinkLinkConfigurationMetricConfigurationToTerraform(struct!.logGroupConfiguration),
     metric_configuration: oamLinkLinkConfigurationMetricConfigurationToTerraform(struct!.metricConfiguration),
   }
 }
@@ -254,10 +187,10 @@ export function oamLinkLinkConfigurationToHclTerraform(struct?: OamLinkLinkConfi
   }
   const attrs = {
     log_group_configuration: {
-      value: oamLinkLinkConfigurationLogGroupConfigurationToHclTerraform(struct!.logGroupConfiguration),
+      value: oamLinkLinkConfigurationMetricConfigurationToHclTerraform(struct!.logGroupConfiguration),
       isBlock: true,
       type: "list",
-      storageClassType: "OamLinkLinkConfigurationLogGroupConfigurationList",
+      storageClassType: "OamLinkLinkConfigurationMetricConfigurationList",
     },
     metric_configuration: {
       value: oamLinkLinkConfigurationMetricConfigurationToHclTerraform(struct!.metricConfiguration),
@@ -310,7 +243,7 @@ export class OamLinkLinkConfigurationOutputReference extends cdktn.ComplexObject
   }
 
   // log_group_configuration - computed: false, optional: true, required: false
-  private _logGroupConfiguration = new OamLinkLinkConfigurationLogGroupConfigurationOutputReference(this, "log_group_configuration");
+  private _logGroupConfiguration = new OamLinkLinkConfigurationMetricConfigurationOutputReference(this, "log_group_configuration");
   public get logGroupConfiguration() {
     return this._logGroupConfiguration;
   }
@@ -321,7 +254,7 @@ export class OamLinkLinkConfigurationOutputReference extends cdktn.ComplexObject
     this._logGroupConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get logGroupConfigurationInput() {
+  public get logGroupConfigurationInput(): OamLinkLinkConfigurationLogGroupConfiguration | undefined {
     return this._logGroupConfiguration.internalValue;
   }
 
@@ -343,15 +276,15 @@ export class OamLinkLinkConfigurationOutputReference extends cdktn.ComplexObject
 }
 export interface OamLinkTimeouts {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/oam_link#create OamLink#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_link#create OamLink#create}
   */
   readonly create?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/oam_link#delete OamLink#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_link#delete OamLink#delete}
   */
   readonly delete?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/oam_link#update OamLink#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_link#update OamLink#update}
   */
   readonly update?: string;
 }
@@ -503,7 +436,7 @@ export class OamLinkTimeoutsOutputReference extends cdktn.ComplexObject {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/oam_link aws_oam_link}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_link aws_oam_link}
 */
 export class OamLink extends cdktn.TerraformResource {
 
@@ -519,7 +452,7 @@ export class OamLink extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a OamLink resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the OamLink to import
-  * @param importFromId The id of the existing OamLink that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/oam_link#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing OamLink that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_link#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the OamLink to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -531,7 +464,7 @@ export class OamLink extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/oam_link aws_oam_link} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_link aws_oam_link} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -542,7 +475,7 @@ export class OamLink extends cdktn.TerraformResource {
       terraformResourceType: 'aws_oam_link',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

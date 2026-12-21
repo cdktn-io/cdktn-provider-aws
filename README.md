@@ -1,7 +1,7 @@
 
-# CDKTN prebuilt bindings for hashicorp/aws provider version 6.74.0
+# CDKTN prebuilt bindings for hashicorp/aws provider version 6.75.0
 
-This repo builds and publishes the [Terraform aws provider](https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs) bindings for [CDK Terrain](https://cdktn.io).
+This repo builds and publishes the [Terraform aws provider](https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs) bindings for [CDK Terrain](https://cdktn.io).
 
 ## Available Packages
 
@@ -44,6 +44,14 @@ The go package is generated into the [`github.com/cdktn-io/cdktn-provider-aws-go
 Where `<version>` is the version of the prebuilt provider you would like to use e.g. `v11`. The full module name can be found
 within the [go.mod](https://github.com/cdktn-io/cdktn-provider-aws-go/blob/main/aws/go.mod#L1) file.
 
+That module holds the provider itself. Resources and data sources are published as one module per group, each in its own top-level directory of the [Go repository](https://github.com/cdktn-io/cdktn-provider-aws-go):
+
+`go get github.com/cdktn-io/cdktn-provider-aws-go/<group>/<version>`
+
+and imported as `github.com/cdktn-io/cdktn-provider-aws-go/<group>/<version>/<resource>`.
+
+Keep the provider module and every group module you use on the same version. They share the provider's JavaScript assembly, which ships in the provider module, so a group module from another release may not match it at runtime.
+
 ## Docs
 
 Find auto-generated docs for this provider here: 
@@ -63,7 +71,7 @@ This project is explicitly not tracking the Terraform aws provider version 1:1. 
 These are the upstream dependencies:
 
 - [CDK Terrain](https://cdktn.io) - Last official release
-- [Terraform aws provider](https://registry.terraform.io/providers/hashicorp/aws/6.74.0)
+- [Terraform aws provider](https://registry.terraform.io/providers/hashicorp/aws/6.75.0)
 - [Terraform Engine](https://terraform.io)
 
 If there are breaking changes (backward incompatible) in any of the above, the major version of this project will be bumped.

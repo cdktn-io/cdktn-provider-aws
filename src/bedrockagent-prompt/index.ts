@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,41 +13,41 @@ import * as cdktn from 'cdktn';
 
 export interface BedrockagentPromptConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#customer_encryption_key_arn BedrockagentPrompt#customer_encryption_key_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#customer_encryption_key_arn BedrockagentPrompt#customer_encryption_key_arn}
   */
   readonly customerEncryptionKeyArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#default_variant BedrockagentPrompt#default_variant}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#default_variant BedrockagentPrompt#default_variant}
   */
   readonly defaultVariant?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#description BedrockagentPrompt#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#description BedrockagentPrompt#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#name BedrockagentPrompt#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#name BedrockagentPrompt#name}
   */
   readonly name: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#region BedrockagentPrompt#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#region BedrockagentPrompt#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#tags BedrockagentPrompt#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#tags BedrockagentPrompt#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * variant block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#variant BedrockagentPrompt#variant}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#variant BedrockagentPrompt#variant}
   */
   readonly variant?: BedrockagentPromptVariant[] | cdktn.IResolvable;
 }
 export interface BedrockagentPromptVariantGenAiResourceAgent {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#agent_identifier BedrockagentPrompt#agent_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#agent_identifier BedrockagentPrompt#agent_identifier}
   */
   readonly agentIdentifier: string;
 }
@@ -162,7 +162,7 @@ export interface BedrockagentPromptVariantGenAiResource {
   /**
   * agent block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#agent BedrockagentPrompt#agent}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#agent BedrockagentPrompt#agent}
   */
   readonly agent?: BedrockagentPromptVariantGenAiResourceAgent[] | cdktn.IResolvable;
 }
@@ -278,19 +278,19 @@ export class BedrockagentPromptVariantGenAiResourceList extends cdktn.ComplexLis
 }
 export interface BedrockagentPromptVariantInferenceConfigurationText {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#max_tokens BedrockagentPrompt#max_tokens}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#max_tokens BedrockagentPrompt#max_tokens}
   */
   readonly maxTokens?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#stop_sequences BedrockagentPrompt#stop_sequences}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#stop_sequences BedrockagentPrompt#stop_sequences}
   */
   readonly stopSequences?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#temperature BedrockagentPrompt#temperature}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#temperature BedrockagentPrompt#temperature}
   */
   readonly temperature?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#top_p BedrockagentPrompt#top_p}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#top_p BedrockagentPrompt#top_p}
   */
   readonly topP?: number;
 }
@@ -495,7 +495,7 @@ export interface BedrockagentPromptVariantInferenceConfiguration {
   /**
   * text block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#text BedrockagentPrompt#text}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#text BedrockagentPrompt#text}
   */
   readonly text?: BedrockagentPromptVariantInferenceConfigurationText[] | cdktn.IResolvable;
 }
@@ -611,11 +611,11 @@ export class BedrockagentPromptVariantInferenceConfigurationList extends cdktn.C
 }
 export interface BedrockagentPromptVariantMetadata {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#key BedrockagentPrompt#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#key BedrockagentPrompt#key}
   */
   readonly key: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#value BedrockagentPrompt#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#value BedrockagentPrompt#value}
   */
   readonly value: string;
 }
@@ -754,7 +754,7 @@ export class BedrockagentPromptVariantMetadataList extends cdktn.ComplexList {
 }
 export interface BedrockagentPromptVariantTemplateConfigurationChatInputVariable {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#name BedrockagentPrompt#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#name BedrockagentPrompt#name}
   */
   readonly name: string;
 }
@@ -867,277 +867,47 @@ export class BedrockagentPromptVariantTemplateConfigurationChatInputVariableList
 }
 export interface BedrockagentPromptVariantTemplateConfigurationChatMessageContentCachePoint {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#type BedrockagentPrompt#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#type BedrockagentPrompt#type}
   */
   readonly type: string;
 }
 
 export function bedrockagentPromptVariantTemplateConfigurationChatMessageContentCachePointToTerraform(struct?: BedrockagentPromptVariantTemplateConfigurationChatMessageContentCachePoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return bedrockagentPromptVariantTemplateConfigurationTextCachePointToTerraform(struct);
 }
-
 
 export function bedrockagentPromptVariantTemplateConfigurationChatMessageContentCachePointToHclTerraform(struct?: BedrockagentPromptVariantTemplateConfigurationChatMessageContentCachePoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentPromptVariantTemplateConfigurationChatMessageContentCachePointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockagentPromptVariantTemplateConfigurationChatMessageContentCachePoint | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentPromptVariantTemplateConfigurationChatMessageContentCachePoint | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-    }
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class BedrockagentPromptVariantTemplateConfigurationChatMessageContentCachePointList extends cdktn.ComplexList {
-  public internalValue? : BedrockagentPromptVariantTemplateConfigurationChatMessageContentCachePoint[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockagentPromptVariantTemplateConfigurationChatMessageContentCachePointOutputReference {
-    return new BedrockagentPromptVariantTemplateConfigurationChatMessageContentCachePointOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockagentPromptVariantTemplateConfigurationTextCachePointToHclTerraform(struct);
 }
 export interface BedrockagentPromptVariantTemplateConfigurationChatMessageContent {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#text BedrockagentPrompt#text}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#text BedrockagentPrompt#text}
   */
   readonly text?: string;
   /**
   * cache_point block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#cache_point BedrockagentPrompt#cache_point}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#cache_point BedrockagentPrompt#cache_point}
   */
   readonly cachePoint?: BedrockagentPromptVariantTemplateConfigurationChatMessageContentCachePoint[] | cdktn.IResolvable;
 }
 
 export function bedrockagentPromptVariantTemplateConfigurationChatMessageContentToTerraform(struct?: BedrockagentPromptVariantTemplateConfigurationChatMessageContent | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    text: cdktn.stringToTerraform(struct!.text),
-    cache_point: cdktn.listMapper(bedrockagentPromptVariantTemplateConfigurationChatMessageContentCachePointToTerraform, true)(struct!.cachePoint),
-  }
+  return bedrockagentPromptVariantTemplateConfigurationChatSystemToTerraform(struct);
 }
-
 
 export function bedrockagentPromptVariantTemplateConfigurationChatMessageContentToHclTerraform(struct?: BedrockagentPromptVariantTemplateConfigurationChatMessageContent | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    text: {
-      value: cdktn.stringToHclTerraform(struct!.text),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    cache_point: {
-      value: cdktn.listMapperHcl(bedrockagentPromptVariantTemplateConfigurationChatMessageContentCachePointToHclTerraform, true)(struct!.cachePoint),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockagentPromptVariantTemplateConfigurationChatMessageContentCachePointList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentPromptVariantTemplateConfigurationChatMessageContentOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockagentPromptVariantTemplateConfigurationChatMessageContent | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._text !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.text = this._text;
-    }
-    if (this._cachePoint?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cachePoint = this._cachePoint?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentPromptVariantTemplateConfigurationChatMessageContent | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._text = undefined;
-      this._cachePoint.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._text = value.text;
-      this._cachePoint.internalValue = value.cachePoint;
-    }
-  }
-
-  // text - computed: false, optional: true, required: false
-  private _text?: string; 
-  public get text() {
-    return this.getStringAttribute('text');
-  }
-  public set text(value: string) {
-    this._text = value;
-  }
-  public resetText() {
-    this._text = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textInput() {
-    return this._text;
-  }
-
-  // cache_point - computed: false, optional: true, required: false
-  private _cachePoint = new BedrockagentPromptVariantTemplateConfigurationChatMessageContentCachePointList(this, "cache_point", false);
-  public get cachePoint() {
-    return this._cachePoint;
-  }
-  public putCachePoint(value: BedrockagentPromptVariantTemplateConfigurationChatMessageContentCachePoint[] | cdktn.IResolvable) {
-    this._cachePoint.internalValue = value;
-  }
-  public resetCachePoint() {
-    this._cachePoint.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cachePointInput() {
-    return this._cachePoint.internalValue;
-  }
-}
-
-export class BedrockagentPromptVariantTemplateConfigurationChatMessageContentList extends cdktn.ComplexList {
-  public internalValue? : BedrockagentPromptVariantTemplateConfigurationChatMessageContent[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockagentPromptVariantTemplateConfigurationChatMessageContentOutputReference {
-    return new BedrockagentPromptVariantTemplateConfigurationChatMessageContentOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockagentPromptVariantTemplateConfigurationChatSystemToHclTerraform(struct);
 }
 export interface BedrockagentPromptVariantTemplateConfigurationChatMessage {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#role BedrockagentPrompt#role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#role BedrockagentPrompt#role}
   */
   readonly role: string;
   /**
   * content block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#content BedrockagentPrompt#content}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#content BedrockagentPrompt#content}
   */
   readonly content?: BedrockagentPromptVariantTemplateConfigurationChatMessageContent[] | cdktn.IResolvable;
 }
@@ -1149,7 +919,7 @@ export function bedrockagentPromptVariantTemplateConfigurationChatMessageToTerra
   }
   return {
     role: cdktn.stringToTerraform(struct!.role),
-    content: cdktn.listMapper(bedrockagentPromptVariantTemplateConfigurationChatMessageContentToTerraform, true)(struct!.content),
+    content: cdktn.listMapper(bedrockagentPromptVariantTemplateConfigurationChatSystemToTerraform, true)(struct!.content),
   }
 }
 
@@ -1167,10 +937,10 @@ export function bedrockagentPromptVariantTemplateConfigurationChatMessageToHclTe
       storageClassType: "string",
     },
     content: {
-      value: cdktn.listMapperHcl(bedrockagentPromptVariantTemplateConfigurationChatMessageContentToHclTerraform, true)(struct!.content),
+      value: cdktn.listMapperHcl(bedrockagentPromptVariantTemplateConfigurationChatSystemToHclTerraform, true)(struct!.content),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockagentPromptVariantTemplateConfigurationChatMessageContentList",
+      storageClassType: "BedrockagentPromptVariantTemplateConfigurationChatSystemList",
     },
   };
 
@@ -1242,7 +1012,7 @@ export class BedrockagentPromptVariantTemplateConfigurationChatMessageOutputRefe
   }
 
   // content - computed: false, optional: true, required: false
-  private _content = new BedrockagentPromptVariantTemplateConfigurationChatMessageContentList(this, "content", false);
+  private _content = new BedrockagentPromptVariantTemplateConfigurationChatSystemList(this, "content", false);
   public get content() {
     return this._content;
   }
@@ -1253,7 +1023,7 @@ export class BedrockagentPromptVariantTemplateConfigurationChatMessageOutputRefe
     this._content.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get contentInput() {
+  public get contentInput(): BedrockagentPromptVariantTemplateConfigurationChatMessageContent[] | cdktn.IResolvable | undefined {
     return this._content.internalValue;
   }
 }
@@ -1279,126 +1049,27 @@ export class BedrockagentPromptVariantTemplateConfigurationChatMessageList exten
 }
 export interface BedrockagentPromptVariantTemplateConfigurationChatSystemCachePoint {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#type BedrockagentPrompt#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#type BedrockagentPrompt#type}
   */
   readonly type: string;
 }
 
 export function bedrockagentPromptVariantTemplateConfigurationChatSystemCachePointToTerraform(struct?: BedrockagentPromptVariantTemplateConfigurationChatSystemCachePoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return bedrockagentPromptVariantTemplateConfigurationTextCachePointToTerraform(struct);
 }
-
 
 export function bedrockagentPromptVariantTemplateConfigurationChatSystemCachePointToHclTerraform(struct?: BedrockagentPromptVariantTemplateConfigurationChatSystemCachePoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentPromptVariantTemplateConfigurationChatSystemCachePointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockagentPromptVariantTemplateConfigurationChatSystemCachePoint | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentPromptVariantTemplateConfigurationChatSystemCachePoint | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-    }
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class BedrockagentPromptVariantTemplateConfigurationChatSystemCachePointList extends cdktn.ComplexList {
-  public internalValue? : BedrockagentPromptVariantTemplateConfigurationChatSystemCachePoint[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockagentPromptVariantTemplateConfigurationChatSystemCachePointOutputReference {
-    return new BedrockagentPromptVariantTemplateConfigurationChatSystemCachePointOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockagentPromptVariantTemplateConfigurationTextCachePointToHclTerraform(struct);
 }
 export interface BedrockagentPromptVariantTemplateConfigurationChatSystem {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#text BedrockagentPrompt#text}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#text BedrockagentPrompt#text}
   */
   readonly text?: string;
   /**
   * cache_point block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#cache_point BedrockagentPrompt#cache_point}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#cache_point BedrockagentPrompt#cache_point}
   */
   readonly cachePoint?: BedrockagentPromptVariantTemplateConfigurationChatSystemCachePoint[] | cdktn.IResolvable;
 }
@@ -1410,7 +1081,7 @@ export function bedrockagentPromptVariantTemplateConfigurationChatSystemToTerraf
   }
   return {
     text: cdktn.stringToTerraform(struct!.text),
-    cache_point: cdktn.listMapper(bedrockagentPromptVariantTemplateConfigurationChatSystemCachePointToTerraform, true)(struct!.cachePoint),
+    cache_point: cdktn.listMapper(bedrockagentPromptVariantTemplateConfigurationTextCachePointToTerraform, true)(struct!.cachePoint),
   }
 }
 
@@ -1428,10 +1099,10 @@ export function bedrockagentPromptVariantTemplateConfigurationChatSystemToHclTer
       storageClassType: "string",
     },
     cache_point: {
-      value: cdktn.listMapperHcl(bedrockagentPromptVariantTemplateConfigurationChatSystemCachePointToHclTerraform, true)(struct!.cachePoint),
+      value: cdktn.listMapperHcl(bedrockagentPromptVariantTemplateConfigurationTextCachePointToHclTerraform, true)(struct!.cachePoint),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockagentPromptVariantTemplateConfigurationChatSystemCachePointList",
+      storageClassType: "BedrockagentPromptVariantTemplateConfigurationTextCachePointList",
     },
   };
 
@@ -1506,7 +1177,7 @@ export class BedrockagentPromptVariantTemplateConfigurationChatSystemOutputRefer
   }
 
   // cache_point - computed: false, optional: true, required: false
-  private _cachePoint = new BedrockagentPromptVariantTemplateConfigurationChatSystemCachePointList(this, "cache_point", false);
+  private _cachePoint = new BedrockagentPromptVariantTemplateConfigurationTextCachePointList(this, "cache_point", false);
   public get cachePoint() {
     return this._cachePoint;
   }
@@ -1517,7 +1188,7 @@ export class BedrockagentPromptVariantTemplateConfigurationChatSystemOutputRefer
     this._cachePoint.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get cachePointInput() {
+  public get cachePointInput(): BedrockagentPromptVariantTemplateConfigurationChatSystemCachePoint[] | cdktn.IResolvable | undefined {
     return this._cachePoint.internalValue;
   }
 }
@@ -1543,120 +1214,21 @@ export class BedrockagentPromptVariantTemplateConfigurationChatSystemList extend
 }
 export interface BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolCachePoint {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#type BedrockagentPrompt#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#type BedrockagentPrompt#type}
   */
   readonly type: string;
 }
 
 export function bedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolCachePointToTerraform(struct?: BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolCachePoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return bedrockagentPromptVariantTemplateConfigurationTextCachePointToTerraform(struct);
 }
-
 
 export function bedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolCachePointToHclTerraform(struct?: BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolCachePoint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolCachePointOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolCachePoint | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolCachePoint | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-    }
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolCachePointList extends cdktn.ComplexList {
-  public internalValue? : BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolCachePoint[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolCachePointOutputReference {
-    return new BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolCachePointOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockagentPromptVariantTemplateConfigurationTextCachePointToHclTerraform(struct);
 }
 export interface BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolToolSpecInputSchema {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#json BedrockagentPrompt#json}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#json BedrockagentPrompt#json}
   */
   readonly json?: string;
 }
@@ -1772,17 +1344,17 @@ export class BedrockagentPromptVariantTemplateConfigurationChatToolConfiguration
 }
 export interface BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolToolSpec {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#description BedrockagentPrompt#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#description BedrockagentPrompt#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#name BedrockagentPrompt#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#name BedrockagentPrompt#name}
   */
   readonly name: string;
   /**
   * input_schema block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#input_schema BedrockagentPrompt#input_schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#input_schema BedrockagentPrompt#input_schema}
   */
   readonly inputSchema?: BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolToolSpecInputSchema[] | cdktn.IResolvable;
 }
@@ -1955,13 +1527,13 @@ export interface BedrockagentPromptVariantTemplateConfigurationChatToolConfigura
   /**
   * cache_point block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#cache_point BedrockagentPrompt#cache_point}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#cache_point BedrockagentPrompt#cache_point}
   */
   readonly cachePoint?: BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolCachePoint[] | cdktn.IResolvable;
   /**
   * tool_spec block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#tool_spec BedrockagentPrompt#tool_spec}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#tool_spec BedrockagentPrompt#tool_spec}
   */
   readonly toolSpec?: BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolToolSpec[] | cdktn.IResolvable;
 }
@@ -1972,7 +1544,7 @@ export function bedrockagentPromptVariantTemplateConfigurationChatToolConfigurat
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    cache_point: cdktn.listMapper(bedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolCachePointToTerraform, true)(struct!.cachePoint),
+    cache_point: cdktn.listMapper(bedrockagentPromptVariantTemplateConfigurationTextCachePointToTerraform, true)(struct!.cachePoint),
     tool_spec: cdktn.listMapper(bedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolToolSpecToTerraform, true)(struct!.toolSpec),
   }
 }
@@ -1985,10 +1557,10 @@ export function bedrockagentPromptVariantTemplateConfigurationChatToolConfigurat
   }
   const attrs = {
     cache_point: {
-      value: cdktn.listMapperHcl(bedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolCachePointToHclTerraform, true)(struct!.cachePoint),
+      value: cdktn.listMapperHcl(bedrockagentPromptVariantTemplateConfigurationTextCachePointToHclTerraform, true)(struct!.cachePoint),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolCachePointList",
+      storageClassType: "BedrockagentPromptVariantTemplateConfigurationTextCachePointList",
     },
     tool_spec: {
       value: cdktn.listMapperHcl(bedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolToolSpecToHclTerraform, true)(struct!.toolSpec),
@@ -2053,7 +1625,7 @@ export class BedrockagentPromptVariantTemplateConfigurationChatToolConfiguration
   }
 
   // cache_point - computed: false, optional: true, required: false
-  private _cachePoint = new BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolCachePointList(this, "cache_point", false);
+  private _cachePoint = new BedrockagentPromptVariantTemplateConfigurationTextCachePointList(this, "cache_point", false);
   public get cachePoint() {
     return this._cachePoint;
   }
@@ -2064,7 +1636,7 @@ export class BedrockagentPromptVariantTemplateConfigurationChatToolConfiguration
     this._cachePoint.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get cachePointInput() {
+  public get cachePointInput(): BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolCachePoint[] | cdktn.IResolvable | undefined {
     return this._cachePoint.internalValue;
   }
 
@@ -2189,213 +1761,43 @@ export interface BedrockagentPromptVariantTemplateConfigurationChatToolConfigura
 }
 
 export function bedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAutoToTerraform(struct?: BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAuto | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return bedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAnyToTerraform(struct);
 }
-
 
 export function bedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAutoToHclTerraform(struct?: BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAuto | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAutoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAuto | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAuto | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-}
-
-export class BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAutoList extends cdktn.ComplexList {
-  public internalValue? : BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAuto[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAutoOutputReference {
-    return new BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAutoOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAnyToHclTerraform(struct);
 }
 export interface BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceTool {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#name BedrockagentPrompt#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#name BedrockagentPrompt#name}
   */
   readonly name: string;
 }
 
 export function bedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceToolToTerraform(struct?: BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceTool | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return bedrockagentPromptVariantTemplateConfigurationChatInputVariableToTerraform(struct);
 }
-
 
 export function bedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceToolToHclTerraform(struct?: BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceTool | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceToolOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceTool | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceTool | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-}
-
-export class BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceToolList extends cdktn.ComplexList {
-  public internalValue? : BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceTool[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceToolOutputReference {
-    return new BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceToolOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockagentPromptVariantTemplateConfigurationChatInputVariableToHclTerraform(struct);
 }
 export interface BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoice {
   /**
   * any block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#any BedrockagentPrompt#any}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#any BedrockagentPrompt#any}
   */
   readonly any?: BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAny[] | cdktn.IResolvable;
   /**
   * auto block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#auto BedrockagentPrompt#auto}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#auto BedrockagentPrompt#auto}
   */
   readonly auto?: BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAuto[] | cdktn.IResolvable;
   /**
   * tool block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#tool BedrockagentPrompt#tool}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#tool BedrockagentPrompt#tool}
   */
   readonly tool?: BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceTool[] | cdktn.IResolvable;
 }
@@ -2407,8 +1809,8 @@ export function bedrockagentPromptVariantTemplateConfigurationChatToolConfigurat
   }
   return {
     any: cdktn.listMapper(bedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAnyToTerraform, true)(struct!.any),
-    auto: cdktn.listMapper(bedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAutoToTerraform, true)(struct!.auto),
-    tool: cdktn.listMapper(bedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceToolToTerraform, true)(struct!.tool),
+    auto: cdktn.listMapper(bedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAnyToTerraform, true)(struct!.auto),
+    tool: cdktn.listMapper(bedrockagentPromptVariantTemplateConfigurationChatInputVariableToTerraform, true)(struct!.tool),
   }
 }
 
@@ -2426,16 +1828,16 @@ export function bedrockagentPromptVariantTemplateConfigurationChatToolConfigurat
       storageClassType: "BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAnyList",
     },
     auto: {
-      value: cdktn.listMapperHcl(bedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAutoToHclTerraform, true)(struct!.auto),
+      value: cdktn.listMapperHcl(bedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAnyToHclTerraform, true)(struct!.auto),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAutoList",
+      storageClassType: "BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAnyList",
     },
     tool: {
-      value: cdktn.listMapperHcl(bedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceToolToHclTerraform, true)(struct!.tool),
+      value: cdktn.listMapperHcl(bedrockagentPromptVariantTemplateConfigurationChatInputVariableToHclTerraform, true)(struct!.tool),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceToolList",
+      storageClassType: "BedrockagentPromptVariantTemplateConfigurationChatInputVariableList",
     },
   };
 
@@ -2516,7 +1918,7 @@ export class BedrockagentPromptVariantTemplateConfigurationChatToolConfiguration
   }
 
   // auto - computed: false, optional: true, required: false
-  private _auto = new BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAutoList(this, "auto", false);
+  private _auto = new BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAnyList(this, "auto", false);
   public get auto() {
     return this._auto;
   }
@@ -2527,12 +1929,12 @@ export class BedrockagentPromptVariantTemplateConfigurationChatToolConfiguration
     this._auto.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get autoInput() {
+  public get autoInput(): BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceAuto[] | cdktn.IResolvable | undefined {
     return this._auto.internalValue;
   }
 
   // tool - computed: false, optional: true, required: false
-  private _tool = new BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceToolList(this, "tool", false);
+  private _tool = new BedrockagentPromptVariantTemplateConfigurationChatInputVariableList(this, "tool", false);
   public get tool() {
     return this._tool;
   }
@@ -2543,7 +1945,7 @@ export class BedrockagentPromptVariantTemplateConfigurationChatToolConfiguration
     this._tool.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get toolInput() {
+  public get toolInput(): BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoiceTool[] | cdktn.IResolvable | undefined {
     return this._tool.internalValue;
   }
 }
@@ -2571,13 +1973,13 @@ export interface BedrockagentPromptVariantTemplateConfigurationChatToolConfigura
   /**
   * tool block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#tool BedrockagentPrompt#tool}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#tool BedrockagentPrompt#tool}
   */
   readonly tool?: BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationTool[] | cdktn.IResolvable;
   /**
   * tool_choice block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#tool_choice BedrockagentPrompt#tool_choice}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#tool_choice BedrockagentPrompt#tool_choice}
   */
   readonly toolChoice?: BedrockagentPromptVariantTemplateConfigurationChatToolConfigurationToolChoice[] | cdktn.IResolvable;
 }
@@ -2724,25 +2126,25 @@ export interface BedrockagentPromptVariantTemplateConfigurationChat {
   /**
   * input_variable block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#input_variable BedrockagentPrompt#input_variable}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#input_variable BedrockagentPrompt#input_variable}
   */
   readonly inputVariable?: BedrockagentPromptVariantTemplateConfigurationChatInputVariable[] | cdktn.IResolvable;
   /**
   * message block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#message BedrockagentPrompt#message}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#message BedrockagentPrompt#message}
   */
   readonly message?: BedrockagentPromptVariantTemplateConfigurationChatMessage[] | cdktn.IResolvable;
   /**
   * system block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#system BedrockagentPrompt#system}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#system BedrockagentPrompt#system}
   */
   readonly systemAttribute?: BedrockagentPromptVariantTemplateConfigurationChatSystem[] | cdktn.IResolvable;
   /**
   * tool_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#tool_configuration BedrockagentPrompt#tool_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#tool_configuration BedrockagentPrompt#tool_configuration}
   */
   readonly toolConfiguration?: BedrockagentPromptVariantTemplateConfigurationChatToolConfiguration[] | cdktn.IResolvable;
 }
@@ -2945,7 +2347,7 @@ export class BedrockagentPromptVariantTemplateConfigurationChatList extends cdkt
 }
 export interface BedrockagentPromptVariantTemplateConfigurationTextCachePoint {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#type BedrockagentPrompt#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#type BedrockagentPrompt#type}
   */
   readonly type: string;
 }
@@ -3058,132 +2460,33 @@ export class BedrockagentPromptVariantTemplateConfigurationTextCachePointList ex
 }
 export interface BedrockagentPromptVariantTemplateConfigurationTextInputVariable {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#name BedrockagentPrompt#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#name BedrockagentPrompt#name}
   */
   readonly name: string;
 }
 
 export function bedrockagentPromptVariantTemplateConfigurationTextInputVariableToTerraform(struct?: BedrockagentPromptVariantTemplateConfigurationTextInputVariable | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return bedrockagentPromptVariantTemplateConfigurationChatInputVariableToTerraform(struct);
 }
-
 
 export function bedrockagentPromptVariantTemplateConfigurationTextInputVariableToHclTerraform(struct?: BedrockagentPromptVariantTemplateConfigurationTextInputVariable | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockagentPromptVariantTemplateConfigurationTextInputVariableOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockagentPromptVariantTemplateConfigurationTextInputVariable | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockagentPromptVariantTemplateConfigurationTextInputVariable | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-}
-
-export class BedrockagentPromptVariantTemplateConfigurationTextInputVariableList extends cdktn.ComplexList {
-  public internalValue? : BedrockagentPromptVariantTemplateConfigurationTextInputVariable[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockagentPromptVariantTemplateConfigurationTextInputVariableOutputReference {
-    return new BedrockagentPromptVariantTemplateConfigurationTextInputVariableOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockagentPromptVariantTemplateConfigurationChatInputVariableToHclTerraform(struct);
 }
 export interface BedrockagentPromptVariantTemplateConfigurationText {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#text BedrockagentPrompt#text}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#text BedrockagentPrompt#text}
   */
   readonly text: string;
   /**
   * cache_point block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#cache_point BedrockagentPrompt#cache_point}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#cache_point BedrockagentPrompt#cache_point}
   */
   readonly cachePoint?: BedrockagentPromptVariantTemplateConfigurationTextCachePoint[] | cdktn.IResolvable;
   /**
   * input_variable block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#input_variable BedrockagentPrompt#input_variable}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#input_variable BedrockagentPrompt#input_variable}
   */
   readonly inputVariable?: BedrockagentPromptVariantTemplateConfigurationTextInputVariable[] | cdktn.IResolvable;
 }
@@ -3196,7 +2499,7 @@ export function bedrockagentPromptVariantTemplateConfigurationTextToTerraform(st
   return {
     text: cdktn.stringToTerraform(struct!.text),
     cache_point: cdktn.listMapper(bedrockagentPromptVariantTemplateConfigurationTextCachePointToTerraform, true)(struct!.cachePoint),
-    input_variable: cdktn.listMapper(bedrockagentPromptVariantTemplateConfigurationTextInputVariableToTerraform, true)(struct!.inputVariable),
+    input_variable: cdktn.listMapper(bedrockagentPromptVariantTemplateConfigurationChatInputVariableToTerraform, true)(struct!.inputVariable),
   }
 }
 
@@ -3220,10 +2523,10 @@ export function bedrockagentPromptVariantTemplateConfigurationTextToHclTerraform
       storageClassType: "BedrockagentPromptVariantTemplateConfigurationTextCachePointList",
     },
     input_variable: {
-      value: cdktn.listMapperHcl(bedrockagentPromptVariantTemplateConfigurationTextInputVariableToHclTerraform, true)(struct!.inputVariable),
+      value: cdktn.listMapperHcl(bedrockagentPromptVariantTemplateConfigurationChatInputVariableToHclTerraform, true)(struct!.inputVariable),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockagentPromptVariantTemplateConfigurationTextInputVariableList",
+      storageClassType: "BedrockagentPromptVariantTemplateConfigurationChatInputVariableList",
     },
   };
 
@@ -3317,7 +2620,7 @@ export class BedrockagentPromptVariantTemplateConfigurationTextOutputReference e
   }
 
   // input_variable - computed: false, optional: true, required: false
-  private _inputVariable = new BedrockagentPromptVariantTemplateConfigurationTextInputVariableList(this, "input_variable", false);
+  private _inputVariable = new BedrockagentPromptVariantTemplateConfigurationChatInputVariableList(this, "input_variable", false);
   public get inputVariable() {
     return this._inputVariable;
   }
@@ -3328,7 +2631,7 @@ export class BedrockagentPromptVariantTemplateConfigurationTextOutputReference e
     this._inputVariable.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get inputVariableInput() {
+  public get inputVariableInput(): BedrockagentPromptVariantTemplateConfigurationTextInputVariable[] | cdktn.IResolvable | undefined {
     return this._inputVariable.internalValue;
   }
 }
@@ -3356,13 +2659,13 @@ export interface BedrockagentPromptVariantTemplateConfiguration {
   /**
   * chat block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#chat BedrockagentPrompt#chat}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#chat BedrockagentPrompt#chat}
   */
   readonly chat?: BedrockagentPromptVariantTemplateConfigurationChat[] | cdktn.IResolvable;
   /**
   * text block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#text BedrockagentPrompt#text}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#text BedrockagentPrompt#text}
   */
   readonly text?: BedrockagentPromptVariantTemplateConfigurationText[] | cdktn.IResolvable;
 }
@@ -3507,43 +2810,43 @@ export class BedrockagentPromptVariantTemplateConfigurationList extends cdktn.Co
 }
 export interface BedrockagentPromptVariant {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#additional_model_request_fields BedrockagentPrompt#additional_model_request_fields}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#additional_model_request_fields BedrockagentPrompt#additional_model_request_fields}
   */
   readonly additionalModelRequestFields?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#model_id BedrockagentPrompt#model_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#model_id BedrockagentPrompt#model_id}
   */
   readonly modelId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#name BedrockagentPrompt#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#name BedrockagentPrompt#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#template_type BedrockagentPrompt#template_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#template_type BedrockagentPrompt#template_type}
   */
   readonly templateType: string;
   /**
   * gen_ai_resource block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#gen_ai_resource BedrockagentPrompt#gen_ai_resource}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#gen_ai_resource BedrockagentPrompt#gen_ai_resource}
   */
   readonly genAiResource?: BedrockagentPromptVariantGenAiResource[] | cdktn.IResolvable;
   /**
   * inference_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#inference_configuration BedrockagentPrompt#inference_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#inference_configuration BedrockagentPrompt#inference_configuration}
   */
   readonly inferenceConfiguration?: BedrockagentPromptVariantInferenceConfiguration[] | cdktn.IResolvable;
   /**
   * metadata block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#metadata BedrockagentPrompt#metadata}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#metadata BedrockagentPrompt#metadata}
   */
   readonly metadata?: BedrockagentPromptVariantMetadata[] | cdktn.IResolvable;
   /**
   * template_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#template_configuration BedrockagentPrompt#template_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#template_configuration BedrockagentPrompt#template_configuration}
   */
   readonly templateConfiguration?: BedrockagentPromptVariantTemplateConfiguration[] | cdktn.IResolvable;
 }
@@ -3856,7 +3159,7 @@ export class BedrockagentPromptVariantList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt aws_bedrockagent_prompt}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt aws_bedrockagent_prompt}
 */
 export class BedrockagentPrompt extends cdktn.TerraformResource {
 
@@ -3872,7 +3175,7 @@ export class BedrockagentPrompt extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a BedrockagentPrompt resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the BedrockagentPrompt to import
-  * @param importFromId The id of the existing BedrockagentPrompt that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing BedrockagentPrompt that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the BedrockagentPrompt to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -3884,7 +3187,7 @@ export class BedrockagentPrompt extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockagent_prompt aws_bedrockagent_prompt} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockagent_prompt aws_bedrockagent_prompt} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -3895,7 +3198,7 @@ export class BedrockagentPrompt extends cdktn.TerraformResource {
       terraformResourceType: 'aws_bedrockagent_prompt',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

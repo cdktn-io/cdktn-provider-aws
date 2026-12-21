@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,108 +13,108 @@ import * as cdktn from 'cdktn';
 
 export interface Wafv2WebAclConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#description Wafv2WebAcl#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#description Wafv2WebAcl#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#id Wafv2WebAcl#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#id Wafv2WebAcl#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#name Wafv2WebAcl#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#name Wafv2WebAcl#name}
   */
   readonly name?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#name_prefix Wafv2WebAcl#name_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#name_prefix Wafv2WebAcl#name_prefix}
   */
   readonly namePrefix?: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#region Wafv2WebAcl#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#region Wafv2WebAcl#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#rule_json Wafv2WebAcl#rule_json}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#rule_json Wafv2WebAcl#rule_json}
   */
   readonly ruleJson?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#scope Wafv2WebAcl#scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#scope Wafv2WebAcl#scope}
   */
   readonly scope: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#tags Wafv2WebAcl#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#tags Wafv2WebAcl#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#tags_all Wafv2WebAcl#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#tags_all Wafv2WebAcl#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#token_domains Wafv2WebAcl#token_domains}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#token_domains Wafv2WebAcl#token_domains}
   */
   readonly tokenDomains?: string[];
   /**
   * association_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#association_config Wafv2WebAcl#association_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#association_config Wafv2WebAcl#association_config}
   */
   readonly associationConfig?: Wafv2WebAclAssociationConfig;
   /**
   * captcha_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#captcha_config Wafv2WebAcl#captcha_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#captcha_config Wafv2WebAcl#captcha_config}
   */
   readonly captchaConfig?: Wafv2WebAclCaptchaConfig;
   /**
   * challenge_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#challenge_config Wafv2WebAcl#challenge_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#challenge_config Wafv2WebAcl#challenge_config}
   */
   readonly challengeConfig?: Wafv2WebAclChallengeConfig;
   /**
   * custom_response_body block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#custom_response_body Wafv2WebAcl#custom_response_body}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#custom_response_body Wafv2WebAcl#custom_response_body}
   */
   readonly customResponseBody?: Wafv2WebAclCustomResponseBody[] | cdktn.IResolvable;
   /**
   * data_protection_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#data_protection_config Wafv2WebAcl#data_protection_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#data_protection_config Wafv2WebAcl#data_protection_config}
   */
   readonly dataProtectionConfig?: Wafv2WebAclDataProtectionConfig;
   /**
   * default_action block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#default_action Wafv2WebAcl#default_action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#default_action Wafv2WebAcl#default_action}
   */
   readonly defaultAction: Wafv2WebAclDefaultAction;
   /**
   * monetization_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#monetization_config Wafv2WebAcl#monetization_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#monetization_config Wafv2WebAcl#monetization_config}
   */
   readonly monetizationConfig?: Wafv2WebAclMonetizationConfig;
   /**
   * rule block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#rule Wafv2WebAcl#rule}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#rule Wafv2WebAcl#rule}
   */
   readonly rule?: Wafv2WebAclRule[] | cdktn.IResolvable;
   /**
   * visibility_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#visibility_config Wafv2WebAcl#visibility_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#visibility_config Wafv2WebAcl#visibility_config}
   */
   readonly visibilityConfig: Wafv2WebAclVisibilityConfig;
 }
 export interface Wafv2WebAclAssociationConfigRequestBodyApiGateway {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#default_size_inspection_limit Wafv2WebAcl#default_size_inspection_limit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#default_size_inspection_limit Wafv2WebAcl#default_size_inspection_limit}
   */
   readonly defaultSizeInspectionLimit: string;
 }
@@ -195,357 +195,89 @@ export class Wafv2WebAclAssociationConfigRequestBodyApiGatewayOutputReference ex
 }
 export interface Wafv2WebAclAssociationConfigRequestBodyAppRunnerService {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#default_size_inspection_limit Wafv2WebAcl#default_size_inspection_limit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#default_size_inspection_limit Wafv2WebAcl#default_size_inspection_limit}
   */
   readonly defaultSizeInspectionLimit: string;
 }
 
-export function wafv2WebAclAssociationConfigRequestBodyAppRunnerServiceToTerraform(struct?: Wafv2WebAclAssociationConfigRequestBodyAppRunnerServiceOutputReference | Wafv2WebAclAssociationConfigRequestBodyAppRunnerService): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default_size_inspection_limit: cdktn.stringToTerraform(struct!.defaultSizeInspectionLimit),
-  }
+export function wafv2WebAclAssociationConfigRequestBodyAppRunnerServiceToTerraform(struct?: Wafv2WebAclAssociationConfigRequestBodyApiGatewayOutputReference | Wafv2WebAclAssociationConfigRequestBodyAppRunnerService): any {
+  return wafv2WebAclAssociationConfigRequestBodyApiGatewayToTerraform(struct);
 }
 
-
-export function wafv2WebAclAssociationConfigRequestBodyAppRunnerServiceToHclTerraform(struct?: Wafv2WebAclAssociationConfigRequestBodyAppRunnerServiceOutputReference | Wafv2WebAclAssociationConfigRequestBodyAppRunnerService): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default_size_inspection_limit: {
-      value: cdktn.stringToHclTerraform(struct!.defaultSizeInspectionLimit),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclAssociationConfigRequestBodyAppRunnerServiceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclAssociationConfigRequestBodyAppRunnerService | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._defaultSizeInspectionLimit !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultSizeInspectionLimit = this._defaultSizeInspectionLimit;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclAssociationConfigRequestBodyAppRunnerService | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._defaultSizeInspectionLimit = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._defaultSizeInspectionLimit = value.defaultSizeInspectionLimit;
-    }
-  }
-
-  // default_size_inspection_limit - computed: false, optional: false, required: true
-  private _defaultSizeInspectionLimit?: string; 
-  public get defaultSizeInspectionLimit() {
-    return this.getStringAttribute('default_size_inspection_limit');
-  }
-  public set defaultSizeInspectionLimit(value: string) {
-    this._defaultSizeInspectionLimit = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultSizeInspectionLimitInput() {
-    return this._defaultSizeInspectionLimit;
-  }
+export function wafv2WebAclAssociationConfigRequestBodyAppRunnerServiceToHclTerraform(struct?: Wafv2WebAclAssociationConfigRequestBodyApiGatewayOutputReference | Wafv2WebAclAssociationConfigRequestBodyAppRunnerService): any {
+  return wafv2WebAclAssociationConfigRequestBodyApiGatewayToHclTerraform(struct);
 }
 export interface Wafv2WebAclAssociationConfigRequestBodyCloudfront {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#default_size_inspection_limit Wafv2WebAcl#default_size_inspection_limit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#default_size_inspection_limit Wafv2WebAcl#default_size_inspection_limit}
   */
   readonly defaultSizeInspectionLimit: string;
 }
 
-export function wafv2WebAclAssociationConfigRequestBodyCloudfrontToTerraform(struct?: Wafv2WebAclAssociationConfigRequestBodyCloudfrontOutputReference | Wafv2WebAclAssociationConfigRequestBodyCloudfront): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default_size_inspection_limit: cdktn.stringToTerraform(struct!.defaultSizeInspectionLimit),
-  }
+export function wafv2WebAclAssociationConfigRequestBodyCloudfrontToTerraform(struct?: Wafv2WebAclAssociationConfigRequestBodyApiGatewayOutputReference | Wafv2WebAclAssociationConfigRequestBodyCloudfront): any {
+  return wafv2WebAclAssociationConfigRequestBodyApiGatewayToTerraform(struct);
 }
 
-
-export function wafv2WebAclAssociationConfigRequestBodyCloudfrontToHclTerraform(struct?: Wafv2WebAclAssociationConfigRequestBodyCloudfrontOutputReference | Wafv2WebAclAssociationConfigRequestBodyCloudfront): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default_size_inspection_limit: {
-      value: cdktn.stringToHclTerraform(struct!.defaultSizeInspectionLimit),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclAssociationConfigRequestBodyCloudfrontOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclAssociationConfigRequestBodyCloudfront | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._defaultSizeInspectionLimit !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultSizeInspectionLimit = this._defaultSizeInspectionLimit;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclAssociationConfigRequestBodyCloudfront | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._defaultSizeInspectionLimit = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._defaultSizeInspectionLimit = value.defaultSizeInspectionLimit;
-    }
-  }
-
-  // default_size_inspection_limit - computed: false, optional: false, required: true
-  private _defaultSizeInspectionLimit?: string; 
-  public get defaultSizeInspectionLimit() {
-    return this.getStringAttribute('default_size_inspection_limit');
-  }
-  public set defaultSizeInspectionLimit(value: string) {
-    this._defaultSizeInspectionLimit = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultSizeInspectionLimitInput() {
-    return this._defaultSizeInspectionLimit;
-  }
+export function wafv2WebAclAssociationConfigRequestBodyCloudfrontToHclTerraform(struct?: Wafv2WebAclAssociationConfigRequestBodyApiGatewayOutputReference | Wafv2WebAclAssociationConfigRequestBodyCloudfront): any {
+  return wafv2WebAclAssociationConfigRequestBodyApiGatewayToHclTerraform(struct);
 }
 export interface Wafv2WebAclAssociationConfigRequestBodyCognitoUserPool {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#default_size_inspection_limit Wafv2WebAcl#default_size_inspection_limit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#default_size_inspection_limit Wafv2WebAcl#default_size_inspection_limit}
   */
   readonly defaultSizeInspectionLimit: string;
 }
 
-export function wafv2WebAclAssociationConfigRequestBodyCognitoUserPoolToTerraform(struct?: Wafv2WebAclAssociationConfigRequestBodyCognitoUserPoolOutputReference | Wafv2WebAclAssociationConfigRequestBodyCognitoUserPool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default_size_inspection_limit: cdktn.stringToTerraform(struct!.defaultSizeInspectionLimit),
-  }
+export function wafv2WebAclAssociationConfigRequestBodyCognitoUserPoolToTerraform(struct?: Wafv2WebAclAssociationConfigRequestBodyApiGatewayOutputReference | Wafv2WebAclAssociationConfigRequestBodyCognitoUserPool): any {
+  return wafv2WebAclAssociationConfigRequestBodyApiGatewayToTerraform(struct);
 }
 
-
-export function wafv2WebAclAssociationConfigRequestBodyCognitoUserPoolToHclTerraform(struct?: Wafv2WebAclAssociationConfigRequestBodyCognitoUserPoolOutputReference | Wafv2WebAclAssociationConfigRequestBodyCognitoUserPool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default_size_inspection_limit: {
-      value: cdktn.stringToHclTerraform(struct!.defaultSizeInspectionLimit),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclAssociationConfigRequestBodyCognitoUserPoolOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclAssociationConfigRequestBodyCognitoUserPool | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._defaultSizeInspectionLimit !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultSizeInspectionLimit = this._defaultSizeInspectionLimit;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclAssociationConfigRequestBodyCognitoUserPool | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._defaultSizeInspectionLimit = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._defaultSizeInspectionLimit = value.defaultSizeInspectionLimit;
-    }
-  }
-
-  // default_size_inspection_limit - computed: false, optional: false, required: true
-  private _defaultSizeInspectionLimit?: string; 
-  public get defaultSizeInspectionLimit() {
-    return this.getStringAttribute('default_size_inspection_limit');
-  }
-  public set defaultSizeInspectionLimit(value: string) {
-    this._defaultSizeInspectionLimit = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultSizeInspectionLimitInput() {
-    return this._defaultSizeInspectionLimit;
-  }
+export function wafv2WebAclAssociationConfigRequestBodyCognitoUserPoolToHclTerraform(struct?: Wafv2WebAclAssociationConfigRequestBodyApiGatewayOutputReference | Wafv2WebAclAssociationConfigRequestBodyCognitoUserPool): any {
+  return wafv2WebAclAssociationConfigRequestBodyApiGatewayToHclTerraform(struct);
 }
 export interface Wafv2WebAclAssociationConfigRequestBodyVerifiedAccessInstance {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#default_size_inspection_limit Wafv2WebAcl#default_size_inspection_limit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#default_size_inspection_limit Wafv2WebAcl#default_size_inspection_limit}
   */
   readonly defaultSizeInspectionLimit: string;
 }
 
-export function wafv2WebAclAssociationConfigRequestBodyVerifiedAccessInstanceToTerraform(struct?: Wafv2WebAclAssociationConfigRequestBodyVerifiedAccessInstanceOutputReference | Wafv2WebAclAssociationConfigRequestBodyVerifiedAccessInstance): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default_size_inspection_limit: cdktn.stringToTerraform(struct!.defaultSizeInspectionLimit),
-  }
+export function wafv2WebAclAssociationConfigRequestBodyVerifiedAccessInstanceToTerraform(struct?: Wafv2WebAclAssociationConfigRequestBodyApiGatewayOutputReference | Wafv2WebAclAssociationConfigRequestBodyVerifiedAccessInstance): any {
+  return wafv2WebAclAssociationConfigRequestBodyApiGatewayToTerraform(struct);
 }
 
-
-export function wafv2WebAclAssociationConfigRequestBodyVerifiedAccessInstanceToHclTerraform(struct?: Wafv2WebAclAssociationConfigRequestBodyVerifiedAccessInstanceOutputReference | Wafv2WebAclAssociationConfigRequestBodyVerifiedAccessInstance): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default_size_inspection_limit: {
-      value: cdktn.stringToHclTerraform(struct!.defaultSizeInspectionLimit),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclAssociationConfigRequestBodyVerifiedAccessInstanceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclAssociationConfigRequestBodyVerifiedAccessInstance | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._defaultSizeInspectionLimit !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultSizeInspectionLimit = this._defaultSizeInspectionLimit;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclAssociationConfigRequestBodyVerifiedAccessInstance | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._defaultSizeInspectionLimit = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._defaultSizeInspectionLimit = value.defaultSizeInspectionLimit;
-    }
-  }
-
-  // default_size_inspection_limit - computed: false, optional: false, required: true
-  private _defaultSizeInspectionLimit?: string; 
-  public get defaultSizeInspectionLimit() {
-    return this.getStringAttribute('default_size_inspection_limit');
-  }
-  public set defaultSizeInspectionLimit(value: string) {
-    this._defaultSizeInspectionLimit = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultSizeInspectionLimitInput() {
-    return this._defaultSizeInspectionLimit;
-  }
+export function wafv2WebAclAssociationConfigRequestBodyVerifiedAccessInstanceToHclTerraform(struct?: Wafv2WebAclAssociationConfigRequestBodyApiGatewayOutputReference | Wafv2WebAclAssociationConfigRequestBodyVerifiedAccessInstance): any {
+  return wafv2WebAclAssociationConfigRequestBodyApiGatewayToHclTerraform(struct);
 }
 export interface Wafv2WebAclAssociationConfigRequestBody {
   /**
   * api_gateway block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#api_gateway Wafv2WebAcl#api_gateway}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#api_gateway Wafv2WebAcl#api_gateway}
   */
   readonly apiGateway?: Wafv2WebAclAssociationConfigRequestBodyApiGateway;
   /**
   * app_runner_service block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#app_runner_service Wafv2WebAcl#app_runner_service}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#app_runner_service Wafv2WebAcl#app_runner_service}
   */
   readonly appRunnerService?: Wafv2WebAclAssociationConfigRequestBodyAppRunnerService;
   /**
   * cloudfront block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#cloudfront Wafv2WebAcl#cloudfront}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#cloudfront Wafv2WebAcl#cloudfront}
   */
   readonly cloudfront?: Wafv2WebAclAssociationConfigRequestBodyCloudfront;
   /**
   * cognito_user_pool block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#cognito_user_pool Wafv2WebAcl#cognito_user_pool}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#cognito_user_pool Wafv2WebAcl#cognito_user_pool}
   */
   readonly cognitoUserPool?: Wafv2WebAclAssociationConfigRequestBodyCognitoUserPool;
   /**
   * verified_access_instance block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#verified_access_instance Wafv2WebAcl#verified_access_instance}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#verified_access_instance Wafv2WebAcl#verified_access_instance}
   */
   readonly verifiedAccessInstance?: Wafv2WebAclAssociationConfigRequestBodyVerifiedAccessInstance;
 }
@@ -557,10 +289,10 @@ export function wafv2WebAclAssociationConfigRequestBodyToTerraform(struct?: Wafv
   }
   return {
     api_gateway: wafv2WebAclAssociationConfigRequestBodyApiGatewayToTerraform(struct!.apiGateway),
-    app_runner_service: wafv2WebAclAssociationConfigRequestBodyAppRunnerServiceToTerraform(struct!.appRunnerService),
-    cloudfront: wafv2WebAclAssociationConfigRequestBodyCloudfrontToTerraform(struct!.cloudfront),
-    cognito_user_pool: wafv2WebAclAssociationConfigRequestBodyCognitoUserPoolToTerraform(struct!.cognitoUserPool),
-    verified_access_instance: wafv2WebAclAssociationConfigRequestBodyVerifiedAccessInstanceToTerraform(struct!.verifiedAccessInstance),
+    app_runner_service: wafv2WebAclAssociationConfigRequestBodyApiGatewayToTerraform(struct!.appRunnerService),
+    cloudfront: wafv2WebAclAssociationConfigRequestBodyApiGatewayToTerraform(struct!.cloudfront),
+    cognito_user_pool: wafv2WebAclAssociationConfigRequestBodyApiGatewayToTerraform(struct!.cognitoUserPool),
+    verified_access_instance: wafv2WebAclAssociationConfigRequestBodyApiGatewayToTerraform(struct!.verifiedAccessInstance),
   }
 }
 
@@ -578,28 +310,28 @@ export function wafv2WebAclAssociationConfigRequestBodyToHclTerraform(struct?: W
       storageClassType: "Wafv2WebAclAssociationConfigRequestBodyApiGatewayList",
     },
     app_runner_service: {
-      value: wafv2WebAclAssociationConfigRequestBodyAppRunnerServiceToHclTerraform(struct!.appRunnerService),
+      value: wafv2WebAclAssociationConfigRequestBodyApiGatewayToHclTerraform(struct!.appRunnerService),
       isBlock: true,
       type: "list",
-      storageClassType: "Wafv2WebAclAssociationConfigRequestBodyAppRunnerServiceList",
+      storageClassType: "Wafv2WebAclAssociationConfigRequestBodyApiGatewayList",
     },
     cloudfront: {
-      value: wafv2WebAclAssociationConfigRequestBodyCloudfrontToHclTerraform(struct!.cloudfront),
+      value: wafv2WebAclAssociationConfigRequestBodyApiGatewayToHclTerraform(struct!.cloudfront),
       isBlock: true,
       type: "list",
-      storageClassType: "Wafv2WebAclAssociationConfigRequestBodyCloudfrontList",
+      storageClassType: "Wafv2WebAclAssociationConfigRequestBodyApiGatewayList",
     },
     cognito_user_pool: {
-      value: wafv2WebAclAssociationConfigRequestBodyCognitoUserPoolToHclTerraform(struct!.cognitoUserPool),
+      value: wafv2WebAclAssociationConfigRequestBodyApiGatewayToHclTerraform(struct!.cognitoUserPool),
       isBlock: true,
       type: "list",
-      storageClassType: "Wafv2WebAclAssociationConfigRequestBodyCognitoUserPoolList",
+      storageClassType: "Wafv2WebAclAssociationConfigRequestBodyApiGatewayList",
     },
     verified_access_instance: {
-      value: wafv2WebAclAssociationConfigRequestBodyVerifiedAccessInstanceToHclTerraform(struct!.verifiedAccessInstance),
+      value: wafv2WebAclAssociationConfigRequestBodyApiGatewayToHclTerraform(struct!.verifiedAccessInstance),
       isBlock: true,
       type: "list",
-      storageClassType: "Wafv2WebAclAssociationConfigRequestBodyVerifiedAccessInstanceList",
+      storageClassType: "Wafv2WebAclAssociationConfigRequestBodyApiGatewayList",
     },
   };
 
@@ -692,7 +424,7 @@ export class Wafv2WebAclAssociationConfigRequestBodyOutputReference extends cdkt
   }
 
   // app_runner_service - computed: false, optional: true, required: false
-  private _appRunnerService = new Wafv2WebAclAssociationConfigRequestBodyAppRunnerServiceOutputReference(this, "app_runner_service");
+  private _appRunnerService = new Wafv2WebAclAssociationConfigRequestBodyApiGatewayOutputReference(this, "app_runner_service");
   public get appRunnerService() {
     return this._appRunnerService;
   }
@@ -703,12 +435,12 @@ export class Wafv2WebAclAssociationConfigRequestBodyOutputReference extends cdkt
     this._appRunnerService.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get appRunnerServiceInput() {
+  public get appRunnerServiceInput(): Wafv2WebAclAssociationConfigRequestBodyAppRunnerService | undefined {
     return this._appRunnerService.internalValue;
   }
 
   // cloudfront - computed: false, optional: true, required: false
-  private _cloudfront = new Wafv2WebAclAssociationConfigRequestBodyCloudfrontOutputReference(this, "cloudfront");
+  private _cloudfront = new Wafv2WebAclAssociationConfigRequestBodyApiGatewayOutputReference(this, "cloudfront");
   public get cloudfront() {
     return this._cloudfront;
   }
@@ -719,12 +451,12 @@ export class Wafv2WebAclAssociationConfigRequestBodyOutputReference extends cdkt
     this._cloudfront.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get cloudfrontInput() {
+  public get cloudfrontInput(): Wafv2WebAclAssociationConfigRequestBodyCloudfront | undefined {
     return this._cloudfront.internalValue;
   }
 
   // cognito_user_pool - computed: false, optional: true, required: false
-  private _cognitoUserPool = new Wafv2WebAclAssociationConfigRequestBodyCognitoUserPoolOutputReference(this, "cognito_user_pool");
+  private _cognitoUserPool = new Wafv2WebAclAssociationConfigRequestBodyApiGatewayOutputReference(this, "cognito_user_pool");
   public get cognitoUserPool() {
     return this._cognitoUserPool;
   }
@@ -735,12 +467,12 @@ export class Wafv2WebAclAssociationConfigRequestBodyOutputReference extends cdkt
     this._cognitoUserPool.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get cognitoUserPoolInput() {
+  public get cognitoUserPoolInput(): Wafv2WebAclAssociationConfigRequestBodyCognitoUserPool | undefined {
     return this._cognitoUserPool.internalValue;
   }
 
   // verified_access_instance - computed: false, optional: true, required: false
-  private _verifiedAccessInstance = new Wafv2WebAclAssociationConfigRequestBodyVerifiedAccessInstanceOutputReference(this, "verified_access_instance");
+  private _verifiedAccessInstance = new Wafv2WebAclAssociationConfigRequestBodyApiGatewayOutputReference(this, "verified_access_instance");
   public get verifiedAccessInstance() {
     return this._verifiedAccessInstance;
   }
@@ -751,7 +483,7 @@ export class Wafv2WebAclAssociationConfigRequestBodyOutputReference extends cdkt
     this._verifiedAccessInstance.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get verifiedAccessInstanceInput() {
+  public get verifiedAccessInstanceInput(): Wafv2WebAclAssociationConfigRequestBodyVerifiedAccessInstance | undefined {
     return this._verifiedAccessInstance.internalValue;
   }
 }
@@ -779,7 +511,7 @@ export interface Wafv2WebAclAssociationConfig {
   /**
   * request_body block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#request_body Wafv2WebAcl#request_body}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#request_body Wafv2WebAcl#request_body}
   */
   readonly requestBody?: Wafv2WebAclAssociationConfigRequestBody[] | cdktn.IResolvable;
 }
@@ -863,7 +595,7 @@ export class Wafv2WebAclAssociationConfigOutputReference extends cdktn.ComplexOb
 }
 export interface Wafv2WebAclCaptchaConfigImmunityTimeProperty {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#immunity_time Wafv2WebAcl#immunity_time}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#immunity_time Wafv2WebAcl#immunity_time}
   */
   readonly immunityTime?: number;
 }
@@ -949,7 +681,7 @@ export interface Wafv2WebAclCaptchaConfig {
   /**
   * immunity_time_property block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#immunity_time_property Wafv2WebAcl#immunity_time_property}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#immunity_time_property Wafv2WebAcl#immunity_time_property}
   */
   readonly immunityTimeProperty?: Wafv2WebAclCaptchaConfigImmunityTimeProperty;
 }
@@ -1033,185 +765,45 @@ export class Wafv2WebAclCaptchaConfigOutputReference extends cdktn.ComplexObject
 }
 export interface Wafv2WebAclChallengeConfigImmunityTimeProperty {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#immunity_time Wafv2WebAcl#immunity_time}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#immunity_time Wafv2WebAcl#immunity_time}
   */
   readonly immunityTime?: number;
 }
 
-export function wafv2WebAclChallengeConfigImmunityTimePropertyToTerraform(struct?: Wafv2WebAclChallengeConfigImmunityTimePropertyOutputReference | Wafv2WebAclChallengeConfigImmunityTimeProperty): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    immunity_time: cdktn.numberToTerraform(struct!.immunityTime),
-  }
+export function wafv2WebAclChallengeConfigImmunityTimePropertyToTerraform(struct?: Wafv2WebAclCaptchaConfigImmunityTimePropertyOutputReference | Wafv2WebAclChallengeConfigImmunityTimeProperty): any {
+  return wafv2WebAclCaptchaConfigImmunityTimePropertyToTerraform(struct);
 }
 
-
-export function wafv2WebAclChallengeConfigImmunityTimePropertyToHclTerraform(struct?: Wafv2WebAclChallengeConfigImmunityTimePropertyOutputReference | Wafv2WebAclChallengeConfigImmunityTimeProperty): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    immunity_time: {
-      value: cdktn.numberToHclTerraform(struct!.immunityTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclChallengeConfigImmunityTimePropertyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclChallengeConfigImmunityTimeProperty | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._immunityTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.immunityTime = this._immunityTime;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclChallengeConfigImmunityTimeProperty | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._immunityTime = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._immunityTime = value.immunityTime;
-    }
-  }
-
-  // immunity_time - computed: false, optional: true, required: false
-  private _immunityTime?: number; 
-  public get immunityTime() {
-    return this.getNumberAttribute('immunity_time');
-  }
-  public set immunityTime(value: number) {
-    this._immunityTime = value;
-  }
-  public resetImmunityTime() {
-    this._immunityTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get immunityTimeInput() {
-    return this._immunityTime;
-  }
+export function wafv2WebAclChallengeConfigImmunityTimePropertyToHclTerraform(struct?: Wafv2WebAclCaptchaConfigImmunityTimePropertyOutputReference | Wafv2WebAclChallengeConfigImmunityTimeProperty): any {
+  return wafv2WebAclCaptchaConfigImmunityTimePropertyToHclTerraform(struct);
 }
 export interface Wafv2WebAclChallengeConfig {
   /**
   * immunity_time_property block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#immunity_time_property Wafv2WebAcl#immunity_time_property}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#immunity_time_property Wafv2WebAcl#immunity_time_property}
   */
   readonly immunityTimeProperty?: Wafv2WebAclChallengeConfigImmunityTimeProperty;
 }
 
-export function wafv2WebAclChallengeConfigToTerraform(struct?: Wafv2WebAclChallengeConfigOutputReference | Wafv2WebAclChallengeConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    immunity_time_property: wafv2WebAclChallengeConfigImmunityTimePropertyToTerraform(struct!.immunityTimeProperty),
-  }
+export function wafv2WebAclChallengeConfigToTerraform(struct?: Wafv2WebAclCaptchaConfigOutputReference | Wafv2WebAclChallengeConfig): any {
+  return wafv2WebAclCaptchaConfigToTerraform(struct);
 }
 
-
-export function wafv2WebAclChallengeConfigToHclTerraform(struct?: Wafv2WebAclChallengeConfigOutputReference | Wafv2WebAclChallengeConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    immunity_time_property: {
-      value: wafv2WebAclChallengeConfigImmunityTimePropertyToHclTerraform(struct!.immunityTimeProperty),
-      isBlock: true,
-      type: "list",
-      storageClassType: "Wafv2WebAclChallengeConfigImmunityTimePropertyList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclChallengeConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclChallengeConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._immunityTimeProperty?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.immunityTimeProperty = this._immunityTimeProperty?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclChallengeConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._immunityTimeProperty.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._immunityTimeProperty.internalValue = value.immunityTimeProperty;
-    }
-  }
-
-  // immunity_time_property - computed: false, optional: true, required: false
-  private _immunityTimeProperty = new Wafv2WebAclChallengeConfigImmunityTimePropertyOutputReference(this, "immunity_time_property");
-  public get immunityTimeProperty() {
-    return this._immunityTimeProperty;
-  }
-  public putImmunityTimeProperty(value: Wafv2WebAclChallengeConfigImmunityTimeProperty) {
-    this._immunityTimeProperty.internalValue = value;
-  }
-  public resetImmunityTimeProperty() {
-    this._immunityTimeProperty.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get immunityTimePropertyInput() {
-    return this._immunityTimeProperty.internalValue;
-  }
+export function wafv2WebAclChallengeConfigToHclTerraform(struct?: Wafv2WebAclCaptchaConfigOutputReference | Wafv2WebAclChallengeConfig): any {
+  return wafv2WebAclCaptchaConfigToHclTerraform(struct);
 }
 export interface Wafv2WebAclCustomResponseBody {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#content Wafv2WebAcl#content}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#content Wafv2WebAcl#content}
   */
   readonly content: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#content_type Wafv2WebAcl#content_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#content_type Wafv2WebAcl#content_type}
   */
   readonly contentType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#key Wafv2WebAcl#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#key Wafv2WebAcl#key}
   */
   readonly key: string;
 }
@@ -1376,11 +968,11 @@ export class Wafv2WebAclCustomResponseBodyList extends cdktn.ComplexList {
 }
 export interface Wafv2WebAclDataProtectionConfigDataProtectionField {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#field_keys Wafv2WebAcl#field_keys}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#field_keys Wafv2WebAcl#field_keys}
   */
   readonly fieldKeys?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#field_type Wafv2WebAcl#field_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#field_type Wafv2WebAcl#field_type}
   */
   readonly fieldType: string;
 }
@@ -1490,21 +1082,21 @@ export class Wafv2WebAclDataProtectionConfigDataProtectionFieldOutputReference e
 }
 export interface Wafv2WebAclDataProtectionConfigDataProtection {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#action Wafv2WebAcl#action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#action Wafv2WebAcl#action}
   */
   readonly action: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#exclude_rate_based_details Wafv2WebAcl#exclude_rate_based_details}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#exclude_rate_based_details Wafv2WebAcl#exclude_rate_based_details}
   */
   readonly excludeRateBasedDetails?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#exclude_rule_match_details Wafv2WebAcl#exclude_rule_match_details}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#exclude_rule_match_details Wafv2WebAcl#exclude_rule_match_details}
   */
   readonly excludeRuleMatchDetails?: boolean | cdktn.IResolvable;
   /**
   * field block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#field Wafv2WebAcl#field}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#field Wafv2WebAcl#field}
   */
   readonly field: Wafv2WebAclDataProtectionConfigDataProtectionField;
 }
@@ -1703,7 +1295,7 @@ export interface Wafv2WebAclDataProtectionConfig {
   /**
   * data_protection block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#data_protection Wafv2WebAcl#data_protection}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#data_protection Wafv2WebAcl#data_protection}
   */
   readonly dataProtection?: Wafv2WebAclDataProtectionConfigDataProtection[] | cdktn.IResolvable;
 }
@@ -1787,705 +1379,123 @@ export class Wafv2WebAclDataProtectionConfigOutputReference extends cdktn.Comple
 }
 export interface Wafv2WebAclDefaultActionAllowCustomRequestHandlingInsertHeader {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#name Wafv2WebAcl#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#name Wafv2WebAcl#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#value Wafv2WebAcl#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#value Wafv2WebAcl#value}
   */
   readonly value: string;
 }
 
 export function wafv2WebAclDefaultActionAllowCustomRequestHandlingInsertHeaderToTerraform(struct?: Wafv2WebAclDefaultActionAllowCustomRequestHandlingInsertHeader | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return wafv2WebAclRuleActionBlockCustomResponseResponseHeaderToTerraform(struct);
 }
-
 
 export function wafv2WebAclDefaultActionAllowCustomRequestHandlingInsertHeaderToHclTerraform(struct?: Wafv2WebAclDefaultActionAllowCustomRequestHandlingInsertHeader | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclDefaultActionAllowCustomRequestHandlingInsertHeaderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Wafv2WebAclDefaultActionAllowCustomRequestHandlingInsertHeader | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclDefaultActionAllowCustomRequestHandlingInsertHeader | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Wafv2WebAclDefaultActionAllowCustomRequestHandlingInsertHeaderList extends cdktn.ComplexList {
-  public internalValue? : Wafv2WebAclDefaultActionAllowCustomRequestHandlingInsertHeader[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Wafv2WebAclDefaultActionAllowCustomRequestHandlingInsertHeaderOutputReference {
-    return new Wafv2WebAclDefaultActionAllowCustomRequestHandlingInsertHeaderOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return wafv2WebAclRuleActionBlockCustomResponseResponseHeaderToHclTerraform(struct);
 }
 export interface Wafv2WebAclDefaultActionAllowCustomRequestHandling {
   /**
   * insert_header block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#insert_header Wafv2WebAcl#insert_header}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#insert_header Wafv2WebAcl#insert_header}
   */
   readonly insertHeader: Wafv2WebAclDefaultActionAllowCustomRequestHandlingInsertHeader[] | cdktn.IResolvable;
 }
 
-export function wafv2WebAclDefaultActionAllowCustomRequestHandlingToTerraform(struct?: Wafv2WebAclDefaultActionAllowCustomRequestHandlingOutputReference | Wafv2WebAclDefaultActionAllowCustomRequestHandling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    insert_header: cdktn.listMapper(wafv2WebAclDefaultActionAllowCustomRequestHandlingInsertHeaderToTerraform, true)(struct!.insertHeader),
-  }
+export function wafv2WebAclDefaultActionAllowCustomRequestHandlingToTerraform(struct?: Wafv2WebAclRuleActionAllowCustomRequestHandlingOutputReference | Wafv2WebAclDefaultActionAllowCustomRequestHandling): any {
+  return wafv2WebAclRuleActionAllowCustomRequestHandlingToTerraform(struct);
 }
 
-
-export function wafv2WebAclDefaultActionAllowCustomRequestHandlingToHclTerraform(struct?: Wafv2WebAclDefaultActionAllowCustomRequestHandlingOutputReference | Wafv2WebAclDefaultActionAllowCustomRequestHandling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    insert_header: {
-      value: cdktn.listMapperHcl(wafv2WebAclDefaultActionAllowCustomRequestHandlingInsertHeaderToHclTerraform, true)(struct!.insertHeader),
-      isBlock: true,
-      type: "set",
-      storageClassType: "Wafv2WebAclDefaultActionAllowCustomRequestHandlingInsertHeaderList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclDefaultActionAllowCustomRequestHandlingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclDefaultActionAllowCustomRequestHandling | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._insertHeader?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.insertHeader = this._insertHeader?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclDefaultActionAllowCustomRequestHandling | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._insertHeader.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._insertHeader.internalValue = value.insertHeader;
-    }
-  }
-
-  // insert_header - computed: false, optional: false, required: true
-  private _insertHeader = new Wafv2WebAclDefaultActionAllowCustomRequestHandlingInsertHeaderList(this, "insert_header", true);
-  public get insertHeader() {
-    return this._insertHeader;
-  }
-  public putInsertHeader(value: Wafv2WebAclDefaultActionAllowCustomRequestHandlingInsertHeader[] | cdktn.IResolvable) {
-    this._insertHeader.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get insertHeaderInput() {
-    return this._insertHeader.internalValue;
-  }
+export function wafv2WebAclDefaultActionAllowCustomRequestHandlingToHclTerraform(struct?: Wafv2WebAclRuleActionAllowCustomRequestHandlingOutputReference | Wafv2WebAclDefaultActionAllowCustomRequestHandling): any {
+  return wafv2WebAclRuleActionAllowCustomRequestHandlingToHclTerraform(struct);
 }
 export interface Wafv2WebAclDefaultActionAllow {
   /**
   * custom_request_handling block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#custom_request_handling Wafv2WebAcl#custom_request_handling}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#custom_request_handling Wafv2WebAcl#custom_request_handling}
   */
   readonly customRequestHandling?: Wafv2WebAclDefaultActionAllowCustomRequestHandling;
 }
 
-export function wafv2WebAclDefaultActionAllowToTerraform(struct?: Wafv2WebAclDefaultActionAllowOutputReference | Wafv2WebAclDefaultActionAllow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    custom_request_handling: wafv2WebAclDefaultActionAllowCustomRequestHandlingToTerraform(struct!.customRequestHandling),
-  }
+export function wafv2WebAclDefaultActionAllowToTerraform(struct?: Wafv2WebAclRuleActionAllowOutputReference | Wafv2WebAclDefaultActionAllow): any {
+  return wafv2WebAclRuleActionAllowToTerraform(struct);
 }
 
-
-export function wafv2WebAclDefaultActionAllowToHclTerraform(struct?: Wafv2WebAclDefaultActionAllowOutputReference | Wafv2WebAclDefaultActionAllow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    custom_request_handling: {
-      value: wafv2WebAclDefaultActionAllowCustomRequestHandlingToHclTerraform(struct!.customRequestHandling),
-      isBlock: true,
-      type: "list",
-      storageClassType: "Wafv2WebAclDefaultActionAllowCustomRequestHandlingList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclDefaultActionAllowOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclDefaultActionAllow | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._customRequestHandling?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.customRequestHandling = this._customRequestHandling?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclDefaultActionAllow | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._customRequestHandling.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._customRequestHandling.internalValue = value.customRequestHandling;
-    }
-  }
-
-  // custom_request_handling - computed: false, optional: true, required: false
-  private _customRequestHandling = new Wafv2WebAclDefaultActionAllowCustomRequestHandlingOutputReference(this, "custom_request_handling");
-  public get customRequestHandling() {
-    return this._customRequestHandling;
-  }
-  public putCustomRequestHandling(value: Wafv2WebAclDefaultActionAllowCustomRequestHandling) {
-    this._customRequestHandling.internalValue = value;
-  }
-  public resetCustomRequestHandling() {
-    this._customRequestHandling.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get customRequestHandlingInput() {
-    return this._customRequestHandling.internalValue;
-  }
+export function wafv2WebAclDefaultActionAllowToHclTerraform(struct?: Wafv2WebAclRuleActionAllowOutputReference | Wafv2WebAclDefaultActionAllow): any {
+  return wafv2WebAclRuleActionAllowToHclTerraform(struct);
 }
 export interface Wafv2WebAclDefaultActionBlockCustomResponseResponseHeader {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#name Wafv2WebAcl#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#name Wafv2WebAcl#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#value Wafv2WebAcl#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#value Wafv2WebAcl#value}
   */
   readonly value: string;
 }
 
 export function wafv2WebAclDefaultActionBlockCustomResponseResponseHeaderToTerraform(struct?: Wafv2WebAclDefaultActionBlockCustomResponseResponseHeader | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return wafv2WebAclRuleActionBlockCustomResponseResponseHeaderToTerraform(struct);
 }
-
 
 export function wafv2WebAclDefaultActionBlockCustomResponseResponseHeaderToHclTerraform(struct?: Wafv2WebAclDefaultActionBlockCustomResponseResponseHeader | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclDefaultActionBlockCustomResponseResponseHeaderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Wafv2WebAclDefaultActionBlockCustomResponseResponseHeader | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclDefaultActionBlockCustomResponseResponseHeader | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Wafv2WebAclDefaultActionBlockCustomResponseResponseHeaderList extends cdktn.ComplexList {
-  public internalValue? : Wafv2WebAclDefaultActionBlockCustomResponseResponseHeader[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Wafv2WebAclDefaultActionBlockCustomResponseResponseHeaderOutputReference {
-    return new Wafv2WebAclDefaultActionBlockCustomResponseResponseHeaderOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return wafv2WebAclRuleActionBlockCustomResponseResponseHeaderToHclTerraform(struct);
 }
 export interface Wafv2WebAclDefaultActionBlockCustomResponse {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#custom_response_body_key Wafv2WebAcl#custom_response_body_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#custom_response_body_key Wafv2WebAcl#custom_response_body_key}
   */
   readonly customResponseBodyKey?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#response_code Wafv2WebAcl#response_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#response_code Wafv2WebAcl#response_code}
   */
   readonly responseCode: number;
   /**
   * response_header block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#response_header Wafv2WebAcl#response_header}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#response_header Wafv2WebAcl#response_header}
   */
   readonly responseHeader?: Wafv2WebAclDefaultActionBlockCustomResponseResponseHeader[] | cdktn.IResolvable;
 }
 
-export function wafv2WebAclDefaultActionBlockCustomResponseToTerraform(struct?: Wafv2WebAclDefaultActionBlockCustomResponseOutputReference | Wafv2WebAclDefaultActionBlockCustomResponse): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    custom_response_body_key: cdktn.stringToTerraform(struct!.customResponseBodyKey),
-    response_code: cdktn.numberToTerraform(struct!.responseCode),
-    response_header: cdktn.listMapper(wafv2WebAclDefaultActionBlockCustomResponseResponseHeaderToTerraform, true)(struct!.responseHeader),
-  }
+export function wafv2WebAclDefaultActionBlockCustomResponseToTerraform(struct?: Wafv2WebAclRuleActionBlockCustomResponseOutputReference | Wafv2WebAclDefaultActionBlockCustomResponse): any {
+  return wafv2WebAclRuleActionBlockCustomResponseToTerraform(struct);
 }
 
-
-export function wafv2WebAclDefaultActionBlockCustomResponseToHclTerraform(struct?: Wafv2WebAclDefaultActionBlockCustomResponseOutputReference | Wafv2WebAclDefaultActionBlockCustomResponse): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    custom_response_body_key: {
-      value: cdktn.stringToHclTerraform(struct!.customResponseBodyKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    response_code: {
-      value: cdktn.numberToHclTerraform(struct!.responseCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    response_header: {
-      value: cdktn.listMapperHcl(wafv2WebAclDefaultActionBlockCustomResponseResponseHeaderToHclTerraform, true)(struct!.responseHeader),
-      isBlock: true,
-      type: "set",
-      storageClassType: "Wafv2WebAclDefaultActionBlockCustomResponseResponseHeaderList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclDefaultActionBlockCustomResponseOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclDefaultActionBlockCustomResponse | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._customResponseBodyKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.customResponseBodyKey = this._customResponseBodyKey;
-    }
-    if (this._responseCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.responseCode = this._responseCode;
-    }
-    if (this._responseHeader?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.responseHeader = this._responseHeader?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclDefaultActionBlockCustomResponse | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._customResponseBodyKey = undefined;
-      this._responseCode = undefined;
-      this._responseHeader.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._customResponseBodyKey = value.customResponseBodyKey;
-      this._responseCode = value.responseCode;
-      this._responseHeader.internalValue = value.responseHeader;
-    }
-  }
-
-  // custom_response_body_key - computed: false, optional: true, required: false
-  private _customResponseBodyKey?: string; 
-  public get customResponseBodyKey() {
-    return this.getStringAttribute('custom_response_body_key');
-  }
-  public set customResponseBodyKey(value: string) {
-    this._customResponseBodyKey = value;
-  }
-  public resetCustomResponseBodyKey() {
-    this._customResponseBodyKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get customResponseBodyKeyInput() {
-    return this._customResponseBodyKey;
-  }
-
-  // response_code - computed: false, optional: false, required: true
-  private _responseCode?: number; 
-  public get responseCode() {
-    return this.getNumberAttribute('response_code');
-  }
-  public set responseCode(value: number) {
-    this._responseCode = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseCodeInput() {
-    return this._responseCode;
-  }
-
-  // response_header - computed: false, optional: true, required: false
-  private _responseHeader = new Wafv2WebAclDefaultActionBlockCustomResponseResponseHeaderList(this, "response_header", true);
-  public get responseHeader() {
-    return this._responseHeader;
-  }
-  public putResponseHeader(value: Wafv2WebAclDefaultActionBlockCustomResponseResponseHeader[] | cdktn.IResolvable) {
-    this._responseHeader.internalValue = value;
-  }
-  public resetResponseHeader() {
-    this._responseHeader.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseHeaderInput() {
-    return this._responseHeader.internalValue;
-  }
+export function wafv2WebAclDefaultActionBlockCustomResponseToHclTerraform(struct?: Wafv2WebAclRuleActionBlockCustomResponseOutputReference | Wafv2WebAclDefaultActionBlockCustomResponse): any {
+  return wafv2WebAclRuleActionBlockCustomResponseToHclTerraform(struct);
 }
 export interface Wafv2WebAclDefaultActionBlock {
   /**
   * custom_response block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#custom_response Wafv2WebAcl#custom_response}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#custom_response Wafv2WebAcl#custom_response}
   */
   readonly customResponse?: Wafv2WebAclDefaultActionBlockCustomResponse;
 }
 
-export function wafv2WebAclDefaultActionBlockToTerraform(struct?: Wafv2WebAclDefaultActionBlockOutputReference | Wafv2WebAclDefaultActionBlock): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    custom_response: wafv2WebAclDefaultActionBlockCustomResponseToTerraform(struct!.customResponse),
-  }
+export function wafv2WebAclDefaultActionBlockToTerraform(struct?: Wafv2WebAclRuleActionBlockOutputReference | Wafv2WebAclDefaultActionBlock): any {
+  return wafv2WebAclRuleActionBlockToTerraform(struct);
 }
 
-
-export function wafv2WebAclDefaultActionBlockToHclTerraform(struct?: Wafv2WebAclDefaultActionBlockOutputReference | Wafv2WebAclDefaultActionBlock): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    custom_response: {
-      value: wafv2WebAclDefaultActionBlockCustomResponseToHclTerraform(struct!.customResponse),
-      isBlock: true,
-      type: "list",
-      storageClassType: "Wafv2WebAclDefaultActionBlockCustomResponseList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclDefaultActionBlockOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclDefaultActionBlock | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._customResponse?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.customResponse = this._customResponse?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclDefaultActionBlock | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._customResponse.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._customResponse.internalValue = value.customResponse;
-    }
-  }
-
-  // custom_response - computed: false, optional: true, required: false
-  private _customResponse = new Wafv2WebAclDefaultActionBlockCustomResponseOutputReference(this, "custom_response");
-  public get customResponse() {
-    return this._customResponse;
-  }
-  public putCustomResponse(value: Wafv2WebAclDefaultActionBlockCustomResponse) {
-    this._customResponse.internalValue = value;
-  }
-  public resetCustomResponse() {
-    this._customResponse.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get customResponseInput() {
-    return this._customResponse.internalValue;
-  }
+export function wafv2WebAclDefaultActionBlockToHclTerraform(struct?: Wafv2WebAclRuleActionBlockOutputReference | Wafv2WebAclDefaultActionBlock): any {
+  return wafv2WebAclRuleActionBlockToHclTerraform(struct);
 }
 export interface Wafv2WebAclDefaultAction {
   /**
   * allow block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#allow Wafv2WebAcl#allow}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#allow Wafv2WebAcl#allow}
   */
   readonly allow?: Wafv2WebAclDefaultActionAllow;
   /**
   * block block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#block Wafv2WebAcl#block}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#block Wafv2WebAcl#block}
   */
   readonly block?: Wafv2WebAclDefaultActionBlock;
 }
@@ -2496,8 +1506,8 @@ export function wafv2WebAclDefaultActionToTerraform(struct?: Wafv2WebAclDefaultA
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    allow: wafv2WebAclDefaultActionAllowToTerraform(struct!.allow),
-    block: wafv2WebAclDefaultActionBlockToTerraform(struct!.block),
+    allow: wafv2WebAclRuleActionAllowToTerraform(struct!.allow),
+    block: wafv2WebAclRuleActionBlockToTerraform(struct!.block),
   }
 }
 
@@ -2509,16 +1519,16 @@ export function wafv2WebAclDefaultActionToHclTerraform(struct?: Wafv2WebAclDefau
   }
   const attrs = {
     allow: {
-      value: wafv2WebAclDefaultActionAllowToHclTerraform(struct!.allow),
+      value: wafv2WebAclRuleActionAllowToHclTerraform(struct!.allow),
       isBlock: true,
       type: "list",
-      storageClassType: "Wafv2WebAclDefaultActionAllowList",
+      storageClassType: "Wafv2WebAclRuleActionAllowList",
     },
     block: {
-      value: wafv2WebAclDefaultActionBlockToHclTerraform(struct!.block),
+      value: wafv2WebAclRuleActionBlockToHclTerraform(struct!.block),
       isBlock: true,
       type: "list",
-      storageClassType: "Wafv2WebAclDefaultActionBlockList",
+      storageClassType: "Wafv2WebAclRuleActionBlockList",
     },
   };
 
@@ -2565,7 +1575,7 @@ export class Wafv2WebAclDefaultActionOutputReference extends cdktn.ComplexObject
   }
 
   // allow - computed: false, optional: true, required: false
-  private _allow = new Wafv2WebAclDefaultActionAllowOutputReference(this, "allow");
+  private _allow = new Wafv2WebAclRuleActionAllowOutputReference(this, "allow");
   public get allow() {
     return this._allow;
   }
@@ -2576,12 +1586,12 @@ export class Wafv2WebAclDefaultActionOutputReference extends cdktn.ComplexObject
     this._allow.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get allowInput() {
+  public get allowInput(): Wafv2WebAclDefaultActionAllow | undefined {
     return this._allow.internalValue;
   }
 
   // block - computed: false, optional: true, required: false
-  private _block = new Wafv2WebAclDefaultActionBlockOutputReference(this, "block");
+  private _block = new Wafv2WebAclRuleActionBlockOutputReference(this, "block");
   public get block() {
     return this._block;
   }
@@ -2592,17 +1602,17 @@ export class Wafv2WebAclDefaultActionOutputReference extends cdktn.ComplexObject
     this._block.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get blockInput() {
+  public get blockInput(): Wafv2WebAclDefaultActionBlock | undefined {
     return this._block.internalValue;
   }
 }
 export interface Wafv2WebAclMonetizationConfigCryptoConfigPaymentNetworkPrices {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#amount Wafv2WebAcl#amount}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#amount Wafv2WebAcl#amount}
   */
   readonly amount: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#currency Wafv2WebAcl#currency}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#currency Wafv2WebAcl#currency}
   */
   readonly currency: string;
 }
@@ -2709,17 +1719,17 @@ export class Wafv2WebAclMonetizationConfigCryptoConfigPaymentNetworkPricesOutput
 }
 export interface Wafv2WebAclMonetizationConfigCryptoConfigPaymentNetwork {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#chain Wafv2WebAcl#chain}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#chain Wafv2WebAcl#chain}
   */
   readonly chain: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#wallet_address Wafv2WebAcl#wallet_address}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#wallet_address Wafv2WebAcl#wallet_address}
   */
   readonly walletAddress: string;
   /**
   * prices block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#prices Wafv2WebAcl#prices}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#prices Wafv2WebAcl#prices}
   */
   readonly prices: Wafv2WebAclMonetizationConfigCryptoConfigPaymentNetworkPrices;
 }
@@ -2886,7 +1896,7 @@ export interface Wafv2WebAclMonetizationConfigCryptoConfig {
   /**
   * payment_network block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#payment_network Wafv2WebAcl#payment_network}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#payment_network Wafv2WebAcl#payment_network}
   */
   readonly paymentNetwork: Wafv2WebAclMonetizationConfigCryptoConfigPaymentNetwork[] | cdktn.IResolvable;
 }
@@ -2967,13 +1977,13 @@ export class Wafv2WebAclMonetizationConfigCryptoConfigOutputReference extends cd
 }
 export interface Wafv2WebAclMonetizationConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#currency_mode Wafv2WebAcl#currency_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#currency_mode Wafv2WebAcl#currency_mode}
   */
   readonly currencyMode?: string;
   /**
   * crypto_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#crypto_config Wafv2WebAcl#crypto_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#crypto_config Wafv2WebAcl#crypto_config}
   */
   readonly cryptoConfig?: Wafv2WebAclMonetizationConfigCryptoConfig;
 }
@@ -3086,152 +2096,27 @@ export class Wafv2WebAclMonetizationConfigOutputReference extends cdktn.ComplexO
 }
 export interface Wafv2WebAclRuleActionAllowCustomRequestHandlingInsertHeader {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#name Wafv2WebAcl#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#name Wafv2WebAcl#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#value Wafv2WebAcl#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#value Wafv2WebAcl#value}
   */
   readonly value: string;
 }
 
 export function wafv2WebAclRuleActionAllowCustomRequestHandlingInsertHeaderToTerraform(struct?: Wafv2WebAclRuleActionAllowCustomRequestHandlingInsertHeader | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return wafv2WebAclRuleActionBlockCustomResponseResponseHeaderToTerraform(struct);
 }
-
 
 export function wafv2WebAclRuleActionAllowCustomRequestHandlingInsertHeaderToHclTerraform(struct?: Wafv2WebAclRuleActionAllowCustomRequestHandlingInsertHeader | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclRuleActionAllowCustomRequestHandlingInsertHeaderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Wafv2WebAclRuleActionAllowCustomRequestHandlingInsertHeader | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclRuleActionAllowCustomRequestHandlingInsertHeader | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Wafv2WebAclRuleActionAllowCustomRequestHandlingInsertHeaderList extends cdktn.ComplexList {
-  public internalValue? : Wafv2WebAclRuleActionAllowCustomRequestHandlingInsertHeader[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Wafv2WebAclRuleActionAllowCustomRequestHandlingInsertHeaderOutputReference {
-    return new Wafv2WebAclRuleActionAllowCustomRequestHandlingInsertHeaderOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return wafv2WebAclRuleActionBlockCustomResponseResponseHeaderToHclTerraform(struct);
 }
 export interface Wafv2WebAclRuleActionAllowCustomRequestHandling {
   /**
   * insert_header block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#insert_header Wafv2WebAcl#insert_header}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#insert_header Wafv2WebAcl#insert_header}
   */
   readonly insertHeader: Wafv2WebAclRuleActionAllowCustomRequestHandlingInsertHeader[] | cdktn.IResolvable;
 }
@@ -3242,7 +2127,7 @@ export function wafv2WebAclRuleActionAllowCustomRequestHandlingToTerraform(struc
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    insert_header: cdktn.listMapper(wafv2WebAclRuleActionAllowCustomRequestHandlingInsertHeaderToTerraform, true)(struct!.insertHeader),
+    insert_header: cdktn.listMapper(wafv2WebAclRuleActionBlockCustomResponseResponseHeaderToTerraform, true)(struct!.insertHeader),
   }
 }
 
@@ -3254,10 +2139,10 @@ export function wafv2WebAclRuleActionAllowCustomRequestHandlingToHclTerraform(st
   }
   const attrs = {
     insert_header: {
-      value: cdktn.listMapperHcl(wafv2WebAclRuleActionAllowCustomRequestHandlingInsertHeaderToHclTerraform, true)(struct!.insertHeader),
+      value: cdktn.listMapperHcl(wafv2WebAclRuleActionBlockCustomResponseResponseHeaderToHclTerraform, true)(struct!.insertHeader),
       isBlock: true,
       type: "set",
-      storageClassType: "Wafv2WebAclRuleActionAllowCustomRequestHandlingInsertHeaderList",
+      storageClassType: "Wafv2WebAclRuleActionBlockCustomResponseResponseHeaderList",
     },
   };
 
@@ -3298,7 +2183,7 @@ export class Wafv2WebAclRuleActionAllowCustomRequestHandlingOutputReference exte
   }
 
   // insert_header - computed: false, optional: false, required: true
-  private _insertHeader = new Wafv2WebAclRuleActionAllowCustomRequestHandlingInsertHeaderList(this, "insert_header", true);
+  private _insertHeader = new Wafv2WebAclRuleActionBlockCustomResponseResponseHeaderList(this, "insert_header", true);
   public get insertHeader() {
     return this._insertHeader;
   }
@@ -3306,7 +2191,7 @@ export class Wafv2WebAclRuleActionAllowCustomRequestHandlingOutputReference exte
     this._insertHeader.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get insertHeaderInput() {
+  public get insertHeaderInput(): Wafv2WebAclRuleActionAllowCustomRequestHandlingInsertHeader[] | cdktn.IResolvable | undefined {
     return this._insertHeader.internalValue;
   }
 }
@@ -3314,7 +2199,7 @@ export interface Wafv2WebAclRuleActionAllow {
   /**
   * custom_request_handling block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#custom_request_handling Wafv2WebAcl#custom_request_handling}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#custom_request_handling Wafv2WebAcl#custom_request_handling}
   */
   readonly customRequestHandling?: Wafv2WebAclRuleActionAllowCustomRequestHandling;
 }
@@ -3398,11 +2283,11 @@ export class Wafv2WebAclRuleActionAllowOutputReference extends cdktn.ComplexObje
 }
 export interface Wafv2WebAclRuleActionBlockCustomResponseResponseHeader {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#name Wafv2WebAcl#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#name Wafv2WebAcl#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#value Wafv2WebAcl#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#value Wafv2WebAcl#value}
   */
   readonly value: string;
 }
@@ -3541,17 +2426,17 @@ export class Wafv2WebAclRuleActionBlockCustomResponseResponseHeaderList extends 
 }
 export interface Wafv2WebAclRuleActionBlockCustomResponse {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#custom_response_body_key Wafv2WebAcl#custom_response_body_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#custom_response_body_key Wafv2WebAcl#custom_response_body_key}
   */
   readonly customResponseBodyKey?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#response_code Wafv2WebAcl#response_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#response_code Wafv2WebAcl#response_code}
   */
   readonly responseCode: number;
   /**
   * response_header block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#response_header Wafv2WebAcl#response_header}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#response_header Wafv2WebAcl#response_header}
   */
   readonly responseHeader?: Wafv2WebAclRuleActionBlockCustomResponseResponseHeader[] | cdktn.IResolvable;
 }
@@ -3692,7 +2577,7 @@ export interface Wafv2WebAclRuleActionBlock {
   /**
   * custom_response block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#custom_response Wafv2WebAcl#custom_response}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#custom_response Wafv2WebAcl#custom_response}
   */
   readonly customResponse?: Wafv2WebAclRuleActionBlockCustomResponse;
 }
@@ -3776,943 +2661,157 @@ export class Wafv2WebAclRuleActionBlockOutputReference extends cdktn.ComplexObje
 }
 export interface Wafv2WebAclRuleActionCaptchaCustomRequestHandlingInsertHeader {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#name Wafv2WebAcl#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#name Wafv2WebAcl#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#value Wafv2WebAcl#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#value Wafv2WebAcl#value}
   */
   readonly value: string;
 }
 
 export function wafv2WebAclRuleActionCaptchaCustomRequestHandlingInsertHeaderToTerraform(struct?: Wafv2WebAclRuleActionCaptchaCustomRequestHandlingInsertHeader | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return wafv2WebAclRuleActionBlockCustomResponseResponseHeaderToTerraform(struct);
 }
-
 
 export function wafv2WebAclRuleActionCaptchaCustomRequestHandlingInsertHeaderToHclTerraform(struct?: Wafv2WebAclRuleActionCaptchaCustomRequestHandlingInsertHeader | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclRuleActionCaptchaCustomRequestHandlingInsertHeaderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Wafv2WebAclRuleActionCaptchaCustomRequestHandlingInsertHeader | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclRuleActionCaptchaCustomRequestHandlingInsertHeader | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Wafv2WebAclRuleActionCaptchaCustomRequestHandlingInsertHeaderList extends cdktn.ComplexList {
-  public internalValue? : Wafv2WebAclRuleActionCaptchaCustomRequestHandlingInsertHeader[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Wafv2WebAclRuleActionCaptchaCustomRequestHandlingInsertHeaderOutputReference {
-    return new Wafv2WebAclRuleActionCaptchaCustomRequestHandlingInsertHeaderOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return wafv2WebAclRuleActionBlockCustomResponseResponseHeaderToHclTerraform(struct);
 }
 export interface Wafv2WebAclRuleActionCaptchaCustomRequestHandling {
   /**
   * insert_header block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#insert_header Wafv2WebAcl#insert_header}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#insert_header Wafv2WebAcl#insert_header}
   */
   readonly insertHeader: Wafv2WebAclRuleActionCaptchaCustomRequestHandlingInsertHeader[] | cdktn.IResolvable;
 }
 
-export function wafv2WebAclRuleActionCaptchaCustomRequestHandlingToTerraform(struct?: Wafv2WebAclRuleActionCaptchaCustomRequestHandlingOutputReference | Wafv2WebAclRuleActionCaptchaCustomRequestHandling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    insert_header: cdktn.listMapper(wafv2WebAclRuleActionCaptchaCustomRequestHandlingInsertHeaderToTerraform, true)(struct!.insertHeader),
-  }
+export function wafv2WebAclRuleActionCaptchaCustomRequestHandlingToTerraform(struct?: Wafv2WebAclRuleActionAllowCustomRequestHandlingOutputReference | Wafv2WebAclRuleActionCaptchaCustomRequestHandling): any {
+  return wafv2WebAclRuleActionAllowCustomRequestHandlingToTerraform(struct);
 }
 
-
-export function wafv2WebAclRuleActionCaptchaCustomRequestHandlingToHclTerraform(struct?: Wafv2WebAclRuleActionCaptchaCustomRequestHandlingOutputReference | Wafv2WebAclRuleActionCaptchaCustomRequestHandling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    insert_header: {
-      value: cdktn.listMapperHcl(wafv2WebAclRuleActionCaptchaCustomRequestHandlingInsertHeaderToHclTerraform, true)(struct!.insertHeader),
-      isBlock: true,
-      type: "set",
-      storageClassType: "Wafv2WebAclRuleActionCaptchaCustomRequestHandlingInsertHeaderList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclRuleActionCaptchaCustomRequestHandlingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclRuleActionCaptchaCustomRequestHandling | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._insertHeader?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.insertHeader = this._insertHeader?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclRuleActionCaptchaCustomRequestHandling | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._insertHeader.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._insertHeader.internalValue = value.insertHeader;
-    }
-  }
-
-  // insert_header - computed: false, optional: false, required: true
-  private _insertHeader = new Wafv2WebAclRuleActionCaptchaCustomRequestHandlingInsertHeaderList(this, "insert_header", true);
-  public get insertHeader() {
-    return this._insertHeader;
-  }
-  public putInsertHeader(value: Wafv2WebAclRuleActionCaptchaCustomRequestHandlingInsertHeader[] | cdktn.IResolvable) {
-    this._insertHeader.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get insertHeaderInput() {
-    return this._insertHeader.internalValue;
-  }
+export function wafv2WebAclRuleActionCaptchaCustomRequestHandlingToHclTerraform(struct?: Wafv2WebAclRuleActionAllowCustomRequestHandlingOutputReference | Wafv2WebAclRuleActionCaptchaCustomRequestHandling): any {
+  return wafv2WebAclRuleActionAllowCustomRequestHandlingToHclTerraform(struct);
 }
 export interface Wafv2WebAclRuleActionCaptcha {
   /**
   * custom_request_handling block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#custom_request_handling Wafv2WebAcl#custom_request_handling}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#custom_request_handling Wafv2WebAcl#custom_request_handling}
   */
   readonly customRequestHandling?: Wafv2WebAclRuleActionCaptchaCustomRequestHandling;
 }
 
-export function wafv2WebAclRuleActionCaptchaToTerraform(struct?: Wafv2WebAclRuleActionCaptchaOutputReference | Wafv2WebAclRuleActionCaptcha): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    custom_request_handling: wafv2WebAclRuleActionCaptchaCustomRequestHandlingToTerraform(struct!.customRequestHandling),
-  }
+export function wafv2WebAclRuleActionCaptchaToTerraform(struct?: Wafv2WebAclRuleActionAllowOutputReference | Wafv2WebAclRuleActionCaptcha): any {
+  return wafv2WebAclRuleActionAllowToTerraform(struct);
 }
 
-
-export function wafv2WebAclRuleActionCaptchaToHclTerraform(struct?: Wafv2WebAclRuleActionCaptchaOutputReference | Wafv2WebAclRuleActionCaptcha): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    custom_request_handling: {
-      value: wafv2WebAclRuleActionCaptchaCustomRequestHandlingToHclTerraform(struct!.customRequestHandling),
-      isBlock: true,
-      type: "list",
-      storageClassType: "Wafv2WebAclRuleActionCaptchaCustomRequestHandlingList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclRuleActionCaptchaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclRuleActionCaptcha | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._customRequestHandling?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.customRequestHandling = this._customRequestHandling?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclRuleActionCaptcha | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._customRequestHandling.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._customRequestHandling.internalValue = value.customRequestHandling;
-    }
-  }
-
-  // custom_request_handling - computed: false, optional: true, required: false
-  private _customRequestHandling = new Wafv2WebAclRuleActionCaptchaCustomRequestHandlingOutputReference(this, "custom_request_handling");
-  public get customRequestHandling() {
-    return this._customRequestHandling;
-  }
-  public putCustomRequestHandling(value: Wafv2WebAclRuleActionCaptchaCustomRequestHandling) {
-    this._customRequestHandling.internalValue = value;
-  }
-  public resetCustomRequestHandling() {
-    this._customRequestHandling.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get customRequestHandlingInput() {
-    return this._customRequestHandling.internalValue;
-  }
+export function wafv2WebAclRuleActionCaptchaToHclTerraform(struct?: Wafv2WebAclRuleActionAllowOutputReference | Wafv2WebAclRuleActionCaptcha): any {
+  return wafv2WebAclRuleActionAllowToHclTerraform(struct);
 }
 export interface Wafv2WebAclRuleActionChallengeCustomRequestHandlingInsertHeader {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#name Wafv2WebAcl#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#name Wafv2WebAcl#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#value Wafv2WebAcl#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#value Wafv2WebAcl#value}
   */
   readonly value: string;
 }
 
 export function wafv2WebAclRuleActionChallengeCustomRequestHandlingInsertHeaderToTerraform(struct?: Wafv2WebAclRuleActionChallengeCustomRequestHandlingInsertHeader | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return wafv2WebAclRuleActionBlockCustomResponseResponseHeaderToTerraform(struct);
 }
-
 
 export function wafv2WebAclRuleActionChallengeCustomRequestHandlingInsertHeaderToHclTerraform(struct?: Wafv2WebAclRuleActionChallengeCustomRequestHandlingInsertHeader | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclRuleActionChallengeCustomRequestHandlingInsertHeaderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Wafv2WebAclRuleActionChallengeCustomRequestHandlingInsertHeader | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclRuleActionChallengeCustomRequestHandlingInsertHeader | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Wafv2WebAclRuleActionChallengeCustomRequestHandlingInsertHeaderList extends cdktn.ComplexList {
-  public internalValue? : Wafv2WebAclRuleActionChallengeCustomRequestHandlingInsertHeader[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Wafv2WebAclRuleActionChallengeCustomRequestHandlingInsertHeaderOutputReference {
-    return new Wafv2WebAclRuleActionChallengeCustomRequestHandlingInsertHeaderOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return wafv2WebAclRuleActionBlockCustomResponseResponseHeaderToHclTerraform(struct);
 }
 export interface Wafv2WebAclRuleActionChallengeCustomRequestHandling {
   /**
   * insert_header block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#insert_header Wafv2WebAcl#insert_header}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#insert_header Wafv2WebAcl#insert_header}
   */
   readonly insertHeader: Wafv2WebAclRuleActionChallengeCustomRequestHandlingInsertHeader[] | cdktn.IResolvable;
 }
 
-export function wafv2WebAclRuleActionChallengeCustomRequestHandlingToTerraform(struct?: Wafv2WebAclRuleActionChallengeCustomRequestHandlingOutputReference | Wafv2WebAclRuleActionChallengeCustomRequestHandling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    insert_header: cdktn.listMapper(wafv2WebAclRuleActionChallengeCustomRequestHandlingInsertHeaderToTerraform, true)(struct!.insertHeader),
-  }
+export function wafv2WebAclRuleActionChallengeCustomRequestHandlingToTerraform(struct?: Wafv2WebAclRuleActionAllowCustomRequestHandlingOutputReference | Wafv2WebAclRuleActionChallengeCustomRequestHandling): any {
+  return wafv2WebAclRuleActionAllowCustomRequestHandlingToTerraform(struct);
 }
 
-
-export function wafv2WebAclRuleActionChallengeCustomRequestHandlingToHclTerraform(struct?: Wafv2WebAclRuleActionChallengeCustomRequestHandlingOutputReference | Wafv2WebAclRuleActionChallengeCustomRequestHandling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    insert_header: {
-      value: cdktn.listMapperHcl(wafv2WebAclRuleActionChallengeCustomRequestHandlingInsertHeaderToHclTerraform, true)(struct!.insertHeader),
-      isBlock: true,
-      type: "set",
-      storageClassType: "Wafv2WebAclRuleActionChallengeCustomRequestHandlingInsertHeaderList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclRuleActionChallengeCustomRequestHandlingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclRuleActionChallengeCustomRequestHandling | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._insertHeader?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.insertHeader = this._insertHeader?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclRuleActionChallengeCustomRequestHandling | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._insertHeader.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._insertHeader.internalValue = value.insertHeader;
-    }
-  }
-
-  // insert_header - computed: false, optional: false, required: true
-  private _insertHeader = new Wafv2WebAclRuleActionChallengeCustomRequestHandlingInsertHeaderList(this, "insert_header", true);
-  public get insertHeader() {
-    return this._insertHeader;
-  }
-  public putInsertHeader(value: Wafv2WebAclRuleActionChallengeCustomRequestHandlingInsertHeader[] | cdktn.IResolvable) {
-    this._insertHeader.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get insertHeaderInput() {
-    return this._insertHeader.internalValue;
-  }
+export function wafv2WebAclRuleActionChallengeCustomRequestHandlingToHclTerraform(struct?: Wafv2WebAclRuleActionAllowCustomRequestHandlingOutputReference | Wafv2WebAclRuleActionChallengeCustomRequestHandling): any {
+  return wafv2WebAclRuleActionAllowCustomRequestHandlingToHclTerraform(struct);
 }
 export interface Wafv2WebAclRuleActionChallenge {
   /**
   * custom_request_handling block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#custom_request_handling Wafv2WebAcl#custom_request_handling}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#custom_request_handling Wafv2WebAcl#custom_request_handling}
   */
   readonly customRequestHandling?: Wafv2WebAclRuleActionChallengeCustomRequestHandling;
 }
 
-export function wafv2WebAclRuleActionChallengeToTerraform(struct?: Wafv2WebAclRuleActionChallengeOutputReference | Wafv2WebAclRuleActionChallenge): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    custom_request_handling: wafv2WebAclRuleActionChallengeCustomRequestHandlingToTerraform(struct!.customRequestHandling),
-  }
+export function wafv2WebAclRuleActionChallengeToTerraform(struct?: Wafv2WebAclRuleActionAllowOutputReference | Wafv2WebAclRuleActionChallenge): any {
+  return wafv2WebAclRuleActionAllowToTerraform(struct);
 }
 
-
-export function wafv2WebAclRuleActionChallengeToHclTerraform(struct?: Wafv2WebAclRuleActionChallengeOutputReference | Wafv2WebAclRuleActionChallenge): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    custom_request_handling: {
-      value: wafv2WebAclRuleActionChallengeCustomRequestHandlingToHclTerraform(struct!.customRequestHandling),
-      isBlock: true,
-      type: "list",
-      storageClassType: "Wafv2WebAclRuleActionChallengeCustomRequestHandlingList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclRuleActionChallengeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclRuleActionChallenge | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._customRequestHandling?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.customRequestHandling = this._customRequestHandling?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclRuleActionChallenge | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._customRequestHandling.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._customRequestHandling.internalValue = value.customRequestHandling;
-    }
-  }
-
-  // custom_request_handling - computed: false, optional: true, required: false
-  private _customRequestHandling = new Wafv2WebAclRuleActionChallengeCustomRequestHandlingOutputReference(this, "custom_request_handling");
-  public get customRequestHandling() {
-    return this._customRequestHandling;
-  }
-  public putCustomRequestHandling(value: Wafv2WebAclRuleActionChallengeCustomRequestHandling) {
-    this._customRequestHandling.internalValue = value;
-  }
-  public resetCustomRequestHandling() {
-    this._customRequestHandling.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get customRequestHandlingInput() {
-    return this._customRequestHandling.internalValue;
-  }
+export function wafv2WebAclRuleActionChallengeToHclTerraform(struct?: Wafv2WebAclRuleActionAllowOutputReference | Wafv2WebAclRuleActionChallenge): any {
+  return wafv2WebAclRuleActionAllowToHclTerraform(struct);
 }
 export interface Wafv2WebAclRuleActionCountCustomRequestHandlingInsertHeader {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#name Wafv2WebAcl#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#name Wafv2WebAcl#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#value Wafv2WebAcl#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#value Wafv2WebAcl#value}
   */
   readonly value: string;
 }
 
 export function wafv2WebAclRuleActionCountCustomRequestHandlingInsertHeaderToTerraform(struct?: Wafv2WebAclRuleActionCountCustomRequestHandlingInsertHeader | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return wafv2WebAclRuleActionBlockCustomResponseResponseHeaderToTerraform(struct);
 }
-
 
 export function wafv2WebAclRuleActionCountCustomRequestHandlingInsertHeaderToHclTerraform(struct?: Wafv2WebAclRuleActionCountCustomRequestHandlingInsertHeader | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclRuleActionCountCustomRequestHandlingInsertHeaderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Wafv2WebAclRuleActionCountCustomRequestHandlingInsertHeader | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclRuleActionCountCustomRequestHandlingInsertHeader | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Wafv2WebAclRuleActionCountCustomRequestHandlingInsertHeaderList extends cdktn.ComplexList {
-  public internalValue? : Wafv2WebAclRuleActionCountCustomRequestHandlingInsertHeader[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Wafv2WebAclRuleActionCountCustomRequestHandlingInsertHeaderOutputReference {
-    return new Wafv2WebAclRuleActionCountCustomRequestHandlingInsertHeaderOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return wafv2WebAclRuleActionBlockCustomResponseResponseHeaderToHclTerraform(struct);
 }
 export interface Wafv2WebAclRuleActionCountCustomRequestHandling {
   /**
   * insert_header block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#insert_header Wafv2WebAcl#insert_header}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#insert_header Wafv2WebAcl#insert_header}
   */
   readonly insertHeader: Wafv2WebAclRuleActionCountCustomRequestHandlingInsertHeader[] | cdktn.IResolvable;
 }
 
-export function wafv2WebAclRuleActionCountCustomRequestHandlingToTerraform(struct?: Wafv2WebAclRuleActionCountCustomRequestHandlingOutputReference | Wafv2WebAclRuleActionCountCustomRequestHandling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    insert_header: cdktn.listMapper(wafv2WebAclRuleActionCountCustomRequestHandlingInsertHeaderToTerraform, true)(struct!.insertHeader),
-  }
+export function wafv2WebAclRuleActionCountCustomRequestHandlingToTerraform(struct?: Wafv2WebAclRuleActionAllowCustomRequestHandlingOutputReference | Wafv2WebAclRuleActionCountCustomRequestHandling): any {
+  return wafv2WebAclRuleActionAllowCustomRequestHandlingToTerraform(struct);
 }
 
-
-export function wafv2WebAclRuleActionCountCustomRequestHandlingToHclTerraform(struct?: Wafv2WebAclRuleActionCountCustomRequestHandlingOutputReference | Wafv2WebAclRuleActionCountCustomRequestHandling): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    insert_header: {
-      value: cdktn.listMapperHcl(wafv2WebAclRuleActionCountCustomRequestHandlingInsertHeaderToHclTerraform, true)(struct!.insertHeader),
-      isBlock: true,
-      type: "set",
-      storageClassType: "Wafv2WebAclRuleActionCountCustomRequestHandlingInsertHeaderList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclRuleActionCountCustomRequestHandlingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclRuleActionCountCustomRequestHandling | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._insertHeader?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.insertHeader = this._insertHeader?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclRuleActionCountCustomRequestHandling | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._insertHeader.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._insertHeader.internalValue = value.insertHeader;
-    }
-  }
-
-  // insert_header - computed: false, optional: false, required: true
-  private _insertHeader = new Wafv2WebAclRuleActionCountCustomRequestHandlingInsertHeaderList(this, "insert_header", true);
-  public get insertHeader() {
-    return this._insertHeader;
-  }
-  public putInsertHeader(value: Wafv2WebAclRuleActionCountCustomRequestHandlingInsertHeader[] | cdktn.IResolvable) {
-    this._insertHeader.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get insertHeaderInput() {
-    return this._insertHeader.internalValue;
-  }
+export function wafv2WebAclRuleActionCountCustomRequestHandlingToHclTerraform(struct?: Wafv2WebAclRuleActionAllowCustomRequestHandlingOutputReference | Wafv2WebAclRuleActionCountCustomRequestHandling): any {
+  return wafv2WebAclRuleActionAllowCustomRequestHandlingToHclTerraform(struct);
 }
 export interface Wafv2WebAclRuleActionCount {
   /**
   * custom_request_handling block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#custom_request_handling Wafv2WebAcl#custom_request_handling}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#custom_request_handling Wafv2WebAcl#custom_request_handling}
   */
   readonly customRequestHandling?: Wafv2WebAclRuleActionCountCustomRequestHandling;
 }
 
-export function wafv2WebAclRuleActionCountToTerraform(struct?: Wafv2WebAclRuleActionCountOutputReference | Wafv2WebAclRuleActionCount): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    custom_request_handling: wafv2WebAclRuleActionCountCustomRequestHandlingToTerraform(struct!.customRequestHandling),
-  }
+export function wafv2WebAclRuleActionCountToTerraform(struct?: Wafv2WebAclRuleActionAllowOutputReference | Wafv2WebAclRuleActionCount): any {
+  return wafv2WebAclRuleActionAllowToTerraform(struct);
 }
 
-
-export function wafv2WebAclRuleActionCountToHclTerraform(struct?: Wafv2WebAclRuleActionCountOutputReference | Wafv2WebAclRuleActionCount): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    custom_request_handling: {
-      value: wafv2WebAclRuleActionCountCustomRequestHandlingToHclTerraform(struct!.customRequestHandling),
-      isBlock: true,
-      type: "list",
-      storageClassType: "Wafv2WebAclRuleActionCountCustomRequestHandlingList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclRuleActionCountOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclRuleActionCount | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._customRequestHandling?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.customRequestHandling = this._customRequestHandling?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclRuleActionCount | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._customRequestHandling.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._customRequestHandling.internalValue = value.customRequestHandling;
-    }
-  }
-
-  // custom_request_handling - computed: false, optional: true, required: false
-  private _customRequestHandling = new Wafv2WebAclRuleActionCountCustomRequestHandlingOutputReference(this, "custom_request_handling");
-  public get customRequestHandling() {
-    return this._customRequestHandling;
-  }
-  public putCustomRequestHandling(value: Wafv2WebAclRuleActionCountCustomRequestHandling) {
-    this._customRequestHandling.internalValue = value;
-  }
-  public resetCustomRequestHandling() {
-    this._customRequestHandling.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get customRequestHandlingInput() {
-    return this._customRequestHandling.internalValue;
-  }
+export function wafv2WebAclRuleActionCountToHclTerraform(struct?: Wafv2WebAclRuleActionAllowOutputReference | Wafv2WebAclRuleActionCount): any {
+  return wafv2WebAclRuleActionAllowToHclTerraform(struct);
 }
 export interface Wafv2WebAclRuleActionMonetize {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#price_multiplier Wafv2WebAcl#price_multiplier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#price_multiplier Wafv2WebAcl#price_multiplier}
   */
   readonly priceMultiplier?: string;
 }
@@ -4798,37 +2897,37 @@ export interface Wafv2WebAclRuleAction {
   /**
   * allow block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#allow Wafv2WebAcl#allow}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#allow Wafv2WebAcl#allow}
   */
   readonly allow?: Wafv2WebAclRuleActionAllow;
   /**
   * block block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#block Wafv2WebAcl#block}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#block Wafv2WebAcl#block}
   */
   readonly block?: Wafv2WebAclRuleActionBlock;
   /**
   * captcha block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#captcha Wafv2WebAcl#captcha}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#captcha Wafv2WebAcl#captcha}
   */
   readonly captcha?: Wafv2WebAclRuleActionCaptcha;
   /**
   * challenge block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#challenge Wafv2WebAcl#challenge}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#challenge Wafv2WebAcl#challenge}
   */
   readonly challenge?: Wafv2WebAclRuleActionChallenge;
   /**
   * count block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#count Wafv2WebAcl#count}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#count Wafv2WebAcl#count}
   */
   readonly count?: Wafv2WebAclRuleActionCount;
   /**
   * monetize block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#monetize Wafv2WebAcl#monetize}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#monetize Wafv2WebAcl#monetize}
   */
   readonly monetize?: Wafv2WebAclRuleActionMonetize;
 }
@@ -4841,9 +2940,9 @@ export function wafv2WebAclRuleActionToTerraform(struct?: Wafv2WebAclRuleActionO
   return {
     allow: wafv2WebAclRuleActionAllowToTerraform(struct!.allow),
     block: wafv2WebAclRuleActionBlockToTerraform(struct!.block),
-    captcha: wafv2WebAclRuleActionCaptchaToTerraform(struct!.captcha),
-    challenge: wafv2WebAclRuleActionChallengeToTerraform(struct!.challenge),
-    count: wafv2WebAclRuleActionCountToTerraform(struct!.count),
+    captcha: wafv2WebAclRuleActionAllowToTerraform(struct!.captcha),
+    challenge: wafv2WebAclRuleActionAllowToTerraform(struct!.challenge),
+    count: wafv2WebAclRuleActionAllowToTerraform(struct!.count),
     monetize: wafv2WebAclRuleActionMonetizeToTerraform(struct!.monetize),
   }
 }
@@ -4868,22 +2967,22 @@ export function wafv2WebAclRuleActionToHclTerraform(struct?: Wafv2WebAclRuleActi
       storageClassType: "Wafv2WebAclRuleActionBlockList",
     },
     captcha: {
-      value: wafv2WebAclRuleActionCaptchaToHclTerraform(struct!.captcha),
+      value: wafv2WebAclRuleActionAllowToHclTerraform(struct!.captcha),
       isBlock: true,
       type: "list",
-      storageClassType: "Wafv2WebAclRuleActionCaptchaList",
+      storageClassType: "Wafv2WebAclRuleActionAllowList",
     },
     challenge: {
-      value: wafv2WebAclRuleActionChallengeToHclTerraform(struct!.challenge),
+      value: wafv2WebAclRuleActionAllowToHclTerraform(struct!.challenge),
       isBlock: true,
       type: "list",
-      storageClassType: "Wafv2WebAclRuleActionChallengeList",
+      storageClassType: "Wafv2WebAclRuleActionAllowList",
     },
     count: {
-      value: wafv2WebAclRuleActionCountToHclTerraform(struct!.count),
+      value: wafv2WebAclRuleActionAllowToHclTerraform(struct!.count),
       isBlock: true,
       type: "list",
-      storageClassType: "Wafv2WebAclRuleActionCountList",
+      storageClassType: "Wafv2WebAclRuleActionAllowList",
     },
     monetize: {
       value: wafv2WebAclRuleActionMonetizeToHclTerraform(struct!.monetize),
@@ -4992,7 +3091,7 @@ export class Wafv2WebAclRuleActionOutputReference extends cdktn.ComplexObject {
   }
 
   // captcha - computed: false, optional: true, required: false
-  private _captcha = new Wafv2WebAclRuleActionCaptchaOutputReference(this, "captcha");
+  private _captcha = new Wafv2WebAclRuleActionAllowOutputReference(this, "captcha");
   public get captcha() {
     return this._captcha;
   }
@@ -5003,12 +3102,12 @@ export class Wafv2WebAclRuleActionOutputReference extends cdktn.ComplexObject {
     this._captcha.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get captchaInput() {
+  public get captchaInput(): Wafv2WebAclRuleActionCaptcha | undefined {
     return this._captcha.internalValue;
   }
 
   // challenge - computed: false, optional: true, required: false
-  private _challenge = new Wafv2WebAclRuleActionChallengeOutputReference(this, "challenge");
+  private _challenge = new Wafv2WebAclRuleActionAllowOutputReference(this, "challenge");
   public get challenge() {
     return this._challenge;
   }
@@ -5019,12 +3118,12 @@ export class Wafv2WebAclRuleActionOutputReference extends cdktn.ComplexObject {
     this._challenge.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get challengeInput() {
+  public get challengeInput(): Wafv2WebAclRuleActionChallenge | undefined {
     return this._challenge.internalValue;
   }
 
   // count - computed: false, optional: true, required: false
-  private _count = new Wafv2WebAclRuleActionCountOutputReference(this, "count");
+  private _count = new Wafv2WebAclRuleActionAllowOutputReference(this, "count");
   public get count() {
     return this._count;
   }
@@ -5035,7 +3134,7 @@ export class Wafv2WebAclRuleActionOutputReference extends cdktn.ComplexObject {
     this._count.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get countInput() {
+  public get countInput(): Wafv2WebAclRuleActionCount | undefined {
     return this._count.internalValue;
   }
 
@@ -5057,392 +3156,73 @@ export class Wafv2WebAclRuleActionOutputReference extends cdktn.ComplexObject {
 }
 export interface Wafv2WebAclRuleCaptchaConfigImmunityTimeProperty {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#immunity_time Wafv2WebAcl#immunity_time}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#immunity_time Wafv2WebAcl#immunity_time}
   */
   readonly immunityTime?: number;
 }
 
-export function wafv2WebAclRuleCaptchaConfigImmunityTimePropertyToTerraform(struct?: Wafv2WebAclRuleCaptchaConfigImmunityTimePropertyOutputReference | Wafv2WebAclRuleCaptchaConfigImmunityTimeProperty): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    immunity_time: cdktn.numberToTerraform(struct!.immunityTime),
-  }
+export function wafv2WebAclRuleCaptchaConfigImmunityTimePropertyToTerraform(struct?: Wafv2WebAclCaptchaConfigImmunityTimePropertyOutputReference | Wafv2WebAclRuleCaptchaConfigImmunityTimeProperty): any {
+  return wafv2WebAclCaptchaConfigImmunityTimePropertyToTerraform(struct);
 }
 
-
-export function wafv2WebAclRuleCaptchaConfigImmunityTimePropertyToHclTerraform(struct?: Wafv2WebAclRuleCaptchaConfigImmunityTimePropertyOutputReference | Wafv2WebAclRuleCaptchaConfigImmunityTimeProperty): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    immunity_time: {
-      value: cdktn.numberToHclTerraform(struct!.immunityTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclRuleCaptchaConfigImmunityTimePropertyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclRuleCaptchaConfigImmunityTimeProperty | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._immunityTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.immunityTime = this._immunityTime;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclRuleCaptchaConfigImmunityTimeProperty | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._immunityTime = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._immunityTime = value.immunityTime;
-    }
-  }
-
-  // immunity_time - computed: false, optional: true, required: false
-  private _immunityTime?: number; 
-  public get immunityTime() {
-    return this.getNumberAttribute('immunity_time');
-  }
-  public set immunityTime(value: number) {
-    this._immunityTime = value;
-  }
-  public resetImmunityTime() {
-    this._immunityTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get immunityTimeInput() {
-    return this._immunityTime;
-  }
+export function wafv2WebAclRuleCaptchaConfigImmunityTimePropertyToHclTerraform(struct?: Wafv2WebAclCaptchaConfigImmunityTimePropertyOutputReference | Wafv2WebAclRuleCaptchaConfigImmunityTimeProperty): any {
+  return wafv2WebAclCaptchaConfigImmunityTimePropertyToHclTerraform(struct);
 }
 export interface Wafv2WebAclRuleCaptchaConfig {
   /**
   * immunity_time_property block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#immunity_time_property Wafv2WebAcl#immunity_time_property}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#immunity_time_property Wafv2WebAcl#immunity_time_property}
   */
   readonly immunityTimeProperty?: Wafv2WebAclRuleCaptchaConfigImmunityTimeProperty;
 }
 
-export function wafv2WebAclRuleCaptchaConfigToTerraform(struct?: Wafv2WebAclRuleCaptchaConfigOutputReference | Wafv2WebAclRuleCaptchaConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    immunity_time_property: wafv2WebAclRuleCaptchaConfigImmunityTimePropertyToTerraform(struct!.immunityTimeProperty),
-  }
+export function wafv2WebAclRuleCaptchaConfigToTerraform(struct?: Wafv2WebAclCaptchaConfigOutputReference | Wafv2WebAclRuleCaptchaConfig): any {
+  return wafv2WebAclCaptchaConfigToTerraform(struct);
 }
 
-
-export function wafv2WebAclRuleCaptchaConfigToHclTerraform(struct?: Wafv2WebAclRuleCaptchaConfigOutputReference | Wafv2WebAclRuleCaptchaConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    immunity_time_property: {
-      value: wafv2WebAclRuleCaptchaConfigImmunityTimePropertyToHclTerraform(struct!.immunityTimeProperty),
-      isBlock: true,
-      type: "list",
-      storageClassType: "Wafv2WebAclRuleCaptchaConfigImmunityTimePropertyList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclRuleCaptchaConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclRuleCaptchaConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._immunityTimeProperty?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.immunityTimeProperty = this._immunityTimeProperty?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclRuleCaptchaConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._immunityTimeProperty.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._immunityTimeProperty.internalValue = value.immunityTimeProperty;
-    }
-  }
-
-  // immunity_time_property - computed: false, optional: true, required: false
-  private _immunityTimeProperty = new Wafv2WebAclRuleCaptchaConfigImmunityTimePropertyOutputReference(this, "immunity_time_property");
-  public get immunityTimeProperty() {
-    return this._immunityTimeProperty;
-  }
-  public putImmunityTimeProperty(value: Wafv2WebAclRuleCaptchaConfigImmunityTimeProperty) {
-    this._immunityTimeProperty.internalValue = value;
-  }
-  public resetImmunityTimeProperty() {
-    this._immunityTimeProperty.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get immunityTimePropertyInput() {
-    return this._immunityTimeProperty.internalValue;
-  }
+export function wafv2WebAclRuleCaptchaConfigToHclTerraform(struct?: Wafv2WebAclCaptchaConfigOutputReference | Wafv2WebAclRuleCaptchaConfig): any {
+  return wafv2WebAclCaptchaConfigToHclTerraform(struct);
 }
 export interface Wafv2WebAclRuleChallengeConfigImmunityTimeProperty {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#immunity_time Wafv2WebAcl#immunity_time}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#immunity_time Wafv2WebAcl#immunity_time}
   */
   readonly immunityTime?: number;
 }
 
-export function wafv2WebAclRuleChallengeConfigImmunityTimePropertyToTerraform(struct?: Wafv2WebAclRuleChallengeConfigImmunityTimePropertyOutputReference | Wafv2WebAclRuleChallengeConfigImmunityTimeProperty): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    immunity_time: cdktn.numberToTerraform(struct!.immunityTime),
-  }
+export function wafv2WebAclRuleChallengeConfigImmunityTimePropertyToTerraform(struct?: Wafv2WebAclCaptchaConfigImmunityTimePropertyOutputReference | Wafv2WebAclRuleChallengeConfigImmunityTimeProperty): any {
+  return wafv2WebAclCaptchaConfigImmunityTimePropertyToTerraform(struct);
 }
 
-
-export function wafv2WebAclRuleChallengeConfigImmunityTimePropertyToHclTerraform(struct?: Wafv2WebAclRuleChallengeConfigImmunityTimePropertyOutputReference | Wafv2WebAclRuleChallengeConfigImmunityTimeProperty): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    immunity_time: {
-      value: cdktn.numberToHclTerraform(struct!.immunityTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclRuleChallengeConfigImmunityTimePropertyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclRuleChallengeConfigImmunityTimeProperty | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._immunityTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.immunityTime = this._immunityTime;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclRuleChallengeConfigImmunityTimeProperty | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._immunityTime = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._immunityTime = value.immunityTime;
-    }
-  }
-
-  // immunity_time - computed: false, optional: true, required: false
-  private _immunityTime?: number; 
-  public get immunityTime() {
-    return this.getNumberAttribute('immunity_time');
-  }
-  public set immunityTime(value: number) {
-    this._immunityTime = value;
-  }
-  public resetImmunityTime() {
-    this._immunityTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get immunityTimeInput() {
-    return this._immunityTime;
-  }
+export function wafv2WebAclRuleChallengeConfigImmunityTimePropertyToHclTerraform(struct?: Wafv2WebAclCaptchaConfigImmunityTimePropertyOutputReference | Wafv2WebAclRuleChallengeConfigImmunityTimeProperty): any {
+  return wafv2WebAclCaptchaConfigImmunityTimePropertyToHclTerraform(struct);
 }
 export interface Wafv2WebAclRuleChallengeConfig {
   /**
   * immunity_time_property block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#immunity_time_property Wafv2WebAcl#immunity_time_property}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#immunity_time_property Wafv2WebAcl#immunity_time_property}
   */
   readonly immunityTimeProperty?: Wafv2WebAclRuleChallengeConfigImmunityTimeProperty;
 }
 
-export function wafv2WebAclRuleChallengeConfigToTerraform(struct?: Wafv2WebAclRuleChallengeConfigOutputReference | Wafv2WebAclRuleChallengeConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    immunity_time_property: wafv2WebAclRuleChallengeConfigImmunityTimePropertyToTerraform(struct!.immunityTimeProperty),
-  }
+export function wafv2WebAclRuleChallengeConfigToTerraform(struct?: Wafv2WebAclCaptchaConfigOutputReference | Wafv2WebAclRuleChallengeConfig): any {
+  return wafv2WebAclCaptchaConfigToTerraform(struct);
 }
 
-
-export function wafv2WebAclRuleChallengeConfigToHclTerraform(struct?: Wafv2WebAclRuleChallengeConfigOutputReference | Wafv2WebAclRuleChallengeConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    immunity_time_property: {
-      value: wafv2WebAclRuleChallengeConfigImmunityTimePropertyToHclTerraform(struct!.immunityTimeProperty),
-      isBlock: true,
-      type: "list",
-      storageClassType: "Wafv2WebAclRuleChallengeConfigImmunityTimePropertyList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclRuleChallengeConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclRuleChallengeConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._immunityTimeProperty?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.immunityTimeProperty = this._immunityTimeProperty?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclRuleChallengeConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._immunityTimeProperty.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._immunityTimeProperty.internalValue = value.immunityTimeProperty;
-    }
-  }
-
-  // immunity_time_property - computed: false, optional: true, required: false
-  private _immunityTimeProperty = new Wafv2WebAclRuleChallengeConfigImmunityTimePropertyOutputReference(this, "immunity_time_property");
-  public get immunityTimeProperty() {
-    return this._immunityTimeProperty;
-  }
-  public putImmunityTimeProperty(value: Wafv2WebAclRuleChallengeConfigImmunityTimeProperty) {
-    this._immunityTimeProperty.internalValue = value;
-  }
-  public resetImmunityTimeProperty() {
-    this._immunityTimeProperty.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get immunityTimePropertyInput() {
-    return this._immunityTimeProperty.internalValue;
-  }
+export function wafv2WebAclRuleChallengeConfigToHclTerraform(struct?: Wafv2WebAclCaptchaConfigOutputReference | Wafv2WebAclRuleChallengeConfig): any {
+  return wafv2WebAclCaptchaConfigToHclTerraform(struct);
 }
 export interface Wafv2WebAclRuleOverrideActionCount {
 }
 
-export function wafv2WebAclRuleOverrideActionCountToTerraform(struct?: Wafv2WebAclRuleOverrideActionCountOutputReference | Wafv2WebAclRuleOverrideActionCount): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function wafv2WebAclRuleOverrideActionCountToTerraform(struct?: Wafv2WebAclRuleOverrideActionNoneOutputReference | Wafv2WebAclRuleOverrideActionCount): any {
+  return wafv2WebAclRuleOverrideActionNoneToTerraform(struct);
 }
 
-
-export function wafv2WebAclRuleOverrideActionCountToHclTerraform(struct?: Wafv2WebAclRuleOverrideActionCountOutputReference | Wafv2WebAclRuleOverrideActionCount): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class Wafv2WebAclRuleOverrideActionCountOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclRuleOverrideActionCount | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclRuleOverrideActionCount | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function wafv2WebAclRuleOverrideActionCountToHclTerraform(struct?: Wafv2WebAclRuleOverrideActionNoneOutputReference | Wafv2WebAclRuleOverrideActionCount): any {
+  return wafv2WebAclRuleOverrideActionNoneToHclTerraform(struct);
 }
 export interface Wafv2WebAclRuleOverrideActionNone {
 }
@@ -5497,13 +3277,13 @@ export interface Wafv2WebAclRuleOverrideAction {
   /**
   * count block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#count Wafv2WebAcl#count}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#count Wafv2WebAcl#count}
   */
   readonly count?: Wafv2WebAclRuleOverrideActionCount;
   /**
   * none block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#none Wafv2WebAcl#none}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#none Wafv2WebAcl#none}
   */
   readonly none?: Wafv2WebAclRuleOverrideActionNone;
 }
@@ -5514,7 +3294,7 @@ export function wafv2WebAclRuleOverrideActionToTerraform(struct?: Wafv2WebAclRul
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    count: wafv2WebAclRuleOverrideActionCountToTerraform(struct!.count),
+    count: wafv2WebAclRuleOverrideActionNoneToTerraform(struct!.count),
     none: wafv2WebAclRuleOverrideActionNoneToTerraform(struct!.none),
   }
 }
@@ -5527,10 +3307,10 @@ export function wafv2WebAclRuleOverrideActionToHclTerraform(struct?: Wafv2WebAcl
   }
   const attrs = {
     count: {
-      value: wafv2WebAclRuleOverrideActionCountToHclTerraform(struct!.count),
+      value: wafv2WebAclRuleOverrideActionNoneToHclTerraform(struct!.count),
       isBlock: true,
       type: "list",
-      storageClassType: "Wafv2WebAclRuleOverrideActionCountList",
+      storageClassType: "Wafv2WebAclRuleOverrideActionNoneList",
     },
     none: {
       value: wafv2WebAclRuleOverrideActionNoneToHclTerraform(struct!.none),
@@ -5583,7 +3363,7 @@ export class Wafv2WebAclRuleOverrideActionOutputReference extends cdktn.ComplexO
   }
 
   // count - computed: false, optional: true, required: false
-  private _count = new Wafv2WebAclRuleOverrideActionCountOutputReference(this, "count");
+  private _count = new Wafv2WebAclRuleOverrideActionNoneOutputReference(this, "count");
   public get count() {
     return this._count;
   }
@@ -5594,7 +3374,7 @@ export class Wafv2WebAclRuleOverrideActionOutputReference extends cdktn.ComplexO
     this._count.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get countInput() {
+  public get countInput(): Wafv2WebAclRuleOverrideActionCount | undefined {
     return this._count.internalValue;
   }
 
@@ -5616,7 +3396,7 @@ export class Wafv2WebAclRuleOverrideActionOutputReference extends cdktn.ComplexO
 }
 export interface Wafv2WebAclRuleRuleLabel {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#name Wafv2WebAcl#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#name Wafv2WebAcl#name}
   */
   readonly name: string;
 }
@@ -5729,194 +3509,75 @@ export class Wafv2WebAclRuleRuleLabelList extends cdktn.ComplexList {
 }
 export interface Wafv2WebAclRuleVisibilityConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#cloudwatch_metrics_enabled Wafv2WebAcl#cloudwatch_metrics_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#cloudwatch_metrics_enabled Wafv2WebAcl#cloudwatch_metrics_enabled}
   */
   readonly cloudwatchMetricsEnabled: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#metric_name Wafv2WebAcl#metric_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#metric_name Wafv2WebAcl#metric_name}
   */
   readonly metricName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#sampled_requests_enabled Wafv2WebAcl#sampled_requests_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#sampled_requests_enabled Wafv2WebAcl#sampled_requests_enabled}
   */
   readonly sampledRequestsEnabled: boolean | cdktn.IResolvable;
 }
 
-export function wafv2WebAclRuleVisibilityConfigToTerraform(struct?: Wafv2WebAclRuleVisibilityConfigOutputReference | Wafv2WebAclRuleVisibilityConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cloudwatch_metrics_enabled: cdktn.booleanToTerraform(struct!.cloudwatchMetricsEnabled),
-    metric_name: cdktn.stringToTerraform(struct!.metricName),
-    sampled_requests_enabled: cdktn.booleanToTerraform(struct!.sampledRequestsEnabled),
-  }
+export function wafv2WebAclRuleVisibilityConfigToTerraform(struct?: Wafv2WebAclVisibilityConfigOutputReference | Wafv2WebAclRuleVisibilityConfig): any {
+  return wafv2WebAclVisibilityConfigToTerraform(struct);
 }
 
-
-export function wafv2WebAclRuleVisibilityConfigToHclTerraform(struct?: Wafv2WebAclRuleVisibilityConfigOutputReference | Wafv2WebAclRuleVisibilityConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cloudwatch_metrics_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.cloudwatchMetricsEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    metric_name: {
-      value: cdktn.stringToHclTerraform(struct!.metricName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sampled_requests_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.sampledRequestsEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Wafv2WebAclRuleVisibilityConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): Wafv2WebAclRuleVisibilityConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cloudwatchMetricsEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cloudwatchMetricsEnabled = this._cloudwatchMetricsEnabled;
-    }
-    if (this._metricName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metricName = this._metricName;
-    }
-    if (this._sampledRequestsEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sampledRequestsEnabled = this._sampledRequestsEnabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Wafv2WebAclRuleVisibilityConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._cloudwatchMetricsEnabled = undefined;
-      this._metricName = undefined;
-      this._sampledRequestsEnabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._cloudwatchMetricsEnabled = value.cloudwatchMetricsEnabled;
-      this._metricName = value.metricName;
-      this._sampledRequestsEnabled = value.sampledRequestsEnabled;
-    }
-  }
-
-  // cloudwatch_metrics_enabled - computed: false, optional: false, required: true
-  private _cloudwatchMetricsEnabled?: boolean | cdktn.IResolvable; 
-  public get cloudwatchMetricsEnabled() {
-    return this.getBooleanAttribute('cloudwatch_metrics_enabled');
-  }
-  public set cloudwatchMetricsEnabled(value: boolean | cdktn.IResolvable) {
-    this._cloudwatchMetricsEnabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cloudwatchMetricsEnabledInput() {
-    return this._cloudwatchMetricsEnabled;
-  }
-
-  // metric_name - computed: false, optional: false, required: true
-  private _metricName?: string; 
-  public get metricName() {
-    return this.getStringAttribute('metric_name');
-  }
-  public set metricName(value: string) {
-    this._metricName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metricNameInput() {
-    return this._metricName;
-  }
-
-  // sampled_requests_enabled - computed: false, optional: false, required: true
-  private _sampledRequestsEnabled?: boolean | cdktn.IResolvable; 
-  public get sampledRequestsEnabled() {
-    return this.getBooleanAttribute('sampled_requests_enabled');
-  }
-  public set sampledRequestsEnabled(value: boolean | cdktn.IResolvable) {
-    this._sampledRequestsEnabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sampledRequestsEnabledInput() {
-    return this._sampledRequestsEnabled;
-  }
+export function wafv2WebAclRuleVisibilityConfigToHclTerraform(struct?: Wafv2WebAclVisibilityConfigOutputReference | Wafv2WebAclRuleVisibilityConfig): any {
+  return wafv2WebAclVisibilityConfigToHclTerraform(struct);
 }
 export interface Wafv2WebAclRule {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#name Wafv2WebAcl#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#name Wafv2WebAcl#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#priority Wafv2WebAcl#priority}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#priority Wafv2WebAcl#priority}
   */
   readonly priority: number;
   /**
   * action block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#action Wafv2WebAcl#action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#action Wafv2WebAcl#action}
   */
   readonly action?: Wafv2WebAclRuleAction;
   /**
   * captcha_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#captcha_config Wafv2WebAcl#captcha_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#captcha_config Wafv2WebAcl#captcha_config}
   */
   readonly captchaConfig?: Wafv2WebAclRuleCaptchaConfig;
   /**
   * challenge_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#challenge_config Wafv2WebAcl#challenge_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#challenge_config Wafv2WebAcl#challenge_config}
   */
   readonly challengeConfig?: Wafv2WebAclRuleChallengeConfig;
   /**
   * override_action block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#override_action Wafv2WebAcl#override_action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#override_action Wafv2WebAcl#override_action}
   */
   readonly overrideAction?: Wafv2WebAclRuleOverrideAction;
   /**
   * rule_label block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#rule_label Wafv2WebAcl#rule_label}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#rule_label Wafv2WebAcl#rule_label}
   */
   readonly ruleLabel?: Wafv2WebAclRuleRuleLabel[] | cdktn.IResolvable;
   /**
   * statement block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#statement Wafv2WebAcl#statement}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#statement Wafv2WebAcl#statement}
   */
   readonly statement?: any;
   /**
   * visibility_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#visibility_config Wafv2WebAcl#visibility_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#visibility_config Wafv2WebAcl#visibility_config}
   */
   readonly visibilityConfig: Wafv2WebAclRuleVisibilityConfig;
 }
@@ -5930,12 +3591,12 @@ export function wafv2WebAclRuleToTerraform(struct?: Wafv2WebAclRule | cdktn.IRes
     name: cdktn.stringToTerraform(struct!.name),
     priority: cdktn.numberToTerraform(struct!.priority),
     action: wafv2WebAclRuleActionToTerraform(struct!.action),
-    captcha_config: wafv2WebAclRuleCaptchaConfigToTerraform(struct!.captchaConfig),
-    challenge_config: wafv2WebAclRuleChallengeConfigToTerraform(struct!.challengeConfig),
+    captcha_config: wafv2WebAclCaptchaConfigToTerraform(struct!.captchaConfig),
+    challenge_config: wafv2WebAclCaptchaConfigToTerraform(struct!.challengeConfig),
     override_action: wafv2WebAclRuleOverrideActionToTerraform(struct!.overrideAction),
     rule_label: cdktn.listMapper(wafv2WebAclRuleRuleLabelToTerraform, true)(struct!.ruleLabel),
     statement: cdktn.anyToTerraform(struct!.statement),
-    visibility_config: wafv2WebAclRuleVisibilityConfigToTerraform(struct!.visibilityConfig),
+    visibility_config: wafv2WebAclVisibilityConfigToTerraform(struct!.visibilityConfig),
   }
 }
 
@@ -5965,16 +3626,16 @@ export function wafv2WebAclRuleToHclTerraform(struct?: Wafv2WebAclRule | cdktn.I
       storageClassType: "Wafv2WebAclRuleActionList",
     },
     captcha_config: {
-      value: wafv2WebAclRuleCaptchaConfigToHclTerraform(struct!.captchaConfig),
+      value: wafv2WebAclCaptchaConfigToHclTerraform(struct!.captchaConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "Wafv2WebAclRuleCaptchaConfigList",
+      storageClassType: "Wafv2WebAclCaptchaConfigList",
     },
     challenge_config: {
-      value: wafv2WebAclRuleChallengeConfigToHclTerraform(struct!.challengeConfig),
+      value: wafv2WebAclCaptchaConfigToHclTerraform(struct!.challengeConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "Wafv2WebAclRuleChallengeConfigList",
+      storageClassType: "Wafv2WebAclCaptchaConfigList",
     },
     override_action: {
       value: wafv2WebAclRuleOverrideActionToHclTerraform(struct!.overrideAction),
@@ -5995,10 +3656,10 @@ export function wafv2WebAclRuleToHclTerraform(struct?: Wafv2WebAclRule | cdktn.I
       storageClassType: "any",
     },
     visibility_config: {
-      value: wafv2WebAclRuleVisibilityConfigToHclTerraform(struct!.visibilityConfig),
+      value: wafv2WebAclVisibilityConfigToHclTerraform(struct!.visibilityConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "Wafv2WebAclRuleVisibilityConfigList",
+      storageClassType: "Wafv2WebAclVisibilityConfigList",
     },
   };
 
@@ -6141,7 +3802,7 @@ export class Wafv2WebAclRuleOutputReference extends cdktn.ComplexObject {
   }
 
   // captcha_config - computed: false, optional: true, required: false
-  private _captchaConfig = new Wafv2WebAclRuleCaptchaConfigOutputReference(this, "captcha_config");
+  private _captchaConfig = new Wafv2WebAclCaptchaConfigOutputReference(this, "captcha_config");
   public get captchaConfig() {
     return this._captchaConfig;
   }
@@ -6152,12 +3813,12 @@ export class Wafv2WebAclRuleOutputReference extends cdktn.ComplexObject {
     this._captchaConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get captchaConfigInput() {
+  public get captchaConfigInput(): Wafv2WebAclRuleCaptchaConfig | undefined {
     return this._captchaConfig.internalValue;
   }
 
   // challenge_config - computed: false, optional: true, required: false
-  private _challengeConfig = new Wafv2WebAclRuleChallengeConfigOutputReference(this, "challenge_config");
+  private _challengeConfig = new Wafv2WebAclCaptchaConfigOutputReference(this, "challenge_config");
   public get challengeConfig() {
     return this._challengeConfig;
   }
@@ -6168,7 +3829,7 @@ export class Wafv2WebAclRuleOutputReference extends cdktn.ComplexObject {
     this._challengeConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get challengeConfigInput() {
+  public get challengeConfigInput(): Wafv2WebAclRuleChallengeConfig | undefined {
     return this._challengeConfig.internalValue;
   }
 
@@ -6221,7 +3882,7 @@ export class Wafv2WebAclRuleOutputReference extends cdktn.ComplexObject {
   }
 
   // visibility_config - computed: false, optional: false, required: true
-  private _visibilityConfig = new Wafv2WebAclRuleVisibilityConfigOutputReference(this, "visibility_config");
+  private _visibilityConfig = new Wafv2WebAclVisibilityConfigOutputReference(this, "visibility_config");
   public get visibilityConfig() {
     return this._visibilityConfig;
   }
@@ -6229,7 +3890,7 @@ export class Wafv2WebAclRuleOutputReference extends cdktn.ComplexObject {
     this._visibilityConfig.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get visibilityConfigInput() {
+  public get visibilityConfigInput(): Wafv2WebAclRuleVisibilityConfig | undefined {
     return this._visibilityConfig.internalValue;
   }
 }
@@ -6255,15 +3916,15 @@ export class Wafv2WebAclRuleList extends cdktn.ComplexList {
 }
 export interface Wafv2WebAclVisibilityConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#cloudwatch_metrics_enabled Wafv2WebAcl#cloudwatch_metrics_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#cloudwatch_metrics_enabled Wafv2WebAcl#cloudwatch_metrics_enabled}
   */
   readonly cloudwatchMetricsEnabled: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#metric_name Wafv2WebAcl#metric_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#metric_name Wafv2WebAcl#metric_name}
   */
   readonly metricName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#sampled_requests_enabled Wafv2WebAcl#sampled_requests_enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#sampled_requests_enabled Wafv2WebAcl#sampled_requests_enabled}
   */
   readonly sampledRequestsEnabled: boolean | cdktn.IResolvable;
 }
@@ -6396,7 +4057,7 @@ export class Wafv2WebAclVisibilityConfigOutputReference extends cdktn.ComplexObj
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl aws_wafv2_web_acl}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl aws_wafv2_web_acl}
 */
 export class Wafv2WebAcl extends cdktn.TerraformResource {
 
@@ -6412,7 +4073,7 @@ export class Wafv2WebAcl extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a Wafv2WebAcl resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the Wafv2WebAcl to import
-  * @param importFromId The id of the existing Wafv2WebAcl that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing Wafv2WebAcl that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the Wafv2WebAcl to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -6424,7 +4085,7 @@ export class Wafv2WebAcl extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/wafv2_web_acl aws_wafv2_web_acl} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/wafv2_web_acl aws_wafv2_web_acl} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -6435,7 +4096,7 @@ export class Wafv2WebAcl extends cdktn.TerraformResource {
       terraformResourceType: 'aws_wafv2_web_acl',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -6681,7 +4342,7 @@ export class Wafv2WebAcl extends cdktn.TerraformResource {
   }
 
   // challenge_config - computed: false, optional: true, required: false
-  private _challengeConfig = new Wafv2WebAclChallengeConfigOutputReference(this, "challenge_config");
+  private _challengeConfig = new Wafv2WebAclCaptchaConfigOutputReference(this, "challenge_config");
   public get challengeConfig() {
     return this._challengeConfig;
   }
@@ -6692,7 +4353,7 @@ export class Wafv2WebAcl extends cdktn.TerraformResource {
     this._challengeConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get challengeConfigInput() {
+  public get challengeConfigInput(): Wafv2WebAclChallengeConfig | undefined {
     return this._challengeConfig.internalValue;
   }
 
@@ -6804,7 +4465,7 @@ export class Wafv2WebAcl extends cdktn.TerraformResource {
       token_domains: cdktn.listMapper(cdktn.stringToTerraform, false)(this._tokenDomains),
       association_config: wafv2WebAclAssociationConfigToTerraform(this._associationConfig.internalValue),
       captcha_config: wafv2WebAclCaptchaConfigToTerraform(this._captchaConfig.internalValue),
-      challenge_config: wafv2WebAclChallengeConfigToTerraform(this._challengeConfig.internalValue),
+      challenge_config: wafv2WebAclCaptchaConfigToTerraform(this._challengeConfig.internalValue),
       custom_response_body: cdktn.listMapper(wafv2WebAclCustomResponseBodyToTerraform, true)(this._customResponseBody.internalValue),
       data_protection_config: wafv2WebAclDataProtectionConfigToTerraform(this._dataProtectionConfig.internalValue),
       default_action: wafv2WebAclDefaultActionToTerraform(this._defaultAction.internalValue),
@@ -6889,10 +4550,10 @@ export class Wafv2WebAcl extends cdktn.TerraformResource {
         storageClassType: "Wafv2WebAclCaptchaConfigList",
       },
       challenge_config: {
-        value: wafv2WebAclChallengeConfigToHclTerraform(this._challengeConfig.internalValue),
+        value: wafv2WebAclCaptchaConfigToHclTerraform(this._challengeConfig.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "Wafv2WebAclChallengeConfigList",
+        storageClassType: "Wafv2WebAclCaptchaConfigList",
       },
       custom_response_body: {
         value: cdktn.listMapperHcl(wafv2WebAclCustomResponseBodyToHclTerraform, true)(this._customResponseBody.internalValue),

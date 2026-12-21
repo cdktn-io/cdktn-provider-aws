@@ -16,6 +16,7 @@ dist
 /.idea/
 tsconfig.tsbuildinfo
 !.jsii
+/struct-registry.txt
 .gen
 .terraform
 cdktf.json
@@ -24,5 +25,6 @@ docs
 scripts
 .projenrc.js
 .copywrite.hcl
+/go-module-groups.json
 /.gitattributes
 /.projenrc.js

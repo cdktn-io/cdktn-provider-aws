@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,57 +13,57 @@ import * as cdktn from 'cdktn';
 
 export interface DmsDataProviderConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#description DmsDataProvider#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#description DmsDataProvider#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#engine DmsDataProvider#engine}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#engine DmsDataProvider#engine}
   */
   readonly engine: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#name DmsDataProvider#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#name DmsDataProvider#name}
   */
   readonly name?: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#region DmsDataProvider#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#region DmsDataProvider#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#tags DmsDataProvider#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#tags DmsDataProvider#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#virtual DmsDataProvider#virtual}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#virtual DmsDataProvider#virtual}
   */
   readonly virtual?: boolean | cdktn.IResolvable;
   /**
   * settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#settings DmsDataProvider#settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#settings DmsDataProvider#settings}
   */
   readonly settings?: DmsDataProviderSettings[] | cdktn.IResolvable;
 }
 export interface DmsDataProviderSettingsDocDbSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#certificate_arn DmsDataProvider#certificate_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#certificate_arn DmsDataProvider#certificate_arn}
   */
   readonly certificateArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#database_name DmsDataProvider#database_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#database_name DmsDataProvider#database_name}
   */
   readonly databaseName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
   */
   readonly port?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
   */
   readonly serverName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#ssl_mode DmsDataProvider#ssl_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#ssl_mode DmsDataProvider#ssl_mode}
   */
   readonly sslMode?: string;
 }
@@ -295,39 +295,39 @@ export class DmsDataProviderSettingsDocDbSettingsList extends cdktn.ComplexList 
 }
 export interface DmsDataProviderSettingsIbmDb2LuwSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#certificate_arn DmsDataProvider#certificate_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#certificate_arn DmsDataProvider#certificate_arn}
   */
   readonly certificateArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#database_name DmsDataProvider#database_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#database_name DmsDataProvider#database_name}
   */
   readonly databaseName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#encryption_algorithm DmsDataProvider#encryption_algorithm}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#encryption_algorithm DmsDataProvider#encryption_algorithm}
   */
   readonly encryptionAlgorithm?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
   */
   readonly port?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#s3_access_role_arn DmsDataProvider#s3_access_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#s3_access_role_arn DmsDataProvider#s3_access_role_arn}
   */
   readonly s3AccessRoleArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#s3_path DmsDataProvider#s3_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#s3_path DmsDataProvider#s3_path}
   */
   readonly s3Path?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#security_mechanism DmsDataProvider#security_mechanism}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#security_mechanism DmsDataProvider#security_mechanism}
   */
   readonly securityMechanism?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
   */
   readonly serverName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#ssl_mode DmsDataProvider#ssl_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#ssl_mode DmsDataProvider#ssl_mode}
   */
   readonly sslMode?: string;
 }
@@ -675,31 +675,31 @@ export class DmsDataProviderSettingsIbmDb2LuwSettingsList extends cdktn.ComplexL
 }
 export interface DmsDataProviderSettingsIbmDb2ZosSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#certificate_arn DmsDataProvider#certificate_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#certificate_arn DmsDataProvider#certificate_arn}
   */
   readonly certificateArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#database_name DmsDataProvider#database_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#database_name DmsDataProvider#database_name}
   */
   readonly databaseName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
   */
   readonly port?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#s3_access_role_arn DmsDataProvider#s3_access_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#s3_access_role_arn DmsDataProvider#s3_access_role_arn}
   */
   readonly s3AccessRoleArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#s3_path DmsDataProvider#s3_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#s3_path DmsDataProvider#s3_path}
   */
   readonly s3Path?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
   */
   readonly serverName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#ssl_mode DmsDataProvider#ssl_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#ssl_mode DmsDataProvider#ssl_mode}
   */
   readonly sslMode?: string;
 }
@@ -989,630 +989,107 @@ export class DmsDataProviderSettingsIbmDb2ZosSettingsList extends cdktn.ComplexL
 }
 export interface DmsDataProviderSettingsMariaDbSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#certificate_arn DmsDataProvider#certificate_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#certificate_arn DmsDataProvider#certificate_arn}
   */
   readonly certificateArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
   */
   readonly port?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#s3_access_role_arn DmsDataProvider#s3_access_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#s3_access_role_arn DmsDataProvider#s3_access_role_arn}
   */
   readonly s3AccessRoleArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#s3_path DmsDataProvider#s3_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#s3_path DmsDataProvider#s3_path}
   */
   readonly s3Path?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
   */
   readonly serverName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#ssl_mode DmsDataProvider#ssl_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#ssl_mode DmsDataProvider#ssl_mode}
   */
   readonly sslMode?: string;
 }
 
 export function dmsDataProviderSettingsMariaDbSettingsToTerraform(struct?: DmsDataProviderSettingsMariaDbSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    certificate_arn: cdktn.stringToTerraform(struct!.certificateArn),
-    port: cdktn.numberToTerraform(struct!.port),
-    s3_access_role_arn: cdktn.stringToTerraform(struct!.s3AccessRoleArn),
-    s3_path: cdktn.stringToTerraform(struct!.s3Path),
-    server_name: cdktn.stringToTerraform(struct!.serverName),
-    ssl_mode: cdktn.stringToTerraform(struct!.sslMode),
-  }
+  return dmsDataProviderSettingsMysqlSettingsToTerraform(struct);
 }
-
 
 export function dmsDataProviderSettingsMariaDbSettingsToHclTerraform(struct?: DmsDataProviderSettingsMariaDbSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    certificate_arn: {
-      value: cdktn.stringToHclTerraform(struct!.certificateArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    s3_access_role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.s3AccessRoleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    s3_path: {
-      value: cdktn.stringToHclTerraform(struct!.s3Path),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    server_name: {
-      value: cdktn.stringToHclTerraform(struct!.serverName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ssl_mode: {
-      value: cdktn.stringToHclTerraform(struct!.sslMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DmsDataProviderSettingsMariaDbSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DmsDataProviderSettingsMariaDbSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._certificateArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.certificateArn = this._certificateArn;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._s3AccessRoleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3AccessRoleArn = this._s3AccessRoleArn;
-    }
-    if (this._s3Path !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3Path = this._s3Path;
-    }
-    if (this._serverName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.serverName = this._serverName;
-    }
-    if (this._sslMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sslMode = this._sslMode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DmsDataProviderSettingsMariaDbSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._certificateArn = undefined;
-      this._port = undefined;
-      this._s3AccessRoleArn = undefined;
-      this._s3Path = undefined;
-      this._serverName = undefined;
-      this._sslMode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._certificateArn = value.certificateArn;
-      this._port = value.port;
-      this._s3AccessRoleArn = value.s3AccessRoleArn;
-      this._s3Path = value.s3Path;
-      this._serverName = value.serverName;
-      this._sslMode = value.sslMode;
-    }
-  }
-
-  // certificate_arn - computed: false, optional: true, required: false
-  private _certificateArn?: string; 
-  public get certificateArn() {
-    return this.getStringAttribute('certificate_arn');
-  }
-  public set certificateArn(value: string) {
-    this._certificateArn = value;
-  }
-  public resetCertificateArn() {
-    this._certificateArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get certificateArnInput() {
-    return this._certificateArn;
-  }
-
-  // port - computed: false, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // s3_access_role_arn - computed: false, optional: true, required: false
-  private _s3AccessRoleArn?: string; 
-  public get s3AccessRoleArn() {
-    return this.getStringAttribute('s3_access_role_arn');
-  }
-  public set s3AccessRoleArn(value: string) {
-    this._s3AccessRoleArn = value;
-  }
-  public resetS3AccessRoleArn() {
-    this._s3AccessRoleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3AccessRoleArnInput() {
-    return this._s3AccessRoleArn;
-  }
-
-  // s3_path - computed: false, optional: true, required: false
-  private _s3Path?: string; 
-  public get s3Path() {
-    return this.getStringAttribute('s3_path');
-  }
-  public set s3Path(value: string) {
-    this._s3Path = value;
-  }
-  public resetS3Path() {
-    this._s3Path = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3PathInput() {
-    return this._s3Path;
-  }
-
-  // server_name - computed: false, optional: true, required: false
-  private _serverName?: string; 
-  public get serverName() {
-    return this.getStringAttribute('server_name');
-  }
-  public set serverName(value: string) {
-    this._serverName = value;
-  }
-  public resetServerName() {
-    this._serverName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serverNameInput() {
-    return this._serverName;
-  }
-
-  // ssl_mode - computed: true, optional: true, required: false
-  private _sslMode?: string; 
-  public get sslMode() {
-    return this.getStringAttribute('ssl_mode');
-  }
-  public set sslMode(value: string) {
-    this._sslMode = value;
-  }
-  public resetSslMode() {
-    this._sslMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sslModeInput() {
-    return this._sslMode;
-  }
-}
-
-export class DmsDataProviderSettingsMariaDbSettingsList extends cdktn.ComplexList {
-  public internalValue? : DmsDataProviderSettingsMariaDbSettings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DmsDataProviderSettingsMariaDbSettingsOutputReference {
-    return new DmsDataProviderSettingsMariaDbSettingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dmsDataProviderSettingsMysqlSettingsToHclTerraform(struct);
 }
 export interface DmsDataProviderSettingsMicrosoftSqlServerSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#certificate_arn DmsDataProvider#certificate_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#certificate_arn DmsDataProvider#certificate_arn}
   */
   readonly certificateArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#database_name DmsDataProvider#database_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#database_name DmsDataProvider#database_name}
   */
   readonly databaseName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
   */
   readonly port?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#s3_access_role_arn DmsDataProvider#s3_access_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#s3_access_role_arn DmsDataProvider#s3_access_role_arn}
   */
   readonly s3AccessRoleArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#s3_path DmsDataProvider#s3_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#s3_path DmsDataProvider#s3_path}
   */
   readonly s3Path?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
   */
   readonly serverName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#ssl_mode DmsDataProvider#ssl_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#ssl_mode DmsDataProvider#ssl_mode}
   */
   readonly sslMode?: string;
 }
 
 export function dmsDataProviderSettingsMicrosoftSqlServerSettingsToTerraform(struct?: DmsDataProviderSettingsMicrosoftSqlServerSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    certificate_arn: cdktn.stringToTerraform(struct!.certificateArn),
-    database_name: cdktn.stringToTerraform(struct!.databaseName),
-    port: cdktn.numberToTerraform(struct!.port),
-    s3_access_role_arn: cdktn.stringToTerraform(struct!.s3AccessRoleArn),
-    s3_path: cdktn.stringToTerraform(struct!.s3Path),
-    server_name: cdktn.stringToTerraform(struct!.serverName),
-    ssl_mode: cdktn.stringToTerraform(struct!.sslMode),
-  }
+  return dmsDataProviderSettingsIbmDb2ZosSettingsToTerraform(struct);
 }
-
 
 export function dmsDataProviderSettingsMicrosoftSqlServerSettingsToHclTerraform(struct?: DmsDataProviderSettingsMicrosoftSqlServerSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    certificate_arn: {
-      value: cdktn.stringToHclTerraform(struct!.certificateArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    database_name: {
-      value: cdktn.stringToHclTerraform(struct!.databaseName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    s3_access_role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.s3AccessRoleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    s3_path: {
-      value: cdktn.stringToHclTerraform(struct!.s3Path),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    server_name: {
-      value: cdktn.stringToHclTerraform(struct!.serverName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ssl_mode: {
-      value: cdktn.stringToHclTerraform(struct!.sslMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DmsDataProviderSettingsMicrosoftSqlServerSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DmsDataProviderSettingsMicrosoftSqlServerSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._certificateArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.certificateArn = this._certificateArn;
-    }
-    if (this._databaseName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.databaseName = this._databaseName;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._s3AccessRoleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3AccessRoleArn = this._s3AccessRoleArn;
-    }
-    if (this._s3Path !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3Path = this._s3Path;
-    }
-    if (this._serverName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.serverName = this._serverName;
-    }
-    if (this._sslMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sslMode = this._sslMode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DmsDataProviderSettingsMicrosoftSqlServerSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._certificateArn = undefined;
-      this._databaseName = undefined;
-      this._port = undefined;
-      this._s3AccessRoleArn = undefined;
-      this._s3Path = undefined;
-      this._serverName = undefined;
-      this._sslMode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._certificateArn = value.certificateArn;
-      this._databaseName = value.databaseName;
-      this._port = value.port;
-      this._s3AccessRoleArn = value.s3AccessRoleArn;
-      this._s3Path = value.s3Path;
-      this._serverName = value.serverName;
-      this._sslMode = value.sslMode;
-    }
-  }
-
-  // certificate_arn - computed: false, optional: true, required: false
-  private _certificateArn?: string; 
-  public get certificateArn() {
-    return this.getStringAttribute('certificate_arn');
-  }
-  public set certificateArn(value: string) {
-    this._certificateArn = value;
-  }
-  public resetCertificateArn() {
-    this._certificateArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get certificateArnInput() {
-    return this._certificateArn;
-  }
-
-  // database_name - computed: false, optional: true, required: false
-  private _databaseName?: string; 
-  public get databaseName() {
-    return this.getStringAttribute('database_name');
-  }
-  public set databaseName(value: string) {
-    this._databaseName = value;
-  }
-  public resetDatabaseName() {
-    this._databaseName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseNameInput() {
-    return this._databaseName;
-  }
-
-  // port - computed: false, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // s3_access_role_arn - computed: false, optional: true, required: false
-  private _s3AccessRoleArn?: string; 
-  public get s3AccessRoleArn() {
-    return this.getStringAttribute('s3_access_role_arn');
-  }
-  public set s3AccessRoleArn(value: string) {
-    this._s3AccessRoleArn = value;
-  }
-  public resetS3AccessRoleArn() {
-    this._s3AccessRoleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3AccessRoleArnInput() {
-    return this._s3AccessRoleArn;
-  }
-
-  // s3_path - computed: false, optional: true, required: false
-  private _s3Path?: string; 
-  public get s3Path() {
-    return this.getStringAttribute('s3_path');
-  }
-  public set s3Path(value: string) {
-    this._s3Path = value;
-  }
-  public resetS3Path() {
-    this._s3Path = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3PathInput() {
-    return this._s3Path;
-  }
-
-  // server_name - computed: false, optional: true, required: false
-  private _serverName?: string; 
-  public get serverName() {
-    return this.getStringAttribute('server_name');
-  }
-  public set serverName(value: string) {
-    this._serverName = value;
-  }
-  public resetServerName() {
-    this._serverName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serverNameInput() {
-    return this._serverName;
-  }
-
-  // ssl_mode - computed: true, optional: true, required: false
-  private _sslMode?: string; 
-  public get sslMode() {
-    return this.getStringAttribute('ssl_mode');
-  }
-  public set sslMode(value: string) {
-    this._sslMode = value;
-  }
-  public resetSslMode() {
-    this._sslMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sslModeInput() {
-    return this._sslMode;
-  }
-}
-
-export class DmsDataProviderSettingsMicrosoftSqlServerSettingsList extends cdktn.ComplexList {
-  public internalValue? : DmsDataProviderSettingsMicrosoftSqlServerSettings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DmsDataProviderSettingsMicrosoftSqlServerSettingsOutputReference {
-    return new DmsDataProviderSettingsMicrosoftSqlServerSettingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dmsDataProviderSettingsIbmDb2ZosSettingsToHclTerraform(struct);
 }
 export interface DmsDataProviderSettingsMongoDbSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#auth_mechanism DmsDataProvider#auth_mechanism}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#auth_mechanism DmsDataProvider#auth_mechanism}
   */
   readonly authMechanism?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#auth_source DmsDataProvider#auth_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#auth_source DmsDataProvider#auth_source}
   */
   readonly authSource?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#auth_type DmsDataProvider#auth_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#auth_type DmsDataProvider#auth_type}
   */
   readonly authType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#certificate_arn DmsDataProvider#certificate_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#certificate_arn DmsDataProvider#certificate_arn}
   */
   readonly certificateArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#database_name DmsDataProvider#database_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#database_name DmsDataProvider#database_name}
   */
   readonly databaseName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
   */
   readonly port?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
   */
   readonly serverName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#ssl_mode DmsDataProvider#ssl_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#ssl_mode DmsDataProvider#ssl_mode}
   */
   readonly sslMode?: string;
 }
@@ -1931,27 +1408,27 @@ export class DmsDataProviderSettingsMongoDbSettingsList extends cdktn.ComplexLis
 }
 export interface DmsDataProviderSettingsMysqlSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#certificate_arn DmsDataProvider#certificate_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#certificate_arn DmsDataProvider#certificate_arn}
   */
   readonly certificateArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
   */
   readonly port?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#s3_access_role_arn DmsDataProvider#s3_access_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#s3_access_role_arn DmsDataProvider#s3_access_role_arn}
   */
   readonly s3AccessRoleArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#s3_path DmsDataProvider#s3_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#s3_path DmsDataProvider#s3_path}
   */
   readonly s3Path?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
   */
   readonly serverName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#ssl_mode DmsDataProvider#ssl_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#ssl_mode DmsDataProvider#ssl_mode}
   */
   readonly sslMode?: string;
 }
@@ -2212,51 +1689,51 @@ export class DmsDataProviderSettingsMysqlSettingsList extends cdktn.ComplexList 
 }
 export interface DmsDataProviderSettingsOracleSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#asm_server DmsDataProvider#asm_server}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#asm_server DmsDataProvider#asm_server}
   */
   readonly asmServer?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#certificate_arn DmsDataProvider#certificate_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#certificate_arn DmsDataProvider#certificate_arn}
   */
   readonly certificateArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#database_name DmsDataProvider#database_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#database_name DmsDataProvider#database_name}
   */
   readonly databaseName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
   */
   readonly port?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#s3_access_role_arn DmsDataProvider#s3_access_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#s3_access_role_arn DmsDataProvider#s3_access_role_arn}
   */
   readonly s3AccessRoleArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#s3_path DmsDataProvider#s3_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#s3_path DmsDataProvider#s3_path}
   */
   readonly s3Path?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#secrets_manager_oracle_asm_access_role_arn DmsDataProvider#secrets_manager_oracle_asm_access_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#secrets_manager_oracle_asm_access_role_arn DmsDataProvider#secrets_manager_oracle_asm_access_role_arn}
   */
   readonly secretsManagerOracleAsmAccessRoleArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#secrets_manager_oracle_asm_secret_id DmsDataProvider#secrets_manager_oracle_asm_secret_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#secrets_manager_oracle_asm_secret_id DmsDataProvider#secrets_manager_oracle_asm_secret_id}
   */
   readonly secretsManagerOracleAsmSecretId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#secrets_manager_security_db_encryption_access_role_arn DmsDataProvider#secrets_manager_security_db_encryption_access_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#secrets_manager_security_db_encryption_access_role_arn DmsDataProvider#secrets_manager_security_db_encryption_access_role_arn}
   */
   readonly secretsManagerSecurityDbEncryptionAccessRoleArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#secrets_manager_security_db_encryption_secret_id DmsDataProvider#secrets_manager_security_db_encryption_secret_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#secrets_manager_security_db_encryption_secret_id DmsDataProvider#secrets_manager_security_db_encryption_secret_id}
   */
   readonly secretsManagerSecurityDbEncryptionSecretId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
   */
   readonly serverName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#ssl_mode DmsDataProvider#ssl_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#ssl_mode DmsDataProvider#ssl_mode}
   */
   readonly sslMode?: string;
 }
@@ -2691,337 +2168,61 @@ export class DmsDataProviderSettingsOracleSettingsList extends cdktn.ComplexList
 }
 export interface DmsDataProviderSettingsPostgresqlSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#certificate_arn DmsDataProvider#certificate_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#certificate_arn DmsDataProvider#certificate_arn}
   */
   readonly certificateArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#database_name DmsDataProvider#database_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#database_name DmsDataProvider#database_name}
   */
   readonly databaseName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
   */
   readonly port?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#s3_access_role_arn DmsDataProvider#s3_access_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#s3_access_role_arn DmsDataProvider#s3_access_role_arn}
   */
   readonly s3AccessRoleArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#s3_path DmsDataProvider#s3_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#s3_path DmsDataProvider#s3_path}
   */
   readonly s3Path?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
   */
   readonly serverName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#ssl_mode DmsDataProvider#ssl_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#ssl_mode DmsDataProvider#ssl_mode}
   */
   readonly sslMode?: string;
 }
 
 export function dmsDataProviderSettingsPostgresqlSettingsToTerraform(struct?: DmsDataProviderSettingsPostgresqlSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    certificate_arn: cdktn.stringToTerraform(struct!.certificateArn),
-    database_name: cdktn.stringToTerraform(struct!.databaseName),
-    port: cdktn.numberToTerraform(struct!.port),
-    s3_access_role_arn: cdktn.stringToTerraform(struct!.s3AccessRoleArn),
-    s3_path: cdktn.stringToTerraform(struct!.s3Path),
-    server_name: cdktn.stringToTerraform(struct!.serverName),
-    ssl_mode: cdktn.stringToTerraform(struct!.sslMode),
-  }
+  return dmsDataProviderSettingsIbmDb2ZosSettingsToTerraform(struct);
 }
-
 
 export function dmsDataProviderSettingsPostgresqlSettingsToHclTerraform(struct?: DmsDataProviderSettingsPostgresqlSettings | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    certificate_arn: {
-      value: cdktn.stringToHclTerraform(struct!.certificateArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    database_name: {
-      value: cdktn.stringToHclTerraform(struct!.databaseName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    s3_access_role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.s3AccessRoleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    s3_path: {
-      value: cdktn.stringToHclTerraform(struct!.s3Path),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    server_name: {
-      value: cdktn.stringToHclTerraform(struct!.serverName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ssl_mode: {
-      value: cdktn.stringToHclTerraform(struct!.sslMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DmsDataProviderSettingsPostgresqlSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DmsDataProviderSettingsPostgresqlSettings | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._certificateArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.certificateArn = this._certificateArn;
-    }
-    if (this._databaseName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.databaseName = this._databaseName;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._s3AccessRoleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3AccessRoleArn = this._s3AccessRoleArn;
-    }
-    if (this._s3Path !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3Path = this._s3Path;
-    }
-    if (this._serverName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.serverName = this._serverName;
-    }
-    if (this._sslMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sslMode = this._sslMode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DmsDataProviderSettingsPostgresqlSettings | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._certificateArn = undefined;
-      this._databaseName = undefined;
-      this._port = undefined;
-      this._s3AccessRoleArn = undefined;
-      this._s3Path = undefined;
-      this._serverName = undefined;
-      this._sslMode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._certificateArn = value.certificateArn;
-      this._databaseName = value.databaseName;
-      this._port = value.port;
-      this._s3AccessRoleArn = value.s3AccessRoleArn;
-      this._s3Path = value.s3Path;
-      this._serverName = value.serverName;
-      this._sslMode = value.sslMode;
-    }
-  }
-
-  // certificate_arn - computed: false, optional: true, required: false
-  private _certificateArn?: string; 
-  public get certificateArn() {
-    return this.getStringAttribute('certificate_arn');
-  }
-  public set certificateArn(value: string) {
-    this._certificateArn = value;
-  }
-  public resetCertificateArn() {
-    this._certificateArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get certificateArnInput() {
-    return this._certificateArn;
-  }
-
-  // database_name - computed: false, optional: true, required: false
-  private _databaseName?: string; 
-  public get databaseName() {
-    return this.getStringAttribute('database_name');
-  }
-  public set databaseName(value: string) {
-    this._databaseName = value;
-  }
-  public resetDatabaseName() {
-    this._databaseName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseNameInput() {
-    return this._databaseName;
-  }
-
-  // port - computed: false, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // s3_access_role_arn - computed: false, optional: true, required: false
-  private _s3AccessRoleArn?: string; 
-  public get s3AccessRoleArn() {
-    return this.getStringAttribute('s3_access_role_arn');
-  }
-  public set s3AccessRoleArn(value: string) {
-    this._s3AccessRoleArn = value;
-  }
-  public resetS3AccessRoleArn() {
-    this._s3AccessRoleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3AccessRoleArnInput() {
-    return this._s3AccessRoleArn;
-  }
-
-  // s3_path - computed: false, optional: true, required: false
-  private _s3Path?: string; 
-  public get s3Path() {
-    return this.getStringAttribute('s3_path');
-  }
-  public set s3Path(value: string) {
-    this._s3Path = value;
-  }
-  public resetS3Path() {
-    this._s3Path = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3PathInput() {
-    return this._s3Path;
-  }
-
-  // server_name - computed: false, optional: true, required: false
-  private _serverName?: string; 
-  public get serverName() {
-    return this.getStringAttribute('server_name');
-  }
-  public set serverName(value: string) {
-    this._serverName = value;
-  }
-  public resetServerName() {
-    this._serverName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serverNameInput() {
-    return this._serverName;
-  }
-
-  // ssl_mode - computed: true, optional: true, required: false
-  private _sslMode?: string; 
-  public get sslMode() {
-    return this.getStringAttribute('ssl_mode');
-  }
-  public set sslMode(value: string) {
-    this._sslMode = value;
-  }
-  public resetSslMode() {
-    this._sslMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sslModeInput() {
-    return this._sslMode;
-  }
-}
-
-export class DmsDataProviderSettingsPostgresqlSettingsList extends cdktn.ComplexList {
-  public internalValue? : DmsDataProviderSettingsPostgresqlSettings[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DmsDataProviderSettingsPostgresqlSettingsOutputReference {
-    return new DmsDataProviderSettingsPostgresqlSettingsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dmsDataProviderSettingsIbmDb2ZosSettingsToHclTerraform(struct);
 }
 export interface DmsDataProviderSettingsRedshiftSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#database_name DmsDataProvider#database_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#database_name DmsDataProvider#database_name}
   */
   readonly databaseName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
   */
   readonly port?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#s3_access_role_arn DmsDataProvider#s3_access_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#s3_access_role_arn DmsDataProvider#s3_access_role_arn}
   */
   readonly s3AccessRoleArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#s3_path DmsDataProvider#s3_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#s3_path DmsDataProvider#s3_path}
   */
   readonly s3Path?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
   */
   readonly serverName?: string;
 }
@@ -3253,27 +2454,27 @@ export class DmsDataProviderSettingsRedshiftSettingsList extends cdktn.ComplexLi
 }
 export interface DmsDataProviderSettingsSybaseAseSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#certificate_arn DmsDataProvider#certificate_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#certificate_arn DmsDataProvider#certificate_arn}
   */
   readonly certificateArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#database_name DmsDataProvider#database_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#database_name DmsDataProvider#database_name}
   */
   readonly databaseName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#encrypt_password DmsDataProvider#encrypt_password}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#encrypt_password DmsDataProvider#encrypt_password}
   */
   readonly encryptPassword?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#port DmsDataProvider#port}
   */
   readonly port?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#server_name DmsDataProvider#server_name}
   */
   readonly serverName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#ssl_mode DmsDataProvider#ssl_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#ssl_mode DmsDataProvider#ssl_mode}
   */
   readonly sslMode?: string;
 }
@@ -3536,67 +2737,67 @@ export interface DmsDataProviderSettings {
   /**
   * doc_db_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#doc_db_settings DmsDataProvider#doc_db_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#doc_db_settings DmsDataProvider#doc_db_settings}
   */
   readonly docDbSettings?: DmsDataProviderSettingsDocDbSettings[] | cdktn.IResolvable;
   /**
   * ibm_db2_luw_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#ibm_db2_luw_settings DmsDataProvider#ibm_db2_luw_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#ibm_db2_luw_settings DmsDataProvider#ibm_db2_luw_settings}
   */
   readonly ibmDb2LuwSettings?: DmsDataProviderSettingsIbmDb2LuwSettings[] | cdktn.IResolvable;
   /**
   * ibm_db2_zos_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#ibm_db2_zos_settings DmsDataProvider#ibm_db2_zos_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#ibm_db2_zos_settings DmsDataProvider#ibm_db2_zos_settings}
   */
   readonly ibmDb2ZosSettings?: DmsDataProviderSettingsIbmDb2ZosSettings[] | cdktn.IResolvable;
   /**
   * maria_db_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#maria_db_settings DmsDataProvider#maria_db_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#maria_db_settings DmsDataProvider#maria_db_settings}
   */
   readonly mariaDbSettings?: DmsDataProviderSettingsMariaDbSettings[] | cdktn.IResolvable;
   /**
   * microsoft_sql_server_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#microsoft_sql_server_settings DmsDataProvider#microsoft_sql_server_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#microsoft_sql_server_settings DmsDataProvider#microsoft_sql_server_settings}
   */
   readonly microsoftSqlServerSettings?: DmsDataProviderSettingsMicrosoftSqlServerSettings[] | cdktn.IResolvable;
   /**
   * mongo_db_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#mongo_db_settings DmsDataProvider#mongo_db_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#mongo_db_settings DmsDataProvider#mongo_db_settings}
   */
   readonly mongoDbSettings?: DmsDataProviderSettingsMongoDbSettings[] | cdktn.IResolvable;
   /**
   * mysql_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#mysql_settings DmsDataProvider#mysql_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#mysql_settings DmsDataProvider#mysql_settings}
   */
   readonly mysqlSettings?: DmsDataProviderSettingsMysqlSettings[] | cdktn.IResolvable;
   /**
   * oracle_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#oracle_settings DmsDataProvider#oracle_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#oracle_settings DmsDataProvider#oracle_settings}
   */
   readonly oracleSettings?: DmsDataProviderSettingsOracleSettings[] | cdktn.IResolvable;
   /**
   * postgresql_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#postgresql_settings DmsDataProvider#postgresql_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#postgresql_settings DmsDataProvider#postgresql_settings}
   */
   readonly postgresqlSettings?: DmsDataProviderSettingsPostgresqlSettings[] | cdktn.IResolvable;
   /**
   * redshift_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#redshift_settings DmsDataProvider#redshift_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#redshift_settings DmsDataProvider#redshift_settings}
   */
   readonly redshiftSettings?: DmsDataProviderSettingsRedshiftSettings[] | cdktn.IResolvable;
   /**
   * sybase_ase_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#sybase_ase_settings DmsDataProvider#sybase_ase_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#sybase_ase_settings DmsDataProvider#sybase_ase_settings}
   */
   readonly sybaseAseSettings?: DmsDataProviderSettingsSybaseAseSettings[] | cdktn.IResolvable;
 }
@@ -3610,12 +2811,12 @@ export function dmsDataProviderSettingsToTerraform(struct?: DmsDataProviderSetti
     doc_db_settings: cdktn.listMapper(dmsDataProviderSettingsDocDbSettingsToTerraform, true)(struct!.docDbSettings),
     ibm_db2_luw_settings: cdktn.listMapper(dmsDataProviderSettingsIbmDb2LuwSettingsToTerraform, true)(struct!.ibmDb2LuwSettings),
     ibm_db2_zos_settings: cdktn.listMapper(dmsDataProviderSettingsIbmDb2ZosSettingsToTerraform, true)(struct!.ibmDb2ZosSettings),
-    maria_db_settings: cdktn.listMapper(dmsDataProviderSettingsMariaDbSettingsToTerraform, true)(struct!.mariaDbSettings),
-    microsoft_sql_server_settings: cdktn.listMapper(dmsDataProviderSettingsMicrosoftSqlServerSettingsToTerraform, true)(struct!.microsoftSqlServerSettings),
+    maria_db_settings: cdktn.listMapper(dmsDataProviderSettingsMysqlSettingsToTerraform, true)(struct!.mariaDbSettings),
+    microsoft_sql_server_settings: cdktn.listMapper(dmsDataProviderSettingsIbmDb2ZosSettingsToTerraform, true)(struct!.microsoftSqlServerSettings),
     mongo_db_settings: cdktn.listMapper(dmsDataProviderSettingsMongoDbSettingsToTerraform, true)(struct!.mongoDbSettings),
     mysql_settings: cdktn.listMapper(dmsDataProviderSettingsMysqlSettingsToTerraform, true)(struct!.mysqlSettings),
     oracle_settings: cdktn.listMapper(dmsDataProviderSettingsOracleSettingsToTerraform, true)(struct!.oracleSettings),
-    postgresql_settings: cdktn.listMapper(dmsDataProviderSettingsPostgresqlSettingsToTerraform, true)(struct!.postgresqlSettings),
+    postgresql_settings: cdktn.listMapper(dmsDataProviderSettingsIbmDb2ZosSettingsToTerraform, true)(struct!.postgresqlSettings),
     redshift_settings: cdktn.listMapper(dmsDataProviderSettingsRedshiftSettingsToTerraform, true)(struct!.redshiftSettings),
     sybase_ase_settings: cdktn.listMapper(dmsDataProviderSettingsSybaseAseSettingsToTerraform, true)(struct!.sybaseAseSettings),
   }
@@ -3647,16 +2848,16 @@ export function dmsDataProviderSettingsToHclTerraform(struct?: DmsDataProviderSe
       storageClassType: "DmsDataProviderSettingsIbmDb2ZosSettingsList",
     },
     maria_db_settings: {
-      value: cdktn.listMapperHcl(dmsDataProviderSettingsMariaDbSettingsToHclTerraform, true)(struct!.mariaDbSettings),
+      value: cdktn.listMapperHcl(dmsDataProviderSettingsMysqlSettingsToHclTerraform, true)(struct!.mariaDbSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "DmsDataProviderSettingsMariaDbSettingsList",
+      storageClassType: "DmsDataProviderSettingsMysqlSettingsList",
     },
     microsoft_sql_server_settings: {
-      value: cdktn.listMapperHcl(dmsDataProviderSettingsMicrosoftSqlServerSettingsToHclTerraform, true)(struct!.microsoftSqlServerSettings),
+      value: cdktn.listMapperHcl(dmsDataProviderSettingsIbmDb2ZosSettingsToHclTerraform, true)(struct!.microsoftSqlServerSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "DmsDataProviderSettingsMicrosoftSqlServerSettingsList",
+      storageClassType: "DmsDataProviderSettingsIbmDb2ZosSettingsList",
     },
     mongo_db_settings: {
       value: cdktn.listMapperHcl(dmsDataProviderSettingsMongoDbSettingsToHclTerraform, true)(struct!.mongoDbSettings),
@@ -3677,10 +2878,10 @@ export function dmsDataProviderSettingsToHclTerraform(struct?: DmsDataProviderSe
       storageClassType: "DmsDataProviderSettingsOracleSettingsList",
     },
     postgresql_settings: {
-      value: cdktn.listMapperHcl(dmsDataProviderSettingsPostgresqlSettingsToHclTerraform, true)(struct!.postgresqlSettings),
+      value: cdktn.listMapperHcl(dmsDataProviderSettingsIbmDb2ZosSettingsToHclTerraform, true)(struct!.postgresqlSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "DmsDataProviderSettingsPostgresqlSettingsList",
+      storageClassType: "DmsDataProviderSettingsIbmDb2ZosSettingsList",
     },
     redshift_settings: {
       value: cdktn.listMapperHcl(dmsDataProviderSettingsRedshiftSettingsToHclTerraform, true)(struct!.redshiftSettings),
@@ -3853,7 +3054,7 @@ export class DmsDataProviderSettingsOutputReference extends cdktn.ComplexObject 
   }
 
   // maria_db_settings - computed: false, optional: true, required: false
-  private _mariaDbSettings = new DmsDataProviderSettingsMariaDbSettingsList(this, "maria_db_settings", false);
+  private _mariaDbSettings = new DmsDataProviderSettingsMysqlSettingsList(this, "maria_db_settings", false);
   public get mariaDbSettings() {
     return this._mariaDbSettings;
   }
@@ -3864,12 +3065,12 @@ export class DmsDataProviderSettingsOutputReference extends cdktn.ComplexObject 
     this._mariaDbSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get mariaDbSettingsInput() {
+  public get mariaDbSettingsInput(): DmsDataProviderSettingsMariaDbSettings[] | cdktn.IResolvable | undefined {
     return this._mariaDbSettings.internalValue;
   }
 
   // microsoft_sql_server_settings - computed: false, optional: true, required: false
-  private _microsoftSqlServerSettings = new DmsDataProviderSettingsMicrosoftSqlServerSettingsList(this, "microsoft_sql_server_settings", false);
+  private _microsoftSqlServerSettings = new DmsDataProviderSettingsIbmDb2ZosSettingsList(this, "microsoft_sql_server_settings", false);
   public get microsoftSqlServerSettings() {
     return this._microsoftSqlServerSettings;
   }
@@ -3880,7 +3081,7 @@ export class DmsDataProviderSettingsOutputReference extends cdktn.ComplexObject 
     this._microsoftSqlServerSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get microsoftSqlServerSettingsInput() {
+  public get microsoftSqlServerSettingsInput(): DmsDataProviderSettingsMicrosoftSqlServerSettings[] | cdktn.IResolvable | undefined {
     return this._microsoftSqlServerSettings.internalValue;
   }
 
@@ -3933,7 +3134,7 @@ export class DmsDataProviderSettingsOutputReference extends cdktn.ComplexObject 
   }
 
   // postgresql_settings - computed: false, optional: true, required: false
-  private _postgresqlSettings = new DmsDataProviderSettingsPostgresqlSettingsList(this, "postgresql_settings", false);
+  private _postgresqlSettings = new DmsDataProviderSettingsIbmDb2ZosSettingsList(this, "postgresql_settings", false);
   public get postgresqlSettings() {
     return this._postgresqlSettings;
   }
@@ -3944,7 +3145,7 @@ export class DmsDataProviderSettingsOutputReference extends cdktn.ComplexObject 
     this._postgresqlSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get postgresqlSettingsInput() {
+  public get postgresqlSettingsInput(): DmsDataProviderSettingsPostgresqlSettings[] | cdktn.IResolvable | undefined {
     return this._postgresqlSettings.internalValue;
   }
 
@@ -4002,7 +3203,7 @@ export class DmsDataProviderSettingsList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider aws_dms_data_provider}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider aws_dms_data_provider}
 */
 export class DmsDataProvider extends cdktn.TerraformResource {
 
@@ -4018,7 +3219,7 @@ export class DmsDataProvider extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a DmsDataProvider resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DmsDataProvider to import
-  * @param importFromId The id of the existing DmsDataProvider that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DmsDataProvider that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DmsDataProvider to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -4030,7 +3231,7 @@ export class DmsDataProvider extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_data_provider aws_dms_data_provider} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_data_provider aws_dms_data_provider} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -4041,7 +3242,7 @@ export class DmsDataProvider extends cdktn.TerraformResource {
       terraformResourceType: 'aws_dms_data_provider',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

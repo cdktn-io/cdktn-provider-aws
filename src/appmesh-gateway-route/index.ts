@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,52 +13,52 @@ import * as cdktn from 'cdktn';
 
 export interface AppmeshGatewayRouteConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#id AppmeshGatewayRoute#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#id AppmeshGatewayRoute#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#mesh_name AppmeshGatewayRoute#mesh_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#mesh_name AppmeshGatewayRoute#mesh_name}
   */
   readonly meshName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#mesh_owner AppmeshGatewayRoute#mesh_owner}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#mesh_owner AppmeshGatewayRoute#mesh_owner}
   */
   readonly meshOwner?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#name AppmeshGatewayRoute#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#name AppmeshGatewayRoute#name}
   */
   readonly name: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#region AppmeshGatewayRoute#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#region AppmeshGatewayRoute#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#tags AppmeshGatewayRoute#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#tags AppmeshGatewayRoute#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#tags_all AppmeshGatewayRoute#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#tags_all AppmeshGatewayRoute#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#virtual_gateway_name AppmeshGatewayRoute#virtual_gateway_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#virtual_gateway_name AppmeshGatewayRoute#virtual_gateway_name}
   */
   readonly virtualGatewayName: string;
   /**
   * spec block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#spec AppmeshGatewayRoute#spec}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#spec AppmeshGatewayRoute#spec}
   */
   readonly spec: AppmeshGatewayRouteSpec;
 }
 export interface AppmeshGatewayRouteSpecGrpcRouteActionTargetVirtualService {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#virtual_service_name AppmeshGatewayRoute#virtual_service_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#virtual_service_name AppmeshGatewayRoute#virtual_service_name}
   */
   readonly virtualServiceName: string;
 }
@@ -139,13 +139,13 @@ export class AppmeshGatewayRouteSpecGrpcRouteActionTargetVirtualServiceOutputRef
 }
 export interface AppmeshGatewayRouteSpecGrpcRouteActionTarget {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#port AppmeshGatewayRoute#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#port AppmeshGatewayRoute#port}
   */
   readonly port?: number;
   /**
   * virtual_service block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#virtual_service AppmeshGatewayRoute#virtual_service}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#virtual_service AppmeshGatewayRoute#virtual_service}
   */
   readonly virtualService: AppmeshGatewayRouteSpecGrpcRouteActionTargetVirtualService;
 }
@@ -257,7 +257,7 @@ export interface AppmeshGatewayRouteSpecGrpcRouteAction {
   /**
   * target block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#target AppmeshGatewayRoute#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#target AppmeshGatewayRoute#target}
   */
   readonly target: AppmeshGatewayRouteSpecGrpcRouteActionTarget;
 }
@@ -338,11 +338,11 @@ export class AppmeshGatewayRouteSpecGrpcRouteActionOutputReference extends cdktn
 }
 export interface AppmeshGatewayRouteSpecGrpcRouteMatch {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#port AppmeshGatewayRoute#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#port AppmeshGatewayRoute#port}
   */
   readonly port?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#service_name AppmeshGatewayRoute#service_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#service_name AppmeshGatewayRoute#service_name}
   */
   readonly serviceName: string;
 }
@@ -454,13 +454,13 @@ export interface AppmeshGatewayRouteSpecGrpcRoute {
   /**
   * action block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#action AppmeshGatewayRoute#action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#action AppmeshGatewayRoute#action}
   */
   readonly action: AppmeshGatewayRouteSpecGrpcRouteAction;
   /**
   * match block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#match AppmeshGatewayRoute#match}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#match AppmeshGatewayRoute#match}
   */
   readonly match: AppmeshGatewayRouteSpecGrpcRouteMatch;
 }
@@ -567,2105 +567,345 @@ export class AppmeshGatewayRouteSpecGrpcRouteOutputReference extends cdktn.Compl
 }
 export interface AppmeshGatewayRouteSpecHttp2RouteActionRewriteHostname {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#default_target_hostname AppmeshGatewayRoute#default_target_hostname}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#default_target_hostname AppmeshGatewayRoute#default_target_hostname}
   */
   readonly defaultTargetHostname: string;
 }
 
-export function appmeshGatewayRouteSpecHttp2RouteActionRewriteHostnameToTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteActionRewriteHostnameOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionRewriteHostname): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default_target_hostname: cdktn.stringToTerraform(struct!.defaultTargetHostname),
-  }
+export function appmeshGatewayRouteSpecHttp2RouteActionRewriteHostnameToTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteActionRewriteHostnameOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionRewriteHostname): any {
+  return appmeshGatewayRouteSpecHttpRouteActionRewriteHostnameToTerraform(struct);
 }
 
-
-export function appmeshGatewayRouteSpecHttp2RouteActionRewriteHostnameToHclTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteActionRewriteHostnameOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionRewriteHostname): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default_target_hostname: {
-      value: cdktn.stringToHclTerraform(struct!.defaultTargetHostname),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppmeshGatewayRouteSpecHttp2RouteActionRewriteHostnameOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppmeshGatewayRouteSpecHttp2RouteActionRewriteHostname | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._defaultTargetHostname !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultTargetHostname = this._defaultTargetHostname;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppmeshGatewayRouteSpecHttp2RouteActionRewriteHostname | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._defaultTargetHostname = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._defaultTargetHostname = value.defaultTargetHostname;
-    }
-  }
-
-  // default_target_hostname - computed: false, optional: false, required: true
-  private _defaultTargetHostname?: string; 
-  public get defaultTargetHostname() {
-    return this.getStringAttribute('default_target_hostname');
-  }
-  public set defaultTargetHostname(value: string) {
-    this._defaultTargetHostname = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultTargetHostnameInput() {
-    return this._defaultTargetHostname;
-  }
+export function appmeshGatewayRouteSpecHttp2RouteActionRewriteHostnameToHclTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteActionRewriteHostnameOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionRewriteHostname): any {
+  return appmeshGatewayRouteSpecHttpRouteActionRewriteHostnameToHclTerraform(struct);
 }
 export interface AppmeshGatewayRouteSpecHttp2RouteActionRewritePath {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#exact AppmeshGatewayRoute#exact}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#exact AppmeshGatewayRoute#exact}
   */
   readonly exact: string;
 }
 
-export function appmeshGatewayRouteSpecHttp2RouteActionRewritePathToTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteActionRewritePathOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionRewritePath): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    exact: cdktn.stringToTerraform(struct!.exact),
-  }
+export function appmeshGatewayRouteSpecHttp2RouteActionRewritePathToTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteActionRewritePathOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionRewritePath): any {
+  return appmeshGatewayRouteSpecHttpRouteActionRewritePathToTerraform(struct);
 }
 
-
-export function appmeshGatewayRouteSpecHttp2RouteActionRewritePathToHclTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteActionRewritePathOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionRewritePath): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    exact: {
-      value: cdktn.stringToHclTerraform(struct!.exact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppmeshGatewayRouteSpecHttp2RouteActionRewritePathOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppmeshGatewayRouteSpecHttp2RouteActionRewritePath | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._exact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exact = this._exact;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppmeshGatewayRouteSpecHttp2RouteActionRewritePath | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._exact = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._exact = value.exact;
-    }
-  }
-
-  // exact - computed: false, optional: false, required: true
-  private _exact?: string; 
-  public get exact() {
-    return this.getStringAttribute('exact');
-  }
-  public set exact(value: string) {
-    this._exact = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exactInput() {
-    return this._exact;
-  }
+export function appmeshGatewayRouteSpecHttp2RouteActionRewritePathToHclTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteActionRewritePathOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionRewritePath): any {
+  return appmeshGatewayRouteSpecHttpRouteActionRewritePathToHclTerraform(struct);
 }
 export interface AppmeshGatewayRouteSpecHttp2RouteActionRewritePrefix {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#default_prefix AppmeshGatewayRoute#default_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#default_prefix AppmeshGatewayRoute#default_prefix}
   */
   readonly defaultPrefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#value AppmeshGatewayRoute#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#value AppmeshGatewayRoute#value}
   */
   readonly value?: string;
 }
 
-export function appmeshGatewayRouteSpecHttp2RouteActionRewritePrefixToTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteActionRewritePrefixOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionRewritePrefix): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default_prefix: cdktn.stringToTerraform(struct!.defaultPrefix),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+export function appmeshGatewayRouteSpecHttp2RouteActionRewritePrefixToTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteActionRewritePrefixOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionRewritePrefix): any {
+  return appmeshGatewayRouteSpecHttpRouteActionRewritePrefixToTerraform(struct);
 }
 
-
-export function appmeshGatewayRouteSpecHttp2RouteActionRewritePrefixToHclTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteActionRewritePrefixOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionRewritePrefix): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.defaultPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppmeshGatewayRouteSpecHttp2RouteActionRewritePrefixOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppmeshGatewayRouteSpecHttp2RouteActionRewritePrefix | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._defaultPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultPrefix = this._defaultPrefix;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppmeshGatewayRouteSpecHttp2RouteActionRewritePrefix | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._defaultPrefix = undefined;
-      this._value = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._defaultPrefix = value.defaultPrefix;
-      this._value = value.value;
-    }
-  }
-
-  // default_prefix - computed: false, optional: true, required: false
-  private _defaultPrefix?: string; 
-  public get defaultPrefix() {
-    return this.getStringAttribute('default_prefix');
-  }
-  public set defaultPrefix(value: string) {
-    this._defaultPrefix = value;
-  }
-  public resetDefaultPrefix() {
-    this._defaultPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultPrefixInput() {
-    return this._defaultPrefix;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+export function appmeshGatewayRouteSpecHttp2RouteActionRewritePrefixToHclTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteActionRewritePrefixOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionRewritePrefix): any {
+  return appmeshGatewayRouteSpecHttpRouteActionRewritePrefixToHclTerraform(struct);
 }
 export interface AppmeshGatewayRouteSpecHttp2RouteActionRewrite {
   /**
   * hostname block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#hostname AppmeshGatewayRoute#hostname}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#hostname AppmeshGatewayRoute#hostname}
   */
   readonly hostname?: AppmeshGatewayRouteSpecHttp2RouteActionRewriteHostname;
   /**
   * path block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#path AppmeshGatewayRoute#path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#path AppmeshGatewayRoute#path}
   */
   readonly path?: AppmeshGatewayRouteSpecHttp2RouteActionRewritePath;
   /**
   * prefix block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#prefix AppmeshGatewayRoute#prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#prefix AppmeshGatewayRoute#prefix}
   */
   readonly prefix?: AppmeshGatewayRouteSpecHttp2RouteActionRewritePrefix;
 }
 
-export function appmeshGatewayRouteSpecHttp2RouteActionRewriteToTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteActionRewriteOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionRewrite): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hostname: appmeshGatewayRouteSpecHttp2RouteActionRewriteHostnameToTerraform(struct!.hostname),
-    path: appmeshGatewayRouteSpecHttp2RouteActionRewritePathToTerraform(struct!.path),
-    prefix: appmeshGatewayRouteSpecHttp2RouteActionRewritePrefixToTerraform(struct!.prefix),
-  }
+export function appmeshGatewayRouteSpecHttp2RouteActionRewriteToTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteActionRewriteOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionRewrite): any {
+  return appmeshGatewayRouteSpecHttpRouteActionRewriteToTerraform(struct);
 }
 
-
-export function appmeshGatewayRouteSpecHttp2RouteActionRewriteToHclTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteActionRewriteOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionRewrite): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hostname: {
-      value: appmeshGatewayRouteSpecHttp2RouteActionRewriteHostnameToHclTerraform(struct!.hostname),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppmeshGatewayRouteSpecHttp2RouteActionRewriteHostnameList",
-    },
-    path: {
-      value: appmeshGatewayRouteSpecHttp2RouteActionRewritePathToHclTerraform(struct!.path),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppmeshGatewayRouteSpecHttp2RouteActionRewritePathList",
-    },
-    prefix: {
-      value: appmeshGatewayRouteSpecHttp2RouteActionRewritePrefixToHclTerraform(struct!.prefix),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppmeshGatewayRouteSpecHttp2RouteActionRewritePrefixList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppmeshGatewayRouteSpecHttp2RouteActionRewriteOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppmeshGatewayRouteSpecHttp2RouteActionRewrite | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hostname?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hostname = this._hostname?.internalValue;
-    }
-    if (this._path?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.path = this._path?.internalValue;
-    }
-    if (this._prefix?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppmeshGatewayRouteSpecHttp2RouteActionRewrite | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._hostname.internalValue = undefined;
-      this._path.internalValue = undefined;
-      this._prefix.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._hostname.internalValue = value.hostname;
-      this._path.internalValue = value.path;
-      this._prefix.internalValue = value.prefix;
-    }
-  }
-
-  // hostname - computed: false, optional: true, required: false
-  private _hostname = new AppmeshGatewayRouteSpecHttp2RouteActionRewriteHostnameOutputReference(this, "hostname");
-  public get hostname() {
-    return this._hostname;
-  }
-  public putHostname(value: AppmeshGatewayRouteSpecHttp2RouteActionRewriteHostname) {
-    this._hostname.internalValue = value;
-  }
-  public resetHostname() {
-    this._hostname.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostnameInput() {
-    return this._hostname.internalValue;
-  }
-
-  // path - computed: false, optional: true, required: false
-  private _path = new AppmeshGatewayRouteSpecHttp2RouteActionRewritePathOutputReference(this, "path");
-  public get path() {
-    return this._path;
-  }
-  public putPath(value: AppmeshGatewayRouteSpecHttp2RouteActionRewritePath) {
-    this._path.internalValue = value;
-  }
-  public resetPath() {
-    this._path.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathInput() {
-    return this._path.internalValue;
-  }
-
-  // prefix - computed: false, optional: true, required: false
-  private _prefix = new AppmeshGatewayRouteSpecHttp2RouteActionRewritePrefixOutputReference(this, "prefix");
-  public get prefix() {
-    return this._prefix;
-  }
-  public putPrefix(value: AppmeshGatewayRouteSpecHttp2RouteActionRewritePrefix) {
-    this._prefix.internalValue = value;
-  }
-  public resetPrefix() {
-    this._prefix.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix.internalValue;
-  }
+export function appmeshGatewayRouteSpecHttp2RouteActionRewriteToHclTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteActionRewriteOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionRewrite): any {
+  return appmeshGatewayRouteSpecHttpRouteActionRewriteToHclTerraform(struct);
 }
 export interface AppmeshGatewayRouteSpecHttp2RouteActionTargetVirtualService {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#virtual_service_name AppmeshGatewayRoute#virtual_service_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#virtual_service_name AppmeshGatewayRoute#virtual_service_name}
   */
   readonly virtualServiceName: string;
 }
 
-export function appmeshGatewayRouteSpecHttp2RouteActionTargetVirtualServiceToTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteActionTargetVirtualServiceOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionTargetVirtualService): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    virtual_service_name: cdktn.stringToTerraform(struct!.virtualServiceName),
-  }
+export function appmeshGatewayRouteSpecHttp2RouteActionTargetVirtualServiceToTerraform(struct?: AppmeshGatewayRouteSpecGrpcRouteActionTargetVirtualServiceOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionTargetVirtualService): any {
+  return appmeshGatewayRouteSpecGrpcRouteActionTargetVirtualServiceToTerraform(struct);
 }
 
-
-export function appmeshGatewayRouteSpecHttp2RouteActionTargetVirtualServiceToHclTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteActionTargetVirtualServiceOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionTargetVirtualService): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    virtual_service_name: {
-      value: cdktn.stringToHclTerraform(struct!.virtualServiceName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppmeshGatewayRouteSpecHttp2RouteActionTargetVirtualServiceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppmeshGatewayRouteSpecHttp2RouteActionTargetVirtualService | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._virtualServiceName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.virtualServiceName = this._virtualServiceName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppmeshGatewayRouteSpecHttp2RouteActionTargetVirtualService | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._virtualServiceName = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._virtualServiceName = value.virtualServiceName;
-    }
-  }
-
-  // virtual_service_name - computed: false, optional: false, required: true
-  private _virtualServiceName?: string; 
-  public get virtualServiceName() {
-    return this.getStringAttribute('virtual_service_name');
-  }
-  public set virtualServiceName(value: string) {
-    this._virtualServiceName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get virtualServiceNameInput() {
-    return this._virtualServiceName;
-  }
+export function appmeshGatewayRouteSpecHttp2RouteActionTargetVirtualServiceToHclTerraform(struct?: AppmeshGatewayRouteSpecGrpcRouteActionTargetVirtualServiceOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionTargetVirtualService): any {
+  return appmeshGatewayRouteSpecGrpcRouteActionTargetVirtualServiceToHclTerraform(struct);
 }
 export interface AppmeshGatewayRouteSpecHttp2RouteActionTarget {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#port AppmeshGatewayRoute#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#port AppmeshGatewayRoute#port}
   */
   readonly port?: number;
   /**
   * virtual_service block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#virtual_service AppmeshGatewayRoute#virtual_service}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#virtual_service AppmeshGatewayRoute#virtual_service}
   */
   readonly virtualService: AppmeshGatewayRouteSpecHttp2RouteActionTargetVirtualService;
 }
 
-export function appmeshGatewayRouteSpecHttp2RouteActionTargetToTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteActionTargetOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionTarget): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    port: cdktn.numberToTerraform(struct!.port),
-    virtual_service: appmeshGatewayRouteSpecHttp2RouteActionTargetVirtualServiceToTerraform(struct!.virtualService),
-  }
+export function appmeshGatewayRouteSpecHttp2RouteActionTargetToTerraform(struct?: AppmeshGatewayRouteSpecGrpcRouteActionTargetOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionTarget): any {
+  return appmeshGatewayRouteSpecGrpcRouteActionTargetToTerraform(struct);
 }
 
-
-export function appmeshGatewayRouteSpecHttp2RouteActionTargetToHclTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteActionTargetOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionTarget): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    virtual_service: {
-      value: appmeshGatewayRouteSpecHttp2RouteActionTargetVirtualServiceToHclTerraform(struct!.virtualService),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppmeshGatewayRouteSpecHttp2RouteActionTargetVirtualServiceList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppmeshGatewayRouteSpecHttp2RouteActionTargetOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppmeshGatewayRouteSpecHttp2RouteActionTarget | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._virtualService?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.virtualService = this._virtualService?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppmeshGatewayRouteSpecHttp2RouteActionTarget | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._port = undefined;
-      this._virtualService.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._port = value.port;
-      this._virtualService.internalValue = value.virtualService;
-    }
-  }
-
-  // port - computed: false, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // virtual_service - computed: false, optional: false, required: true
-  private _virtualService = new AppmeshGatewayRouteSpecHttp2RouteActionTargetVirtualServiceOutputReference(this, "virtual_service");
-  public get virtualService() {
-    return this._virtualService;
-  }
-  public putVirtualService(value: AppmeshGatewayRouteSpecHttp2RouteActionTargetVirtualService) {
-    this._virtualService.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get virtualServiceInput() {
-    return this._virtualService.internalValue;
-  }
+export function appmeshGatewayRouteSpecHttp2RouteActionTargetToHclTerraform(struct?: AppmeshGatewayRouteSpecGrpcRouteActionTargetOutputReference | AppmeshGatewayRouteSpecHttp2RouteActionTarget): any {
+  return appmeshGatewayRouteSpecGrpcRouteActionTargetToHclTerraform(struct);
 }
 export interface AppmeshGatewayRouteSpecHttp2RouteAction {
   /**
   * rewrite block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#rewrite AppmeshGatewayRoute#rewrite}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#rewrite AppmeshGatewayRoute#rewrite}
   */
   readonly rewrite?: AppmeshGatewayRouteSpecHttp2RouteActionRewrite;
   /**
   * target block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#target AppmeshGatewayRoute#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#target AppmeshGatewayRoute#target}
   */
   readonly target: AppmeshGatewayRouteSpecHttp2RouteActionTarget;
 }
 
-export function appmeshGatewayRouteSpecHttp2RouteActionToTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteActionOutputReference | AppmeshGatewayRouteSpecHttp2RouteAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    rewrite: appmeshGatewayRouteSpecHttp2RouteActionRewriteToTerraform(struct!.rewrite),
-    target: appmeshGatewayRouteSpecHttp2RouteActionTargetToTerraform(struct!.target),
-  }
+export function appmeshGatewayRouteSpecHttp2RouteActionToTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteActionOutputReference | AppmeshGatewayRouteSpecHttp2RouteAction): any {
+  return appmeshGatewayRouteSpecHttpRouteActionToTerraform(struct);
 }
 
-
-export function appmeshGatewayRouteSpecHttp2RouteActionToHclTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteActionOutputReference | AppmeshGatewayRouteSpecHttp2RouteAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    rewrite: {
-      value: appmeshGatewayRouteSpecHttp2RouteActionRewriteToHclTerraform(struct!.rewrite),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppmeshGatewayRouteSpecHttp2RouteActionRewriteList",
-    },
-    target: {
-      value: appmeshGatewayRouteSpecHttp2RouteActionTargetToHclTerraform(struct!.target),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppmeshGatewayRouteSpecHttp2RouteActionTargetList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppmeshGatewayRouteSpecHttp2RouteActionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppmeshGatewayRouteSpecHttp2RouteAction | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._rewrite?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rewrite = this._rewrite?.internalValue;
-    }
-    if (this._target?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppmeshGatewayRouteSpecHttp2RouteAction | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._rewrite.internalValue = undefined;
-      this._target.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._rewrite.internalValue = value.rewrite;
-      this._target.internalValue = value.target;
-    }
-  }
-
-  // rewrite - computed: false, optional: true, required: false
-  private _rewrite = new AppmeshGatewayRouteSpecHttp2RouteActionRewriteOutputReference(this, "rewrite");
-  public get rewrite() {
-    return this._rewrite;
-  }
-  public putRewrite(value: AppmeshGatewayRouteSpecHttp2RouteActionRewrite) {
-    this._rewrite.internalValue = value;
-  }
-  public resetRewrite() {
-    this._rewrite.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rewriteInput() {
-    return this._rewrite.internalValue;
-  }
-
-  // target - computed: false, optional: false, required: true
-  private _target = new AppmeshGatewayRouteSpecHttp2RouteActionTargetOutputReference(this, "target");
-  public get target() {
-    return this._target;
-  }
-  public putTarget(value: AppmeshGatewayRouteSpecHttp2RouteActionTarget) {
-    this._target.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target.internalValue;
-  }
+export function appmeshGatewayRouteSpecHttp2RouteActionToHclTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteActionOutputReference | AppmeshGatewayRouteSpecHttp2RouteAction): any {
+  return appmeshGatewayRouteSpecHttpRouteActionToHclTerraform(struct);
 }
 export interface AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchRange {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#end AppmeshGatewayRoute#end}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#end AppmeshGatewayRoute#end}
   */
   readonly end: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#start AppmeshGatewayRoute#start}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#start AppmeshGatewayRoute#start}
   */
   readonly start: number;
 }
 
-export function appmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchRangeToTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchRangeOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end: cdktn.numberToTerraform(struct!.end),
-    start: cdktn.numberToTerraform(struct!.start),
-  }
+export function appmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchRangeToTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteMatchHeaderMatchRangeOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchRange): any {
+  return appmeshGatewayRouteSpecHttpRouteMatchHeaderMatchRangeToTerraform(struct);
 }
 
-
-export function appmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchRangeToHclTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchRangeOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end: {
-      value: cdktn.numberToHclTerraform(struct!.end),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    start: {
-      value: cdktn.numberToHclTerraform(struct!.start),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchRange | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._end !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.end = this._end;
-    }
-    if (this._start !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.start = this._start;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchRange | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._end = undefined;
-      this._start = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._end = value.end;
-      this._start = value.start;
-    }
-  }
-
-  // end - computed: false, optional: false, required: true
-  private _end?: number; 
-  public get end() {
-    return this.getNumberAttribute('end');
-  }
-  public set end(value: number) {
-    this._end = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endInput() {
-    return this._end;
-  }
-
-  // start - computed: false, optional: false, required: true
-  private _start?: number; 
-  public get start() {
-    return this.getNumberAttribute('start');
-  }
-  public set start(value: number) {
-    this._start = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startInput() {
-    return this._start;
-  }
+export function appmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchRangeToHclTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteMatchHeaderMatchRangeOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchRange): any {
+  return appmeshGatewayRouteSpecHttpRouteMatchHeaderMatchRangeToHclTerraform(struct);
 }
 export interface AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatch {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#exact AppmeshGatewayRoute#exact}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#exact AppmeshGatewayRoute#exact}
   */
   readonly exact?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#prefix AppmeshGatewayRoute#prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#prefix AppmeshGatewayRoute#prefix}
   */
   readonly prefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#regex AppmeshGatewayRoute#regex}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#regex AppmeshGatewayRoute#regex}
   */
   readonly regex?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#suffix AppmeshGatewayRoute#suffix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#suffix AppmeshGatewayRoute#suffix}
   */
   readonly suffix?: string;
   /**
   * range block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#range AppmeshGatewayRoute#range}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#range AppmeshGatewayRoute#range}
   */
   readonly range?: AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchRange;
 }
 
-export function appmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchToTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatch): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    exact: cdktn.stringToTerraform(struct!.exact),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    regex: cdktn.stringToTerraform(struct!.regex),
-    suffix: cdktn.stringToTerraform(struct!.suffix),
-    range: appmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchRangeToTerraform(struct!.range),
-  }
+export function appmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchToTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteMatchHeaderMatchOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatch): any {
+  return appmeshGatewayRouteSpecHttpRouteMatchHeaderMatchToTerraform(struct);
 }
 
-
-export function appmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchToHclTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatch): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    exact: {
-      value: cdktn.stringToHclTerraform(struct!.exact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    regex: {
-      value: cdktn.stringToHclTerraform(struct!.regex),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    suffix: {
-      value: cdktn.stringToHclTerraform(struct!.suffix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    range: {
-      value: appmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchRangeToHclTerraform(struct!.range),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchRangeList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatch | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._exact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exact = this._exact;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._regex !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.regex = this._regex;
-    }
-    if (this._suffix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.suffix = this._suffix;
-    }
-    if (this._range?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.range = this._range?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatch | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._exact = undefined;
-      this._prefix = undefined;
-      this._regex = undefined;
-      this._suffix = undefined;
-      this._range.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._exact = value.exact;
-      this._prefix = value.prefix;
-      this._regex = value.regex;
-      this._suffix = value.suffix;
-      this._range.internalValue = value.range;
-    }
-  }
-
-  // exact - computed: false, optional: true, required: false
-  private _exact?: string; 
-  public get exact() {
-    return this.getStringAttribute('exact');
-  }
-  public set exact(value: string) {
-    this._exact = value;
-  }
-  public resetExact() {
-    this._exact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exactInput() {
-    return this._exact;
-  }
-
-  // prefix - computed: false, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // regex - computed: false, optional: true, required: false
-  private _regex?: string; 
-  public get regex() {
-    return this.getStringAttribute('regex');
-  }
-  public set regex(value: string) {
-    this._regex = value;
-  }
-  public resetRegex() {
-    this._regex = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regexInput() {
-    return this._regex;
-  }
-
-  // suffix - computed: false, optional: true, required: false
-  private _suffix?: string; 
-  public get suffix() {
-    return this.getStringAttribute('suffix');
-  }
-  public set suffix(value: string) {
-    this._suffix = value;
-  }
-  public resetSuffix() {
-    this._suffix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get suffixInput() {
-    return this._suffix;
-  }
-
-  // range - computed: false, optional: true, required: false
-  private _range = new AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchRangeOutputReference(this, "range");
-  public get range() {
-    return this._range;
-  }
-  public putRange(value: AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchRange) {
-    this._range.internalValue = value;
-  }
-  public resetRange() {
-    this._range.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rangeInput() {
-    return this._range.internalValue;
-  }
+export function appmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchToHclTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteMatchHeaderMatchOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatch): any {
+  return appmeshGatewayRouteSpecHttpRouteMatchHeaderMatchToHclTerraform(struct);
 }
 export interface AppmeshGatewayRouteSpecHttp2RouteMatchHeader {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#invert AppmeshGatewayRoute#invert}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#invert AppmeshGatewayRoute#invert}
   */
   readonly invert?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#name AppmeshGatewayRoute#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#name AppmeshGatewayRoute#name}
   */
   readonly name: string;
   /**
   * match block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#match AppmeshGatewayRoute#match}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#match AppmeshGatewayRoute#match}
   */
   readonly match?: AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatch;
 }
 
 export function appmeshGatewayRouteSpecHttp2RouteMatchHeaderToTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteMatchHeader | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    invert: cdktn.booleanToTerraform(struct!.invert),
-    name: cdktn.stringToTerraform(struct!.name),
-    match: appmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchToTerraform(struct!.match),
-  }
+  return appmeshGatewayRouteSpecHttpRouteMatchHeaderToTerraform(struct);
 }
-
 
 export function appmeshGatewayRouteSpecHttp2RouteMatchHeaderToHclTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteMatchHeader | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    invert: {
-      value: cdktn.booleanToHclTerraform(struct!.invert),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match: {
-      value: appmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchToHclTerraform(struct!.match),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppmeshGatewayRouteSpecHttp2RouteMatchHeaderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AppmeshGatewayRouteSpecHttp2RouteMatchHeader | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._invert !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.invert = this._invert;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._match?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.match = this._match?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppmeshGatewayRouteSpecHttp2RouteMatchHeader | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._invert = undefined;
-      this._name = undefined;
-      this._match.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._invert = value.invert;
-      this._name = value.name;
-      this._match.internalValue = value.match;
-    }
-  }
-
-  // invert - computed: false, optional: true, required: false
-  private _invert?: boolean | cdktn.IResolvable; 
-  public get invert() {
-    return this.getBooleanAttribute('invert');
-  }
-  public set invert(value: boolean | cdktn.IResolvable) {
-    this._invert = value;
-  }
-  public resetInvert() {
-    this._invert = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get invertInput() {
-    return this._invert;
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // match - computed: false, optional: true, required: false
-  private _match = new AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatchOutputReference(this, "match");
-  public get match() {
-    return this._match;
-  }
-  public putMatch(value: AppmeshGatewayRouteSpecHttp2RouteMatchHeaderMatch) {
-    this._match.internalValue = value;
-  }
-  public resetMatch() {
-    this._match.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchInput() {
-    return this._match.internalValue;
-  }
-}
-
-export class AppmeshGatewayRouteSpecHttp2RouteMatchHeaderList extends cdktn.ComplexList {
-  public internalValue? : AppmeshGatewayRouteSpecHttp2RouteMatchHeader[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AppmeshGatewayRouteSpecHttp2RouteMatchHeaderOutputReference {
-    return new AppmeshGatewayRouteSpecHttp2RouteMatchHeaderOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return appmeshGatewayRouteSpecHttpRouteMatchHeaderToHclTerraform(struct);
 }
 export interface AppmeshGatewayRouteSpecHttp2RouteMatchHostname {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#exact AppmeshGatewayRoute#exact}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#exact AppmeshGatewayRoute#exact}
   */
   readonly exact?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#suffix AppmeshGatewayRoute#suffix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#suffix AppmeshGatewayRoute#suffix}
   */
   readonly suffix?: string;
 }
 
-export function appmeshGatewayRouteSpecHttp2RouteMatchHostnameToTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteMatchHostnameOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatchHostname): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    exact: cdktn.stringToTerraform(struct!.exact),
-    suffix: cdktn.stringToTerraform(struct!.suffix),
-  }
+export function appmeshGatewayRouteSpecHttp2RouteMatchHostnameToTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteMatchHostnameOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatchHostname): any {
+  return appmeshGatewayRouteSpecHttpRouteMatchHostnameToTerraform(struct);
 }
 
-
-export function appmeshGatewayRouteSpecHttp2RouteMatchHostnameToHclTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteMatchHostnameOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatchHostname): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    exact: {
-      value: cdktn.stringToHclTerraform(struct!.exact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    suffix: {
-      value: cdktn.stringToHclTerraform(struct!.suffix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppmeshGatewayRouteSpecHttp2RouteMatchHostnameOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppmeshGatewayRouteSpecHttp2RouteMatchHostname | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._exact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exact = this._exact;
-    }
-    if (this._suffix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.suffix = this._suffix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppmeshGatewayRouteSpecHttp2RouteMatchHostname | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._exact = undefined;
-      this._suffix = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._exact = value.exact;
-      this._suffix = value.suffix;
-    }
-  }
-
-  // exact - computed: false, optional: true, required: false
-  private _exact?: string; 
-  public get exact() {
-    return this.getStringAttribute('exact');
-  }
-  public set exact(value: string) {
-    this._exact = value;
-  }
-  public resetExact() {
-    this._exact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exactInput() {
-    return this._exact;
-  }
-
-  // suffix - computed: false, optional: true, required: false
-  private _suffix?: string; 
-  public get suffix() {
-    return this.getStringAttribute('suffix');
-  }
-  public set suffix(value: string) {
-    this._suffix = value;
-  }
-  public resetSuffix() {
-    this._suffix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get suffixInput() {
-    return this._suffix;
-  }
+export function appmeshGatewayRouteSpecHttp2RouteMatchHostnameToHclTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteMatchHostnameOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatchHostname): any {
+  return appmeshGatewayRouteSpecHttpRouteMatchHostnameToHclTerraform(struct);
 }
 export interface AppmeshGatewayRouteSpecHttp2RouteMatchPath {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#exact AppmeshGatewayRoute#exact}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#exact AppmeshGatewayRoute#exact}
   */
   readonly exact?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#regex AppmeshGatewayRoute#regex}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#regex AppmeshGatewayRoute#regex}
   */
   readonly regex?: string;
 }
 
-export function appmeshGatewayRouteSpecHttp2RouteMatchPathToTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteMatchPathOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatchPath): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    exact: cdktn.stringToTerraform(struct!.exact),
-    regex: cdktn.stringToTerraform(struct!.regex),
-  }
+export function appmeshGatewayRouteSpecHttp2RouteMatchPathToTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteMatchPathOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatchPath): any {
+  return appmeshGatewayRouteSpecHttpRouteMatchPathToTerraform(struct);
 }
 
-
-export function appmeshGatewayRouteSpecHttp2RouteMatchPathToHclTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteMatchPathOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatchPath): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    exact: {
-      value: cdktn.stringToHclTerraform(struct!.exact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    regex: {
-      value: cdktn.stringToHclTerraform(struct!.regex),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppmeshGatewayRouteSpecHttp2RouteMatchPathOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppmeshGatewayRouteSpecHttp2RouteMatchPath | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._exact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exact = this._exact;
-    }
-    if (this._regex !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.regex = this._regex;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppmeshGatewayRouteSpecHttp2RouteMatchPath | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._exact = undefined;
-      this._regex = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._exact = value.exact;
-      this._regex = value.regex;
-    }
-  }
-
-  // exact - computed: false, optional: true, required: false
-  private _exact?: string; 
-  public get exact() {
-    return this.getStringAttribute('exact');
-  }
-  public set exact(value: string) {
-    this._exact = value;
-  }
-  public resetExact() {
-    this._exact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exactInput() {
-    return this._exact;
-  }
-
-  // regex - computed: false, optional: true, required: false
-  private _regex?: string; 
-  public get regex() {
-    return this.getStringAttribute('regex');
-  }
-  public set regex(value: string) {
-    this._regex = value;
-  }
-  public resetRegex() {
-    this._regex = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regexInput() {
-    return this._regex;
-  }
+export function appmeshGatewayRouteSpecHttp2RouteMatchPathToHclTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteMatchPathOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatchPath): any {
+  return appmeshGatewayRouteSpecHttpRouteMatchPathToHclTerraform(struct);
 }
 export interface AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameterMatch {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#exact AppmeshGatewayRoute#exact}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#exact AppmeshGatewayRoute#exact}
   */
   readonly exact?: string;
 }
 
-export function appmeshGatewayRouteSpecHttp2RouteMatchQueryParameterMatchToTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameterMatchOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameterMatch): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    exact: cdktn.stringToTerraform(struct!.exact),
-  }
+export function appmeshGatewayRouteSpecHttp2RouteMatchQueryParameterMatchToTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteMatchQueryParameterMatchOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameterMatch): any {
+  return appmeshGatewayRouteSpecHttpRouteMatchQueryParameterMatchToTerraform(struct);
 }
 
-
-export function appmeshGatewayRouteSpecHttp2RouteMatchQueryParameterMatchToHclTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameterMatchOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameterMatch): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    exact: {
-      value: cdktn.stringToHclTerraform(struct!.exact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameterMatchOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameterMatch | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._exact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exact = this._exact;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameterMatch | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._exact = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._exact = value.exact;
-    }
-  }
-
-  // exact - computed: false, optional: true, required: false
-  private _exact?: string; 
-  public get exact() {
-    return this.getStringAttribute('exact');
-  }
-  public set exact(value: string) {
-    this._exact = value;
-  }
-  public resetExact() {
-    this._exact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exactInput() {
-    return this._exact;
-  }
+export function appmeshGatewayRouteSpecHttp2RouteMatchQueryParameterMatchToHclTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteMatchQueryParameterMatchOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameterMatch): any {
+  return appmeshGatewayRouteSpecHttpRouteMatchQueryParameterMatchToHclTerraform(struct);
 }
 export interface AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameter {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#name AppmeshGatewayRoute#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#name AppmeshGatewayRoute#name}
   */
   readonly name: string;
   /**
   * match block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#match AppmeshGatewayRoute#match}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#match AppmeshGatewayRoute#match}
   */
   readonly match?: AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameterMatch;
 }
 
 export function appmeshGatewayRouteSpecHttp2RouteMatchQueryParameterToTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    match: appmeshGatewayRouteSpecHttp2RouteMatchQueryParameterMatchToTerraform(struct!.match),
-  }
+  return appmeshGatewayRouteSpecHttpRouteMatchQueryParameterToTerraform(struct);
 }
-
 
 export function appmeshGatewayRouteSpecHttp2RouteMatchQueryParameterToHclTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match: {
-      value: appmeshGatewayRouteSpecHttp2RouteMatchQueryParameterMatchToHclTerraform(struct!.match),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameterMatchList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameter | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._match?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.match = this._match?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameter | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._match.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._match.internalValue = value.match;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // match - computed: false, optional: true, required: false
-  private _match = new AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameterMatchOutputReference(this, "match");
-  public get match() {
-    return this._match;
-  }
-  public putMatch(value: AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameterMatch) {
-    this._match.internalValue = value;
-  }
-  public resetMatch() {
-    this._match.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchInput() {
-    return this._match.internalValue;
-  }
-}
-
-export class AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameterList extends cdktn.ComplexList {
-  public internalValue? : AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameter[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameterOutputReference {
-    return new AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameterOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return appmeshGatewayRouteSpecHttpRouteMatchQueryParameterToHclTerraform(struct);
 }
 export interface AppmeshGatewayRouteSpecHttp2RouteMatch {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#port AppmeshGatewayRoute#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#port AppmeshGatewayRoute#port}
   */
   readonly port?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#prefix AppmeshGatewayRoute#prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#prefix AppmeshGatewayRoute#prefix}
   */
   readonly prefix?: string;
   /**
   * header block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#header AppmeshGatewayRoute#header}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#header AppmeshGatewayRoute#header}
   */
   readonly header?: AppmeshGatewayRouteSpecHttp2RouteMatchHeader[] | cdktn.IResolvable;
   /**
   * hostname block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#hostname AppmeshGatewayRoute#hostname}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#hostname AppmeshGatewayRoute#hostname}
   */
   readonly hostname?: AppmeshGatewayRouteSpecHttp2RouteMatchHostname;
   /**
   * path block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#path AppmeshGatewayRoute#path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#path AppmeshGatewayRoute#path}
   */
   readonly path?: AppmeshGatewayRouteSpecHttp2RouteMatchPath;
   /**
   * query_parameter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#query_parameter AppmeshGatewayRoute#query_parameter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#query_parameter AppmeshGatewayRoute#query_parameter}
   */
   readonly queryParameter?: AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameter[] | cdktn.IResolvable;
 }
 
-export function appmeshGatewayRouteSpecHttp2RouteMatchToTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteMatchOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatch): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    port: cdktn.numberToTerraform(struct!.port),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    header: cdktn.listMapper(appmeshGatewayRouteSpecHttp2RouteMatchHeaderToTerraform, true)(struct!.header),
-    hostname: appmeshGatewayRouteSpecHttp2RouteMatchHostnameToTerraform(struct!.hostname),
-    path: appmeshGatewayRouteSpecHttp2RouteMatchPathToTerraform(struct!.path),
-    query_parameter: cdktn.listMapper(appmeshGatewayRouteSpecHttp2RouteMatchQueryParameterToTerraform, true)(struct!.queryParameter),
-  }
+export function appmeshGatewayRouteSpecHttp2RouteMatchToTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteMatchOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatch): any {
+  return appmeshGatewayRouteSpecHttpRouteMatchToTerraform(struct);
 }
 
-
-export function appmeshGatewayRouteSpecHttp2RouteMatchToHclTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteMatchOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatch): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    header: {
-      value: cdktn.listMapperHcl(appmeshGatewayRouteSpecHttp2RouteMatchHeaderToHclTerraform, true)(struct!.header),
-      isBlock: true,
-      type: "set",
-      storageClassType: "AppmeshGatewayRouteSpecHttp2RouteMatchHeaderList",
-    },
-    hostname: {
-      value: appmeshGatewayRouteSpecHttp2RouteMatchHostnameToHclTerraform(struct!.hostname),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppmeshGatewayRouteSpecHttp2RouteMatchHostnameList",
-    },
-    path: {
-      value: appmeshGatewayRouteSpecHttp2RouteMatchPathToHclTerraform(struct!.path),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppmeshGatewayRouteSpecHttp2RouteMatchPathList",
-    },
-    query_parameter: {
-      value: cdktn.listMapperHcl(appmeshGatewayRouteSpecHttp2RouteMatchQueryParameterToHclTerraform, true)(struct!.queryParameter),
-      isBlock: true,
-      type: "set",
-      storageClassType: "AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameterList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppmeshGatewayRouteSpecHttp2RouteMatchOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppmeshGatewayRouteSpecHttp2RouteMatch | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._header?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.header = this._header?.internalValue;
-    }
-    if (this._hostname?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hostname = this._hostname?.internalValue;
-    }
-    if (this._path?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.path = this._path?.internalValue;
-    }
-    if (this._queryParameter?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.queryParameter = this._queryParameter?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppmeshGatewayRouteSpecHttp2RouteMatch | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._port = undefined;
-      this._prefix = undefined;
-      this._header.internalValue = undefined;
-      this._hostname.internalValue = undefined;
-      this._path.internalValue = undefined;
-      this._queryParameter.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._port = value.port;
-      this._prefix = value.prefix;
-      this._header.internalValue = value.header;
-      this._hostname.internalValue = value.hostname;
-      this._path.internalValue = value.path;
-      this._queryParameter.internalValue = value.queryParameter;
-    }
-  }
-
-  // port - computed: false, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // prefix - computed: false, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // header - computed: false, optional: true, required: false
-  private _header = new AppmeshGatewayRouteSpecHttp2RouteMatchHeaderList(this, "header", true);
-  public get header() {
-    return this._header;
-  }
-  public putHeader(value: AppmeshGatewayRouteSpecHttp2RouteMatchHeader[] | cdktn.IResolvable) {
-    this._header.internalValue = value;
-  }
-  public resetHeader() {
-    this._header.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerInput() {
-    return this._header.internalValue;
-  }
-
-  // hostname - computed: false, optional: true, required: false
-  private _hostname = new AppmeshGatewayRouteSpecHttp2RouteMatchHostnameOutputReference(this, "hostname");
-  public get hostname() {
-    return this._hostname;
-  }
-  public putHostname(value: AppmeshGatewayRouteSpecHttp2RouteMatchHostname) {
-    this._hostname.internalValue = value;
-  }
-  public resetHostname() {
-    this._hostname.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostnameInput() {
-    return this._hostname.internalValue;
-  }
-
-  // path - computed: false, optional: true, required: false
-  private _path = new AppmeshGatewayRouteSpecHttp2RouteMatchPathOutputReference(this, "path");
-  public get path() {
-    return this._path;
-  }
-  public putPath(value: AppmeshGatewayRouteSpecHttp2RouteMatchPath) {
-    this._path.internalValue = value;
-  }
-  public resetPath() {
-    this._path.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathInput() {
-    return this._path.internalValue;
-  }
-
-  // query_parameter - computed: false, optional: true, required: false
-  private _queryParameter = new AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameterList(this, "query_parameter", true);
-  public get queryParameter() {
-    return this._queryParameter;
-  }
-  public putQueryParameter(value: AppmeshGatewayRouteSpecHttp2RouteMatchQueryParameter[] | cdktn.IResolvable) {
-    this._queryParameter.internalValue = value;
-  }
-  public resetQueryParameter() {
-    this._queryParameter.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get queryParameterInput() {
-    return this._queryParameter.internalValue;
-  }
+export function appmeshGatewayRouteSpecHttp2RouteMatchToHclTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteMatchOutputReference | AppmeshGatewayRouteSpecHttp2RouteMatch): any {
+  return appmeshGatewayRouteSpecHttpRouteMatchToHclTerraform(struct);
 }
 export interface AppmeshGatewayRouteSpecHttp2Route {
   /**
   * action block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#action AppmeshGatewayRoute#action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#action AppmeshGatewayRoute#action}
   */
   readonly action: AppmeshGatewayRouteSpecHttp2RouteAction;
   /**
   * match block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#match AppmeshGatewayRoute#match}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#match AppmeshGatewayRoute#match}
   */
   readonly match: AppmeshGatewayRouteSpecHttp2RouteMatch;
 }
 
-export function appmeshGatewayRouteSpecHttp2RouteToTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteOutputReference | AppmeshGatewayRouteSpecHttp2Route): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    action: appmeshGatewayRouteSpecHttp2RouteActionToTerraform(struct!.action),
-    match: appmeshGatewayRouteSpecHttp2RouteMatchToTerraform(struct!.match),
-  }
+export function appmeshGatewayRouteSpecHttp2RouteToTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteOutputReference | AppmeshGatewayRouteSpecHttp2Route): any {
+  return appmeshGatewayRouteSpecHttpRouteToTerraform(struct);
 }
 
-
-export function appmeshGatewayRouteSpecHttp2RouteToHclTerraform(struct?: AppmeshGatewayRouteSpecHttp2RouteOutputReference | AppmeshGatewayRouteSpecHttp2Route): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    action: {
-      value: appmeshGatewayRouteSpecHttp2RouteActionToHclTerraform(struct!.action),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppmeshGatewayRouteSpecHttp2RouteActionList",
-    },
-    match: {
-      value: appmeshGatewayRouteSpecHttp2RouteMatchToHclTerraform(struct!.match),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppmeshGatewayRouteSpecHttp2RouteMatchList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppmeshGatewayRouteSpecHttp2RouteOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppmeshGatewayRouteSpecHttp2Route | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._action?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.action = this._action?.internalValue;
-    }
-    if (this._match?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.match = this._match?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppmeshGatewayRouteSpecHttp2Route | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._action.internalValue = undefined;
-      this._match.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._action.internalValue = value.action;
-      this._match.internalValue = value.match;
-    }
-  }
-
-  // action - computed: false, optional: false, required: true
-  private _action = new AppmeshGatewayRouteSpecHttp2RouteActionOutputReference(this, "action");
-  public get action() {
-    return this._action;
-  }
-  public putAction(value: AppmeshGatewayRouteSpecHttp2RouteAction) {
-    this._action.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get actionInput() {
-    return this._action.internalValue;
-  }
-
-  // match - computed: false, optional: false, required: true
-  private _match = new AppmeshGatewayRouteSpecHttp2RouteMatchOutputReference(this, "match");
-  public get match() {
-    return this._match;
-  }
-  public putMatch(value: AppmeshGatewayRouteSpecHttp2RouteMatch) {
-    this._match.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchInput() {
-    return this._match.internalValue;
-  }
+export function appmeshGatewayRouteSpecHttp2RouteToHclTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteOutputReference | AppmeshGatewayRouteSpecHttp2Route): any {
+  return appmeshGatewayRouteSpecHttpRouteToHclTerraform(struct);
 }
 export interface AppmeshGatewayRouteSpecHttpRouteActionRewriteHostname {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#default_target_hostname AppmeshGatewayRoute#default_target_hostname}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#default_target_hostname AppmeshGatewayRoute#default_target_hostname}
   */
   readonly defaultTargetHostname: string;
 }
@@ -2746,7 +986,7 @@ export class AppmeshGatewayRouteSpecHttpRouteActionRewriteHostnameOutputReferenc
 }
 export interface AppmeshGatewayRouteSpecHttpRouteActionRewritePath {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#exact AppmeshGatewayRoute#exact}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#exact AppmeshGatewayRoute#exact}
   */
   readonly exact: string;
 }
@@ -2827,11 +1067,11 @@ export class AppmeshGatewayRouteSpecHttpRouteActionRewritePathOutputReference ex
 }
 export interface AppmeshGatewayRouteSpecHttpRouteActionRewritePrefix {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#default_prefix AppmeshGatewayRoute#default_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#default_prefix AppmeshGatewayRoute#default_prefix}
   */
   readonly defaultPrefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#value AppmeshGatewayRoute#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#value AppmeshGatewayRoute#value}
   */
   readonly value?: string;
 }
@@ -2946,19 +1186,19 @@ export interface AppmeshGatewayRouteSpecHttpRouteActionRewrite {
   /**
   * hostname block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#hostname AppmeshGatewayRoute#hostname}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#hostname AppmeshGatewayRoute#hostname}
   */
   readonly hostname?: AppmeshGatewayRouteSpecHttpRouteActionRewriteHostname;
   /**
   * path block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#path AppmeshGatewayRoute#path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#path AppmeshGatewayRoute#path}
   */
   readonly path?: AppmeshGatewayRouteSpecHttpRouteActionRewritePath;
   /**
   * prefix block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#prefix AppmeshGatewayRoute#prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#prefix AppmeshGatewayRoute#prefix}
   */
   readonly prefix?: AppmeshGatewayRouteSpecHttpRouteActionRewritePrefix;
 }
@@ -3100,212 +1340,49 @@ export class AppmeshGatewayRouteSpecHttpRouteActionRewriteOutputReference extend
 }
 export interface AppmeshGatewayRouteSpecHttpRouteActionTargetVirtualService {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#virtual_service_name AppmeshGatewayRoute#virtual_service_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#virtual_service_name AppmeshGatewayRoute#virtual_service_name}
   */
   readonly virtualServiceName: string;
 }
 
-export function appmeshGatewayRouteSpecHttpRouteActionTargetVirtualServiceToTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteActionTargetVirtualServiceOutputReference | AppmeshGatewayRouteSpecHttpRouteActionTargetVirtualService): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    virtual_service_name: cdktn.stringToTerraform(struct!.virtualServiceName),
-  }
+export function appmeshGatewayRouteSpecHttpRouteActionTargetVirtualServiceToTerraform(struct?: AppmeshGatewayRouteSpecGrpcRouteActionTargetVirtualServiceOutputReference | AppmeshGatewayRouteSpecHttpRouteActionTargetVirtualService): any {
+  return appmeshGatewayRouteSpecGrpcRouteActionTargetVirtualServiceToTerraform(struct);
 }
 
-
-export function appmeshGatewayRouteSpecHttpRouteActionTargetVirtualServiceToHclTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteActionTargetVirtualServiceOutputReference | AppmeshGatewayRouteSpecHttpRouteActionTargetVirtualService): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    virtual_service_name: {
-      value: cdktn.stringToHclTerraform(struct!.virtualServiceName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppmeshGatewayRouteSpecHttpRouteActionTargetVirtualServiceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppmeshGatewayRouteSpecHttpRouteActionTargetVirtualService | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._virtualServiceName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.virtualServiceName = this._virtualServiceName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppmeshGatewayRouteSpecHttpRouteActionTargetVirtualService | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._virtualServiceName = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._virtualServiceName = value.virtualServiceName;
-    }
-  }
-
-  // virtual_service_name - computed: false, optional: false, required: true
-  private _virtualServiceName?: string; 
-  public get virtualServiceName() {
-    return this.getStringAttribute('virtual_service_name');
-  }
-  public set virtualServiceName(value: string) {
-    this._virtualServiceName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get virtualServiceNameInput() {
-    return this._virtualServiceName;
-  }
+export function appmeshGatewayRouteSpecHttpRouteActionTargetVirtualServiceToHclTerraform(struct?: AppmeshGatewayRouteSpecGrpcRouteActionTargetVirtualServiceOutputReference | AppmeshGatewayRouteSpecHttpRouteActionTargetVirtualService): any {
+  return appmeshGatewayRouteSpecGrpcRouteActionTargetVirtualServiceToHclTerraform(struct);
 }
 export interface AppmeshGatewayRouteSpecHttpRouteActionTarget {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#port AppmeshGatewayRoute#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#port AppmeshGatewayRoute#port}
   */
   readonly port?: number;
   /**
   * virtual_service block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#virtual_service AppmeshGatewayRoute#virtual_service}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#virtual_service AppmeshGatewayRoute#virtual_service}
   */
   readonly virtualService: AppmeshGatewayRouteSpecHttpRouteActionTargetVirtualService;
 }
 
-export function appmeshGatewayRouteSpecHttpRouteActionTargetToTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteActionTargetOutputReference | AppmeshGatewayRouteSpecHttpRouteActionTarget): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    port: cdktn.numberToTerraform(struct!.port),
-    virtual_service: appmeshGatewayRouteSpecHttpRouteActionTargetVirtualServiceToTerraform(struct!.virtualService),
-  }
+export function appmeshGatewayRouteSpecHttpRouteActionTargetToTerraform(struct?: AppmeshGatewayRouteSpecGrpcRouteActionTargetOutputReference | AppmeshGatewayRouteSpecHttpRouteActionTarget): any {
+  return appmeshGatewayRouteSpecGrpcRouteActionTargetToTerraform(struct);
 }
 
-
-export function appmeshGatewayRouteSpecHttpRouteActionTargetToHclTerraform(struct?: AppmeshGatewayRouteSpecHttpRouteActionTargetOutputReference | AppmeshGatewayRouteSpecHttpRouteActionTarget): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    virtual_service: {
-      value: appmeshGatewayRouteSpecHttpRouteActionTargetVirtualServiceToHclTerraform(struct!.virtualService),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppmeshGatewayRouteSpecHttpRouteActionTargetVirtualServiceList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppmeshGatewayRouteSpecHttpRouteActionTargetOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppmeshGatewayRouteSpecHttpRouteActionTarget | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._virtualService?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.virtualService = this._virtualService?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppmeshGatewayRouteSpecHttpRouteActionTarget | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._port = undefined;
-      this._virtualService.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._port = value.port;
-      this._virtualService.internalValue = value.virtualService;
-    }
-  }
-
-  // port - computed: false, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // virtual_service - computed: false, optional: false, required: true
-  private _virtualService = new AppmeshGatewayRouteSpecHttpRouteActionTargetVirtualServiceOutputReference(this, "virtual_service");
-  public get virtualService() {
-    return this._virtualService;
-  }
-  public putVirtualService(value: AppmeshGatewayRouteSpecHttpRouteActionTargetVirtualService) {
-    this._virtualService.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get virtualServiceInput() {
-    return this._virtualService.internalValue;
-  }
+export function appmeshGatewayRouteSpecHttpRouteActionTargetToHclTerraform(struct?: AppmeshGatewayRouteSpecGrpcRouteActionTargetOutputReference | AppmeshGatewayRouteSpecHttpRouteActionTarget): any {
+  return appmeshGatewayRouteSpecGrpcRouteActionTargetToHclTerraform(struct);
 }
 export interface AppmeshGatewayRouteSpecHttpRouteAction {
   /**
   * rewrite block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#rewrite AppmeshGatewayRoute#rewrite}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#rewrite AppmeshGatewayRoute#rewrite}
   */
   readonly rewrite?: AppmeshGatewayRouteSpecHttpRouteActionRewrite;
   /**
   * target block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#target AppmeshGatewayRoute#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#target AppmeshGatewayRoute#target}
   */
   readonly target: AppmeshGatewayRouteSpecHttpRouteActionTarget;
 }
@@ -3317,7 +1394,7 @@ export function appmeshGatewayRouteSpecHttpRouteActionToTerraform(struct?: Appme
   }
   return {
     rewrite: appmeshGatewayRouteSpecHttpRouteActionRewriteToTerraform(struct!.rewrite),
-    target: appmeshGatewayRouteSpecHttpRouteActionTargetToTerraform(struct!.target),
+    target: appmeshGatewayRouteSpecGrpcRouteActionTargetToTerraform(struct!.target),
   }
 }
 
@@ -3335,10 +1412,10 @@ export function appmeshGatewayRouteSpecHttpRouteActionToHclTerraform(struct?: Ap
       storageClassType: "AppmeshGatewayRouteSpecHttpRouteActionRewriteList",
     },
     target: {
-      value: appmeshGatewayRouteSpecHttpRouteActionTargetToHclTerraform(struct!.target),
+      value: appmeshGatewayRouteSpecGrpcRouteActionTargetToHclTerraform(struct!.target),
       isBlock: true,
       type: "list",
-      storageClassType: "AppmeshGatewayRouteSpecHttpRouteActionTargetList",
+      storageClassType: "AppmeshGatewayRouteSpecGrpcRouteActionTargetList",
     },
   };
 
@@ -3401,7 +1478,7 @@ export class AppmeshGatewayRouteSpecHttpRouteActionOutputReference extends cdktn
   }
 
   // target - computed: false, optional: false, required: true
-  private _target = new AppmeshGatewayRouteSpecHttpRouteActionTargetOutputReference(this, "target");
+  private _target = new AppmeshGatewayRouteSpecGrpcRouteActionTargetOutputReference(this, "target");
   public get target() {
     return this._target;
   }
@@ -3409,17 +1486,17 @@ export class AppmeshGatewayRouteSpecHttpRouteActionOutputReference extends cdktn
     this._target.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get targetInput() {
+  public get targetInput(): AppmeshGatewayRouteSpecHttpRouteActionTarget | undefined {
     return this._target.internalValue;
   }
 }
 export interface AppmeshGatewayRouteSpecHttpRouteMatchHeaderMatchRange {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#end AppmeshGatewayRoute#end}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#end AppmeshGatewayRoute#end}
   */
   readonly end: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#start AppmeshGatewayRoute#start}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#start AppmeshGatewayRoute#start}
   */
   readonly start: number;
 }
@@ -3526,25 +1603,25 @@ export class AppmeshGatewayRouteSpecHttpRouteMatchHeaderMatchRangeOutputReferenc
 }
 export interface AppmeshGatewayRouteSpecHttpRouteMatchHeaderMatch {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#exact AppmeshGatewayRoute#exact}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#exact AppmeshGatewayRoute#exact}
   */
   readonly exact?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#prefix AppmeshGatewayRoute#prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#prefix AppmeshGatewayRoute#prefix}
   */
   readonly prefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#regex AppmeshGatewayRoute#regex}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#regex AppmeshGatewayRoute#regex}
   */
   readonly regex?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#suffix AppmeshGatewayRoute#suffix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#suffix AppmeshGatewayRoute#suffix}
   */
   readonly suffix?: string;
   /**
   * range block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#range AppmeshGatewayRoute#range}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#range AppmeshGatewayRoute#range}
   */
   readonly range?: AppmeshGatewayRouteSpecHttpRouteMatchHeaderMatchRange;
 }
@@ -3744,17 +1821,17 @@ export class AppmeshGatewayRouteSpecHttpRouteMatchHeaderMatchOutputReference ext
 }
 export interface AppmeshGatewayRouteSpecHttpRouteMatchHeader {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#invert AppmeshGatewayRoute#invert}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#invert AppmeshGatewayRoute#invert}
   */
   readonly invert?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#name AppmeshGatewayRoute#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#name AppmeshGatewayRoute#name}
   */
   readonly name: string;
   /**
   * match block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#match AppmeshGatewayRoute#match}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#match AppmeshGatewayRoute#match}
   */
   readonly match?: AppmeshGatewayRouteSpecHttpRouteMatchHeaderMatch;
 }
@@ -3925,11 +2002,11 @@ export class AppmeshGatewayRouteSpecHttpRouteMatchHeaderList extends cdktn.Compl
 }
 export interface AppmeshGatewayRouteSpecHttpRouteMatchHostname {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#exact AppmeshGatewayRoute#exact}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#exact AppmeshGatewayRoute#exact}
   */
   readonly exact?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#suffix AppmeshGatewayRoute#suffix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#suffix AppmeshGatewayRoute#suffix}
   */
   readonly suffix?: string;
 }
@@ -4042,11 +2119,11 @@ export class AppmeshGatewayRouteSpecHttpRouteMatchHostnameOutputReference extend
 }
 export interface AppmeshGatewayRouteSpecHttpRouteMatchPath {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#exact AppmeshGatewayRoute#exact}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#exact AppmeshGatewayRoute#exact}
   */
   readonly exact?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#regex AppmeshGatewayRoute#regex}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#regex AppmeshGatewayRoute#regex}
   */
   readonly regex?: string;
 }
@@ -4159,7 +2236,7 @@ export class AppmeshGatewayRouteSpecHttpRouteMatchPathOutputReference extends cd
 }
 export interface AppmeshGatewayRouteSpecHttpRouteMatchQueryParameterMatch {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#exact AppmeshGatewayRoute#exact}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#exact AppmeshGatewayRoute#exact}
   */
   readonly exact?: string;
 }
@@ -4243,13 +2320,13 @@ export class AppmeshGatewayRouteSpecHttpRouteMatchQueryParameterMatchOutputRefer
 }
 export interface AppmeshGatewayRouteSpecHttpRouteMatchQueryParameter {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#name AppmeshGatewayRoute#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#name AppmeshGatewayRoute#name}
   */
   readonly name: string;
   /**
   * match block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#match AppmeshGatewayRoute#match}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#match AppmeshGatewayRoute#match}
   */
   readonly match?: AppmeshGatewayRouteSpecHttpRouteMatchQueryParameterMatch;
 }
@@ -4391,35 +2468,35 @@ export class AppmeshGatewayRouteSpecHttpRouteMatchQueryParameterList extends cdk
 }
 export interface AppmeshGatewayRouteSpecHttpRouteMatch {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#port AppmeshGatewayRoute#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#port AppmeshGatewayRoute#port}
   */
   readonly port?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#prefix AppmeshGatewayRoute#prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#prefix AppmeshGatewayRoute#prefix}
   */
   readonly prefix?: string;
   /**
   * header block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#header AppmeshGatewayRoute#header}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#header AppmeshGatewayRoute#header}
   */
   readonly header?: AppmeshGatewayRouteSpecHttpRouteMatchHeader[] | cdktn.IResolvable;
   /**
   * hostname block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#hostname AppmeshGatewayRoute#hostname}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#hostname AppmeshGatewayRoute#hostname}
   */
   readonly hostname?: AppmeshGatewayRouteSpecHttpRouteMatchHostname;
   /**
   * path block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#path AppmeshGatewayRoute#path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#path AppmeshGatewayRoute#path}
   */
   readonly path?: AppmeshGatewayRouteSpecHttpRouteMatchPath;
   /**
   * query_parameter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#query_parameter AppmeshGatewayRoute#query_parameter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#query_parameter AppmeshGatewayRoute#query_parameter}
   */
   readonly queryParameter?: AppmeshGatewayRouteSpecHttpRouteMatchQueryParameter[] | cdktn.IResolvable;
 }
@@ -4650,13 +2727,13 @@ export interface AppmeshGatewayRouteSpecHttpRoute {
   /**
   * action block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#action AppmeshGatewayRoute#action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#action AppmeshGatewayRoute#action}
   */
   readonly action: AppmeshGatewayRouteSpecHttpRouteAction;
   /**
   * match block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#match AppmeshGatewayRoute#match}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#match AppmeshGatewayRoute#match}
   */
   readonly match: AppmeshGatewayRouteSpecHttpRouteMatch;
 }
@@ -4763,25 +2840,25 @@ export class AppmeshGatewayRouteSpecHttpRouteOutputReference extends cdktn.Compl
 }
 export interface AppmeshGatewayRouteSpec {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#priority AppmeshGatewayRoute#priority}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#priority AppmeshGatewayRoute#priority}
   */
   readonly priority?: number;
   /**
   * grpc_route block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#grpc_route AppmeshGatewayRoute#grpc_route}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#grpc_route AppmeshGatewayRoute#grpc_route}
   */
   readonly grpcRoute?: AppmeshGatewayRouteSpecGrpcRoute;
   /**
   * http2_route block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#http2_route AppmeshGatewayRoute#http2_route}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#http2_route AppmeshGatewayRoute#http2_route}
   */
   readonly http2Route?: AppmeshGatewayRouteSpecHttp2Route;
   /**
   * http_route block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#http_route AppmeshGatewayRoute#http_route}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#http_route AppmeshGatewayRoute#http_route}
   */
   readonly httpRoute?: AppmeshGatewayRouteSpecHttpRoute;
 }
@@ -4794,7 +2871,7 @@ export function appmeshGatewayRouteSpecToTerraform(struct?: AppmeshGatewayRouteS
   return {
     priority: cdktn.numberToTerraform(struct!.priority),
     grpc_route: appmeshGatewayRouteSpecGrpcRouteToTerraform(struct!.grpcRoute),
-    http2_route: appmeshGatewayRouteSpecHttp2RouteToTerraform(struct!.http2Route),
+    http2_route: appmeshGatewayRouteSpecHttpRouteToTerraform(struct!.http2Route),
     http_route: appmeshGatewayRouteSpecHttpRouteToTerraform(struct!.httpRoute),
   }
 }
@@ -4819,10 +2896,10 @@ export function appmeshGatewayRouteSpecToHclTerraform(struct?: AppmeshGatewayRou
       storageClassType: "AppmeshGatewayRouteSpecGrpcRouteList",
     },
     http2_route: {
-      value: appmeshGatewayRouteSpecHttp2RouteToHclTerraform(struct!.http2Route),
+      value: appmeshGatewayRouteSpecHttpRouteToHclTerraform(struct!.http2Route),
       isBlock: true,
       type: "list",
-      storageClassType: "AppmeshGatewayRouteSpecHttp2RouteList",
+      storageClassType: "AppmeshGatewayRouteSpecHttpRouteList",
     },
     http_route: {
       value: appmeshGatewayRouteSpecHttpRouteToHclTerraform(struct!.httpRoute),
@@ -4919,7 +2996,7 @@ export class AppmeshGatewayRouteSpecOutputReference extends cdktn.ComplexObject 
   }
 
   // http2_route - computed: false, optional: true, required: false
-  private _http2Route = new AppmeshGatewayRouteSpecHttp2RouteOutputReference(this, "http2_route");
+  private _http2Route = new AppmeshGatewayRouteSpecHttpRouteOutputReference(this, "http2_route");
   public get http2Route() {
     return this._http2Route;
   }
@@ -4930,7 +3007,7 @@ export class AppmeshGatewayRouteSpecOutputReference extends cdktn.ComplexObject 
     this._http2Route.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get http2RouteInput() {
+  public get http2RouteInput(): AppmeshGatewayRouteSpecHttp2Route | undefined {
     return this._http2Route.internalValue;
   }
 
@@ -4952,7 +3029,7 @@ export class AppmeshGatewayRouteSpecOutputReference extends cdktn.ComplexObject 
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route aws_appmesh_gateway_route}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route aws_appmesh_gateway_route}
 */
 export class AppmeshGatewayRoute extends cdktn.TerraformResource {
 
@@ -4968,7 +3045,7 @@ export class AppmeshGatewayRoute extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a AppmeshGatewayRoute resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the AppmeshGatewayRoute to import
-  * @param importFromId The id of the existing AppmeshGatewayRoute that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing AppmeshGatewayRoute that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the AppmeshGatewayRoute to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -4980,7 +3057,7 @@ export class AppmeshGatewayRoute extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appmesh_gateway_route aws_appmesh_gateway_route} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appmesh_gateway_route aws_appmesh_gateway_route} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -4991,7 +3068,7 @@ export class AppmeshGatewayRoute extends cdktn.TerraformResource {
       terraformResourceType: 'aws_appmesh_gateway_route',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

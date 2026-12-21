@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,11 +13,11 @@ import * as cdktn from 'cdktn';
 
 export interface SagemakerAppImageConfigConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#app_image_config_name SagemakerAppImageConfig#app_image_config_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#app_image_config_name SagemakerAppImageConfig#app_image_config_name}
   */
   readonly appImageConfigName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#id SagemakerAppImageConfig#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#id SagemakerAppImageConfig#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -26,468 +26,113 @@ export interface SagemakerAppImageConfigConfig extends cdktn.TerraformMetaArgume
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#region SagemakerAppImageConfig#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#region SagemakerAppImageConfig#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#tags SagemakerAppImageConfig#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#tags SagemakerAppImageConfig#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#tags_all SagemakerAppImageConfig#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#tags_all SagemakerAppImageConfig#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
   * code_editor_app_image_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#code_editor_app_image_config SagemakerAppImageConfig#code_editor_app_image_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#code_editor_app_image_config SagemakerAppImageConfig#code_editor_app_image_config}
   */
   readonly codeEditorAppImageConfig?: SagemakerAppImageConfigCodeEditorAppImageConfig;
   /**
   * jupyter_lab_image_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#jupyter_lab_image_config SagemakerAppImageConfig#jupyter_lab_image_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#jupyter_lab_image_config SagemakerAppImageConfig#jupyter_lab_image_config}
   */
   readonly jupyterLabImageConfig?: SagemakerAppImageConfigJupyterLabImageConfig;
   /**
   * kernel_gateway_image_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#kernel_gateway_image_config SagemakerAppImageConfig#kernel_gateway_image_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#kernel_gateway_image_config SagemakerAppImageConfig#kernel_gateway_image_config}
   */
   readonly kernelGatewayImageConfig?: SagemakerAppImageConfigKernelGatewayImageConfig;
 }
 export interface SagemakerAppImageConfigCodeEditorAppImageConfigContainerConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#container_arguments SagemakerAppImageConfig#container_arguments}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#container_arguments SagemakerAppImageConfig#container_arguments}
   */
   readonly containerArguments?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#container_entrypoint SagemakerAppImageConfig#container_entrypoint}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#container_entrypoint SagemakerAppImageConfig#container_entrypoint}
   */
   readonly containerEntrypoint?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#container_environment_variables SagemakerAppImageConfig#container_environment_variables}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#container_environment_variables SagemakerAppImageConfig#container_environment_variables}
   */
   readonly containerEnvironmentVariables?: { [key: string]: string };
 }
 
-export function sagemakerAppImageConfigCodeEditorAppImageConfigContainerConfigToTerraform(struct?: SagemakerAppImageConfigCodeEditorAppImageConfigContainerConfigOutputReference | SagemakerAppImageConfigCodeEditorAppImageConfigContainerConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    container_arguments: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.containerArguments),
-    container_entrypoint: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.containerEntrypoint),
-    container_environment_variables: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.containerEnvironmentVariables),
-  }
+export function sagemakerAppImageConfigCodeEditorAppImageConfigContainerConfigToTerraform(struct?: SagemakerAppImageConfigJupyterLabImageConfigContainerConfigOutputReference | SagemakerAppImageConfigCodeEditorAppImageConfigContainerConfig): any {
+  return sagemakerAppImageConfigJupyterLabImageConfigContainerConfigToTerraform(struct);
 }
 
-
-export function sagemakerAppImageConfigCodeEditorAppImageConfigContainerConfigToHclTerraform(struct?: SagemakerAppImageConfigCodeEditorAppImageConfigContainerConfigOutputReference | SagemakerAppImageConfigCodeEditorAppImageConfigContainerConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    container_arguments: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.containerArguments),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    container_entrypoint: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.containerEntrypoint),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    container_environment_variables: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.containerEnvironmentVariables),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerAppImageConfigCodeEditorAppImageConfigContainerConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SagemakerAppImageConfigCodeEditorAppImageConfigContainerConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._containerArguments !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.containerArguments = this._containerArguments;
-    }
-    if (this._containerEntrypoint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.containerEntrypoint = this._containerEntrypoint;
-    }
-    if (this._containerEnvironmentVariables !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.containerEnvironmentVariables = this._containerEnvironmentVariables;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerAppImageConfigCodeEditorAppImageConfigContainerConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._containerArguments = undefined;
-      this._containerEntrypoint = undefined;
-      this._containerEnvironmentVariables = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._containerArguments = value.containerArguments;
-      this._containerEntrypoint = value.containerEntrypoint;
-      this._containerEnvironmentVariables = value.containerEnvironmentVariables;
-    }
-  }
-
-  // container_arguments - computed: false, optional: true, required: false
-  private _containerArguments?: string[]; 
-  public get containerArguments() {
-    return this.getListAttribute('container_arguments');
-  }
-  public set containerArguments(value: string[]) {
-    this._containerArguments = value;
-  }
-  public resetContainerArguments() {
-    this._containerArguments = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containerArgumentsInput() {
-    return this._containerArguments;
-  }
-
-  // container_entrypoint - computed: false, optional: true, required: false
-  private _containerEntrypoint?: string[]; 
-  public get containerEntrypoint() {
-    return this.getListAttribute('container_entrypoint');
-  }
-  public set containerEntrypoint(value: string[]) {
-    this._containerEntrypoint = value;
-  }
-  public resetContainerEntrypoint() {
-    this._containerEntrypoint = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containerEntrypointInput() {
-    return this._containerEntrypoint;
-  }
-
-  // container_environment_variables - computed: false, optional: true, required: false
-  private _containerEnvironmentVariables?: { [key: string]: string }; 
-  public get containerEnvironmentVariables() {
-    return this.getStringMapAttribute('container_environment_variables');
-  }
-  public set containerEnvironmentVariables(value: { [key: string]: string }) {
-    this._containerEnvironmentVariables = value;
-  }
-  public resetContainerEnvironmentVariables() {
-    this._containerEnvironmentVariables = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containerEnvironmentVariablesInput() {
-    return this._containerEnvironmentVariables;
-  }
+export function sagemakerAppImageConfigCodeEditorAppImageConfigContainerConfigToHclTerraform(struct?: SagemakerAppImageConfigJupyterLabImageConfigContainerConfigOutputReference | SagemakerAppImageConfigCodeEditorAppImageConfigContainerConfig): any {
+  return sagemakerAppImageConfigJupyterLabImageConfigContainerConfigToHclTerraform(struct);
 }
 export interface SagemakerAppImageConfigCodeEditorAppImageConfigFileSystemConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#default_gid SagemakerAppImageConfig#default_gid}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#default_gid SagemakerAppImageConfig#default_gid}
   */
   readonly defaultGid?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#default_uid SagemakerAppImageConfig#default_uid}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#default_uid SagemakerAppImageConfig#default_uid}
   */
   readonly defaultUid?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#mount_path SagemakerAppImageConfig#mount_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#mount_path SagemakerAppImageConfig#mount_path}
   */
   readonly mountPath?: string;
 }
 
-export function sagemakerAppImageConfigCodeEditorAppImageConfigFileSystemConfigToTerraform(struct?: SagemakerAppImageConfigCodeEditorAppImageConfigFileSystemConfigOutputReference | SagemakerAppImageConfigCodeEditorAppImageConfigFileSystemConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default_gid: cdktn.numberToTerraform(struct!.defaultGid),
-    default_uid: cdktn.numberToTerraform(struct!.defaultUid),
-    mount_path: cdktn.stringToTerraform(struct!.mountPath),
-  }
+export function sagemakerAppImageConfigCodeEditorAppImageConfigFileSystemConfigToTerraform(struct?: SagemakerAppImageConfigJupyterLabImageConfigFileSystemConfigOutputReference | SagemakerAppImageConfigCodeEditorAppImageConfigFileSystemConfig): any {
+  return sagemakerAppImageConfigJupyterLabImageConfigFileSystemConfigToTerraform(struct);
 }
 
-
-export function sagemakerAppImageConfigCodeEditorAppImageConfigFileSystemConfigToHclTerraform(struct?: SagemakerAppImageConfigCodeEditorAppImageConfigFileSystemConfigOutputReference | SagemakerAppImageConfigCodeEditorAppImageConfigFileSystemConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default_gid: {
-      value: cdktn.numberToHclTerraform(struct!.defaultGid),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    default_uid: {
-      value: cdktn.numberToHclTerraform(struct!.defaultUid),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    mount_path: {
-      value: cdktn.stringToHclTerraform(struct!.mountPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerAppImageConfigCodeEditorAppImageConfigFileSystemConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SagemakerAppImageConfigCodeEditorAppImageConfigFileSystemConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._defaultGid !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultGid = this._defaultGid;
-    }
-    if (this._defaultUid !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultUid = this._defaultUid;
-    }
-    if (this._mountPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mountPath = this._mountPath;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerAppImageConfigCodeEditorAppImageConfigFileSystemConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._defaultGid = undefined;
-      this._defaultUid = undefined;
-      this._mountPath = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._defaultGid = value.defaultGid;
-      this._defaultUid = value.defaultUid;
-      this._mountPath = value.mountPath;
-    }
-  }
-
-  // default_gid - computed: false, optional: true, required: false
-  private _defaultGid?: number; 
-  public get defaultGid() {
-    return this.getNumberAttribute('default_gid');
-  }
-  public set defaultGid(value: number) {
-    this._defaultGid = value;
-  }
-  public resetDefaultGid() {
-    this._defaultGid = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultGidInput() {
-    return this._defaultGid;
-  }
-
-  // default_uid - computed: false, optional: true, required: false
-  private _defaultUid?: number; 
-  public get defaultUid() {
-    return this.getNumberAttribute('default_uid');
-  }
-  public set defaultUid(value: number) {
-    this._defaultUid = value;
-  }
-  public resetDefaultUid() {
-    this._defaultUid = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultUidInput() {
-    return this._defaultUid;
-  }
-
-  // mount_path - computed: false, optional: true, required: false
-  private _mountPath?: string; 
-  public get mountPath() {
-    return this.getStringAttribute('mount_path');
-  }
-  public set mountPath(value: string) {
-    this._mountPath = value;
-  }
-  public resetMountPath() {
-    this._mountPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mountPathInput() {
-    return this._mountPath;
-  }
+export function sagemakerAppImageConfigCodeEditorAppImageConfigFileSystemConfigToHclTerraform(struct?: SagemakerAppImageConfigJupyterLabImageConfigFileSystemConfigOutputReference | SagemakerAppImageConfigCodeEditorAppImageConfigFileSystemConfig): any {
+  return sagemakerAppImageConfigJupyterLabImageConfigFileSystemConfigToHclTerraform(struct);
 }
 export interface SagemakerAppImageConfigCodeEditorAppImageConfig {
   /**
   * container_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#container_config SagemakerAppImageConfig#container_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#container_config SagemakerAppImageConfig#container_config}
   */
   readonly containerConfig?: SagemakerAppImageConfigCodeEditorAppImageConfigContainerConfig;
   /**
   * file_system_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#file_system_config SagemakerAppImageConfig#file_system_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#file_system_config SagemakerAppImageConfig#file_system_config}
   */
   readonly fileSystemConfig?: SagemakerAppImageConfigCodeEditorAppImageConfigFileSystemConfig;
 }
 
-export function sagemakerAppImageConfigCodeEditorAppImageConfigToTerraform(struct?: SagemakerAppImageConfigCodeEditorAppImageConfigOutputReference | SagemakerAppImageConfigCodeEditorAppImageConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    container_config: sagemakerAppImageConfigCodeEditorAppImageConfigContainerConfigToTerraform(struct!.containerConfig),
-    file_system_config: sagemakerAppImageConfigCodeEditorAppImageConfigFileSystemConfigToTerraform(struct!.fileSystemConfig),
-  }
+export function sagemakerAppImageConfigCodeEditorAppImageConfigToTerraform(struct?: SagemakerAppImageConfigJupyterLabImageConfigOutputReference | SagemakerAppImageConfigCodeEditorAppImageConfig): any {
+  return sagemakerAppImageConfigJupyterLabImageConfigToTerraform(struct);
 }
 
-
-export function sagemakerAppImageConfigCodeEditorAppImageConfigToHclTerraform(struct?: SagemakerAppImageConfigCodeEditorAppImageConfigOutputReference | SagemakerAppImageConfigCodeEditorAppImageConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    container_config: {
-      value: sagemakerAppImageConfigCodeEditorAppImageConfigContainerConfigToHclTerraform(struct!.containerConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "SagemakerAppImageConfigCodeEditorAppImageConfigContainerConfigList",
-    },
-    file_system_config: {
-      value: sagemakerAppImageConfigCodeEditorAppImageConfigFileSystemConfigToHclTerraform(struct!.fileSystemConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "SagemakerAppImageConfigCodeEditorAppImageConfigFileSystemConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerAppImageConfigCodeEditorAppImageConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SagemakerAppImageConfigCodeEditorAppImageConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._containerConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.containerConfig = this._containerConfig?.internalValue;
-    }
-    if (this._fileSystemConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileSystemConfig = this._fileSystemConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerAppImageConfigCodeEditorAppImageConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._containerConfig.internalValue = undefined;
-      this._fileSystemConfig.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._containerConfig.internalValue = value.containerConfig;
-      this._fileSystemConfig.internalValue = value.fileSystemConfig;
-    }
-  }
-
-  // container_config - computed: false, optional: true, required: false
-  private _containerConfig = new SagemakerAppImageConfigCodeEditorAppImageConfigContainerConfigOutputReference(this, "container_config");
-  public get containerConfig() {
-    return this._containerConfig;
-  }
-  public putContainerConfig(value: SagemakerAppImageConfigCodeEditorAppImageConfigContainerConfig) {
-    this._containerConfig.internalValue = value;
-  }
-  public resetContainerConfig() {
-    this._containerConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containerConfigInput() {
-    return this._containerConfig.internalValue;
-  }
-
-  // file_system_config - computed: false, optional: true, required: false
-  private _fileSystemConfig = new SagemakerAppImageConfigCodeEditorAppImageConfigFileSystemConfigOutputReference(this, "file_system_config");
-  public get fileSystemConfig() {
-    return this._fileSystemConfig;
-  }
-  public putFileSystemConfig(value: SagemakerAppImageConfigCodeEditorAppImageConfigFileSystemConfig) {
-    this._fileSystemConfig.internalValue = value;
-  }
-  public resetFileSystemConfig() {
-    this._fileSystemConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileSystemConfigInput() {
-    return this._fileSystemConfig.internalValue;
-  }
+export function sagemakerAppImageConfigCodeEditorAppImageConfigToHclTerraform(struct?: SagemakerAppImageConfigJupyterLabImageConfigOutputReference | SagemakerAppImageConfigCodeEditorAppImageConfig): any {
+  return sagemakerAppImageConfigJupyterLabImageConfigToHclTerraform(struct);
 }
 export interface SagemakerAppImageConfigJupyterLabImageConfigContainerConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#container_arguments SagemakerAppImageConfig#container_arguments}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#container_arguments SagemakerAppImageConfig#container_arguments}
   */
   readonly containerArguments?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#container_entrypoint SagemakerAppImageConfig#container_entrypoint}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#container_entrypoint SagemakerAppImageConfig#container_entrypoint}
   */
   readonly containerEntrypoint?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#container_environment_variables SagemakerAppImageConfig#container_environment_variables}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#container_environment_variables SagemakerAppImageConfig#container_environment_variables}
   */
   readonly containerEnvironmentVariables?: { [key: string]: string };
 }
@@ -629,15 +274,15 @@ export class SagemakerAppImageConfigJupyterLabImageConfigContainerConfigOutputRe
 }
 export interface SagemakerAppImageConfigJupyterLabImageConfigFileSystemConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#default_gid SagemakerAppImageConfig#default_gid}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#default_gid SagemakerAppImageConfig#default_gid}
   */
   readonly defaultGid?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#default_uid SagemakerAppImageConfig#default_uid}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#default_uid SagemakerAppImageConfig#default_uid}
   */
   readonly defaultUid?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#mount_path SagemakerAppImageConfig#mount_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#mount_path SagemakerAppImageConfig#mount_path}
   */
   readonly mountPath?: string;
 }
@@ -781,13 +426,13 @@ export interface SagemakerAppImageConfigJupyterLabImageConfig {
   /**
   * container_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#container_config SagemakerAppImageConfig#container_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#container_config SagemakerAppImageConfig#container_config}
   */
   readonly containerConfig?: SagemakerAppImageConfigJupyterLabImageConfigContainerConfig;
   /**
   * file_system_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#file_system_config SagemakerAppImageConfig#file_system_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#file_system_config SagemakerAppImageConfig#file_system_config}
   */
   readonly fileSystemConfig?: SagemakerAppImageConfigJupyterLabImageConfigFileSystemConfig;
 }
@@ -900,161 +545,33 @@ export class SagemakerAppImageConfigJupyterLabImageConfigOutputReference extends
 }
 export interface SagemakerAppImageConfigKernelGatewayImageConfigFileSystemConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#default_gid SagemakerAppImageConfig#default_gid}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#default_gid SagemakerAppImageConfig#default_gid}
   */
   readonly defaultGid?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#default_uid SagemakerAppImageConfig#default_uid}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#default_uid SagemakerAppImageConfig#default_uid}
   */
   readonly defaultUid?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#mount_path SagemakerAppImageConfig#mount_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#mount_path SagemakerAppImageConfig#mount_path}
   */
   readonly mountPath?: string;
 }
 
-export function sagemakerAppImageConfigKernelGatewayImageConfigFileSystemConfigToTerraform(struct?: SagemakerAppImageConfigKernelGatewayImageConfigFileSystemConfigOutputReference | SagemakerAppImageConfigKernelGatewayImageConfigFileSystemConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    default_gid: cdktn.numberToTerraform(struct!.defaultGid),
-    default_uid: cdktn.numberToTerraform(struct!.defaultUid),
-    mount_path: cdktn.stringToTerraform(struct!.mountPath),
-  }
+export function sagemakerAppImageConfigKernelGatewayImageConfigFileSystemConfigToTerraform(struct?: SagemakerAppImageConfigJupyterLabImageConfigFileSystemConfigOutputReference | SagemakerAppImageConfigKernelGatewayImageConfigFileSystemConfig): any {
+  return sagemakerAppImageConfigJupyterLabImageConfigFileSystemConfigToTerraform(struct);
 }
 
-
-export function sagemakerAppImageConfigKernelGatewayImageConfigFileSystemConfigToHclTerraform(struct?: SagemakerAppImageConfigKernelGatewayImageConfigFileSystemConfigOutputReference | SagemakerAppImageConfigKernelGatewayImageConfigFileSystemConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    default_gid: {
-      value: cdktn.numberToHclTerraform(struct!.defaultGid),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    default_uid: {
-      value: cdktn.numberToHclTerraform(struct!.defaultUid),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    mount_path: {
-      value: cdktn.stringToHclTerraform(struct!.mountPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SagemakerAppImageConfigKernelGatewayImageConfigFileSystemConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): SagemakerAppImageConfigKernelGatewayImageConfigFileSystemConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._defaultGid !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultGid = this._defaultGid;
-    }
-    if (this._defaultUid !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultUid = this._defaultUid;
-    }
-    if (this._mountPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mountPath = this._mountPath;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SagemakerAppImageConfigKernelGatewayImageConfigFileSystemConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._defaultGid = undefined;
-      this._defaultUid = undefined;
-      this._mountPath = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._defaultGid = value.defaultGid;
-      this._defaultUid = value.defaultUid;
-      this._mountPath = value.mountPath;
-    }
-  }
-
-  // default_gid - computed: false, optional: true, required: false
-  private _defaultGid?: number; 
-  public get defaultGid() {
-    return this.getNumberAttribute('default_gid');
-  }
-  public set defaultGid(value: number) {
-    this._defaultGid = value;
-  }
-  public resetDefaultGid() {
-    this._defaultGid = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultGidInput() {
-    return this._defaultGid;
-  }
-
-  // default_uid - computed: false, optional: true, required: false
-  private _defaultUid?: number; 
-  public get defaultUid() {
-    return this.getNumberAttribute('default_uid');
-  }
-  public set defaultUid(value: number) {
-    this._defaultUid = value;
-  }
-  public resetDefaultUid() {
-    this._defaultUid = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultUidInput() {
-    return this._defaultUid;
-  }
-
-  // mount_path - computed: false, optional: true, required: false
-  private _mountPath?: string; 
-  public get mountPath() {
-    return this.getStringAttribute('mount_path');
-  }
-  public set mountPath(value: string) {
-    this._mountPath = value;
-  }
-  public resetMountPath() {
-    this._mountPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mountPathInput() {
-    return this._mountPath;
-  }
+export function sagemakerAppImageConfigKernelGatewayImageConfigFileSystemConfigToHclTerraform(struct?: SagemakerAppImageConfigJupyterLabImageConfigFileSystemConfigOutputReference | SagemakerAppImageConfigKernelGatewayImageConfigFileSystemConfig): any {
+  return sagemakerAppImageConfigJupyterLabImageConfigFileSystemConfigToHclTerraform(struct);
 }
 export interface SagemakerAppImageConfigKernelGatewayImageConfigKernelSpec {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#display_name SagemakerAppImageConfig#display_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#display_name SagemakerAppImageConfig#display_name}
   */
   readonly displayName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#name SagemakerAppImageConfig#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#name SagemakerAppImageConfig#name}
   */
   readonly name: string;
 }
@@ -1198,13 +715,13 @@ export interface SagemakerAppImageConfigKernelGatewayImageConfig {
   /**
   * file_system_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#file_system_config SagemakerAppImageConfig#file_system_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#file_system_config SagemakerAppImageConfig#file_system_config}
   */
   readonly fileSystemConfig?: SagemakerAppImageConfigKernelGatewayImageConfigFileSystemConfig;
   /**
   * kernel_spec block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#kernel_spec SagemakerAppImageConfig#kernel_spec}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#kernel_spec SagemakerAppImageConfig#kernel_spec}
   */
   readonly kernelSpec: SagemakerAppImageConfigKernelGatewayImageConfigKernelSpec[] | cdktn.IResolvable;
 }
@@ -1215,7 +732,7 @@ export function sagemakerAppImageConfigKernelGatewayImageConfigToTerraform(struc
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    file_system_config: sagemakerAppImageConfigKernelGatewayImageConfigFileSystemConfigToTerraform(struct!.fileSystemConfig),
+    file_system_config: sagemakerAppImageConfigJupyterLabImageConfigFileSystemConfigToTerraform(struct!.fileSystemConfig),
     kernel_spec: cdktn.listMapper(sagemakerAppImageConfigKernelGatewayImageConfigKernelSpecToTerraform, true)(struct!.kernelSpec),
   }
 }
@@ -1228,10 +745,10 @@ export function sagemakerAppImageConfigKernelGatewayImageConfigToHclTerraform(st
   }
   const attrs = {
     file_system_config: {
-      value: sagemakerAppImageConfigKernelGatewayImageConfigFileSystemConfigToHclTerraform(struct!.fileSystemConfig),
+      value: sagemakerAppImageConfigJupyterLabImageConfigFileSystemConfigToHclTerraform(struct!.fileSystemConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "SagemakerAppImageConfigKernelGatewayImageConfigFileSystemConfigList",
+      storageClassType: "SagemakerAppImageConfigJupyterLabImageConfigFileSystemConfigList",
     },
     kernel_spec: {
       value: cdktn.listMapperHcl(sagemakerAppImageConfigKernelGatewayImageConfigKernelSpecToHclTerraform, true)(struct!.kernelSpec),
@@ -1284,7 +801,7 @@ export class SagemakerAppImageConfigKernelGatewayImageConfigOutputReference exte
   }
 
   // file_system_config - computed: false, optional: true, required: false
-  private _fileSystemConfig = new SagemakerAppImageConfigKernelGatewayImageConfigFileSystemConfigOutputReference(this, "file_system_config");
+  private _fileSystemConfig = new SagemakerAppImageConfigJupyterLabImageConfigFileSystemConfigOutputReference(this, "file_system_config");
   public get fileSystemConfig() {
     return this._fileSystemConfig;
   }
@@ -1295,7 +812,7 @@ export class SagemakerAppImageConfigKernelGatewayImageConfigOutputReference exte
     this._fileSystemConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fileSystemConfigInput() {
+  public get fileSystemConfigInput(): SagemakerAppImageConfigKernelGatewayImageConfigFileSystemConfig | undefined {
     return this._fileSystemConfig.internalValue;
   }
 
@@ -1314,7 +831,7 @@ export class SagemakerAppImageConfigKernelGatewayImageConfigOutputReference exte
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config aws_sagemaker_app_image_config}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config aws_sagemaker_app_image_config}
 */
 export class SagemakerAppImageConfig extends cdktn.TerraformResource {
 
@@ -1330,7 +847,7 @@ export class SagemakerAppImageConfig extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a SagemakerAppImageConfig resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the SagemakerAppImageConfig to import
-  * @param importFromId The id of the existing SagemakerAppImageConfig that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing SagemakerAppImageConfig that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the SagemakerAppImageConfig to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1342,7 +859,7 @@ export class SagemakerAppImageConfig extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/sagemaker_app_image_config aws_sagemaker_app_image_config} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_app_image_config aws_sagemaker_app_image_config} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1353,7 +870,7 @@ export class SagemakerAppImageConfig extends cdktn.TerraformResource {
       terraformResourceType: 'aws_sagemaker_app_image_config',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -1461,7 +978,7 @@ export class SagemakerAppImageConfig extends cdktn.TerraformResource {
   }
 
   // code_editor_app_image_config - computed: false, optional: true, required: false
-  private _codeEditorAppImageConfig = new SagemakerAppImageConfigCodeEditorAppImageConfigOutputReference(this, "code_editor_app_image_config");
+  private _codeEditorAppImageConfig = new SagemakerAppImageConfigJupyterLabImageConfigOutputReference(this, "code_editor_app_image_config");
   public get codeEditorAppImageConfig() {
     return this._codeEditorAppImageConfig;
   }
@@ -1472,7 +989,7 @@ export class SagemakerAppImageConfig extends cdktn.TerraformResource {
     this._codeEditorAppImageConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get codeEditorAppImageConfigInput() {
+  public get codeEditorAppImageConfigInput(): SagemakerAppImageConfigCodeEditorAppImageConfig | undefined {
     return this._codeEditorAppImageConfig.internalValue;
   }
 
@@ -1519,7 +1036,7 @@ export class SagemakerAppImageConfig extends cdktn.TerraformResource {
       region: cdktn.stringToTerraform(this._region),
       tags: cdktn.hashMapper(cdktn.stringToTerraform)(this._tags),
       tags_all: cdktn.hashMapper(cdktn.stringToTerraform)(this._tagsAll),
-      code_editor_app_image_config: sagemakerAppImageConfigCodeEditorAppImageConfigToTerraform(this._codeEditorAppImageConfig.internalValue),
+      code_editor_app_image_config: sagemakerAppImageConfigJupyterLabImageConfigToTerraform(this._codeEditorAppImageConfig.internalValue),
       jupyter_lab_image_config: sagemakerAppImageConfigJupyterLabImageConfigToTerraform(this._jupyterLabImageConfig.internalValue),
       kernel_gateway_image_config: sagemakerAppImageConfigKernelGatewayImageConfigToTerraform(this._kernelGatewayImageConfig.internalValue),
     };
@@ -1558,10 +1075,10 @@ export class SagemakerAppImageConfig extends cdktn.TerraformResource {
         storageClassType: "stringMap",
       },
       code_editor_app_image_config: {
-        value: sagemakerAppImageConfigCodeEditorAppImageConfigToHclTerraform(this._codeEditorAppImageConfig.internalValue),
+        value: sagemakerAppImageConfigJupyterLabImageConfigToHclTerraform(this._codeEditorAppImageConfig.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "SagemakerAppImageConfigCodeEditorAppImageConfigList",
+        storageClassType: "SagemakerAppImageConfigJupyterLabImageConfigList",
       },
       jupyter_lab_image_config: {
         value: sagemakerAppImageConfigJupyterLabImageConfigToHclTerraform(this._jupyterLabImageConfig.internalValue),

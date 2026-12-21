@@ -26,7 +26,12 @@
     "README.md",
     "scripts/apply-self-mutation-patch.js",
     "scripts/check-for-upgrades.js",
+    "scripts/check-struct-registry.js",
+    "scripts/go-module-groups.js",
+    "scripts/publish-go-modules.js",
+    "scripts/rewrite-go-docs.js",
     "scripts/should-release.js",
+    "scripts/split-go-modules.js",
     "scripts/upgrade-vulnerable-transitives.js",
     "test/tsconfig.json",
     "tsconfig.json"

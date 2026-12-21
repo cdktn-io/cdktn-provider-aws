@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,78 +13,78 @@ import * as cdktn from 'cdktn';
 
 export interface DefaultSecurityGroupConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#egress DefaultSecurityGroup#egress}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#egress DefaultSecurityGroup#egress}
   */
   readonly egress?: DefaultSecurityGroupEgress[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#id DefaultSecurityGroup#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#id DefaultSecurityGroup#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#ingress DefaultSecurityGroup#ingress}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#ingress DefaultSecurityGroup#ingress}
   */
   readonly ingress?: DefaultSecurityGroupIngress[] | cdktn.IResolvable;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#region DefaultSecurityGroup#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#region DefaultSecurityGroup#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#revoke_rules_on_delete DefaultSecurityGroup#revoke_rules_on_delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#revoke_rules_on_delete DefaultSecurityGroup#revoke_rules_on_delete}
   */
   readonly revokeRulesOnDelete?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#tags DefaultSecurityGroup#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#tags DefaultSecurityGroup#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#tags_all DefaultSecurityGroup#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#tags_all DefaultSecurityGroup#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#vpc_id DefaultSecurityGroup#vpc_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#vpc_id DefaultSecurityGroup#vpc_id}
   */
   readonly vpcId?: string;
 }
 export interface DefaultSecurityGroupEgress {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#cidr_blocks DefaultSecurityGroup#cidr_blocks}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#cidr_blocks DefaultSecurityGroup#cidr_blocks}
   */
   readonly cidrBlocks?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#description DefaultSecurityGroup#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#description DefaultSecurityGroup#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#from_port DefaultSecurityGroup#from_port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#from_port DefaultSecurityGroup#from_port}
   */
   readonly fromPort?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#ipv6_cidr_blocks DefaultSecurityGroup#ipv6_cidr_blocks}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#ipv6_cidr_blocks DefaultSecurityGroup#ipv6_cidr_blocks}
   */
   readonly ipv6CidrBlocks?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#prefix_list_ids DefaultSecurityGroup#prefix_list_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#prefix_list_ids DefaultSecurityGroup#prefix_list_ids}
   */
   readonly prefixListIds?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#protocol DefaultSecurityGroup#protocol}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#protocol DefaultSecurityGroup#protocol}
   */
   readonly protocol?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#security_groups DefaultSecurityGroup#security_groups}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#security_groups DefaultSecurityGroup#security_groups}
   */
   readonly securityGroups?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#self DefaultSecurityGroup#self}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#self DefaultSecurityGroup#self}
   */
   readonly selfAttribute?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#to_port DefaultSecurityGroup#to_port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#to_port DefaultSecurityGroup#to_port}
   */
   readonly toPort?: number;
 }
@@ -432,387 +432,53 @@ export class DefaultSecurityGroupEgressList extends cdktn.ComplexList {
 }
 export interface DefaultSecurityGroupIngress {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#cidr_blocks DefaultSecurityGroup#cidr_blocks}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#cidr_blocks DefaultSecurityGroup#cidr_blocks}
   */
   readonly cidrBlocks?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#description DefaultSecurityGroup#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#description DefaultSecurityGroup#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#from_port DefaultSecurityGroup#from_port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#from_port DefaultSecurityGroup#from_port}
   */
   readonly fromPort?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#ipv6_cidr_blocks DefaultSecurityGroup#ipv6_cidr_blocks}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#ipv6_cidr_blocks DefaultSecurityGroup#ipv6_cidr_blocks}
   */
   readonly ipv6CidrBlocks?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#prefix_list_ids DefaultSecurityGroup#prefix_list_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#prefix_list_ids DefaultSecurityGroup#prefix_list_ids}
   */
   readonly prefixListIds?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#protocol DefaultSecurityGroup#protocol}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#protocol DefaultSecurityGroup#protocol}
   */
   readonly protocol?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#security_groups DefaultSecurityGroup#security_groups}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#security_groups DefaultSecurityGroup#security_groups}
   */
   readonly securityGroups?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#self DefaultSecurityGroup#self}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#self DefaultSecurityGroup#self}
   */
   readonly selfAttribute?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#to_port DefaultSecurityGroup#to_port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#to_port DefaultSecurityGroup#to_port}
   */
   readonly toPort?: number;
 }
 
 export function defaultSecurityGroupIngressToTerraform(struct?: DefaultSecurityGroupIngress | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cidr_blocks: struct!.cidrBlocks === undefined ? null : cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.cidrBlocks),
-    description: struct!.description === undefined ? null : cdktn.stringToTerraform(struct!.description),
-    from_port: struct!.fromPort === undefined ? null : cdktn.numberToTerraform(struct!.fromPort),
-    ipv6_cidr_blocks: struct!.ipv6CidrBlocks === undefined ? null : cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.ipv6CidrBlocks),
-    prefix_list_ids: struct!.prefixListIds === undefined ? null : cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.prefixListIds),
-    protocol: struct!.protocol === undefined ? null : cdktn.stringToTerraform(struct!.protocol),
-    security_groups: struct!.securityGroups === undefined ? null : cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.securityGroups),
-    self: struct!.selfAttribute === undefined ? null : cdktn.booleanToTerraform(struct!.selfAttribute),
-    to_port: struct!.toPort === undefined ? null : cdktn.numberToTerraform(struct!.toPort),
-  }
+  return defaultSecurityGroupEgressToTerraform(struct);
 }
-
 
 export function defaultSecurityGroupIngressToHclTerraform(struct?: DefaultSecurityGroupIngress | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cidr_blocks: {
-      value: struct!.cidrBlocks === undefined ? null : cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.cidrBlocks),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    description: {
-      value: struct!.description === undefined ? null : cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    from_port: {
-      value: struct!.fromPort === undefined ? null : cdktn.numberToHclTerraform(struct!.fromPort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    ipv6_cidr_blocks: {
-      value: struct!.ipv6CidrBlocks === undefined ? null : cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.ipv6CidrBlocks),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    prefix_list_ids: {
-      value: struct!.prefixListIds === undefined ? null : cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.prefixListIds),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    protocol: {
-      value: struct!.protocol === undefined ? null : cdktn.stringToHclTerraform(struct!.protocol),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    security_groups: {
-      value: struct!.securityGroups === undefined ? null : cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.securityGroups),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    self: {
-      value: struct!.selfAttribute === undefined ? null : cdktn.booleanToHclTerraform(struct!.selfAttribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    to_port: {
-      value: struct!.toPort === undefined ? null : cdktn.numberToHclTerraform(struct!.toPort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DefaultSecurityGroupIngressOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DefaultSecurityGroupIngress | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cidrBlocks !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cidrBlocks = this._cidrBlocks;
-    }
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._fromPort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fromPort = this._fromPort;
-    }
-    if (this._ipv6CidrBlocks !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipv6CidrBlocks = this._ipv6CidrBlocks;
-    }
-    if (this._prefixListIds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefixListIds = this._prefixListIds;
-    }
-    if (this._protocol !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.protocol = this._protocol;
-    }
-    if (this._securityGroups !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.securityGroups = this._securityGroups;
-    }
-    if (this._self !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.selfAttribute = this._self;
-    }
-    if (this._toPort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toPort = this._toPort;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DefaultSecurityGroupIngress | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cidrBlocks = undefined;
-      this._description = undefined;
-      this._fromPort = undefined;
-      this._ipv6CidrBlocks = undefined;
-      this._prefixListIds = undefined;
-      this._protocol = undefined;
-      this._securityGroups = undefined;
-      this._self = undefined;
-      this._toPort = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cidrBlocks = value.cidrBlocks;
-      this._description = value.description;
-      this._fromPort = value.fromPort;
-      this._ipv6CidrBlocks = value.ipv6CidrBlocks;
-      this._prefixListIds = value.prefixListIds;
-      this._protocol = value.protocol;
-      this._securityGroups = value.securityGroups;
-      this._self = value.selfAttribute;
-      this._toPort = value.toPort;
-    }
-  }
-
-  // cidr_blocks - computed: true, optional: true, required: false
-  private _cidrBlocks?: string[]; 
-  public get cidrBlocks() {
-    return this.getListAttribute('cidr_blocks');
-  }
-  public set cidrBlocks(value: string[]) {
-    this._cidrBlocks = value;
-  }
-  public resetCidrBlocks() {
-    this._cidrBlocks = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cidrBlocksInput() {
-    return this._cidrBlocks;
-  }
-
-  // description - computed: true, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // from_port - computed: true, optional: true, required: false
-  private _fromPort?: number; 
-  public get fromPort() {
-    return this.getNumberAttribute('from_port');
-  }
-  public set fromPort(value: number) {
-    this._fromPort = value;
-  }
-  public resetFromPort() {
-    this._fromPort = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fromPortInput() {
-    return this._fromPort;
-  }
-
-  // ipv6_cidr_blocks - computed: true, optional: true, required: false
-  private _ipv6CidrBlocks?: string[]; 
-  public get ipv6CidrBlocks() {
-    return this.getListAttribute('ipv6_cidr_blocks');
-  }
-  public set ipv6CidrBlocks(value: string[]) {
-    this._ipv6CidrBlocks = value;
-  }
-  public resetIpv6CidrBlocks() {
-    this._ipv6CidrBlocks = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipv6CidrBlocksInput() {
-    return this._ipv6CidrBlocks;
-  }
-
-  // prefix_list_ids - computed: true, optional: true, required: false
-  private _prefixListIds?: string[]; 
-  public get prefixListIds() {
-    return this.getListAttribute('prefix_list_ids');
-  }
-  public set prefixListIds(value: string[]) {
-    this._prefixListIds = value;
-  }
-  public resetPrefixListIds() {
-    this._prefixListIds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixListIdsInput() {
-    return this._prefixListIds;
-  }
-
-  // protocol - computed: true, optional: true, required: false
-  private _protocol?: string; 
-  public get protocol() {
-    return this.getStringAttribute('protocol');
-  }
-  public set protocol(value: string) {
-    this._protocol = value;
-  }
-  public resetProtocol() {
-    this._protocol = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get protocolInput() {
-    return this._protocol;
-  }
-
-  // security_groups - computed: true, optional: true, required: false
-  private _securityGroups?: string[]; 
-  public get securityGroups() {
-    return cdktn.Fn.tolist(this.getListAttribute('security_groups'));
-  }
-  public set securityGroups(value: string[]) {
-    this._securityGroups = value;
-  }
-  public resetSecurityGroups() {
-    this._securityGroups = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get securityGroupsInput() {
-    return this._securityGroups;
-  }
-
-  // self - computed: true, optional: true, required: false
-  private _self?: boolean | cdktn.IResolvable; 
-  public get selfAttribute() {
-    return this.getBooleanAttribute('self');
-  }
-  public set selfAttribute(value: boolean | cdktn.IResolvable) {
-    this._self = value;
-  }
-  public resetSelfAttribute() {
-    this._self = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get selfAttributeInput() {
-    return this._self;
-  }
-
-  // to_port - computed: true, optional: true, required: false
-  private _toPort?: number; 
-  public get toPort() {
-    return this.getNumberAttribute('to_port');
-  }
-  public set toPort(value: number) {
-    this._toPort = value;
-  }
-  public resetToPort() {
-    this._toPort = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toPortInput() {
-    return this._toPort;
-  }
-}
-
-export class DefaultSecurityGroupIngressList extends cdktn.ComplexList {
-  public internalValue? : DefaultSecurityGroupIngress[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DefaultSecurityGroupIngressOutputReference {
-    return new DefaultSecurityGroupIngressOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return defaultSecurityGroupEgressToHclTerraform(struct);
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group aws_default_security_group}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group aws_default_security_group}
 */
 export class DefaultSecurityGroup extends cdktn.TerraformResource {
 
@@ -828,7 +494,7 @@ export class DefaultSecurityGroup extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a DefaultSecurityGroup resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DefaultSecurityGroup to import
-  * @param importFromId The id of the existing DefaultSecurityGroup that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DefaultSecurityGroup that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DefaultSecurityGroup to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -840,7 +506,7 @@ export class DefaultSecurityGroup extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_security_group aws_default_security_group} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_security_group aws_default_security_group} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -851,7 +517,7 @@ export class DefaultSecurityGroup extends cdktn.TerraformResource {
       terraformResourceType: 'aws_default_security_group',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -919,7 +585,7 @@ export class DefaultSecurityGroup extends cdktn.TerraformResource {
   }
 
   // ingress - computed: true, optional: true, required: false
-  private _ingress = new DefaultSecurityGroupIngressList(this, "ingress", true);
+  private _ingress = new DefaultSecurityGroupEgressList(this, "ingress", true);
   public get ingress() {
     return this._ingress;
   }
@@ -930,7 +596,7 @@ export class DefaultSecurityGroup extends cdktn.TerraformResource {
     this._ingress.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ingressInput() {
+  public get ingressInput(): DefaultSecurityGroupIngress[] | cdktn.IResolvable | undefined {
     return this._ingress.internalValue;
   }
 
@@ -1037,7 +703,7 @@ export class DefaultSecurityGroup extends cdktn.TerraformResource {
     return {
       egress: cdktn.listMapper(defaultSecurityGroupEgressToTerraform, false)(this._egress.internalValue),
       id: cdktn.stringToTerraform(this._id),
-      ingress: cdktn.listMapper(defaultSecurityGroupIngressToTerraform, false)(this._ingress.internalValue),
+      ingress: cdktn.listMapper(defaultSecurityGroupEgressToTerraform, false)(this._ingress.internalValue),
       region: cdktn.stringToTerraform(this._region),
       revoke_rules_on_delete: cdktn.booleanToTerraform(this._revokeRulesOnDelete),
       tags: cdktn.hashMapper(cdktn.stringToTerraform)(this._tags),
@@ -1061,10 +727,10 @@ export class DefaultSecurityGroup extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       ingress: {
-        value: cdktn.listMapperHcl(defaultSecurityGroupIngressToHclTerraform, false)(this._ingress.internalValue),
+        value: cdktn.listMapperHcl(defaultSecurityGroupEgressToHclTerraform, false)(this._ingress.internalValue),
         isBlock: true,
         type: "set",
-        storageClassType: "DefaultSecurityGroupIngressList",
+        storageClassType: "DefaultSecurityGroupEgressList",
       },
       region: {
         value: cdktn.stringToHclTerraform(this._region),

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,98 +13,98 @@ import * as cdktn from 'cdktn';
 
 export interface MskconnectConnectorConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#connector_configuration MskconnectConnector#connector_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#connector_configuration MskconnectConnector#connector_configuration}
   */
   readonly connectorConfiguration: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#description MskconnectConnector#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#description MskconnectConnector#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#id MskconnectConnector#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#id MskconnectConnector#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#kafkaconnect_version MskconnectConnector#kafkaconnect_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#kafkaconnect_version MskconnectConnector#kafkaconnect_version}
   */
   readonly kafkaconnectVersion: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#name MskconnectConnector#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#name MskconnectConnector#name}
   */
   readonly name: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#region MskconnectConnector#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#region MskconnectConnector#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#service_execution_role_arn MskconnectConnector#service_execution_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#service_execution_role_arn MskconnectConnector#service_execution_role_arn}
   */
   readonly serviceExecutionRoleArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#tags MskconnectConnector#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#tags MskconnectConnector#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#tags_all MskconnectConnector#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#tags_all MskconnectConnector#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
   * capacity block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#capacity MskconnectConnector#capacity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#capacity MskconnectConnector#capacity}
   */
   readonly capacity: MskconnectConnectorCapacity;
   /**
   * kafka_cluster block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#kafka_cluster MskconnectConnector#kafka_cluster}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#kafka_cluster MskconnectConnector#kafka_cluster}
   */
   readonly kafkaCluster: MskconnectConnectorKafkaCluster;
   /**
   * kafka_cluster_client_authentication block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#kafka_cluster_client_authentication MskconnectConnector#kafka_cluster_client_authentication}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#kafka_cluster_client_authentication MskconnectConnector#kafka_cluster_client_authentication}
   */
   readonly kafkaClusterClientAuthentication: MskconnectConnectorKafkaClusterClientAuthentication;
   /**
   * kafka_cluster_encryption_in_transit block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#kafka_cluster_encryption_in_transit MskconnectConnector#kafka_cluster_encryption_in_transit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#kafka_cluster_encryption_in_transit MskconnectConnector#kafka_cluster_encryption_in_transit}
   */
   readonly kafkaClusterEncryptionInTransit: MskconnectConnectorKafkaClusterEncryptionInTransit;
   /**
   * log_delivery block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#log_delivery MskconnectConnector#log_delivery}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#log_delivery MskconnectConnector#log_delivery}
   */
   readonly logDelivery?: MskconnectConnectorLogDelivery;
   /**
   * plugin block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#plugin MskconnectConnector#plugin}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#plugin MskconnectConnector#plugin}
   */
   readonly plugin: MskconnectConnectorPlugin[] | cdktn.IResolvable;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#timeouts MskconnectConnector#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#timeouts MskconnectConnector#timeouts}
   */
   readonly timeouts?: MskconnectConnectorTimeouts;
   /**
   * worker_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#worker_configuration MskconnectConnector#worker_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#worker_configuration MskconnectConnector#worker_configuration}
   */
   readonly workerConfiguration?: MskconnectConnectorWorkerConfiguration;
 }
 export interface MskconnectConnectorCapacityAutoscalingScaleInPolicy {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#cpu_utilization_percentage MskconnectConnector#cpu_utilization_percentage}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#cpu_utilization_percentage MskconnectConnector#cpu_utilization_percentage}
   */
   readonly cpuUtilizationPercentage?: number;
 }
@@ -188,111 +188,41 @@ export class MskconnectConnectorCapacityAutoscalingScaleInPolicyOutputReference 
 }
 export interface MskconnectConnectorCapacityAutoscalingScaleOutPolicy {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#cpu_utilization_percentage MskconnectConnector#cpu_utilization_percentage}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#cpu_utilization_percentage MskconnectConnector#cpu_utilization_percentage}
   */
   readonly cpuUtilizationPercentage?: number;
 }
 
-export function mskconnectConnectorCapacityAutoscalingScaleOutPolicyToTerraform(struct?: MskconnectConnectorCapacityAutoscalingScaleOutPolicyOutputReference | MskconnectConnectorCapacityAutoscalingScaleOutPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cpu_utilization_percentage: cdktn.numberToTerraform(struct!.cpuUtilizationPercentage),
-  }
+export function mskconnectConnectorCapacityAutoscalingScaleOutPolicyToTerraform(struct?: MskconnectConnectorCapacityAutoscalingScaleInPolicyOutputReference | MskconnectConnectorCapacityAutoscalingScaleOutPolicy): any {
+  return mskconnectConnectorCapacityAutoscalingScaleInPolicyToTerraform(struct);
 }
 
-
-export function mskconnectConnectorCapacityAutoscalingScaleOutPolicyToHclTerraform(struct?: MskconnectConnectorCapacityAutoscalingScaleOutPolicyOutputReference | MskconnectConnectorCapacityAutoscalingScaleOutPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cpu_utilization_percentage: {
-      value: cdktn.numberToHclTerraform(struct!.cpuUtilizationPercentage),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MskconnectConnectorCapacityAutoscalingScaleOutPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): MskconnectConnectorCapacityAutoscalingScaleOutPolicy | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cpuUtilizationPercentage !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cpuUtilizationPercentage = this._cpuUtilizationPercentage;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MskconnectConnectorCapacityAutoscalingScaleOutPolicy | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._cpuUtilizationPercentage = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._cpuUtilizationPercentage = value.cpuUtilizationPercentage;
-    }
-  }
-
-  // cpu_utilization_percentage - computed: true, optional: true, required: false
-  private _cpuUtilizationPercentage?: number; 
-  public get cpuUtilizationPercentage() {
-    return this.getNumberAttribute('cpu_utilization_percentage');
-  }
-  public set cpuUtilizationPercentage(value: number) {
-    this._cpuUtilizationPercentage = value;
-  }
-  public resetCpuUtilizationPercentage() {
-    this._cpuUtilizationPercentage = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cpuUtilizationPercentageInput() {
-    return this._cpuUtilizationPercentage;
-  }
+export function mskconnectConnectorCapacityAutoscalingScaleOutPolicyToHclTerraform(struct?: MskconnectConnectorCapacityAutoscalingScaleInPolicyOutputReference | MskconnectConnectorCapacityAutoscalingScaleOutPolicy): any {
+  return mskconnectConnectorCapacityAutoscalingScaleInPolicyToHclTerraform(struct);
 }
 export interface MskconnectConnectorCapacityAutoscaling {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#max_worker_count MskconnectConnector#max_worker_count}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#max_worker_count MskconnectConnector#max_worker_count}
   */
   readonly maxWorkerCount: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#mcu_count MskconnectConnector#mcu_count}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#mcu_count MskconnectConnector#mcu_count}
   */
   readonly mcuCount?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#min_worker_count MskconnectConnector#min_worker_count}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#min_worker_count MskconnectConnector#min_worker_count}
   */
   readonly minWorkerCount: number;
   /**
   * scale_in_policy block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#scale_in_policy MskconnectConnector#scale_in_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#scale_in_policy MskconnectConnector#scale_in_policy}
   */
   readonly scaleInPolicy?: MskconnectConnectorCapacityAutoscalingScaleInPolicy;
   /**
   * scale_out_policy block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#scale_out_policy MskconnectConnector#scale_out_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#scale_out_policy MskconnectConnector#scale_out_policy}
   */
   readonly scaleOutPolicy?: MskconnectConnectorCapacityAutoscalingScaleOutPolicy;
 }
@@ -307,7 +237,7 @@ export function mskconnectConnectorCapacityAutoscalingToTerraform(struct?: Mskco
     mcu_count: cdktn.numberToTerraform(struct!.mcuCount),
     min_worker_count: cdktn.numberToTerraform(struct!.minWorkerCount),
     scale_in_policy: mskconnectConnectorCapacityAutoscalingScaleInPolicyToTerraform(struct!.scaleInPolicy),
-    scale_out_policy: mskconnectConnectorCapacityAutoscalingScaleOutPolicyToTerraform(struct!.scaleOutPolicy),
+    scale_out_policy: mskconnectConnectorCapacityAutoscalingScaleInPolicyToTerraform(struct!.scaleOutPolicy),
   }
 }
 
@@ -343,10 +273,10 @@ export function mskconnectConnectorCapacityAutoscalingToHclTerraform(struct?: Ms
       storageClassType: "MskconnectConnectorCapacityAutoscalingScaleInPolicyList",
     },
     scale_out_policy: {
-      value: mskconnectConnectorCapacityAutoscalingScaleOutPolicyToHclTerraform(struct!.scaleOutPolicy),
+      value: mskconnectConnectorCapacityAutoscalingScaleInPolicyToHclTerraform(struct!.scaleOutPolicy),
       isBlock: true,
       type: "list",
-      storageClassType: "MskconnectConnectorCapacityAutoscalingScaleOutPolicyList",
+      storageClassType: "MskconnectConnectorCapacityAutoscalingScaleInPolicyList",
     },
   };
 
@@ -469,7 +399,7 @@ export class MskconnectConnectorCapacityAutoscalingOutputReference extends cdktn
   }
 
   // scale_out_policy - computed: false, optional: true, required: false
-  private _scaleOutPolicy = new MskconnectConnectorCapacityAutoscalingScaleOutPolicyOutputReference(this, "scale_out_policy");
+  private _scaleOutPolicy = new MskconnectConnectorCapacityAutoscalingScaleInPolicyOutputReference(this, "scale_out_policy");
   public get scaleOutPolicy() {
     return this._scaleOutPolicy;
   }
@@ -480,17 +410,17 @@ export class MskconnectConnectorCapacityAutoscalingOutputReference extends cdktn
     this._scaleOutPolicy.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get scaleOutPolicyInput() {
+  public get scaleOutPolicyInput(): MskconnectConnectorCapacityAutoscalingScaleOutPolicy | undefined {
     return this._scaleOutPolicy.internalValue;
   }
 }
 export interface MskconnectConnectorCapacityProvisionedCapacity {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#mcu_count MskconnectConnector#mcu_count}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#mcu_count MskconnectConnector#mcu_count}
   */
   readonly mcuCount?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#worker_count MskconnectConnector#worker_count}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#worker_count MskconnectConnector#worker_count}
   */
   readonly workerCount: number;
 }
@@ -602,13 +532,13 @@ export interface MskconnectConnectorCapacity {
   /**
   * autoscaling block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#autoscaling MskconnectConnector#autoscaling}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#autoscaling MskconnectConnector#autoscaling}
   */
   readonly autoscaling?: MskconnectConnectorCapacityAutoscaling;
   /**
   * provisioned_capacity block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#provisioned_capacity MskconnectConnector#provisioned_capacity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#provisioned_capacity MskconnectConnector#provisioned_capacity}
   */
   readonly provisionedCapacity?: MskconnectConnectorCapacityProvisionedCapacity;
 }
@@ -721,11 +651,11 @@ export class MskconnectConnectorCapacityOutputReference extends cdktn.ComplexObj
 }
 export interface MskconnectConnectorKafkaClusterApacheKafkaClusterVpc {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#security_groups MskconnectConnector#security_groups}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#security_groups MskconnectConnector#security_groups}
   */
   readonly securityGroups: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#subnets MskconnectConnector#subnets}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#subnets MskconnectConnector#subnets}
   */
   readonly subnets: string[];
 }
@@ -832,13 +762,13 @@ export class MskconnectConnectorKafkaClusterApacheKafkaClusterVpcOutputReference
 }
 export interface MskconnectConnectorKafkaClusterApacheKafkaCluster {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#bootstrap_servers MskconnectConnector#bootstrap_servers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#bootstrap_servers MskconnectConnector#bootstrap_servers}
   */
   readonly bootstrapServers: string;
   /**
   * vpc block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#vpc MskconnectConnector#vpc}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#vpc MskconnectConnector#vpc}
   */
   readonly vpc: MskconnectConnectorKafkaClusterApacheKafkaClusterVpc;
 }
@@ -947,7 +877,7 @@ export interface MskconnectConnectorKafkaCluster {
   /**
   * apache_kafka_cluster block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#apache_kafka_cluster MskconnectConnector#apache_kafka_cluster}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#apache_kafka_cluster MskconnectConnector#apache_kafka_cluster}
   */
   readonly apacheKafkaCluster: MskconnectConnectorKafkaClusterApacheKafkaCluster;
 }
@@ -1028,7 +958,7 @@ export class MskconnectConnectorKafkaClusterOutputReference extends cdktn.Comple
 }
 export interface MskconnectConnectorKafkaClusterClientAuthentication {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#authentication_type MskconnectConnector#authentication_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#authentication_type MskconnectConnector#authentication_type}
   */
   readonly authenticationType?: string;
 }
@@ -1112,7 +1042,7 @@ export class MskconnectConnectorKafkaClusterClientAuthenticationOutputReference 
 }
 export interface MskconnectConnectorKafkaClusterEncryptionInTransit {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#encryption_type MskconnectConnector#encryption_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#encryption_type MskconnectConnector#encryption_type}
   */
   readonly encryptionType?: string;
 }
@@ -1196,11 +1126,11 @@ export class MskconnectConnectorKafkaClusterEncryptionInTransitOutputReference e
 }
 export interface MskconnectConnectorLogDeliveryWorkerLogDeliveryCloudwatchLogs {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#enabled MskconnectConnector#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#enabled MskconnectConnector#enabled}
   */
   readonly enabled: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#log_group MskconnectConnector#log_group}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#log_group MskconnectConnector#log_group}
   */
   readonly logGroup?: string;
 }
@@ -1310,11 +1240,11 @@ export class MskconnectConnectorLogDeliveryWorkerLogDeliveryCloudwatchLogsOutput
 }
 export interface MskconnectConnectorLogDeliveryWorkerLogDeliveryFirehose {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#delivery_stream MskconnectConnector#delivery_stream}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#delivery_stream MskconnectConnector#delivery_stream}
   */
   readonly deliveryStream?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#enabled MskconnectConnector#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#enabled MskconnectConnector#enabled}
   */
   readonly enabled: boolean | cdktn.IResolvable;
 }
@@ -1424,15 +1354,15 @@ export class MskconnectConnectorLogDeliveryWorkerLogDeliveryFirehoseOutputRefere
 }
 export interface MskconnectConnectorLogDeliveryWorkerLogDeliveryS3 {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#bucket MskconnectConnector#bucket}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#bucket MskconnectConnector#bucket}
   */
   readonly bucket?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#enabled MskconnectConnector#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#enabled MskconnectConnector#enabled}
   */
   readonly enabled: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#prefix MskconnectConnector#prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#prefix MskconnectConnector#prefix}
   */
   readonly prefix?: string;
 }
@@ -1573,19 +1503,19 @@ export interface MskconnectConnectorLogDeliveryWorkerLogDelivery {
   /**
   * cloudwatch_logs block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#cloudwatch_logs MskconnectConnector#cloudwatch_logs}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#cloudwatch_logs MskconnectConnector#cloudwatch_logs}
   */
   readonly cloudwatchLogs?: MskconnectConnectorLogDeliveryWorkerLogDeliveryCloudwatchLogs;
   /**
   * firehose block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#firehose MskconnectConnector#firehose}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#firehose MskconnectConnector#firehose}
   */
   readonly firehose?: MskconnectConnectorLogDeliveryWorkerLogDeliveryFirehose;
   /**
   * s3 block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#s3 MskconnectConnector#s3}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#s3 MskconnectConnector#s3}
   */
   readonly s3?: MskconnectConnectorLogDeliveryWorkerLogDeliveryS3;
 }
@@ -1729,7 +1659,7 @@ export interface MskconnectConnectorLogDelivery {
   /**
   * worker_log_delivery block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#worker_log_delivery MskconnectConnector#worker_log_delivery}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#worker_log_delivery MskconnectConnector#worker_log_delivery}
   */
   readonly workerLogDelivery: MskconnectConnectorLogDeliveryWorkerLogDelivery;
 }
@@ -1810,11 +1740,11 @@ export class MskconnectConnectorLogDeliveryOutputReference extends cdktn.Complex
 }
 export interface MskconnectConnectorPluginCustomPlugin {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#arn MskconnectConnector#arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#arn MskconnectConnector#arn}
   */
   readonly arn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#revision MskconnectConnector#revision}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#revision MskconnectConnector#revision}
   */
   readonly revision: number;
 }
@@ -1923,7 +1853,7 @@ export interface MskconnectConnectorPlugin {
   /**
   * custom_plugin block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#custom_plugin MskconnectConnector#custom_plugin}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#custom_plugin MskconnectConnector#custom_plugin}
   */
   readonly customPlugin: MskconnectConnectorPluginCustomPlugin;
 }
@@ -2036,15 +1966,15 @@ export class MskconnectConnectorPluginList extends cdktn.ComplexList {
 }
 export interface MskconnectConnectorTimeouts {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#create MskconnectConnector#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#create MskconnectConnector#create}
   */
   readonly create?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#delete MskconnectConnector#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#delete MskconnectConnector#delete}
   */
   readonly delete?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#update MskconnectConnector#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#update MskconnectConnector#update}
   */
   readonly update?: string;
 }
@@ -2196,118 +2126,25 @@ export class MskconnectConnectorTimeoutsOutputReference extends cdktn.ComplexObj
 }
 export interface MskconnectConnectorWorkerConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#arn MskconnectConnector#arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#arn MskconnectConnector#arn}
   */
   readonly arn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#revision MskconnectConnector#revision}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#revision MskconnectConnector#revision}
   */
   readonly revision: number;
 }
 
-export function mskconnectConnectorWorkerConfigurationToTerraform(struct?: MskconnectConnectorWorkerConfigurationOutputReference | MskconnectConnectorWorkerConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    arn: cdktn.stringToTerraform(struct!.arn),
-    revision: cdktn.numberToTerraform(struct!.revision),
-  }
+export function mskconnectConnectorWorkerConfigurationToTerraform(struct?: MskconnectConnectorPluginCustomPluginOutputReference | MskconnectConnectorWorkerConfiguration): any {
+  return mskconnectConnectorPluginCustomPluginToTerraform(struct);
 }
 
-
-export function mskconnectConnectorWorkerConfigurationToHclTerraform(struct?: MskconnectConnectorWorkerConfigurationOutputReference | MskconnectConnectorWorkerConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    arn: {
-      value: cdktn.stringToHclTerraform(struct!.arn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    revision: {
-      value: cdktn.numberToHclTerraform(struct!.revision),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MskconnectConnectorWorkerConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): MskconnectConnectorWorkerConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._arn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.arn = this._arn;
-    }
-    if (this._revision !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.revision = this._revision;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MskconnectConnectorWorkerConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._arn = undefined;
-      this._revision = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._arn = value.arn;
-      this._revision = value.revision;
-    }
-  }
-
-  // arn - computed: false, optional: false, required: true
-  private _arn?: string; 
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
-  public set arn(value: string) {
-    this._arn = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get arnInput() {
-    return this._arn;
-  }
-
-  // revision - computed: false, optional: false, required: true
-  private _revision?: number; 
-  public get revision() {
-    return this.getNumberAttribute('revision');
-  }
-  public set revision(value: number) {
-    this._revision = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get revisionInput() {
-    return this._revision;
-  }
+export function mskconnectConnectorWorkerConfigurationToHclTerraform(struct?: MskconnectConnectorPluginCustomPluginOutputReference | MskconnectConnectorWorkerConfiguration): any {
+  return mskconnectConnectorPluginCustomPluginToHclTerraform(struct);
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector aws_mskconnect_connector}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector aws_mskconnect_connector}
 */
 export class MskconnectConnector extends cdktn.TerraformResource {
 
@@ -2323,7 +2160,7 @@ export class MskconnectConnector extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a MskconnectConnector resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the MskconnectConnector to import
-  * @param importFromId The id of the existing MskconnectConnector that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing MskconnectConnector that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the MskconnectConnector to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -2335,7 +2172,7 @@ export class MskconnectConnector extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/mskconnect_connector aws_mskconnect_connector} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/mskconnect_connector aws_mskconnect_connector} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -2346,7 +2183,7 @@ export class MskconnectConnector extends cdktn.TerraformResource {
       terraformResourceType: 'aws_mskconnect_connector',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -2620,7 +2457,7 @@ export class MskconnectConnector extends cdktn.TerraformResource {
   }
 
   // worker_configuration - computed: false, optional: true, required: false
-  private _workerConfiguration = new MskconnectConnectorWorkerConfigurationOutputReference(this, "worker_configuration");
+  private _workerConfiguration = new MskconnectConnectorPluginCustomPluginOutputReference(this, "worker_configuration");
   public get workerConfiguration() {
     return this._workerConfiguration;
   }
@@ -2631,7 +2468,7 @@ export class MskconnectConnector extends cdktn.TerraformResource {
     this._workerConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get workerConfigurationInput() {
+  public get workerConfigurationInput(): MskconnectConnectorWorkerConfiguration | undefined {
     return this._workerConfiguration.internalValue;
   }
 
@@ -2657,7 +2494,7 @@ export class MskconnectConnector extends cdktn.TerraformResource {
       log_delivery: mskconnectConnectorLogDeliveryToTerraform(this._logDelivery.internalValue),
       plugin: cdktn.listMapper(mskconnectConnectorPluginToTerraform, true)(this._plugin.internalValue),
       timeouts: mskconnectConnectorTimeoutsToTerraform(this._timeouts.internalValue),
-      worker_configuration: mskconnectConnectorWorkerConfigurationToTerraform(this._workerConfiguration.internalValue),
+      worker_configuration: mskconnectConnectorPluginCustomPluginToTerraform(this._workerConfiguration.internalValue),
     };
   }
 
@@ -2760,10 +2597,10 @@ export class MskconnectConnector extends cdktn.TerraformResource {
         storageClassType: "MskconnectConnectorTimeouts",
       },
       worker_configuration: {
-        value: mskconnectConnectorWorkerConfigurationToHclTerraform(this._workerConfiguration.internalValue),
+        value: mskconnectConnectorPluginCustomPluginToHclTerraform(this._workerConfiguration.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "MskconnectConnectorWorkerConfigurationList",
+        storageClassType: "MskconnectConnectorPluginCustomPluginList",
       },
     };
 

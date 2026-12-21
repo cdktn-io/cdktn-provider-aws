@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,55 +13,55 @@ import * as cdktn from 'cdktn';
 
 export interface SecurityhubAutomationRuleConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#description SecurityhubAutomationRule#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#description SecurityhubAutomationRule#description}
   */
   readonly description: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#is_terminal SecurityhubAutomationRule#is_terminal}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#is_terminal SecurityhubAutomationRule#is_terminal}
   */
   readonly isTerminal?: boolean | cdktn.IResolvable;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#region SecurityhubAutomationRule#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#region SecurityhubAutomationRule#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#rule_name SecurityhubAutomationRule#rule_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#rule_name SecurityhubAutomationRule#rule_name}
   */
   readonly ruleName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#rule_order SecurityhubAutomationRule#rule_order}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#rule_order SecurityhubAutomationRule#rule_order}
   */
   readonly ruleOrder: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#rule_status SecurityhubAutomationRule#rule_status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#rule_status SecurityhubAutomationRule#rule_status}
   */
   readonly ruleStatus?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#tags SecurityhubAutomationRule#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#tags SecurityhubAutomationRule#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * actions block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#actions SecurityhubAutomationRule#actions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#actions SecurityhubAutomationRule#actions}
   */
   readonly actions?: SecurityhubAutomationRuleActions[] | cdktn.IResolvable;
   /**
   * criteria block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#criteria SecurityhubAutomationRule#criteria}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#criteria SecurityhubAutomationRule#criteria}
   */
   readonly criteria?: SecurityhubAutomationRuleCriteria[] | cdktn.IResolvable;
 }
 export interface SecurityhubAutomationRuleActionsFindingFieldsUpdateNote {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#text SecurityhubAutomationRule#text}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#text SecurityhubAutomationRule#text}
   */
   readonly text: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#updated_by SecurityhubAutomationRule#updated_by}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#updated_by SecurityhubAutomationRule#updated_by}
   */
   readonly updatedBy: string;
 }
@@ -200,14 +200,14 @@ export class SecurityhubAutomationRuleActionsFindingFieldsUpdateNoteList extends
 }
 export interface SecurityhubAutomationRuleActionsFindingFieldsUpdateRelatedFindings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#id SecurityhubAutomationRule#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#id SecurityhubAutomationRule#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#product_arn SecurityhubAutomationRule#product_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#product_arn SecurityhubAutomationRule#product_arn}
   */
   readonly productArn: string;
 }
@@ -346,11 +346,11 @@ export class SecurityhubAutomationRuleActionsFindingFieldsUpdateRelatedFindingsL
 }
 export interface SecurityhubAutomationRuleActionsFindingFieldsUpdateSeverity {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#label SecurityhubAutomationRule#label}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#label SecurityhubAutomationRule#label}
   */
   readonly label?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#product SecurityhubAutomationRule#product}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#product SecurityhubAutomationRule#product}
   */
   readonly product?: number;
 }
@@ -495,7 +495,7 @@ export class SecurityhubAutomationRuleActionsFindingFieldsUpdateSeverityList ext
 }
 export interface SecurityhubAutomationRuleActionsFindingFieldsUpdateWorkflow {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#status SecurityhubAutomationRule#status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#status SecurityhubAutomationRule#status}
   */
   readonly status?: string;
 }
@@ -611,47 +611,47 @@ export class SecurityhubAutomationRuleActionsFindingFieldsUpdateWorkflowList ext
 }
 export interface SecurityhubAutomationRuleActionsFindingFieldsUpdate {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#confidence SecurityhubAutomationRule#confidence}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#confidence SecurityhubAutomationRule#confidence}
   */
   readonly confidence?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#criticality SecurityhubAutomationRule#criticality}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#criticality SecurityhubAutomationRule#criticality}
   */
   readonly criticality?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#types SecurityhubAutomationRule#types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#types SecurityhubAutomationRule#types}
   */
   readonly types?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#user_defined_fields SecurityhubAutomationRule#user_defined_fields}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#user_defined_fields SecurityhubAutomationRule#user_defined_fields}
   */
   readonly userDefinedFields?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#verification_state SecurityhubAutomationRule#verification_state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#verification_state SecurityhubAutomationRule#verification_state}
   */
   readonly verificationState?: string;
   /**
   * note block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#note SecurityhubAutomationRule#note}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#note SecurityhubAutomationRule#note}
   */
   readonly note?: SecurityhubAutomationRuleActionsFindingFieldsUpdateNote[] | cdktn.IResolvable;
   /**
   * related_findings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#related_findings SecurityhubAutomationRule#related_findings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#related_findings SecurityhubAutomationRule#related_findings}
   */
   readonly relatedFindings?: SecurityhubAutomationRuleActionsFindingFieldsUpdateRelatedFindings[] | cdktn.IResolvable;
   /**
   * severity block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#severity SecurityhubAutomationRule#severity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#severity SecurityhubAutomationRule#severity}
   */
   readonly severity?: SecurityhubAutomationRuleActionsFindingFieldsUpdateSeverity[] | cdktn.IResolvable;
   /**
   * workflow block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#workflow SecurityhubAutomationRule#workflow}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#workflow SecurityhubAutomationRule#workflow}
   */
   readonly workflow?: SecurityhubAutomationRuleActionsFindingFieldsUpdateWorkflow[] | cdktn.IResolvable;
 }
@@ -999,13 +999,13 @@ export class SecurityhubAutomationRuleActionsFindingFieldsUpdateList extends cdk
 }
 export interface SecurityhubAutomationRuleActions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#type SecurityhubAutomationRule#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#type SecurityhubAutomationRule#type}
   */
   readonly type?: string;
   /**
   * finding_fields_update block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#finding_fields_update SecurityhubAutomationRule#finding_fields_update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#finding_fields_update SecurityhubAutomationRule#finding_fields_update}
   */
   readonly findingFieldsUpdate?: SecurityhubAutomationRuleActionsFindingFieldsUpdate[] | cdktn.IResolvable;
 }
@@ -1150,881 +1150,131 @@ export class SecurityhubAutomationRuleActionsList extends cdktn.ComplexList {
 }
 export interface SecurityhubAutomationRuleCriteriaAwsAccountId {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaAwsAccountIdToTerraform(struct?: SecurityhubAutomationRuleCriteriaAwsAccountId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaAwsAccountIdToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaAwsAccountId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaAwsAccountIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaAwsAccountId | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaAwsAccountId | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaAwsAccountIdList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaAwsAccountId[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaAwsAccountIdOutputReference {
-    return new SecurityhubAutomationRuleCriteriaAwsAccountIdOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaAwsAccountName {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaAwsAccountNameToTerraform(struct?: SecurityhubAutomationRuleCriteriaAwsAccountName | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaAwsAccountNameToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaAwsAccountName | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaAwsAccountNameOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaAwsAccountName | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaAwsAccountName | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaAwsAccountNameList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaAwsAccountName[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaAwsAccountNameOutputReference {
-    return new SecurityhubAutomationRuleCriteriaAwsAccountNameOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaCompanyName {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaCompanyNameToTerraform(struct?: SecurityhubAutomationRuleCriteriaCompanyName | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaCompanyNameToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaCompanyName | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaCompanyNameOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaCompanyName | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaCompanyName | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaCompanyNameList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaCompanyName[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaCompanyNameOutputReference {
-    return new SecurityhubAutomationRuleCriteriaCompanyNameOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaComplianceAssociatedStandardsId {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaComplianceAssociatedStandardsIdToTerraform(struct?: SecurityhubAutomationRuleCriteriaComplianceAssociatedStandardsId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaComplianceAssociatedStandardsIdToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaComplianceAssociatedStandardsId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaComplianceAssociatedStandardsIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaComplianceAssociatedStandardsId | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaComplianceAssociatedStandardsId | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaComplianceAssociatedStandardsIdList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaComplianceAssociatedStandardsId[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaComplianceAssociatedStandardsIdOutputReference {
-    return new SecurityhubAutomationRuleCriteriaComplianceAssociatedStandardsIdOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaComplianceSecurityControlId {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaComplianceSecurityControlIdToTerraform(struct?: SecurityhubAutomationRuleCriteriaComplianceSecurityControlId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaComplianceSecurityControlIdToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaComplianceSecurityControlId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaComplianceSecurityControlIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaComplianceSecurityControlId | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaComplianceSecurityControlId | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaComplianceSecurityControlIdList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaComplianceSecurityControlId[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaComplianceSecurityControlIdOutputReference {
-    return new SecurityhubAutomationRuleCriteriaComplianceSecurityControlIdOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaComplianceStatus {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaComplianceStatusToTerraform(struct?: SecurityhubAutomationRuleCriteriaComplianceStatus | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaComplianceStatusToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaComplianceStatus | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaComplianceStatusOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaComplianceStatus | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaComplianceStatus | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaComplianceStatusList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaComplianceStatus[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaComplianceStatusOutputReference {
-    return new SecurityhubAutomationRuleCriteriaComplianceStatusOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaConfidence {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#eq SecurityhubAutomationRule#eq}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#eq SecurityhubAutomationRule#eq}
   */
   readonly eq?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#gt SecurityhubAutomationRule#gt}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#gt SecurityhubAutomationRule#gt}
   */
   readonly gt?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#gte SecurityhubAutomationRule#gte}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#gte SecurityhubAutomationRule#gte}
   */
   readonly gte?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#lt SecurityhubAutomationRule#lt}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#lt SecurityhubAutomationRule#lt}
   */
   readonly lt?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#lte SecurityhubAutomationRule#lte}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#lte SecurityhubAutomationRule#lte}
   */
   readonly lte?: number;
 }
@@ -2256,11 +1506,11 @@ export class SecurityhubAutomationRuleCriteriaConfidenceList extends cdktn.Compl
 }
 export interface SecurityhubAutomationRuleCriteriaCreatedAtDateRange {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#unit SecurityhubAutomationRule#unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#unit SecurityhubAutomationRule#unit}
   */
   readonly unit: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: number;
 }
@@ -2399,17 +1649,17 @@ export class SecurityhubAutomationRuleCriteriaCreatedAtDateRangeList extends cdk
 }
 export interface SecurityhubAutomationRuleCriteriaCreatedAt {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#end SecurityhubAutomationRule#end}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#end SecurityhubAutomationRule#end}
   */
   readonly end?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#start SecurityhubAutomationRule#start}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#start SecurityhubAutomationRule#start}
   */
   readonly start?: string;
   /**
   * date_range block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#date_range SecurityhubAutomationRule#date_range}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#date_range SecurityhubAutomationRule#date_range}
   */
   readonly dateRange?: SecurityhubAutomationRuleCriteriaCreatedAtDateRange[] | cdktn.IResolvable;
 }
@@ -2583,872 +1833,119 @@ export class SecurityhubAutomationRuleCriteriaCreatedAtList extends cdktn.Comple
 }
 export interface SecurityhubAutomationRuleCriteriaCriticality {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#eq SecurityhubAutomationRule#eq}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#eq SecurityhubAutomationRule#eq}
   */
   readonly eq?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#gt SecurityhubAutomationRule#gt}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#gt SecurityhubAutomationRule#gt}
   */
   readonly gt?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#gte SecurityhubAutomationRule#gte}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#gte SecurityhubAutomationRule#gte}
   */
   readonly gte?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#lt SecurityhubAutomationRule#lt}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#lt SecurityhubAutomationRule#lt}
   */
   readonly lt?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#lte SecurityhubAutomationRule#lte}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#lte SecurityhubAutomationRule#lte}
   */
   readonly lte?: number;
 }
 
 export function securityhubAutomationRuleCriteriaCriticalityToTerraform(struct?: SecurityhubAutomationRuleCriteriaCriticality | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    eq: cdktn.numberToTerraform(struct!.eq),
-    gt: cdktn.numberToTerraform(struct!.gt),
-    gte: cdktn.numberToTerraform(struct!.gte),
-    lt: cdktn.numberToTerraform(struct!.lt),
-    lte: cdktn.numberToTerraform(struct!.lte),
-  }
+  return securityhubAutomationRuleCriteriaConfidenceToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaCriticalityToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaCriticality | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    eq: {
-      value: cdktn.numberToHclTerraform(struct!.eq),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    gt: {
-      value: cdktn.numberToHclTerraform(struct!.gt),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    gte: {
-      value: cdktn.numberToHclTerraform(struct!.gte),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    lt: {
-      value: cdktn.numberToHclTerraform(struct!.lt),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    lte: {
-      value: cdktn.numberToHclTerraform(struct!.lte),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaCriticalityOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaCriticality | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._eq !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.eq = this._eq;
-    }
-    if (this._gt !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.gt = this._gt;
-    }
-    if (this._gte !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.gte = this._gte;
-    }
-    if (this._lt !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lt = this._lt;
-    }
-    if (this._lte !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lte = this._lte;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaCriticality | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._eq = undefined;
-      this._gt = undefined;
-      this._gte = undefined;
-      this._lt = undefined;
-      this._lte = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._eq = value.eq;
-      this._gt = value.gt;
-      this._gte = value.gte;
-      this._lt = value.lt;
-      this._lte = value.lte;
-    }
-  }
-
-  // eq - computed: false, optional: true, required: false
-  private _eq?: number; 
-  public get eq() {
-    return this.getNumberAttribute('eq');
-  }
-  public set eq(value: number) {
-    this._eq = value;
-  }
-  public resetEq() {
-    this._eq = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get eqInput() {
-    return this._eq;
-  }
-
-  // gt - computed: false, optional: true, required: false
-  private _gt?: number; 
-  public get gt() {
-    return this.getNumberAttribute('gt');
-  }
-  public set gt(value: number) {
-    this._gt = value;
-  }
-  public resetGt() {
-    this._gt = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get gtInput() {
-    return this._gt;
-  }
-
-  // gte - computed: false, optional: true, required: false
-  private _gte?: number; 
-  public get gte() {
-    return this.getNumberAttribute('gte');
-  }
-  public set gte(value: number) {
-    this._gte = value;
-  }
-  public resetGte() {
-    this._gte = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get gteInput() {
-    return this._gte;
-  }
-
-  // lt - computed: false, optional: true, required: false
-  private _lt?: number; 
-  public get lt() {
-    return this.getNumberAttribute('lt');
-  }
-  public set lt(value: number) {
-    this._lt = value;
-  }
-  public resetLt() {
-    this._lt = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ltInput() {
-    return this._lt;
-  }
-
-  // lte - computed: false, optional: true, required: false
-  private _lte?: number; 
-  public get lte() {
-    return this.getNumberAttribute('lte');
-  }
-  public set lte(value: number) {
-    this._lte = value;
-  }
-  public resetLte() {
-    this._lte = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lteInput() {
-    return this._lte;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaCriticalityList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaCriticality[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaCriticalityOutputReference {
-    return new SecurityhubAutomationRuleCriteriaCriticalityOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaConfidenceToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaDescription {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaDescriptionToTerraform(struct?: SecurityhubAutomationRuleCriteriaDescription | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaDescriptionToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaDescription | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaDescriptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaDescription | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaDescription | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaDescriptionList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaDescription[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaDescriptionOutputReference {
-    return new SecurityhubAutomationRuleCriteriaDescriptionOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaFirstObservedAtDateRange {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#unit SecurityhubAutomationRule#unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#unit SecurityhubAutomationRule#unit}
   */
   readonly unit: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: number;
 }
 
 export function securityhubAutomationRuleCriteriaFirstObservedAtDateRangeToTerraform(struct?: SecurityhubAutomationRuleCriteriaFirstObservedAtDateRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    unit: cdktn.stringToTerraform(struct!.unit),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaCreatedAtDateRangeToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaFirstObservedAtDateRangeToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaFirstObservedAtDateRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    unit: {
-      value: cdktn.stringToHclTerraform(struct!.unit),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaFirstObservedAtDateRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaFirstObservedAtDateRange | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._unit !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.unit = this._unit;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaFirstObservedAtDateRange | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._unit = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._unit = value.unit;
-      this._value = value.value;
-    }
-  }
-
-  // unit - computed: false, optional: false, required: true
-  private _unit?: string; 
-  public get unit() {
-    return this.getStringAttribute('unit');
-  }
-  public set unit(value: string) {
-    this._unit = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get unitInput() {
-    return this._unit;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaFirstObservedAtDateRangeList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaFirstObservedAtDateRange[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaFirstObservedAtDateRangeOutputReference {
-    return new SecurityhubAutomationRuleCriteriaFirstObservedAtDateRangeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaCreatedAtDateRangeToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaFirstObservedAt {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#end SecurityhubAutomationRule#end}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#end SecurityhubAutomationRule#end}
   */
   readonly end?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#start SecurityhubAutomationRule#start}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#start SecurityhubAutomationRule#start}
   */
   readonly start?: string;
   /**
   * date_range block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#date_range SecurityhubAutomationRule#date_range}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#date_range SecurityhubAutomationRule#date_range}
   */
   readonly dateRange?: SecurityhubAutomationRuleCriteriaFirstObservedAtDateRange[] | cdktn.IResolvable;
 }
 
 export function securityhubAutomationRuleCriteriaFirstObservedAtToTerraform(struct?: SecurityhubAutomationRuleCriteriaFirstObservedAt | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end: cdktn.stringToTerraform(struct!.end),
-    start: cdktn.stringToTerraform(struct!.start),
-    date_range: cdktn.listMapper(securityhubAutomationRuleCriteriaFirstObservedAtDateRangeToTerraform, true)(struct!.dateRange),
-  }
+  return securityhubAutomationRuleCriteriaCreatedAtToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaFirstObservedAtToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaFirstObservedAt | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end: {
-      value: cdktn.stringToHclTerraform(struct!.end),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    start: {
-      value: cdktn.stringToHclTerraform(struct!.start),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    date_range: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaFirstObservedAtDateRangeToHclTerraform, true)(struct!.dateRange),
-      isBlock: true,
-      type: "list",
-      storageClassType: "SecurityhubAutomationRuleCriteriaFirstObservedAtDateRangeList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaFirstObservedAtOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaFirstObservedAt | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._end !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.end = this._end;
-    }
-    if (this._start !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.start = this._start;
-    }
-    if (this._dateRange?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateRange = this._dateRange?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaFirstObservedAt | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._end = undefined;
-      this._start = undefined;
-      this._dateRange.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._end = value.end;
-      this._start = value.start;
-      this._dateRange.internalValue = value.dateRange;
-    }
-  }
-
-  // end - computed: false, optional: true, required: false
-  private _end?: string; 
-  public get end() {
-    return this.getStringAttribute('end');
-  }
-  public set end(value: string) {
-    this._end = value;
-  }
-  public resetEnd() {
-    this._end = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endInput() {
-    return this._end;
-  }
-
-  // start - computed: false, optional: true, required: false
-  private _start?: string; 
-  public get start() {
-    return this.getStringAttribute('start');
-  }
-  public set start(value: string) {
-    this._start = value;
-  }
-  public resetStart() {
-    this._start = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startInput() {
-    return this._start;
-  }
-
-  // date_range - computed: false, optional: true, required: false
-  private _dateRange = new SecurityhubAutomationRuleCriteriaFirstObservedAtDateRangeList(this, "date_range", false);
-  public get dateRange() {
-    return this._dateRange;
-  }
-  public putDateRange(value: SecurityhubAutomationRuleCriteriaFirstObservedAtDateRange[] | cdktn.IResolvable) {
-    this._dateRange.internalValue = value;
-  }
-  public resetDateRange() {
-    this._dateRange.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateRangeInput() {
-    return this._dateRange.internalValue;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaFirstObservedAtList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaFirstObservedAt[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaFirstObservedAtOutputReference {
-    return new SecurityhubAutomationRuleCriteriaFirstObservedAtOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaCreatedAtToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaGeneratorId {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaGeneratorIdToTerraform(struct?: SecurityhubAutomationRuleCriteriaGeneratorId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaGeneratorIdToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaGeneratorId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaGeneratorIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaGeneratorId | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaGeneratorId | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaGeneratorIdList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaGeneratorId[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaGeneratorIdOutputReference {
-    return new SecurityhubAutomationRuleCriteriaGeneratorIdOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaId {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
@@ -3587,2558 +2084,337 @@ export class SecurityhubAutomationRuleCriteriaIdList extends cdktn.ComplexList {
 }
 export interface SecurityhubAutomationRuleCriteriaLastObservedAtDateRange {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#unit SecurityhubAutomationRule#unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#unit SecurityhubAutomationRule#unit}
   */
   readonly unit: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: number;
 }
 
 export function securityhubAutomationRuleCriteriaLastObservedAtDateRangeToTerraform(struct?: SecurityhubAutomationRuleCriteriaLastObservedAtDateRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    unit: cdktn.stringToTerraform(struct!.unit),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaCreatedAtDateRangeToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaLastObservedAtDateRangeToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaLastObservedAtDateRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    unit: {
-      value: cdktn.stringToHclTerraform(struct!.unit),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaLastObservedAtDateRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaLastObservedAtDateRange | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._unit !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.unit = this._unit;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaLastObservedAtDateRange | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._unit = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._unit = value.unit;
-      this._value = value.value;
-    }
-  }
-
-  // unit - computed: false, optional: false, required: true
-  private _unit?: string; 
-  public get unit() {
-    return this.getStringAttribute('unit');
-  }
-  public set unit(value: string) {
-    this._unit = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get unitInput() {
-    return this._unit;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaLastObservedAtDateRangeList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaLastObservedAtDateRange[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaLastObservedAtDateRangeOutputReference {
-    return new SecurityhubAutomationRuleCriteriaLastObservedAtDateRangeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaCreatedAtDateRangeToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaLastObservedAt {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#end SecurityhubAutomationRule#end}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#end SecurityhubAutomationRule#end}
   */
   readonly end?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#start SecurityhubAutomationRule#start}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#start SecurityhubAutomationRule#start}
   */
   readonly start?: string;
   /**
   * date_range block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#date_range SecurityhubAutomationRule#date_range}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#date_range SecurityhubAutomationRule#date_range}
   */
   readonly dateRange?: SecurityhubAutomationRuleCriteriaLastObservedAtDateRange[] | cdktn.IResolvable;
 }
 
 export function securityhubAutomationRuleCriteriaLastObservedAtToTerraform(struct?: SecurityhubAutomationRuleCriteriaLastObservedAt | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end: cdktn.stringToTerraform(struct!.end),
-    start: cdktn.stringToTerraform(struct!.start),
-    date_range: cdktn.listMapper(securityhubAutomationRuleCriteriaLastObservedAtDateRangeToTerraform, true)(struct!.dateRange),
-  }
+  return securityhubAutomationRuleCriteriaCreatedAtToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaLastObservedAtToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaLastObservedAt | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end: {
-      value: cdktn.stringToHclTerraform(struct!.end),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    start: {
-      value: cdktn.stringToHclTerraform(struct!.start),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    date_range: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaLastObservedAtDateRangeToHclTerraform, true)(struct!.dateRange),
-      isBlock: true,
-      type: "list",
-      storageClassType: "SecurityhubAutomationRuleCriteriaLastObservedAtDateRangeList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaLastObservedAtOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaLastObservedAt | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._end !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.end = this._end;
-    }
-    if (this._start !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.start = this._start;
-    }
-    if (this._dateRange?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateRange = this._dateRange?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaLastObservedAt | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._end = undefined;
-      this._start = undefined;
-      this._dateRange.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._end = value.end;
-      this._start = value.start;
-      this._dateRange.internalValue = value.dateRange;
-    }
-  }
-
-  // end - computed: false, optional: true, required: false
-  private _end?: string; 
-  public get end() {
-    return this.getStringAttribute('end');
-  }
-  public set end(value: string) {
-    this._end = value;
-  }
-  public resetEnd() {
-    this._end = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endInput() {
-    return this._end;
-  }
-
-  // start - computed: false, optional: true, required: false
-  private _start?: string; 
-  public get start() {
-    return this.getStringAttribute('start');
-  }
-  public set start(value: string) {
-    this._start = value;
-  }
-  public resetStart() {
-    this._start = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startInput() {
-    return this._start;
-  }
-
-  // date_range - computed: false, optional: true, required: false
-  private _dateRange = new SecurityhubAutomationRuleCriteriaLastObservedAtDateRangeList(this, "date_range", false);
-  public get dateRange() {
-    return this._dateRange;
-  }
-  public putDateRange(value: SecurityhubAutomationRuleCriteriaLastObservedAtDateRange[] | cdktn.IResolvable) {
-    this._dateRange.internalValue = value;
-  }
-  public resetDateRange() {
-    this._dateRange.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateRangeInput() {
-    return this._dateRange.internalValue;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaLastObservedAtList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaLastObservedAt[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaLastObservedAtOutputReference {
-    return new SecurityhubAutomationRuleCriteriaLastObservedAtOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaCreatedAtToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaNoteText {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaNoteTextToTerraform(struct?: SecurityhubAutomationRuleCriteriaNoteText | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaNoteTextToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaNoteText | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaNoteTextOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaNoteText | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaNoteText | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaNoteTextList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaNoteText[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaNoteTextOutputReference {
-    return new SecurityhubAutomationRuleCriteriaNoteTextOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaNoteUpdatedAtDateRange {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#unit SecurityhubAutomationRule#unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#unit SecurityhubAutomationRule#unit}
   */
   readonly unit: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: number;
 }
 
 export function securityhubAutomationRuleCriteriaNoteUpdatedAtDateRangeToTerraform(struct?: SecurityhubAutomationRuleCriteriaNoteUpdatedAtDateRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    unit: cdktn.stringToTerraform(struct!.unit),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaCreatedAtDateRangeToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaNoteUpdatedAtDateRangeToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaNoteUpdatedAtDateRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    unit: {
-      value: cdktn.stringToHclTerraform(struct!.unit),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaNoteUpdatedAtDateRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaNoteUpdatedAtDateRange | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._unit !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.unit = this._unit;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaNoteUpdatedAtDateRange | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._unit = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._unit = value.unit;
-      this._value = value.value;
-    }
-  }
-
-  // unit - computed: false, optional: false, required: true
-  private _unit?: string; 
-  public get unit() {
-    return this.getStringAttribute('unit');
-  }
-  public set unit(value: string) {
-    this._unit = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get unitInput() {
-    return this._unit;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaNoteUpdatedAtDateRangeList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaNoteUpdatedAtDateRange[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaNoteUpdatedAtDateRangeOutputReference {
-    return new SecurityhubAutomationRuleCriteriaNoteUpdatedAtDateRangeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaCreatedAtDateRangeToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaNoteUpdatedAt {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#end SecurityhubAutomationRule#end}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#end SecurityhubAutomationRule#end}
   */
   readonly end?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#start SecurityhubAutomationRule#start}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#start SecurityhubAutomationRule#start}
   */
   readonly start?: string;
   /**
   * date_range block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#date_range SecurityhubAutomationRule#date_range}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#date_range SecurityhubAutomationRule#date_range}
   */
   readonly dateRange?: SecurityhubAutomationRuleCriteriaNoteUpdatedAtDateRange[] | cdktn.IResolvable;
 }
 
 export function securityhubAutomationRuleCriteriaNoteUpdatedAtToTerraform(struct?: SecurityhubAutomationRuleCriteriaNoteUpdatedAt | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end: cdktn.stringToTerraform(struct!.end),
-    start: cdktn.stringToTerraform(struct!.start),
-    date_range: cdktn.listMapper(securityhubAutomationRuleCriteriaNoteUpdatedAtDateRangeToTerraform, true)(struct!.dateRange),
-  }
+  return securityhubAutomationRuleCriteriaCreatedAtToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaNoteUpdatedAtToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaNoteUpdatedAt | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end: {
-      value: cdktn.stringToHclTerraform(struct!.end),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    start: {
-      value: cdktn.stringToHclTerraform(struct!.start),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    date_range: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaNoteUpdatedAtDateRangeToHclTerraform, true)(struct!.dateRange),
-      isBlock: true,
-      type: "list",
-      storageClassType: "SecurityhubAutomationRuleCriteriaNoteUpdatedAtDateRangeList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaNoteUpdatedAtOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaNoteUpdatedAt | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._end !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.end = this._end;
-    }
-    if (this._start !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.start = this._start;
-    }
-    if (this._dateRange?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateRange = this._dateRange?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaNoteUpdatedAt | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._end = undefined;
-      this._start = undefined;
-      this._dateRange.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._end = value.end;
-      this._start = value.start;
-      this._dateRange.internalValue = value.dateRange;
-    }
-  }
-
-  // end - computed: false, optional: true, required: false
-  private _end?: string; 
-  public get end() {
-    return this.getStringAttribute('end');
-  }
-  public set end(value: string) {
-    this._end = value;
-  }
-  public resetEnd() {
-    this._end = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endInput() {
-    return this._end;
-  }
-
-  // start - computed: false, optional: true, required: false
-  private _start?: string; 
-  public get start() {
-    return this.getStringAttribute('start');
-  }
-  public set start(value: string) {
-    this._start = value;
-  }
-  public resetStart() {
-    this._start = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startInput() {
-    return this._start;
-  }
-
-  // date_range - computed: false, optional: true, required: false
-  private _dateRange = new SecurityhubAutomationRuleCriteriaNoteUpdatedAtDateRangeList(this, "date_range", false);
-  public get dateRange() {
-    return this._dateRange;
-  }
-  public putDateRange(value: SecurityhubAutomationRuleCriteriaNoteUpdatedAtDateRange[] | cdktn.IResolvable) {
-    this._dateRange.internalValue = value;
-  }
-  public resetDateRange() {
-    this._dateRange.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateRangeInput() {
-    return this._dateRange.internalValue;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaNoteUpdatedAtList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaNoteUpdatedAt[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaNoteUpdatedAtOutputReference {
-    return new SecurityhubAutomationRuleCriteriaNoteUpdatedAtOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaCreatedAtToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaNoteUpdatedBy {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaNoteUpdatedByToTerraform(struct?: SecurityhubAutomationRuleCriteriaNoteUpdatedBy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaNoteUpdatedByToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaNoteUpdatedBy | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaNoteUpdatedByOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaNoteUpdatedBy | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaNoteUpdatedBy | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaNoteUpdatedByList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaNoteUpdatedBy[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaNoteUpdatedByOutputReference {
-    return new SecurityhubAutomationRuleCriteriaNoteUpdatedByOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaProductArn {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaProductArnToTerraform(struct?: SecurityhubAutomationRuleCriteriaProductArn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaProductArnToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaProductArn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaProductArnOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaProductArn | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaProductArn | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaProductArnList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaProductArn[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaProductArnOutputReference {
-    return new SecurityhubAutomationRuleCriteriaProductArnOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaProductName {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaProductNameToTerraform(struct?: SecurityhubAutomationRuleCriteriaProductName | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaProductNameToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaProductName | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaProductNameOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaProductName | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaProductName | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaProductNameList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaProductName[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaProductNameOutputReference {
-    return new SecurityhubAutomationRuleCriteriaProductNameOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaRecordState {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaRecordStateToTerraform(struct?: SecurityhubAutomationRuleCriteriaRecordState | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaRecordStateToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaRecordState | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaRecordStateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaRecordState | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaRecordState | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaRecordStateList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaRecordState[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaRecordStateOutputReference {
-    return new SecurityhubAutomationRuleCriteriaRecordStateOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaRelatedFindingsId {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaRelatedFindingsIdToTerraform(struct?: SecurityhubAutomationRuleCriteriaRelatedFindingsId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaRelatedFindingsIdToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaRelatedFindingsId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaRelatedFindingsIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaRelatedFindingsId | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaRelatedFindingsId | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaRelatedFindingsIdList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaRelatedFindingsId[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaRelatedFindingsIdOutputReference {
-    return new SecurityhubAutomationRuleCriteriaRelatedFindingsIdOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaRelatedFindingsProductArn {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaRelatedFindingsProductArnToTerraform(struct?: SecurityhubAutomationRuleCriteriaRelatedFindingsProductArn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaRelatedFindingsProductArnToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaRelatedFindingsProductArn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaRelatedFindingsProductArnOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaRelatedFindingsProductArn | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaRelatedFindingsProductArn | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaRelatedFindingsProductArnList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaRelatedFindingsProductArn[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaRelatedFindingsProductArnOutputReference {
-    return new SecurityhubAutomationRuleCriteriaRelatedFindingsProductArnOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaResourceApplicationArn {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaResourceApplicationArnToTerraform(struct?: SecurityhubAutomationRuleCriteriaResourceApplicationArn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaResourceApplicationArnToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaResourceApplicationArn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaResourceApplicationArnOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaResourceApplicationArn | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaResourceApplicationArn | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaResourceApplicationArnList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaResourceApplicationArn[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaResourceApplicationArnOutputReference {
-    return new SecurityhubAutomationRuleCriteriaResourceApplicationArnOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaResourceApplicationName {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaResourceApplicationNameToTerraform(struct?: SecurityhubAutomationRuleCriteriaResourceApplicationName | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaResourceApplicationNameToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaResourceApplicationName | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaResourceApplicationNameOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaResourceApplicationName | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaResourceApplicationName | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaResourceApplicationNameList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaResourceApplicationName[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaResourceApplicationNameOutputReference {
-    return new SecurityhubAutomationRuleCriteriaResourceApplicationNameOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaResourceDetailsOther {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#key SecurityhubAutomationRule#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#key SecurityhubAutomationRule#key}
   */
   readonly key: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaResourceDetailsOtherToTerraform(struct?: SecurityhubAutomationRuleCriteriaResourceDetailsOther | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaResourceTagsToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaResourceDetailsOtherToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaResourceDetailsOther | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaResourceDetailsOtherOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaResourceDetailsOther | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaResourceDetailsOther | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // key - computed: false, optional: false, required: true
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaResourceDetailsOtherList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaResourceDetailsOther[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaResourceDetailsOtherOutputReference {
-    return new SecurityhubAutomationRuleCriteriaResourceDetailsOtherOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaResourceTagsToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaResourceId {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaResourceIdToTerraform(struct?: SecurityhubAutomationRuleCriteriaResourceId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaResourceIdToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaResourceId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaResourceIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaResourceId | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaResourceId | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaResourceIdList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaResourceId[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaResourceIdOutputReference {
-    return new SecurityhubAutomationRuleCriteriaResourceIdOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaResourcePartition {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaResourcePartitionToTerraform(struct?: SecurityhubAutomationRuleCriteriaResourcePartition | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaResourcePartitionToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaResourcePartition | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaResourcePartitionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaResourcePartition | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaResourcePartition | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaResourcePartitionList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaResourcePartition[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaResourcePartitionOutputReference {
-    return new SecurityhubAutomationRuleCriteriaResourcePartitionOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaResourceRegion {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaResourceRegionToTerraform(struct?: SecurityhubAutomationRuleCriteriaResourceRegion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaResourceRegionToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaResourceRegion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaResourceRegionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaResourceRegion | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaResourceRegion | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaResourceRegionList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaResourceRegion[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaResourceRegionOutputReference {
-    return new SecurityhubAutomationRuleCriteriaResourceRegionOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaResourceTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#key SecurityhubAutomationRule#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#key SecurityhubAutomationRule#key}
   */
   readonly key: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
@@ -6303,1582 +2579,271 @@ export class SecurityhubAutomationRuleCriteriaResourceTagsList extends cdktn.Com
 }
 export interface SecurityhubAutomationRuleCriteriaResourceType {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaResourceTypeToTerraform(struct?: SecurityhubAutomationRuleCriteriaResourceType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaResourceTypeToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaResourceType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaResourceTypeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaResourceType | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaResourceType | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaResourceTypeList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaResourceType[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaResourceTypeOutputReference {
-    return new SecurityhubAutomationRuleCriteriaResourceTypeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaSeverityLabel {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaSeverityLabelToTerraform(struct?: SecurityhubAutomationRuleCriteriaSeverityLabel | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaSeverityLabelToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaSeverityLabel | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaSeverityLabelOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaSeverityLabel | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaSeverityLabel | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaSeverityLabelList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaSeverityLabel[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaSeverityLabelOutputReference {
-    return new SecurityhubAutomationRuleCriteriaSeverityLabelOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaSourceUrl {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaSourceUrlToTerraform(struct?: SecurityhubAutomationRuleCriteriaSourceUrl | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaSourceUrlToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaSourceUrl | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaSourceUrlOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaSourceUrl | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaSourceUrl | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaSourceUrlList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaSourceUrl[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaSourceUrlOutputReference {
-    return new SecurityhubAutomationRuleCriteriaSourceUrlOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaTitle {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaTitleToTerraform(struct?: SecurityhubAutomationRuleCriteriaTitle | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaTitleToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaTitle | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaTitleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaTitle | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaTitle | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaTitleList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaTitle[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaTitleOutputReference {
-    return new SecurityhubAutomationRuleCriteriaTitleOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaType {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaTypeToTerraform(struct?: SecurityhubAutomationRuleCriteriaType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaTypeToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaTypeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaType | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaType | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaTypeList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaType[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaTypeOutputReference {
-    return new SecurityhubAutomationRuleCriteriaTypeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaUpdatedAtDateRange {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#unit SecurityhubAutomationRule#unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#unit SecurityhubAutomationRule#unit}
   */
   readonly unit: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: number;
 }
 
 export function securityhubAutomationRuleCriteriaUpdatedAtDateRangeToTerraform(struct?: SecurityhubAutomationRuleCriteriaUpdatedAtDateRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    unit: cdktn.stringToTerraform(struct!.unit),
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaCreatedAtDateRangeToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaUpdatedAtDateRangeToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaUpdatedAtDateRange | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    unit: {
-      value: cdktn.stringToHclTerraform(struct!.unit),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaUpdatedAtDateRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaUpdatedAtDateRange | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._unit !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.unit = this._unit;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaUpdatedAtDateRange | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._unit = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._unit = value.unit;
-      this._value = value.value;
-    }
-  }
-
-  // unit - computed: false, optional: false, required: true
-  private _unit?: string; 
-  public get unit() {
-    return this.getStringAttribute('unit');
-  }
-  public set unit(value: string) {
-    this._unit = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get unitInput() {
-    return this._unit;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaUpdatedAtDateRangeList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaUpdatedAtDateRange[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaUpdatedAtDateRangeOutputReference {
-    return new SecurityhubAutomationRuleCriteriaUpdatedAtDateRangeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaCreatedAtDateRangeToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaUpdatedAt {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#end SecurityhubAutomationRule#end}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#end SecurityhubAutomationRule#end}
   */
   readonly end?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#start SecurityhubAutomationRule#start}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#start SecurityhubAutomationRule#start}
   */
   readonly start?: string;
   /**
   * date_range block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#date_range SecurityhubAutomationRule#date_range}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#date_range SecurityhubAutomationRule#date_range}
   */
   readonly dateRange?: SecurityhubAutomationRuleCriteriaUpdatedAtDateRange[] | cdktn.IResolvable;
 }
 
 export function securityhubAutomationRuleCriteriaUpdatedAtToTerraform(struct?: SecurityhubAutomationRuleCriteriaUpdatedAt | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end: cdktn.stringToTerraform(struct!.end),
-    start: cdktn.stringToTerraform(struct!.start),
-    date_range: cdktn.listMapper(securityhubAutomationRuleCriteriaUpdatedAtDateRangeToTerraform, true)(struct!.dateRange),
-  }
+  return securityhubAutomationRuleCriteriaCreatedAtToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaUpdatedAtToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaUpdatedAt | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end: {
-      value: cdktn.stringToHclTerraform(struct!.end),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    start: {
-      value: cdktn.stringToHclTerraform(struct!.start),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    date_range: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaUpdatedAtDateRangeToHclTerraform, true)(struct!.dateRange),
-      isBlock: true,
-      type: "list",
-      storageClassType: "SecurityhubAutomationRuleCriteriaUpdatedAtDateRangeList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaUpdatedAtOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaUpdatedAt | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._end !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.end = this._end;
-    }
-    if (this._start !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.start = this._start;
-    }
-    if (this._dateRange?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dateRange = this._dateRange?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaUpdatedAt | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._end = undefined;
-      this._start = undefined;
-      this._dateRange.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._end = value.end;
-      this._start = value.start;
-      this._dateRange.internalValue = value.dateRange;
-    }
-  }
-
-  // end - computed: false, optional: true, required: false
-  private _end?: string; 
-  public get end() {
-    return this.getStringAttribute('end');
-  }
-  public set end(value: string) {
-    this._end = value;
-  }
-  public resetEnd() {
-    this._end = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endInput() {
-    return this._end;
-  }
-
-  // start - computed: false, optional: true, required: false
-  private _start?: string; 
-  public get start() {
-    return this.getStringAttribute('start');
-  }
-  public set start(value: string) {
-    this._start = value;
-  }
-  public resetStart() {
-    this._start = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startInput() {
-    return this._start;
-  }
-
-  // date_range - computed: false, optional: true, required: false
-  private _dateRange = new SecurityhubAutomationRuleCriteriaUpdatedAtDateRangeList(this, "date_range", false);
-  public get dateRange() {
-    return this._dateRange;
-  }
-  public putDateRange(value: SecurityhubAutomationRuleCriteriaUpdatedAtDateRange[] | cdktn.IResolvable) {
-    this._dateRange.internalValue = value;
-  }
-  public resetDateRange() {
-    this._dateRange.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dateRangeInput() {
-    return this._dateRange.internalValue;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaUpdatedAtList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaUpdatedAt[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaUpdatedAtOutputReference {
-    return new SecurityhubAutomationRuleCriteriaUpdatedAtOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaCreatedAtToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaUserDefinedFields {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#key SecurityhubAutomationRule#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#key SecurityhubAutomationRule#key}
   */
   readonly key: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaUserDefinedFieldsToTerraform(struct?: SecurityhubAutomationRuleCriteriaUserDefinedFields | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaResourceTagsToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaUserDefinedFieldsToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaUserDefinedFields | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaUserDefinedFieldsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaUserDefinedFields | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaUserDefinedFields | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // key - computed: false, optional: false, required: true
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaUserDefinedFieldsList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaUserDefinedFields[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaUserDefinedFieldsOutputReference {
-    return new SecurityhubAutomationRuleCriteriaUserDefinedFieldsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaResourceTagsToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaVerificationState {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaVerificationStateToTerraform(struct?: SecurityhubAutomationRuleCriteriaVerificationState | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaVerificationStateToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaVerificationState | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaVerificationStateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaVerificationState | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaVerificationState | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaVerificationStateList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaVerificationState[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaVerificationStateOutputReference {
-    return new SecurityhubAutomationRuleCriteriaVerificationStateOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteriaWorkflowStatus {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#comparison SecurityhubAutomationRule#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#value SecurityhubAutomationRule#value}
   */
   readonly value: string;
 }
 
 export function securityhubAutomationRuleCriteriaWorkflowStatusToTerraform(struct?: SecurityhubAutomationRuleCriteriaWorkflowStatus | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return securityhubAutomationRuleCriteriaIdToTerraform(struct);
 }
-
 
 export function securityhubAutomationRuleCriteriaWorkflowStatusToHclTerraform(struct?: SecurityhubAutomationRuleCriteriaWorkflowStatus | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SecurityhubAutomationRuleCriteriaWorkflowStatusOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SecurityhubAutomationRuleCriteriaWorkflowStatus | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SecurityhubAutomationRuleCriteriaWorkflowStatus | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class SecurityhubAutomationRuleCriteriaWorkflowStatusList extends cdktn.ComplexList {
-  public internalValue? : SecurityhubAutomationRuleCriteriaWorkflowStatus[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SecurityhubAutomationRuleCriteriaWorkflowStatusOutputReference {
-    return new SecurityhubAutomationRuleCriteriaWorkflowStatusOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return securityhubAutomationRuleCriteriaIdToHclTerraform(struct);
 }
 export interface SecurityhubAutomationRuleCriteria {
   /**
   * aws_account_id block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#aws_account_id SecurityhubAutomationRule#aws_account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#aws_account_id SecurityhubAutomationRule#aws_account_id}
   */
   readonly awsAccountId?: SecurityhubAutomationRuleCriteriaAwsAccountId[] | cdktn.IResolvable;
   /**
   * aws_account_name block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#aws_account_name SecurityhubAutomationRule#aws_account_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#aws_account_name SecurityhubAutomationRule#aws_account_name}
   */
   readonly awsAccountName?: SecurityhubAutomationRuleCriteriaAwsAccountName[] | cdktn.IResolvable;
   /**
   * company_name block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#company_name SecurityhubAutomationRule#company_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#company_name SecurityhubAutomationRule#company_name}
   */
   readonly companyName?: SecurityhubAutomationRuleCriteriaCompanyName[] | cdktn.IResolvable;
   /**
   * compliance_associated_standards_id block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#compliance_associated_standards_id SecurityhubAutomationRule#compliance_associated_standards_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#compliance_associated_standards_id SecurityhubAutomationRule#compliance_associated_standards_id}
   */
   readonly complianceAssociatedStandardsId?: SecurityhubAutomationRuleCriteriaComplianceAssociatedStandardsId[] | cdktn.IResolvable;
   /**
   * compliance_security_control_id block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#compliance_security_control_id SecurityhubAutomationRule#compliance_security_control_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#compliance_security_control_id SecurityhubAutomationRule#compliance_security_control_id}
   */
   readonly complianceSecurityControlId?: SecurityhubAutomationRuleCriteriaComplianceSecurityControlId[] | cdktn.IResolvable;
   /**
   * compliance_status block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#compliance_status SecurityhubAutomationRule#compliance_status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#compliance_status SecurityhubAutomationRule#compliance_status}
   */
   readonly complianceStatus?: SecurityhubAutomationRuleCriteriaComplianceStatus[] | cdktn.IResolvable;
   /**
   * confidence block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#confidence SecurityhubAutomationRule#confidence}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#confidence SecurityhubAutomationRule#confidence}
   */
   readonly confidence?: SecurityhubAutomationRuleCriteriaConfidence[] | cdktn.IResolvable;
   /**
   * created_at block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#created_at SecurityhubAutomationRule#created_at}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#created_at SecurityhubAutomationRule#created_at}
   */
   readonly createdAt?: SecurityhubAutomationRuleCriteriaCreatedAt[] | cdktn.IResolvable;
   /**
   * criticality block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#criticality SecurityhubAutomationRule#criticality}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#criticality SecurityhubAutomationRule#criticality}
   */
   readonly criticality?: SecurityhubAutomationRuleCriteriaCriticality[] | cdktn.IResolvable;
   /**
   * description block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#description SecurityhubAutomationRule#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#description SecurityhubAutomationRule#description}
   */
   readonly description?: SecurityhubAutomationRuleCriteriaDescription[] | cdktn.IResolvable;
   /**
   * first_observed_at block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#first_observed_at SecurityhubAutomationRule#first_observed_at}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#first_observed_at SecurityhubAutomationRule#first_observed_at}
   */
   readonly firstObservedAt?: SecurityhubAutomationRuleCriteriaFirstObservedAt[] | cdktn.IResolvable;
   /**
   * generator_id block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#generator_id SecurityhubAutomationRule#generator_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#generator_id SecurityhubAutomationRule#generator_id}
   */
   readonly generatorId?: SecurityhubAutomationRuleCriteriaGeneratorId[] | cdktn.IResolvable;
   /**
   * id block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#id SecurityhubAutomationRule#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#id SecurityhubAutomationRule#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -7887,151 +2852,151 @@ export interface SecurityhubAutomationRuleCriteria {
   /**
   * last_observed_at block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#last_observed_at SecurityhubAutomationRule#last_observed_at}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#last_observed_at SecurityhubAutomationRule#last_observed_at}
   */
   readonly lastObservedAt?: SecurityhubAutomationRuleCriteriaLastObservedAt[] | cdktn.IResolvable;
   /**
   * note_text block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#note_text SecurityhubAutomationRule#note_text}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#note_text SecurityhubAutomationRule#note_text}
   */
   readonly noteText?: SecurityhubAutomationRuleCriteriaNoteText[] | cdktn.IResolvable;
   /**
   * note_updated_at block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#note_updated_at SecurityhubAutomationRule#note_updated_at}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#note_updated_at SecurityhubAutomationRule#note_updated_at}
   */
   readonly noteUpdatedAt?: SecurityhubAutomationRuleCriteriaNoteUpdatedAt[] | cdktn.IResolvable;
   /**
   * note_updated_by block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#note_updated_by SecurityhubAutomationRule#note_updated_by}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#note_updated_by SecurityhubAutomationRule#note_updated_by}
   */
   readonly noteUpdatedBy?: SecurityhubAutomationRuleCriteriaNoteUpdatedBy[] | cdktn.IResolvable;
   /**
   * product_arn block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#product_arn SecurityhubAutomationRule#product_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#product_arn SecurityhubAutomationRule#product_arn}
   */
   readonly productArn?: SecurityhubAutomationRuleCriteriaProductArn[] | cdktn.IResolvable;
   /**
   * product_name block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#product_name SecurityhubAutomationRule#product_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#product_name SecurityhubAutomationRule#product_name}
   */
   readonly productName?: SecurityhubAutomationRuleCriteriaProductName[] | cdktn.IResolvable;
   /**
   * record_state block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#record_state SecurityhubAutomationRule#record_state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#record_state SecurityhubAutomationRule#record_state}
   */
   readonly recordState?: SecurityhubAutomationRuleCriteriaRecordState[] | cdktn.IResolvable;
   /**
   * related_findings_id block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#related_findings_id SecurityhubAutomationRule#related_findings_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#related_findings_id SecurityhubAutomationRule#related_findings_id}
   */
   readonly relatedFindingsId?: SecurityhubAutomationRuleCriteriaRelatedFindingsId[] | cdktn.IResolvable;
   /**
   * related_findings_product_arn block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#related_findings_product_arn SecurityhubAutomationRule#related_findings_product_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#related_findings_product_arn SecurityhubAutomationRule#related_findings_product_arn}
   */
   readonly relatedFindingsProductArn?: SecurityhubAutomationRuleCriteriaRelatedFindingsProductArn[] | cdktn.IResolvable;
   /**
   * resource_application_arn block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#resource_application_arn SecurityhubAutomationRule#resource_application_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#resource_application_arn SecurityhubAutomationRule#resource_application_arn}
   */
   readonly resourceApplicationArn?: SecurityhubAutomationRuleCriteriaResourceApplicationArn[] | cdktn.IResolvable;
   /**
   * resource_application_name block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#resource_application_name SecurityhubAutomationRule#resource_application_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#resource_application_name SecurityhubAutomationRule#resource_application_name}
   */
   readonly resourceApplicationName?: SecurityhubAutomationRuleCriteriaResourceApplicationName[] | cdktn.IResolvable;
   /**
   * resource_details_other block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#resource_details_other SecurityhubAutomationRule#resource_details_other}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#resource_details_other SecurityhubAutomationRule#resource_details_other}
   */
   readonly resourceDetailsOther?: SecurityhubAutomationRuleCriteriaResourceDetailsOther[] | cdktn.IResolvable;
   /**
   * resource_id block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#resource_id SecurityhubAutomationRule#resource_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#resource_id SecurityhubAutomationRule#resource_id}
   */
   readonly resourceId?: SecurityhubAutomationRuleCriteriaResourceId[] | cdktn.IResolvable;
   /**
   * resource_partition block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#resource_partition SecurityhubAutomationRule#resource_partition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#resource_partition SecurityhubAutomationRule#resource_partition}
   */
   readonly resourcePartition?: SecurityhubAutomationRuleCriteriaResourcePartition[] | cdktn.IResolvable;
   /**
   * resource_region block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#resource_region SecurityhubAutomationRule#resource_region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#resource_region SecurityhubAutomationRule#resource_region}
   */
   readonly resourceRegion?: SecurityhubAutomationRuleCriteriaResourceRegion[] | cdktn.IResolvable;
   /**
   * resource_tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#resource_tags SecurityhubAutomationRule#resource_tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#resource_tags SecurityhubAutomationRule#resource_tags}
   */
   readonly resourceTags?: SecurityhubAutomationRuleCriteriaResourceTags[] | cdktn.IResolvable;
   /**
   * resource_type block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#resource_type SecurityhubAutomationRule#resource_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#resource_type SecurityhubAutomationRule#resource_type}
   */
   readonly resourceType?: SecurityhubAutomationRuleCriteriaResourceType[] | cdktn.IResolvable;
   /**
   * severity_label block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#severity_label SecurityhubAutomationRule#severity_label}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#severity_label SecurityhubAutomationRule#severity_label}
   */
   readonly severityLabel?: SecurityhubAutomationRuleCriteriaSeverityLabel[] | cdktn.IResolvable;
   /**
   * source_url block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#source_url SecurityhubAutomationRule#source_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#source_url SecurityhubAutomationRule#source_url}
   */
   readonly sourceUrl?: SecurityhubAutomationRuleCriteriaSourceUrl[] | cdktn.IResolvable;
   /**
   * title block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#title SecurityhubAutomationRule#title}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#title SecurityhubAutomationRule#title}
   */
   readonly title?: SecurityhubAutomationRuleCriteriaTitle[] | cdktn.IResolvable;
   /**
   * type block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#type SecurityhubAutomationRule#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#type SecurityhubAutomationRule#type}
   */
   readonly type?: SecurityhubAutomationRuleCriteriaType[] | cdktn.IResolvable;
   /**
   * updated_at block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#updated_at SecurityhubAutomationRule#updated_at}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#updated_at SecurityhubAutomationRule#updated_at}
   */
   readonly updatedAt?: SecurityhubAutomationRuleCriteriaUpdatedAt[] | cdktn.IResolvable;
   /**
   * user_defined_fields block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#user_defined_fields SecurityhubAutomationRule#user_defined_fields}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#user_defined_fields SecurityhubAutomationRule#user_defined_fields}
   */
   readonly userDefinedFields?: SecurityhubAutomationRuleCriteriaUserDefinedFields[] | cdktn.IResolvable;
   /**
   * verification_state block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#verification_state SecurityhubAutomationRule#verification_state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#verification_state SecurityhubAutomationRule#verification_state}
   */
   readonly verificationState?: SecurityhubAutomationRuleCriteriaVerificationState[] | cdktn.IResolvable;
   /**
   * workflow_status block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#workflow_status SecurityhubAutomationRule#workflow_status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#workflow_status SecurityhubAutomationRule#workflow_status}
   */
   readonly workflowStatus?: SecurityhubAutomationRuleCriteriaWorkflowStatus[] | cdktn.IResolvable;
 }
@@ -8042,44 +3007,44 @@ export function securityhubAutomationRuleCriteriaToTerraform(struct?: Securityhu
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    aws_account_id: cdktn.listMapper(securityhubAutomationRuleCriteriaAwsAccountIdToTerraform, true)(struct!.awsAccountId),
-    aws_account_name: cdktn.listMapper(securityhubAutomationRuleCriteriaAwsAccountNameToTerraform, true)(struct!.awsAccountName),
-    company_name: cdktn.listMapper(securityhubAutomationRuleCriteriaCompanyNameToTerraform, true)(struct!.companyName),
-    compliance_associated_standards_id: cdktn.listMapper(securityhubAutomationRuleCriteriaComplianceAssociatedStandardsIdToTerraform, true)(struct!.complianceAssociatedStandardsId),
-    compliance_security_control_id: cdktn.listMapper(securityhubAutomationRuleCriteriaComplianceSecurityControlIdToTerraform, true)(struct!.complianceSecurityControlId),
-    compliance_status: cdktn.listMapper(securityhubAutomationRuleCriteriaComplianceStatusToTerraform, true)(struct!.complianceStatus),
+    aws_account_id: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.awsAccountId),
+    aws_account_name: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.awsAccountName),
+    company_name: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.companyName),
+    compliance_associated_standards_id: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.complianceAssociatedStandardsId),
+    compliance_security_control_id: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.complianceSecurityControlId),
+    compliance_status: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.complianceStatus),
     confidence: cdktn.listMapper(securityhubAutomationRuleCriteriaConfidenceToTerraform, true)(struct!.confidence),
     created_at: cdktn.listMapper(securityhubAutomationRuleCriteriaCreatedAtToTerraform, true)(struct!.createdAt),
-    criticality: cdktn.listMapper(securityhubAutomationRuleCriteriaCriticalityToTerraform, true)(struct!.criticality),
-    description: cdktn.listMapper(securityhubAutomationRuleCriteriaDescriptionToTerraform, true)(struct!.description),
-    first_observed_at: cdktn.listMapper(securityhubAutomationRuleCriteriaFirstObservedAtToTerraform, true)(struct!.firstObservedAt),
-    generator_id: cdktn.listMapper(securityhubAutomationRuleCriteriaGeneratorIdToTerraform, true)(struct!.generatorId),
+    criticality: cdktn.listMapper(securityhubAutomationRuleCriteriaConfidenceToTerraform, true)(struct!.criticality),
+    description: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.description),
+    first_observed_at: cdktn.listMapper(securityhubAutomationRuleCriteriaCreatedAtToTerraform, true)(struct!.firstObservedAt),
+    generator_id: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.generatorId),
     id: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.id),
-    last_observed_at: cdktn.listMapper(securityhubAutomationRuleCriteriaLastObservedAtToTerraform, true)(struct!.lastObservedAt),
-    note_text: cdktn.listMapper(securityhubAutomationRuleCriteriaNoteTextToTerraform, true)(struct!.noteText),
-    note_updated_at: cdktn.listMapper(securityhubAutomationRuleCriteriaNoteUpdatedAtToTerraform, true)(struct!.noteUpdatedAt),
-    note_updated_by: cdktn.listMapper(securityhubAutomationRuleCriteriaNoteUpdatedByToTerraform, true)(struct!.noteUpdatedBy),
-    product_arn: cdktn.listMapper(securityhubAutomationRuleCriteriaProductArnToTerraform, true)(struct!.productArn),
-    product_name: cdktn.listMapper(securityhubAutomationRuleCriteriaProductNameToTerraform, true)(struct!.productName),
-    record_state: cdktn.listMapper(securityhubAutomationRuleCriteriaRecordStateToTerraform, true)(struct!.recordState),
-    related_findings_id: cdktn.listMapper(securityhubAutomationRuleCriteriaRelatedFindingsIdToTerraform, true)(struct!.relatedFindingsId),
-    related_findings_product_arn: cdktn.listMapper(securityhubAutomationRuleCriteriaRelatedFindingsProductArnToTerraform, true)(struct!.relatedFindingsProductArn),
-    resource_application_arn: cdktn.listMapper(securityhubAutomationRuleCriteriaResourceApplicationArnToTerraform, true)(struct!.resourceApplicationArn),
-    resource_application_name: cdktn.listMapper(securityhubAutomationRuleCriteriaResourceApplicationNameToTerraform, true)(struct!.resourceApplicationName),
-    resource_details_other: cdktn.listMapper(securityhubAutomationRuleCriteriaResourceDetailsOtherToTerraform, true)(struct!.resourceDetailsOther),
-    resource_id: cdktn.listMapper(securityhubAutomationRuleCriteriaResourceIdToTerraform, true)(struct!.resourceId),
-    resource_partition: cdktn.listMapper(securityhubAutomationRuleCriteriaResourcePartitionToTerraform, true)(struct!.resourcePartition),
-    resource_region: cdktn.listMapper(securityhubAutomationRuleCriteriaResourceRegionToTerraform, true)(struct!.resourceRegion),
+    last_observed_at: cdktn.listMapper(securityhubAutomationRuleCriteriaCreatedAtToTerraform, true)(struct!.lastObservedAt),
+    note_text: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.noteText),
+    note_updated_at: cdktn.listMapper(securityhubAutomationRuleCriteriaCreatedAtToTerraform, true)(struct!.noteUpdatedAt),
+    note_updated_by: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.noteUpdatedBy),
+    product_arn: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.productArn),
+    product_name: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.productName),
+    record_state: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.recordState),
+    related_findings_id: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.relatedFindingsId),
+    related_findings_product_arn: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.relatedFindingsProductArn),
+    resource_application_arn: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.resourceApplicationArn),
+    resource_application_name: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.resourceApplicationName),
+    resource_details_other: cdktn.listMapper(securityhubAutomationRuleCriteriaResourceTagsToTerraform, true)(struct!.resourceDetailsOther),
+    resource_id: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.resourceId),
+    resource_partition: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.resourcePartition),
+    resource_region: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.resourceRegion),
     resource_tags: cdktn.listMapper(securityhubAutomationRuleCriteriaResourceTagsToTerraform, true)(struct!.resourceTags),
-    resource_type: cdktn.listMapper(securityhubAutomationRuleCriteriaResourceTypeToTerraform, true)(struct!.resourceType),
-    severity_label: cdktn.listMapper(securityhubAutomationRuleCriteriaSeverityLabelToTerraform, true)(struct!.severityLabel),
-    source_url: cdktn.listMapper(securityhubAutomationRuleCriteriaSourceUrlToTerraform, true)(struct!.sourceUrl),
-    title: cdktn.listMapper(securityhubAutomationRuleCriteriaTitleToTerraform, true)(struct!.title),
-    type: cdktn.listMapper(securityhubAutomationRuleCriteriaTypeToTerraform, true)(struct!.type),
-    updated_at: cdktn.listMapper(securityhubAutomationRuleCriteriaUpdatedAtToTerraform, true)(struct!.updatedAt),
-    user_defined_fields: cdktn.listMapper(securityhubAutomationRuleCriteriaUserDefinedFieldsToTerraform, true)(struct!.userDefinedFields),
-    verification_state: cdktn.listMapper(securityhubAutomationRuleCriteriaVerificationStateToTerraform, true)(struct!.verificationState),
-    workflow_status: cdktn.listMapper(securityhubAutomationRuleCriteriaWorkflowStatusToTerraform, true)(struct!.workflowStatus),
+    resource_type: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.resourceType),
+    severity_label: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.severityLabel),
+    source_url: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.sourceUrl),
+    title: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.title),
+    type: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.type),
+    updated_at: cdktn.listMapper(securityhubAutomationRuleCriteriaCreatedAtToTerraform, true)(struct!.updatedAt),
+    user_defined_fields: cdktn.listMapper(securityhubAutomationRuleCriteriaResourceTagsToTerraform, true)(struct!.userDefinedFields),
+    verification_state: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.verificationState),
+    workflow_status: cdktn.listMapper(securityhubAutomationRuleCriteriaIdToTerraform, true)(struct!.workflowStatus),
   }
 }
 
@@ -8091,40 +3056,40 @@ export function securityhubAutomationRuleCriteriaToHclTerraform(struct?: Securit
   }
   const attrs = {
     aws_account_id: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaAwsAccountIdToHclTerraform, true)(struct!.awsAccountId),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.awsAccountId),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaAwsAccountIdList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     aws_account_name: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaAwsAccountNameToHclTerraform, true)(struct!.awsAccountName),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.awsAccountName),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaAwsAccountNameList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     company_name: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaCompanyNameToHclTerraform, true)(struct!.companyName),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.companyName),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaCompanyNameList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     compliance_associated_standards_id: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaComplianceAssociatedStandardsIdToHclTerraform, true)(struct!.complianceAssociatedStandardsId),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.complianceAssociatedStandardsId),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaComplianceAssociatedStandardsIdList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     compliance_security_control_id: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaComplianceSecurityControlIdToHclTerraform, true)(struct!.complianceSecurityControlId),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.complianceSecurityControlId),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaComplianceSecurityControlIdList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     compliance_status: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaComplianceStatusToHclTerraform, true)(struct!.complianceStatus),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.complianceStatus),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaComplianceStatusList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     confidence: {
       value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaConfidenceToHclTerraform, true)(struct!.confidence),
@@ -8139,28 +3104,28 @@ export function securityhubAutomationRuleCriteriaToHclTerraform(struct?: Securit
       storageClassType: "SecurityhubAutomationRuleCriteriaCreatedAtList",
     },
     criticality: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaCriticalityToHclTerraform, true)(struct!.criticality),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaConfidenceToHclTerraform, true)(struct!.criticality),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaCriticalityList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaConfidenceList",
     },
     description: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaDescriptionToHclTerraform, true)(struct!.description),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.description),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaDescriptionList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     first_observed_at: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaFirstObservedAtToHclTerraform, true)(struct!.firstObservedAt),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaCreatedAtToHclTerraform, true)(struct!.firstObservedAt),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaFirstObservedAtList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaCreatedAtList",
     },
     generator_id: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaGeneratorIdToHclTerraform, true)(struct!.generatorId),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.generatorId),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaGeneratorIdList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     id: {
       value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.id),
@@ -8169,94 +3134,94 @@ export function securityhubAutomationRuleCriteriaToHclTerraform(struct?: Securit
       storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     last_observed_at: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaLastObservedAtToHclTerraform, true)(struct!.lastObservedAt),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaCreatedAtToHclTerraform, true)(struct!.lastObservedAt),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaLastObservedAtList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaCreatedAtList",
     },
     note_text: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaNoteTextToHclTerraform, true)(struct!.noteText),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.noteText),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaNoteTextList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     note_updated_at: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaNoteUpdatedAtToHclTerraform, true)(struct!.noteUpdatedAt),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaCreatedAtToHclTerraform, true)(struct!.noteUpdatedAt),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaNoteUpdatedAtList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaCreatedAtList",
     },
     note_updated_by: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaNoteUpdatedByToHclTerraform, true)(struct!.noteUpdatedBy),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.noteUpdatedBy),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaNoteUpdatedByList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     product_arn: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaProductArnToHclTerraform, true)(struct!.productArn),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.productArn),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaProductArnList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     product_name: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaProductNameToHclTerraform, true)(struct!.productName),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.productName),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaProductNameList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     record_state: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaRecordStateToHclTerraform, true)(struct!.recordState),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.recordState),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaRecordStateList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     related_findings_id: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaRelatedFindingsIdToHclTerraform, true)(struct!.relatedFindingsId),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.relatedFindingsId),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaRelatedFindingsIdList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     related_findings_product_arn: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaRelatedFindingsProductArnToHclTerraform, true)(struct!.relatedFindingsProductArn),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.relatedFindingsProductArn),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaRelatedFindingsProductArnList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     resource_application_arn: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaResourceApplicationArnToHclTerraform, true)(struct!.resourceApplicationArn),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.resourceApplicationArn),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaResourceApplicationArnList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     resource_application_name: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaResourceApplicationNameToHclTerraform, true)(struct!.resourceApplicationName),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.resourceApplicationName),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaResourceApplicationNameList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     resource_details_other: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaResourceDetailsOtherToHclTerraform, true)(struct!.resourceDetailsOther),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaResourceTagsToHclTerraform, true)(struct!.resourceDetailsOther),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaResourceDetailsOtherList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaResourceTagsList",
     },
     resource_id: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaResourceIdToHclTerraform, true)(struct!.resourceId),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.resourceId),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaResourceIdList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     resource_partition: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaResourcePartitionToHclTerraform, true)(struct!.resourcePartition),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.resourcePartition),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaResourcePartitionList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     resource_region: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaResourceRegionToHclTerraform, true)(struct!.resourceRegion),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.resourceRegion),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaResourceRegionList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     resource_tags: {
       value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaResourceTagsToHclTerraform, true)(struct!.resourceTags),
@@ -8265,58 +3230,58 @@ export function securityhubAutomationRuleCriteriaToHclTerraform(struct?: Securit
       storageClassType: "SecurityhubAutomationRuleCriteriaResourceTagsList",
     },
     resource_type: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaResourceTypeToHclTerraform, true)(struct!.resourceType),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.resourceType),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaResourceTypeList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     severity_label: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaSeverityLabelToHclTerraform, true)(struct!.severityLabel),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.severityLabel),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaSeverityLabelList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     source_url: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaSourceUrlToHclTerraform, true)(struct!.sourceUrl),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.sourceUrl),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaSourceUrlList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     title: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaTitleToHclTerraform, true)(struct!.title),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.title),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaTitleList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     type: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaTypeToHclTerraform, true)(struct!.type),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.type),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaTypeList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     updated_at: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaUpdatedAtToHclTerraform, true)(struct!.updatedAt),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaCreatedAtToHclTerraform, true)(struct!.updatedAt),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaUpdatedAtList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaCreatedAtList",
     },
     user_defined_fields: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaUserDefinedFieldsToHclTerraform, true)(struct!.userDefinedFields),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaResourceTagsToHclTerraform, true)(struct!.userDefinedFields),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaUserDefinedFieldsList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaResourceTagsList",
     },
     verification_state: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaVerificationStateToHclTerraform, true)(struct!.verificationState),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.verificationState),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaVerificationStateList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
     workflow_status: {
-      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaWorkflowStatusToHclTerraform, true)(struct!.workflowStatus),
+      value: cdktn.listMapperHcl(securityhubAutomationRuleCriteriaIdToHclTerraform, true)(struct!.workflowStatus),
       isBlock: true,
       type: "set",
-      storageClassType: "SecurityhubAutomationRuleCriteriaWorkflowStatusList",
+      storageClassType: "SecurityhubAutomationRuleCriteriaIdList",
     },
   };
 
@@ -8591,7 +3556,7 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
   }
 
   // aws_account_id - computed: false, optional: true, required: false
-  private _awsAccountId = new SecurityhubAutomationRuleCriteriaAwsAccountIdList(this, "aws_account_id", true);
+  private _awsAccountId = new SecurityhubAutomationRuleCriteriaIdList(this, "aws_account_id", true);
   public get awsAccountId() {
     return this._awsAccountId;
   }
@@ -8602,12 +3567,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._awsAccountId.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get awsAccountIdInput() {
+  public get awsAccountIdInput(): SecurityhubAutomationRuleCriteriaAwsAccountId[] | cdktn.IResolvable | undefined {
     return this._awsAccountId.internalValue;
   }
 
   // aws_account_name - computed: false, optional: true, required: false
-  private _awsAccountName = new SecurityhubAutomationRuleCriteriaAwsAccountNameList(this, "aws_account_name", true);
+  private _awsAccountName = new SecurityhubAutomationRuleCriteriaIdList(this, "aws_account_name", true);
   public get awsAccountName() {
     return this._awsAccountName;
   }
@@ -8618,12 +3583,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._awsAccountName.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get awsAccountNameInput() {
+  public get awsAccountNameInput(): SecurityhubAutomationRuleCriteriaAwsAccountName[] | cdktn.IResolvable | undefined {
     return this._awsAccountName.internalValue;
   }
 
   // company_name - computed: false, optional: true, required: false
-  private _companyName = new SecurityhubAutomationRuleCriteriaCompanyNameList(this, "company_name", true);
+  private _companyName = new SecurityhubAutomationRuleCriteriaIdList(this, "company_name", true);
   public get companyName() {
     return this._companyName;
   }
@@ -8634,12 +3599,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._companyName.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get companyNameInput() {
+  public get companyNameInput(): SecurityhubAutomationRuleCriteriaCompanyName[] | cdktn.IResolvable | undefined {
     return this._companyName.internalValue;
   }
 
   // compliance_associated_standards_id - computed: false, optional: true, required: false
-  private _complianceAssociatedStandardsId = new SecurityhubAutomationRuleCriteriaComplianceAssociatedStandardsIdList(this, "compliance_associated_standards_id", true);
+  private _complianceAssociatedStandardsId = new SecurityhubAutomationRuleCriteriaIdList(this, "compliance_associated_standards_id", true);
   public get complianceAssociatedStandardsId() {
     return this._complianceAssociatedStandardsId;
   }
@@ -8650,12 +3615,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._complianceAssociatedStandardsId.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get complianceAssociatedStandardsIdInput() {
+  public get complianceAssociatedStandardsIdInput(): SecurityhubAutomationRuleCriteriaComplianceAssociatedStandardsId[] | cdktn.IResolvable | undefined {
     return this._complianceAssociatedStandardsId.internalValue;
   }
 
   // compliance_security_control_id - computed: false, optional: true, required: false
-  private _complianceSecurityControlId = new SecurityhubAutomationRuleCriteriaComplianceSecurityControlIdList(this, "compliance_security_control_id", true);
+  private _complianceSecurityControlId = new SecurityhubAutomationRuleCriteriaIdList(this, "compliance_security_control_id", true);
   public get complianceSecurityControlId() {
     return this._complianceSecurityControlId;
   }
@@ -8666,12 +3631,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._complianceSecurityControlId.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get complianceSecurityControlIdInput() {
+  public get complianceSecurityControlIdInput(): SecurityhubAutomationRuleCriteriaComplianceSecurityControlId[] | cdktn.IResolvable | undefined {
     return this._complianceSecurityControlId.internalValue;
   }
 
   // compliance_status - computed: false, optional: true, required: false
-  private _complianceStatus = new SecurityhubAutomationRuleCriteriaComplianceStatusList(this, "compliance_status", true);
+  private _complianceStatus = new SecurityhubAutomationRuleCriteriaIdList(this, "compliance_status", true);
   public get complianceStatus() {
     return this._complianceStatus;
   }
@@ -8682,7 +3647,7 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._complianceStatus.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get complianceStatusInput() {
+  public get complianceStatusInput(): SecurityhubAutomationRuleCriteriaComplianceStatus[] | cdktn.IResolvable | undefined {
     return this._complianceStatus.internalValue;
   }
 
@@ -8719,7 +3684,7 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
   }
 
   // criticality - computed: false, optional: true, required: false
-  private _criticality = new SecurityhubAutomationRuleCriteriaCriticalityList(this, "criticality", true);
+  private _criticality = new SecurityhubAutomationRuleCriteriaConfidenceList(this, "criticality", true);
   public get criticality() {
     return this._criticality;
   }
@@ -8730,12 +3695,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._criticality.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get criticalityInput() {
+  public get criticalityInput(): SecurityhubAutomationRuleCriteriaCriticality[] | cdktn.IResolvable | undefined {
     return this._criticality.internalValue;
   }
 
   // description - computed: false, optional: true, required: false
-  private _description = new SecurityhubAutomationRuleCriteriaDescriptionList(this, "description", true);
+  private _description = new SecurityhubAutomationRuleCriteriaIdList(this, "description", true);
   public get description() {
     return this._description;
   }
@@ -8746,12 +3711,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._description.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
+  public get descriptionInput(): SecurityhubAutomationRuleCriteriaDescription[] | cdktn.IResolvable | undefined {
     return this._description.internalValue;
   }
 
   // first_observed_at - computed: false, optional: true, required: false
-  private _firstObservedAt = new SecurityhubAutomationRuleCriteriaFirstObservedAtList(this, "first_observed_at", true);
+  private _firstObservedAt = new SecurityhubAutomationRuleCriteriaCreatedAtList(this, "first_observed_at", true);
   public get firstObservedAt() {
     return this._firstObservedAt;
   }
@@ -8762,12 +3727,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._firstObservedAt.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get firstObservedAtInput() {
+  public get firstObservedAtInput(): SecurityhubAutomationRuleCriteriaFirstObservedAt[] | cdktn.IResolvable | undefined {
     return this._firstObservedAt.internalValue;
   }
 
   // generator_id - computed: false, optional: true, required: false
-  private _generatorId = new SecurityhubAutomationRuleCriteriaGeneratorIdList(this, "generator_id", true);
+  private _generatorId = new SecurityhubAutomationRuleCriteriaIdList(this, "generator_id", true);
   public get generatorId() {
     return this._generatorId;
   }
@@ -8778,7 +3743,7 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._generatorId.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get generatorIdInput() {
+  public get generatorIdInput(): SecurityhubAutomationRuleCriteriaGeneratorId[] | cdktn.IResolvable | undefined {
     return this._generatorId.internalValue;
   }
 
@@ -8799,7 +3764,7 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
   }
 
   // last_observed_at - computed: false, optional: true, required: false
-  private _lastObservedAt = new SecurityhubAutomationRuleCriteriaLastObservedAtList(this, "last_observed_at", true);
+  private _lastObservedAt = new SecurityhubAutomationRuleCriteriaCreatedAtList(this, "last_observed_at", true);
   public get lastObservedAt() {
     return this._lastObservedAt;
   }
@@ -8810,12 +3775,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._lastObservedAt.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get lastObservedAtInput() {
+  public get lastObservedAtInput(): SecurityhubAutomationRuleCriteriaLastObservedAt[] | cdktn.IResolvable | undefined {
     return this._lastObservedAt.internalValue;
   }
 
   // note_text - computed: false, optional: true, required: false
-  private _noteText = new SecurityhubAutomationRuleCriteriaNoteTextList(this, "note_text", true);
+  private _noteText = new SecurityhubAutomationRuleCriteriaIdList(this, "note_text", true);
   public get noteText() {
     return this._noteText;
   }
@@ -8826,12 +3791,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._noteText.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get noteTextInput() {
+  public get noteTextInput(): SecurityhubAutomationRuleCriteriaNoteText[] | cdktn.IResolvable | undefined {
     return this._noteText.internalValue;
   }
 
   // note_updated_at - computed: false, optional: true, required: false
-  private _noteUpdatedAt = new SecurityhubAutomationRuleCriteriaNoteUpdatedAtList(this, "note_updated_at", true);
+  private _noteUpdatedAt = new SecurityhubAutomationRuleCriteriaCreatedAtList(this, "note_updated_at", true);
   public get noteUpdatedAt() {
     return this._noteUpdatedAt;
   }
@@ -8842,12 +3807,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._noteUpdatedAt.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get noteUpdatedAtInput() {
+  public get noteUpdatedAtInput(): SecurityhubAutomationRuleCriteriaNoteUpdatedAt[] | cdktn.IResolvable | undefined {
     return this._noteUpdatedAt.internalValue;
   }
 
   // note_updated_by - computed: false, optional: true, required: false
-  private _noteUpdatedBy = new SecurityhubAutomationRuleCriteriaNoteUpdatedByList(this, "note_updated_by", true);
+  private _noteUpdatedBy = new SecurityhubAutomationRuleCriteriaIdList(this, "note_updated_by", true);
   public get noteUpdatedBy() {
     return this._noteUpdatedBy;
   }
@@ -8858,12 +3823,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._noteUpdatedBy.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get noteUpdatedByInput() {
+  public get noteUpdatedByInput(): SecurityhubAutomationRuleCriteriaNoteUpdatedBy[] | cdktn.IResolvable | undefined {
     return this._noteUpdatedBy.internalValue;
   }
 
   // product_arn - computed: false, optional: true, required: false
-  private _productArn = new SecurityhubAutomationRuleCriteriaProductArnList(this, "product_arn", true);
+  private _productArn = new SecurityhubAutomationRuleCriteriaIdList(this, "product_arn", true);
   public get productArn() {
     return this._productArn;
   }
@@ -8874,12 +3839,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._productArn.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get productArnInput() {
+  public get productArnInput(): SecurityhubAutomationRuleCriteriaProductArn[] | cdktn.IResolvable | undefined {
     return this._productArn.internalValue;
   }
 
   // product_name - computed: false, optional: true, required: false
-  private _productName = new SecurityhubAutomationRuleCriteriaProductNameList(this, "product_name", true);
+  private _productName = new SecurityhubAutomationRuleCriteriaIdList(this, "product_name", true);
   public get productName() {
     return this._productName;
   }
@@ -8890,12 +3855,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._productName.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get productNameInput() {
+  public get productNameInput(): SecurityhubAutomationRuleCriteriaProductName[] | cdktn.IResolvable | undefined {
     return this._productName.internalValue;
   }
 
   // record_state - computed: false, optional: true, required: false
-  private _recordState = new SecurityhubAutomationRuleCriteriaRecordStateList(this, "record_state", true);
+  private _recordState = new SecurityhubAutomationRuleCriteriaIdList(this, "record_state", true);
   public get recordState() {
     return this._recordState;
   }
@@ -8906,12 +3871,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._recordState.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get recordStateInput() {
+  public get recordStateInput(): SecurityhubAutomationRuleCriteriaRecordState[] | cdktn.IResolvable | undefined {
     return this._recordState.internalValue;
   }
 
   // related_findings_id - computed: false, optional: true, required: false
-  private _relatedFindingsId = new SecurityhubAutomationRuleCriteriaRelatedFindingsIdList(this, "related_findings_id", true);
+  private _relatedFindingsId = new SecurityhubAutomationRuleCriteriaIdList(this, "related_findings_id", true);
   public get relatedFindingsId() {
     return this._relatedFindingsId;
   }
@@ -8922,12 +3887,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._relatedFindingsId.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get relatedFindingsIdInput() {
+  public get relatedFindingsIdInput(): SecurityhubAutomationRuleCriteriaRelatedFindingsId[] | cdktn.IResolvable | undefined {
     return this._relatedFindingsId.internalValue;
   }
 
   // related_findings_product_arn - computed: false, optional: true, required: false
-  private _relatedFindingsProductArn = new SecurityhubAutomationRuleCriteriaRelatedFindingsProductArnList(this, "related_findings_product_arn", true);
+  private _relatedFindingsProductArn = new SecurityhubAutomationRuleCriteriaIdList(this, "related_findings_product_arn", true);
   public get relatedFindingsProductArn() {
     return this._relatedFindingsProductArn;
   }
@@ -8938,12 +3903,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._relatedFindingsProductArn.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get relatedFindingsProductArnInput() {
+  public get relatedFindingsProductArnInput(): SecurityhubAutomationRuleCriteriaRelatedFindingsProductArn[] | cdktn.IResolvable | undefined {
     return this._relatedFindingsProductArn.internalValue;
   }
 
   // resource_application_arn - computed: false, optional: true, required: false
-  private _resourceApplicationArn = new SecurityhubAutomationRuleCriteriaResourceApplicationArnList(this, "resource_application_arn", true);
+  private _resourceApplicationArn = new SecurityhubAutomationRuleCriteriaIdList(this, "resource_application_arn", true);
   public get resourceApplicationArn() {
     return this._resourceApplicationArn;
   }
@@ -8954,12 +3919,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._resourceApplicationArn.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get resourceApplicationArnInput() {
+  public get resourceApplicationArnInput(): SecurityhubAutomationRuleCriteriaResourceApplicationArn[] | cdktn.IResolvable | undefined {
     return this._resourceApplicationArn.internalValue;
   }
 
   // resource_application_name - computed: false, optional: true, required: false
-  private _resourceApplicationName = new SecurityhubAutomationRuleCriteriaResourceApplicationNameList(this, "resource_application_name", true);
+  private _resourceApplicationName = new SecurityhubAutomationRuleCriteriaIdList(this, "resource_application_name", true);
   public get resourceApplicationName() {
     return this._resourceApplicationName;
   }
@@ -8970,12 +3935,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._resourceApplicationName.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get resourceApplicationNameInput() {
+  public get resourceApplicationNameInput(): SecurityhubAutomationRuleCriteriaResourceApplicationName[] | cdktn.IResolvable | undefined {
     return this._resourceApplicationName.internalValue;
   }
 
   // resource_details_other - computed: false, optional: true, required: false
-  private _resourceDetailsOther = new SecurityhubAutomationRuleCriteriaResourceDetailsOtherList(this, "resource_details_other", true);
+  private _resourceDetailsOther = new SecurityhubAutomationRuleCriteriaResourceTagsList(this, "resource_details_other", true);
   public get resourceDetailsOther() {
     return this._resourceDetailsOther;
   }
@@ -8986,12 +3951,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._resourceDetailsOther.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get resourceDetailsOtherInput() {
+  public get resourceDetailsOtherInput(): SecurityhubAutomationRuleCriteriaResourceDetailsOther[] | cdktn.IResolvable | undefined {
     return this._resourceDetailsOther.internalValue;
   }
 
   // resource_id - computed: false, optional: true, required: false
-  private _resourceId = new SecurityhubAutomationRuleCriteriaResourceIdList(this, "resource_id", true);
+  private _resourceId = new SecurityhubAutomationRuleCriteriaIdList(this, "resource_id", true);
   public get resourceId() {
     return this._resourceId;
   }
@@ -9002,12 +3967,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._resourceId.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get resourceIdInput() {
+  public get resourceIdInput(): SecurityhubAutomationRuleCriteriaResourceId[] | cdktn.IResolvable | undefined {
     return this._resourceId.internalValue;
   }
 
   // resource_partition - computed: false, optional: true, required: false
-  private _resourcePartition = new SecurityhubAutomationRuleCriteriaResourcePartitionList(this, "resource_partition", true);
+  private _resourcePartition = new SecurityhubAutomationRuleCriteriaIdList(this, "resource_partition", true);
   public get resourcePartition() {
     return this._resourcePartition;
   }
@@ -9018,12 +3983,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._resourcePartition.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get resourcePartitionInput() {
+  public get resourcePartitionInput(): SecurityhubAutomationRuleCriteriaResourcePartition[] | cdktn.IResolvable | undefined {
     return this._resourcePartition.internalValue;
   }
 
   // resource_region - computed: false, optional: true, required: false
-  private _resourceRegion = new SecurityhubAutomationRuleCriteriaResourceRegionList(this, "resource_region", true);
+  private _resourceRegion = new SecurityhubAutomationRuleCriteriaIdList(this, "resource_region", true);
   public get resourceRegion() {
     return this._resourceRegion;
   }
@@ -9034,7 +3999,7 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._resourceRegion.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get resourceRegionInput() {
+  public get resourceRegionInput(): SecurityhubAutomationRuleCriteriaResourceRegion[] | cdktn.IResolvable | undefined {
     return this._resourceRegion.internalValue;
   }
 
@@ -9055,7 +4020,7 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
   }
 
   // resource_type - computed: false, optional: true, required: false
-  private _resourceType = new SecurityhubAutomationRuleCriteriaResourceTypeList(this, "resource_type", true);
+  private _resourceType = new SecurityhubAutomationRuleCriteriaIdList(this, "resource_type", true);
   public get resourceType() {
     return this._resourceType;
   }
@@ -9066,12 +4031,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._resourceType.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get resourceTypeInput() {
+  public get resourceTypeInput(): SecurityhubAutomationRuleCriteriaResourceType[] | cdktn.IResolvable | undefined {
     return this._resourceType.internalValue;
   }
 
   // severity_label - computed: false, optional: true, required: false
-  private _severityLabel = new SecurityhubAutomationRuleCriteriaSeverityLabelList(this, "severity_label", true);
+  private _severityLabel = new SecurityhubAutomationRuleCriteriaIdList(this, "severity_label", true);
   public get severityLabel() {
     return this._severityLabel;
   }
@@ -9082,12 +4047,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._severityLabel.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get severityLabelInput() {
+  public get severityLabelInput(): SecurityhubAutomationRuleCriteriaSeverityLabel[] | cdktn.IResolvable | undefined {
     return this._severityLabel.internalValue;
   }
 
   // source_url - computed: false, optional: true, required: false
-  private _sourceUrl = new SecurityhubAutomationRuleCriteriaSourceUrlList(this, "source_url", true);
+  private _sourceUrl = new SecurityhubAutomationRuleCriteriaIdList(this, "source_url", true);
   public get sourceUrl() {
     return this._sourceUrl;
   }
@@ -9098,12 +4063,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._sourceUrl.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourceUrlInput() {
+  public get sourceUrlInput(): SecurityhubAutomationRuleCriteriaSourceUrl[] | cdktn.IResolvable | undefined {
     return this._sourceUrl.internalValue;
   }
 
   // title - computed: false, optional: true, required: false
-  private _title = new SecurityhubAutomationRuleCriteriaTitleList(this, "title", true);
+  private _title = new SecurityhubAutomationRuleCriteriaIdList(this, "title", true);
   public get title() {
     return this._title;
   }
@@ -9114,12 +4079,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._title.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get titleInput() {
+  public get titleInput(): SecurityhubAutomationRuleCriteriaTitle[] | cdktn.IResolvable | undefined {
     return this._title.internalValue;
   }
 
   // type - computed: false, optional: true, required: false
-  private _type = new SecurityhubAutomationRuleCriteriaTypeList(this, "type", true);
+  private _type = new SecurityhubAutomationRuleCriteriaIdList(this, "type", true);
   public get type() {
     return this._type;
   }
@@ -9130,12 +4095,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._type.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get typeInput() {
+  public get typeInput(): SecurityhubAutomationRuleCriteriaType[] | cdktn.IResolvable | undefined {
     return this._type.internalValue;
   }
 
   // updated_at - computed: false, optional: true, required: false
-  private _updatedAt = new SecurityhubAutomationRuleCriteriaUpdatedAtList(this, "updated_at", true);
+  private _updatedAt = new SecurityhubAutomationRuleCriteriaCreatedAtList(this, "updated_at", true);
   public get updatedAt() {
     return this._updatedAt;
   }
@@ -9146,12 +4111,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._updatedAt.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get updatedAtInput() {
+  public get updatedAtInput(): SecurityhubAutomationRuleCriteriaUpdatedAt[] | cdktn.IResolvable | undefined {
     return this._updatedAt.internalValue;
   }
 
   // user_defined_fields - computed: false, optional: true, required: false
-  private _userDefinedFields = new SecurityhubAutomationRuleCriteriaUserDefinedFieldsList(this, "user_defined_fields", true);
+  private _userDefinedFields = new SecurityhubAutomationRuleCriteriaResourceTagsList(this, "user_defined_fields", true);
   public get userDefinedFields() {
     return this._userDefinedFields;
   }
@@ -9162,12 +4127,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._userDefinedFields.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get userDefinedFieldsInput() {
+  public get userDefinedFieldsInput(): SecurityhubAutomationRuleCriteriaUserDefinedFields[] | cdktn.IResolvable | undefined {
     return this._userDefinedFields.internalValue;
   }
 
   // verification_state - computed: false, optional: true, required: false
-  private _verificationState = new SecurityhubAutomationRuleCriteriaVerificationStateList(this, "verification_state", true);
+  private _verificationState = new SecurityhubAutomationRuleCriteriaIdList(this, "verification_state", true);
   public get verificationState() {
     return this._verificationState;
   }
@@ -9178,12 +4143,12 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._verificationState.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get verificationStateInput() {
+  public get verificationStateInput(): SecurityhubAutomationRuleCriteriaVerificationState[] | cdktn.IResolvable | undefined {
     return this._verificationState.internalValue;
   }
 
   // workflow_status - computed: false, optional: true, required: false
-  private _workflowStatus = new SecurityhubAutomationRuleCriteriaWorkflowStatusList(this, "workflow_status", true);
+  private _workflowStatus = new SecurityhubAutomationRuleCriteriaIdList(this, "workflow_status", true);
   public get workflowStatus() {
     return this._workflowStatus;
   }
@@ -9194,7 +4159,7 @@ export class SecurityhubAutomationRuleCriteriaOutputReference extends cdktn.Comp
     this._workflowStatus.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get workflowStatusInput() {
+  public get workflowStatusInput(): SecurityhubAutomationRuleCriteriaWorkflowStatus[] | cdktn.IResolvable | undefined {
     return this._workflowStatus.internalValue;
   }
 }
@@ -9220,7 +4185,7 @@ export class SecurityhubAutomationRuleCriteriaList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule aws_securityhub_automation_rule}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule aws_securityhub_automation_rule}
 */
 export class SecurityhubAutomationRule extends cdktn.TerraformResource {
 
@@ -9236,7 +4201,7 @@ export class SecurityhubAutomationRule extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a SecurityhubAutomationRule resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the SecurityhubAutomationRule to import
-  * @param importFromId The id of the existing SecurityhubAutomationRule that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing SecurityhubAutomationRule that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the SecurityhubAutomationRule to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -9248,7 +4213,7 @@ export class SecurityhubAutomationRule extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/securityhub_automation_rule aws_securityhub_automation_rule} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/securityhub_automation_rule aws_securityhub_automation_rule} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -9259,7 +4224,7 @@ export class SecurityhubAutomationRule extends cdktn.TerraformResource {
       terraformResourceType: 'aws_securityhub_automation_rule',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
