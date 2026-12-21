@@ -4,7 +4,7 @@
 
 ### UxcAccountCustomizations <a name="UxcAccountCustomizations" id="@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/uxc_account_customizations aws_uxc_account_customizations}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/uxc_account_customizations aws_uxc_account_customizations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations.Initializer"></a>
 
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations.toHclTerraform">toHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations.toMetadata">toMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations.toTerraform">toTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations.addDependsOn">addDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations.addMoveTarget">addMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations.getAnyMapAttribute">getAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations.getBooleanAttribute">getBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations.getStringMapAttribute">getStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations.hasResourceMove">hasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations.importFrom">importFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations.instanceFqn">instanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations.interpolationForAttribute">interpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations.moveFromId">moveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations.moveTo">moveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -170,6 +172,20 @@ public toTerraform(): any
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `addDependsOn` <a name="addDependsOn" id="@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations.addDependsOn"></a>
+
+```typescript
+public addDependsOn(dependency: ITerraformDependable): void
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations.addDependsOn.parameter.dependency"></a>
+
+- *Type:* cdktn.ITerraformDependable
+
+---
 
 ##### `addMoveTarget` <a name="addMoveTarget" id="@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations.addMoveTarget"></a>
 
@@ -316,6 +332,25 @@ public importFrom(id: string, provider?: TerraformProvider): void
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations.importFrom.parameter.provider"></a>
 
 - *Type:* cdktn.TerraformProvider
+
+---
+
+##### `instanceFqn` <a name="instanceFqn" id="@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations.instanceFqn"></a>
+
+```typescript
+public instanceFqn(key: string | number): string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizations.instanceFqn.parameter.key"></a>
+
+- *Type:* string | number
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -510,7 +545,7 @@ The construct id used in the generated config for the UxcAccountCustomizations t
 
 The id of the existing UxcAccountCustomizations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/uxc_account_customizations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/uxc_account_customizations#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -792,9 +827,9 @@ const uxcAccountCustomizationsConfig: uxcAccountCustomizations.UxcAccountCustomi
 | <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizationsConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizationsConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizationsConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizationsConfig.property.accountColor">accountColor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/uxc_account_customizations#account_color UxcAccountCustomizations#account_color}. |
-| <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizationsConfig.property.visibleRegions">visibleRegions</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/uxc_account_customizations#visible_regions UxcAccountCustomizations#visible_regions}. |
-| <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizationsConfig.property.visibleServices">visibleServices</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/uxc_account_customizations#visible_services UxcAccountCustomizations#visible_services}. |
+| <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizationsConfig.property.accountColor">accountColor</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/uxc_account_customizations#account_color UxcAccountCustomizations#account_color}. |
+| <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizationsConfig.property.visibleRegions">visibleRegions</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/uxc_account_customizations#visible_regions UxcAccountCustomizations#visible_regions}. |
+| <code><a href="#@cdktn/provider-aws.uxcAccountCustomizations.UxcAccountCustomizationsConfig.property.visibleServices">visibleServices</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/uxc_account_customizations#visible_services UxcAccountCustomizations#visible_services}. |
 
 ---
 
@@ -876,7 +911,7 @@ public readonly accountColor: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/uxc_account_customizations#account_color UxcAccountCustomizations#account_color}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/uxc_account_customizations#account_color UxcAccountCustomizations#account_color}.
 
 ---
 
@@ -888,7 +923,7 @@ public readonly visibleRegions: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/uxc_account_customizations#visible_regions UxcAccountCustomizations#visible_regions}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/uxc_account_customizations#visible_regions UxcAccountCustomizations#visible_regions}.
 
 ---
 
@@ -900,7 +935,7 @@ public readonly visibleServices: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/uxc_account_customizations#visible_services UxcAccountCustomizations#visible_services}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/uxc_account_customizations#visible_services UxcAccountCustomizations#visible_services}.
 
 ---
 
