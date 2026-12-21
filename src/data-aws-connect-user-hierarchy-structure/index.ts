@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/connect_user_hierarchy_structure
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_user_hierarchy_structure
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,20 +13,20 @@ import * as cdktn from 'cdktn';
 
 export interface DataAwsConnectUserHierarchyStructureConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/connect_user_hierarchy_structure#id DataAwsConnectUserHierarchyStructure#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_user_hierarchy_structure#id DataAwsConnectUserHierarchyStructure#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/connect_user_hierarchy_structure#instance_id DataAwsConnectUserHierarchyStructure#instance_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_user_hierarchy_structure#instance_id DataAwsConnectUserHierarchyStructure#instance_id}
   */
   readonly instanceId: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/connect_user_hierarchy_structure#region DataAwsConnectUserHierarchyStructure#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_user_hierarchy_structure#region DataAwsConnectUserHierarchyStructure#region}
   */
   readonly region?: string;
 }
@@ -34,171 +34,21 @@ export interface DataAwsConnectUserHierarchyStructureHierarchyStructureLevelFive
 }
 
 export function dataAwsConnectUserHierarchyStructureHierarchyStructureLevelFiveToTerraform(struct?: DataAwsConnectUserHierarchyStructureHierarchyStructureLevelFive): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsConnectUserHierarchyStructureHierarchyStructureLevelOneToTerraform(struct);
 }
-
 
 export function dataAwsConnectUserHierarchyStructureHierarchyStructureLevelFiveToHclTerraform(struct?: DataAwsConnectUserHierarchyStructureHierarchyStructureLevelFive): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsConnectUserHierarchyStructureHierarchyStructureLevelFiveOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsConnectUserHierarchyStructureHierarchyStructureLevelFive | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsConnectUserHierarchyStructureHierarchyStructureLevelFive | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // arn - computed: true, optional: false, required: false
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
-
-  // id - computed: true, optional: false, required: false
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-}
-
-export class DataAwsConnectUserHierarchyStructureHierarchyStructureLevelFiveList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsConnectUserHierarchyStructureHierarchyStructureLevelFiveOutputReference {
-    return new DataAwsConnectUserHierarchyStructureHierarchyStructureLevelFiveOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsConnectUserHierarchyStructureHierarchyStructureLevelOneToHclTerraform(struct);
 }
 export interface DataAwsConnectUserHierarchyStructureHierarchyStructureLevelFour {
 }
 
 export function dataAwsConnectUserHierarchyStructureHierarchyStructureLevelFourToTerraform(struct?: DataAwsConnectUserHierarchyStructureHierarchyStructureLevelFour): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsConnectUserHierarchyStructureHierarchyStructureLevelOneToTerraform(struct);
 }
-
 
 export function dataAwsConnectUserHierarchyStructureHierarchyStructureLevelFourToHclTerraform(struct?: DataAwsConnectUserHierarchyStructureHierarchyStructureLevelFour): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsConnectUserHierarchyStructureHierarchyStructureLevelFourOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsConnectUserHierarchyStructureHierarchyStructureLevelFour | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsConnectUserHierarchyStructureHierarchyStructureLevelFour | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // arn - computed: true, optional: false, required: false
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
-
-  // id - computed: true, optional: false, required: false
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-}
-
-export class DataAwsConnectUserHierarchyStructureHierarchyStructureLevelFourList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsConnectUserHierarchyStructureHierarchyStructureLevelFourOutputReference {
-    return new DataAwsConnectUserHierarchyStructureHierarchyStructureLevelFourOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsConnectUserHierarchyStructureHierarchyStructureLevelOneToHclTerraform(struct);
 }
 export interface DataAwsConnectUserHierarchyStructureHierarchyStructureLevelOne {
 }
@@ -289,171 +139,21 @@ export interface DataAwsConnectUserHierarchyStructureHierarchyStructureLevelThre
 }
 
 export function dataAwsConnectUserHierarchyStructureHierarchyStructureLevelThreeToTerraform(struct?: DataAwsConnectUserHierarchyStructureHierarchyStructureLevelThree): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsConnectUserHierarchyStructureHierarchyStructureLevelOneToTerraform(struct);
 }
-
 
 export function dataAwsConnectUserHierarchyStructureHierarchyStructureLevelThreeToHclTerraform(struct?: DataAwsConnectUserHierarchyStructureHierarchyStructureLevelThree): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsConnectUserHierarchyStructureHierarchyStructureLevelThreeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsConnectUserHierarchyStructureHierarchyStructureLevelThree | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsConnectUserHierarchyStructureHierarchyStructureLevelThree | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // arn - computed: true, optional: false, required: false
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
-
-  // id - computed: true, optional: false, required: false
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-}
-
-export class DataAwsConnectUserHierarchyStructureHierarchyStructureLevelThreeList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsConnectUserHierarchyStructureHierarchyStructureLevelThreeOutputReference {
-    return new DataAwsConnectUserHierarchyStructureHierarchyStructureLevelThreeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsConnectUserHierarchyStructureHierarchyStructureLevelOneToHclTerraform(struct);
 }
 export interface DataAwsConnectUserHierarchyStructureHierarchyStructureLevelTwo {
 }
 
 export function dataAwsConnectUserHierarchyStructureHierarchyStructureLevelTwoToTerraform(struct?: DataAwsConnectUserHierarchyStructureHierarchyStructureLevelTwo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsConnectUserHierarchyStructureHierarchyStructureLevelOneToTerraform(struct);
 }
-
 
 export function dataAwsConnectUserHierarchyStructureHierarchyStructureLevelTwoToHclTerraform(struct?: DataAwsConnectUserHierarchyStructureHierarchyStructureLevelTwo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsConnectUserHierarchyStructureHierarchyStructureLevelTwoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsConnectUserHierarchyStructureHierarchyStructureLevelTwo | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsConnectUserHierarchyStructureHierarchyStructureLevelTwo | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // arn - computed: true, optional: false, required: false
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
-
-  // id - computed: true, optional: false, required: false
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-
-  // name - computed: true, optional: false, required: false
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-}
-
-export class DataAwsConnectUserHierarchyStructureHierarchyStructureLevelTwoList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsConnectUserHierarchyStructureHierarchyStructureLevelTwoOutputReference {
-    return new DataAwsConnectUserHierarchyStructureHierarchyStructureLevelTwoOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsConnectUserHierarchyStructureHierarchyStructureLevelOneToHclTerraform(struct);
 }
 export interface DataAwsConnectUserHierarchyStructureHierarchyStructure {
 }
@@ -507,13 +207,13 @@ export class DataAwsConnectUserHierarchyStructureHierarchyStructureOutputReferen
   }
 
   // level_five - computed: true, optional: false, required: false
-  private _levelFive = new DataAwsConnectUserHierarchyStructureHierarchyStructureLevelFiveList(this, "level_five", false);
+  private _levelFive = new DataAwsConnectUserHierarchyStructureHierarchyStructureLevelOneList(this, "level_five", false);
   public get levelFive() {
     return this._levelFive;
   }
 
   // level_four - computed: true, optional: false, required: false
-  private _levelFour = new DataAwsConnectUserHierarchyStructureHierarchyStructureLevelFourList(this, "level_four", false);
+  private _levelFour = new DataAwsConnectUserHierarchyStructureHierarchyStructureLevelOneList(this, "level_four", false);
   public get levelFour() {
     return this._levelFour;
   }
@@ -525,13 +225,13 @@ export class DataAwsConnectUserHierarchyStructureHierarchyStructureOutputReferen
   }
 
   // level_three - computed: true, optional: false, required: false
-  private _levelThree = new DataAwsConnectUserHierarchyStructureHierarchyStructureLevelThreeList(this, "level_three", false);
+  private _levelThree = new DataAwsConnectUserHierarchyStructureHierarchyStructureLevelOneList(this, "level_three", false);
   public get levelThree() {
     return this._levelThree;
   }
 
   // level_two - computed: true, optional: false, required: false
-  private _levelTwo = new DataAwsConnectUserHierarchyStructureHierarchyStructureLevelTwoList(this, "level_two", false);
+  private _levelTwo = new DataAwsConnectUserHierarchyStructureHierarchyStructureLevelOneList(this, "level_two", false);
   public get levelTwo() {
     return this._levelTwo;
   }
@@ -557,7 +257,7 @@ export class DataAwsConnectUserHierarchyStructureHierarchyStructureList extends 
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/connect_user_hierarchy_structure aws_connect_user_hierarchy_structure}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_user_hierarchy_structure aws_connect_user_hierarchy_structure}
 */
 export class DataAwsConnectUserHierarchyStructure extends cdktn.TerraformDataSource {
 
@@ -573,7 +273,7 @@ export class DataAwsConnectUserHierarchyStructure extends cdktn.TerraformDataSou
   * Generates CDKTN code for importing a DataAwsConnectUserHierarchyStructure resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataAwsConnectUserHierarchyStructure to import
-  * @param importFromId The id of the existing DataAwsConnectUserHierarchyStructure that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/connect_user_hierarchy_structure#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataAwsConnectUserHierarchyStructure that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_user_hierarchy_structure#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataAwsConnectUserHierarchyStructure to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -585,7 +285,7 @@ export class DataAwsConnectUserHierarchyStructure extends cdktn.TerraformDataSou
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/connect_user_hierarchy_structure aws_connect_user_hierarchy_structure} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_user_hierarchy_structure aws_connect_user_hierarchy_structure} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -596,7 +296,7 @@ export class DataAwsConnectUserHierarchyStructure extends cdktn.TerraformDataSou
       terraformResourceType: 'aws_connect_user_hierarchy_structure',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

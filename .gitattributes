@@ -33,7 +33,12 @@
 /README.md linguist-generated
 /scripts/apply-self-mutation-patch.js linguist-generated
 /scripts/check-for-upgrades.js linguist-generated
+/scripts/check-struct-registry.js linguist-generated
+/scripts/go-module-groups.js linguist-generated
+/scripts/publish-go-modules.js linguist-generated
+/scripts/rewrite-go-docs.js linguist-generated
 /scripts/should-release.js linguist-generated
+/scripts/split-go-modules.js linguist-generated
 /scripts/upgrade-vulnerable-transitives.js linguist-generated
 /test/tsconfig.json linguist-generated linguist-language=JSON-with-Comments
 /tsconfig.json linguist-generated

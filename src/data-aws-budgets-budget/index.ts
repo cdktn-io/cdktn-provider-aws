@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/budgets_budget
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/budgets_budget
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,26 +13,26 @@ import * as cdktn from 'cdktn';
 
 export interface DataAwsBudgetsBudgetConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/budgets_budget#account_id DataAwsBudgetsBudget#account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/budgets_budget#account_id DataAwsBudgetsBudget#account_id}
   */
   readonly accountId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/budgets_budget#id DataAwsBudgetsBudget#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/budgets_budget#id DataAwsBudgetsBudget#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/budgets_budget#name DataAwsBudgetsBudget#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/budgets_budget#name DataAwsBudgetsBudget#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/budgets_budget#name_prefix DataAwsBudgetsBudget#name_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/budgets_budget#name_prefix DataAwsBudgetsBudget#name_prefix}
   */
   readonly namePrefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/budgets_budget#tags DataAwsBudgetsBudget#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/budgets_budget#tags DataAwsBudgetsBudget#tags}
   */
   readonly tags?: { [key: string]: string };
 }
@@ -286,81 +286,11 @@ export interface DataAwsBudgetsBudgetCalculatedSpendActualSpend {
 }
 
 export function dataAwsBudgetsBudgetCalculatedSpendActualSpendToTerraform(struct?: DataAwsBudgetsBudgetCalculatedSpendActualSpend): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsBudgetsBudgetBudgetLimitToTerraform(struct);
 }
-
 
 export function dataAwsBudgetsBudgetCalculatedSpendActualSpendToHclTerraform(struct?: DataAwsBudgetsBudgetCalculatedSpendActualSpend): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsBudgetsBudgetCalculatedSpendActualSpendOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsBudgetsBudgetCalculatedSpendActualSpend | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsBudgetsBudgetCalculatedSpendActualSpend | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // amount - computed: true, optional: false, required: false
-  public get amount() {
-    return this.getStringAttribute('amount');
-  }
-
-  // unit - computed: true, optional: false, required: false
-  public get unit() {
-    return this.getStringAttribute('unit');
-  }
-}
-
-export class DataAwsBudgetsBudgetCalculatedSpendActualSpendList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsBudgetsBudgetCalculatedSpendActualSpendOutputReference {
-    return new DataAwsBudgetsBudgetCalculatedSpendActualSpendOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsBudgetsBudgetBudgetLimitToHclTerraform(struct);
 }
 export interface DataAwsBudgetsBudgetCalculatedSpend {
 }
@@ -414,7 +344,7 @@ export class DataAwsBudgetsBudgetCalculatedSpendOutputReference extends cdktn.Co
   }
 
   // actual_spend - computed: true, optional: false, required: false
-  private _actualSpend = new DataAwsBudgetsBudgetCalculatedSpendActualSpendList(this, "actual_spend", false);
+  private _actualSpend = new DataAwsBudgetsBudgetBudgetLimitList(this, "actual_spend", false);
   public get actualSpend() {
     return this._actualSpend;
   }
@@ -830,7 +760,7 @@ export class DataAwsBudgetsBudgetPlannedLimitList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/budgets_budget aws_budgets_budget}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/budgets_budget aws_budgets_budget}
 */
 export class DataAwsBudgetsBudget extends cdktn.TerraformDataSource {
 
@@ -846,7 +776,7 @@ export class DataAwsBudgetsBudget extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataAwsBudgetsBudget resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataAwsBudgetsBudget to import
-  * @param importFromId The id of the existing DataAwsBudgetsBudget that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/budgets_budget#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataAwsBudgetsBudget that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/budgets_budget#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataAwsBudgetsBudget to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -858,7 +788,7 @@ export class DataAwsBudgetsBudget extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/budgets_budget aws_budgets_budget} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/budgets_budget aws_budgets_budget} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -869,7 +799,7 @@ export class DataAwsBudgetsBudget extends cdktn.TerraformDataSource {
       terraformResourceType: 'aws_budgets_budget',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

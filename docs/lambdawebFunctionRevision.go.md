@@ -4,12 +4,12 @@
 
 ### LambdawebFunctionRevision <a name="LambdawebFunctionRevision" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision aws_lambdaweb_function_revision}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision aws_lambdaweb_function_revision}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.NewLambdawebFunctionRevision(scope Construct, id *string, config LambdawebFunctionRevisionConfig) LambdawebFunctionRevision
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -176,6 +178,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.addMoveTarget"></a>
 
@@ -322,6 +338,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.importFrom.parameter.provider"></a>
 
 - *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider
+
+---
+
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -481,7 +516,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.LambdawebFunctionRevision_IsConstruct(x interface{}) *bool
 ```
@@ -513,7 +548,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.LambdawebFunctionRevision_IsTerraformElement(x interface{}) *bool
 ```
@@ -527,7 +562,7 @@ lambdawebfunctionrevision.LambdawebFunctionRevision_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.LambdawebFunctionRevision_IsTerraformResource(x interface{}) *bool
 ```
@@ -541,7 +576,7 @@ lambdawebfunctionrevision.LambdawebFunctionRevision_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevision.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.LambdawebFunctionRevision_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -570,7 +605,7 @@ The construct id used in the generated config for the LambdawebFunctionRevision 
 
 The id of the existing LambdawebFunctionRevision that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -946,7 +981,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionBuildConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 &lambdawebfunctionrevision.LambdawebFunctionRevisionBuildConfig {
 	CodeConfig: interface{},
@@ -973,7 +1008,7 @@ CodeConfig interface{}
 
 code_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#code_config LambdawebFunctionRevision#code_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#code_config LambdawebFunctionRevision#code_config}
 
 ---
 
@@ -987,7 +1022,7 @@ RuntimeConfig interface{}
 
 runtime_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#runtime_config LambdawebFunctionRevision#runtime_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#runtime_config LambdawebFunctionRevision#runtime_config}
 
 ---
 
@@ -996,7 +1031,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionBuildConfigCodeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 &lambdawebfunctionrevision.LambdawebFunctionRevisionBuildConfigCodeConfig {
 	S3Object: interface{},
@@ -1021,7 +1056,7 @@ S3Object interface{}
 
 s3_object block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#s3_object LambdawebFunctionRevision#s3_object}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#s3_object LambdawebFunctionRevision#s3_object}
 
 ---
 
@@ -1030,7 +1065,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionBuildConfigCodeConfigS3Object.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 &lambdawebfunctionrevision.LambdawebFunctionRevisionBuildConfigCodeConfigS3Object {
 	Bucket: *string,
@@ -1043,9 +1078,9 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevis
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionBuildConfigCodeConfigS3Object.property.bucket">Bucket</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#bucket LambdawebFunctionRevision#bucket}. |
-| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionBuildConfigCodeConfigS3Object.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#key LambdawebFunctionRevision#key}. |
-| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionBuildConfigCodeConfigS3Object.property.versionId">VersionId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#version_id LambdawebFunctionRevision#version_id}. |
+| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionBuildConfigCodeConfigS3Object.property.bucket">Bucket</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#bucket LambdawebFunctionRevision#bucket}. |
+| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionBuildConfigCodeConfigS3Object.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#key LambdawebFunctionRevision#key}. |
+| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionBuildConfigCodeConfigS3Object.property.versionId">VersionId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#version_id LambdawebFunctionRevision#version_id}. |
 
 ---
 
@@ -1057,7 +1092,7 @@ Bucket *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#bucket LambdawebFunctionRevision#bucket}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#bucket LambdawebFunctionRevision#bucket}.
 
 ---
 
@@ -1069,7 +1104,7 @@ Key *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#key LambdawebFunctionRevision#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#key LambdawebFunctionRevision#key}.
 
 ---
 
@@ -1081,7 +1116,7 @@ VersionId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#version_id LambdawebFunctionRevision#version_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#version_id LambdawebFunctionRevision#version_id}.
 
 ---
 
@@ -1090,7 +1125,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionBuildConfigRuntimeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 &lambdawebfunctionrevision.LambdawebFunctionRevisionBuildConfigRuntimeConfig {
 	Runtime: *string,
@@ -1101,7 +1136,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevis
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionBuildConfigRuntimeConfig.property.runtime">Runtime</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#runtime LambdawebFunctionRevision#runtime}. |
+| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionBuildConfigRuntimeConfig.property.runtime">Runtime</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#runtime LambdawebFunctionRevision#runtime}. |
 
 ---
 
@@ -1113,7 +1148,7 @@ Runtime *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#runtime LambdawebFunctionRevision#runtime}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#runtime LambdawebFunctionRevision#runtime}.
 
 ---
 
@@ -1122,7 +1157,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 &lambdawebfunctionrevision.LambdawebFunctionRevisionConfig {
 	Connection: interface{},
@@ -1138,7 +1173,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevis
 	KmsKeyArn: *string,
 	Region: *string,
 	ServiceConfig: interface{},
-	Timeouts: github.com/cdktn-io/cdktn-provider-aws-go/aws/v26.lambdawebFunctionRevision.LambdawebFunctionRevisionTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27.lambdawebFunctionRevision.LambdawebFunctionRevisionTimeouts,
 }
 ```
 
@@ -1153,10 +1188,10 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevis
 | <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionConfig.property.functionName">FunctionName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#function_name LambdawebFunctionRevision#function_name}. |
+| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionConfig.property.functionName">FunctionName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#function_name LambdawebFunctionRevision#function_name}. |
 | <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionConfig.property.buildConfig">BuildConfig</a></code> | <code>interface{}</code> | build_config block. |
-| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionConfig.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#description LambdawebFunctionRevision#description}. |
-| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionConfig.property.kmsKeyArn">KmsKeyArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#kms_key_arn LambdawebFunctionRevision#kms_key_arn}. |
+| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionConfig.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#description LambdawebFunctionRevision#description}. |
+| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionConfig.property.kmsKeyArn">KmsKeyArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#kms_key_arn LambdawebFunctionRevision#kms_key_arn}. |
 | <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionConfig.property.region">Region</a></code> | <code>*string</code> | Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference). |
 | <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionConfig.property.serviceConfig">ServiceConfig</a></code> | <code>interface{}</code> | service_config block. |
 | <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionTimeouts">LambdawebFunctionRevisionTimeouts</a></code> | timeouts block. |
@@ -1241,7 +1276,7 @@ FunctionName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#function_name LambdawebFunctionRevision#function_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#function_name LambdawebFunctionRevision#function_name}.
 
 ---
 
@@ -1255,7 +1290,7 @@ BuildConfig interface{}
 
 build_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#build_config LambdawebFunctionRevision#build_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#build_config LambdawebFunctionRevision#build_config}
 
 ---
 
@@ -1267,7 +1302,7 @@ Description *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#description LambdawebFunctionRevision#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#description LambdawebFunctionRevision#description}.
 
 ---
 
@@ -1279,7 +1314,7 @@ KmsKeyArn *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#kms_key_arn LambdawebFunctionRevision#kms_key_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#kms_key_arn LambdawebFunctionRevision#kms_key_arn}.
 
 ---
 
@@ -1293,7 +1328,7 @@ Region *string
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#region LambdawebFunctionRevision#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#region LambdawebFunctionRevision#region}
 
 ---
 
@@ -1307,7 +1342,7 @@ ServiceConfig interface{}
 
 service_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#service_config LambdawebFunctionRevision#service_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#service_config LambdawebFunctionRevision#service_config}
 
 ---
 
@@ -1321,7 +1356,7 @@ Timeouts LambdawebFunctionRevisionTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#timeouts LambdawebFunctionRevision#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#timeouts LambdawebFunctionRevision#timeouts}
 
 ---
 
@@ -1330,7 +1365,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 &lambdawebfunctionrevision.LambdawebFunctionRevisionServiceConfig {
 	ExecutionRoleArn: *string,
@@ -1346,12 +1381,12 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevis
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfig.property.executionRoleArn">ExecutionRoleArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#execution_role_arn LambdawebFunctionRevision#execution_role_arn}. |
-| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfig.property.egressNetworkConnectorArn">EgressNetworkConnectorArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#egress_network_connector_arn LambdawebFunctionRevision#egress_network_connector_arn}. |
-| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfig.property.environmentVariables">EnvironmentVariables</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#environment_variables LambdawebFunctionRevision#environment_variables}. |
-| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfig.property.maxConcurrencyPerEnvironment">MaxConcurrencyPerEnvironment</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#max_concurrency_per_environment LambdawebFunctionRevision#max_concurrency_per_environment}. |
+| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfig.property.executionRoleArn">ExecutionRoleArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#execution_role_arn LambdawebFunctionRevision#execution_role_arn}. |
+| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfig.property.egressNetworkConnectorArn">EgressNetworkConnectorArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#egress_network_connector_arn LambdawebFunctionRevision#egress_network_connector_arn}. |
+| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfig.property.environmentVariables">EnvironmentVariables</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#environment_variables LambdawebFunctionRevision#environment_variables}. |
+| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfig.property.maxConcurrencyPerEnvironment">MaxConcurrencyPerEnvironment</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#max_concurrency_per_environment LambdawebFunctionRevision#max_concurrency_per_environment}. |
 | <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfig.property.telemetryConfig">TelemetryConfig</a></code> | <code>interface{}</code> | telemetry_config block. |
-| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfig.property.timeoutSeconds">TimeoutSeconds</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#timeout_seconds LambdawebFunctionRevision#timeout_seconds}. |
+| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfig.property.timeoutSeconds">TimeoutSeconds</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#timeout_seconds LambdawebFunctionRevision#timeout_seconds}. |
 
 ---
 
@@ -1363,7 +1398,7 @@ ExecutionRoleArn *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#execution_role_arn LambdawebFunctionRevision#execution_role_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#execution_role_arn LambdawebFunctionRevision#execution_role_arn}.
 
 ---
 
@@ -1375,7 +1410,7 @@ EgressNetworkConnectorArn *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#egress_network_connector_arn LambdawebFunctionRevision#egress_network_connector_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#egress_network_connector_arn LambdawebFunctionRevision#egress_network_connector_arn}.
 
 ---
 
@@ -1387,7 +1422,7 @@ EnvironmentVariables *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#environment_variables LambdawebFunctionRevision#environment_variables}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#environment_variables LambdawebFunctionRevision#environment_variables}.
 
 ---
 
@@ -1399,7 +1434,7 @@ MaxConcurrencyPerEnvironment *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#max_concurrency_per_environment LambdawebFunctionRevision#max_concurrency_per_environment}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#max_concurrency_per_environment LambdawebFunctionRevision#max_concurrency_per_environment}.
 
 ---
 
@@ -1413,7 +1448,7 @@ TelemetryConfig interface{}
 
 telemetry_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#telemetry_config LambdawebFunctionRevision#telemetry_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#telemetry_config LambdawebFunctionRevision#telemetry_config}
 
 ---
 
@@ -1425,7 +1460,7 @@ TimeoutSeconds *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#timeout_seconds LambdawebFunctionRevision#timeout_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#timeout_seconds LambdawebFunctionRevision#timeout_seconds}.
 
 ---
 
@@ -1434,7 +1469,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfigTelemetryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 &lambdawebfunctionrevision.LambdawebFunctionRevisionServiceConfigTelemetryConfig {
 	LoggingConfig: interface{},
@@ -1459,7 +1494,7 @@ LoggingConfig interface{}
 
 logging_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#logging_config LambdawebFunctionRevision#logging_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#logging_config LambdawebFunctionRevision#logging_config}
 
 ---
 
@@ -1468,7 +1503,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfigTelemetryConfigActual.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 &lambdawebfunctionrevision.LambdawebFunctionRevisionServiceConfigTelemetryConfigActual {
 
@@ -1481,7 +1516,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevis
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfigTelemetryConfigActualLoggingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 &lambdawebfunctionrevision.LambdawebFunctionRevisionServiceConfigTelemetryConfigActualLoggingConfig {
 
@@ -1494,7 +1529,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevis
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfigTelemetryConfigLoggingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 &lambdawebfunctionrevision.LambdawebFunctionRevisionServiceConfigTelemetryConfigLoggingConfig {
 	ApplicationLogLevel: *string,
@@ -1507,9 +1542,9 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevis
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfigTelemetryConfigLoggingConfig.property.applicationLogLevel">ApplicationLogLevel</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#application_log_level LambdawebFunctionRevision#application_log_level}. |
-| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfigTelemetryConfigLoggingConfig.property.logGroup">LogGroup</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#log_group LambdawebFunctionRevision#log_group}. |
-| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfigTelemetryConfigLoggingConfig.property.systemLogLevel">SystemLogLevel</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#system_log_level LambdawebFunctionRevision#system_log_level}. |
+| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfigTelemetryConfigLoggingConfig.property.applicationLogLevel">ApplicationLogLevel</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#application_log_level LambdawebFunctionRevision#application_log_level}. |
+| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfigTelemetryConfigLoggingConfig.property.logGroup">LogGroup</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#log_group LambdawebFunctionRevision#log_group}. |
+| <code><a href="#@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfigTelemetryConfigLoggingConfig.property.systemLogLevel">SystemLogLevel</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#system_log_level LambdawebFunctionRevision#system_log_level}. |
 
 ---
 
@@ -1521,7 +1556,7 @@ ApplicationLogLevel *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#application_log_level LambdawebFunctionRevision#application_log_level}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#application_log_level LambdawebFunctionRevision#application_log_level}.
 
 ---
 
@@ -1533,7 +1568,7 @@ LogGroup *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#log_group LambdawebFunctionRevision#log_group}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#log_group LambdawebFunctionRevision#log_group}.
 
 ---
 
@@ -1545,7 +1580,7 @@ SystemLogLevel *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#system_log_level LambdawebFunctionRevision#system_log_level}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#system_log_level LambdawebFunctionRevision#system_log_level}.
 
 ---
 
@@ -1554,7 +1589,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 &lambdawebfunctionrevision.LambdawebFunctionRevisionTimeouts {
 	Create: *string,
@@ -1579,7 +1614,7 @@ Create *string
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/lambdaweb_function_revision#create LambdawebFunctionRevision#create}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/lambdaweb_function_revision#create LambdawebFunctionRevision#create}
 
 ---
 
@@ -1590,7 +1625,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionBuildConfigCodeConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.NewLambdawebFunctionRevisionBuildConfigCodeConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LambdawebFunctionRevisionBuildConfigCodeConfigList
 ```
@@ -1750,7 +1785,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionBuildConfigCodeConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.NewLambdawebFunctionRevisionBuildConfigCodeConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LambdawebFunctionRevisionBuildConfigCodeConfigOutputReference
 ```
@@ -2059,7 +2094,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionBuildConfigCodeConfigS3ObjectList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.NewLambdawebFunctionRevisionBuildConfigCodeConfigS3ObjectList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LambdawebFunctionRevisionBuildConfigCodeConfigS3ObjectList
 ```
@@ -2219,7 +2254,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionBuildConfigCodeConfigS3ObjectOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.NewLambdawebFunctionRevisionBuildConfigCodeConfigS3ObjectOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LambdawebFunctionRevisionBuildConfigCodeConfigS3ObjectOutputReference
 ```
@@ -2559,7 +2594,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionBuildConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.NewLambdawebFunctionRevisionBuildConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LambdawebFunctionRevisionBuildConfigList
 ```
@@ -2719,7 +2754,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionBuildConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.NewLambdawebFunctionRevisionBuildConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LambdawebFunctionRevisionBuildConfigOutputReference
 ```
@@ -3070,7 +3105,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionBuildConfigRuntimeConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.NewLambdawebFunctionRevisionBuildConfigRuntimeConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LambdawebFunctionRevisionBuildConfigRuntimeConfigList
 ```
@@ -3230,7 +3265,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionBuildConfigRuntimeConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.NewLambdawebFunctionRevisionBuildConfigRuntimeConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LambdawebFunctionRevisionBuildConfigRuntimeConfigOutputReference
 ```
@@ -3519,7 +3554,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.NewLambdawebFunctionRevisionServiceConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LambdawebFunctionRevisionServiceConfigList
 ```
@@ -3679,7 +3714,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.NewLambdawebFunctionRevisionServiceConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LambdawebFunctionRevisionServiceConfigOutputReference
 ```
@@ -4137,7 +4172,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfigTelemetryConfigActualList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.NewLambdawebFunctionRevisionServiceConfigTelemetryConfigActualList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LambdawebFunctionRevisionServiceConfigTelemetryConfigActualList
 ```
@@ -4286,7 +4321,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfigTelemetryConfigActualLoggingConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.NewLambdawebFunctionRevisionServiceConfigTelemetryConfigActualLoggingConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LambdawebFunctionRevisionServiceConfigTelemetryConfigActualLoggingConfigList
 ```
@@ -4435,7 +4470,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfigTelemetryConfigActualLoggingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.NewLambdawebFunctionRevisionServiceConfigTelemetryConfigActualLoggingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LambdawebFunctionRevisionServiceConfigTelemetryConfigActualLoggingConfigOutputReference
 ```
@@ -4735,7 +4770,7 @@ func InternalValue() LambdawebFunctionRevisionServiceConfigTelemetryConfigActual
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfigTelemetryConfigActualOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.NewLambdawebFunctionRevisionServiceConfigTelemetryConfigActualOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LambdawebFunctionRevisionServiceConfigTelemetryConfigActualOutputReference
 ```
@@ -5013,7 +5048,7 @@ func InternalValue() LambdawebFunctionRevisionServiceConfigTelemetryConfigActual
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfigTelemetryConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.NewLambdawebFunctionRevisionServiceConfigTelemetryConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LambdawebFunctionRevisionServiceConfigTelemetryConfigList
 ```
@@ -5173,7 +5208,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfigTelemetryConfigLoggingConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.NewLambdawebFunctionRevisionServiceConfigTelemetryConfigLoggingConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) LambdawebFunctionRevisionServiceConfigTelemetryConfigLoggingConfigList
 ```
@@ -5333,7 +5368,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfigTelemetryConfigLoggingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.NewLambdawebFunctionRevisionServiceConfigTelemetryConfigLoggingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LambdawebFunctionRevisionServiceConfigTelemetryConfigLoggingConfigOutputReference
 ```
@@ -5687,7 +5722,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionServiceConfigTelemetryConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.NewLambdawebFunctionRevisionServiceConfigTelemetryConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) LambdawebFunctionRevisionServiceConfigTelemetryConfigOutputReference
 ```
@@ -5996,7 +6031,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.lambdawebFunctionRevision.LambdawebFunctionRevisionTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/lambdawebfunctionrevision"
+import "github.com/cdktn-io/cdktn-provider-aws-go/lambdaweb/v27/lambdawebfunctionrevision"
 
 lambdawebfunctionrevision.NewLambdawebFunctionRevisionTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) LambdawebFunctionRevisionTimeoutsOutputReference
 ```

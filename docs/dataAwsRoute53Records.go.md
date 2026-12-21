@@ -4,12 +4,12 @@
 
 ### DataAwsRoute53Records <a name="DataAwsRoute53Records" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/route53_records aws_route53_records}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/route53_records aws_route53_records}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 dataawsroute53records.NewDataAwsRoute53Records(scope Construct, id *string, config DataAwsRoute53RecordsConfig) DataAwsRoute53Records
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.toHclTerraform">ToHclTerraform</a></code> | Adds this resource to the terraform JSON output. |
 | <code><a href="#@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
@@ -67,6 +68,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.instanceFqn">InstanceFqn</a></code> | Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.resetNameRegex">ResetNameRegex</a></code> | *No description.* |
 
@@ -164,6 +166,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.getAnyMapAttribute"></a>
 
@@ -273,6 +289,25 @@ func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
 
 ---
 
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `data.type.id[<expression>]`
+
+---
+
 ##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.interpolationForAttribute"></a>
 
 ```go
@@ -305,7 +340,7 @@ func ResetNameRegex()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 dataawsroute53records.DataAwsRoute53Records_IsConstruct(x interface{}) *bool
 ```
@@ -337,7 +372,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 dataawsroute53records.DataAwsRoute53Records_IsTerraformElement(x interface{}) *bool
 ```
@@ -351,7 +386,7 @@ dataawsroute53records.DataAwsRoute53Records_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 dataawsroute53records.DataAwsRoute53Records_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -365,7 +400,7 @@ dataawsroute53records.DataAwsRoute53Records_IsTerraformDataSource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53Records.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 dataawsroute53records.DataAwsRoute53Records_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -394,7 +429,7 @@ The construct id used in the generated config for the DataAwsRoute53Records to i
 
 The id of the existing DataAwsRoute53Records that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/route53_records#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/route53_records#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -627,7 +662,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 &dataawsroute53records.DataAwsRoute53RecordsConfig {
 	Connection: interface{},
@@ -653,8 +688,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
 | <code><a href="#@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsConfig.property.zoneId">ZoneId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/route53_records#zone_id DataAwsRoute53Records#zone_id}. |
-| <code><a href="#@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsConfig.property.nameRegex">NameRegex</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/route53_records#name_regex DataAwsRoute53Records#name_regex}. |
+| <code><a href="#@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsConfig.property.zoneId">ZoneId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/route53_records#zone_id DataAwsRoute53Records#zone_id}. |
+| <code><a href="#@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsConfig.property.nameRegex">NameRegex</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/route53_records#name_regex DataAwsRoute53Records#name_regex}. |
 
 ---
 
@@ -736,7 +771,7 @@ ZoneId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/route53_records#zone_id DataAwsRoute53Records#zone_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/route53_records#zone_id DataAwsRoute53Records#zone_id}.
 
 ---
 
@@ -748,7 +783,7 @@ NameRegex *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/route53_records#name_regex DataAwsRoute53Records#name_regex}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/route53_records#name_regex DataAwsRoute53Records#name_regex}.
 
 ---
 
@@ -757,7 +792,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsResourceRecordSets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 &dataawsroute53records.DataAwsRoute53RecordsResourceRecordSets {
 
@@ -770,7 +805,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsResourceRecordSetsAliasTarget.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 &dataawsroute53records.DataAwsRoute53RecordsResourceRecordSetsAliasTarget {
 
@@ -783,7 +818,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsResourceRecordSetsCidrRoutingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 &dataawsroute53records.DataAwsRoute53RecordsResourceRecordSetsCidrRoutingConfig {
 
@@ -796,7 +831,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsResourceRecordSetsGeolocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 &dataawsroute53records.DataAwsRoute53RecordsResourceRecordSetsGeolocation {
 
@@ -809,7 +844,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsResourceRecordSetsGeoproximityLocation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 &dataawsroute53records.DataAwsRoute53RecordsResourceRecordSetsGeoproximityLocation {
 
@@ -822,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsResourceRecordSetsGeoproximityLocationCoordinates.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 &dataawsroute53records.DataAwsRoute53RecordsResourceRecordSetsGeoproximityLocationCoordinates {
 
@@ -835,7 +870,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsResourceRecordSetsResourceRecords.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 &dataawsroute53records.DataAwsRoute53RecordsResourceRecordSetsResourceRecords {
 
@@ -850,7 +885,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsResourceRecordSetsAliasTargetOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 dataawsroute53records.NewDataAwsRoute53RecordsResourceRecordSetsAliasTargetOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsRoute53RecordsResourceRecordSetsAliasTargetOutputReference
 ```
@@ -1132,7 +1167,7 @@ func InternalValue() DataAwsRoute53RecordsResourceRecordSetsAliasTarget
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsResourceRecordSetsCidrRoutingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 dataawsroute53records.NewDataAwsRoute53RecordsResourceRecordSetsCidrRoutingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsRoute53RecordsResourceRecordSetsCidrRoutingConfigOutputReference
 ```
@@ -1403,7 +1438,7 @@ func InternalValue() DataAwsRoute53RecordsResourceRecordSetsCidrRoutingConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsResourceRecordSetsGeolocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 dataawsroute53records.NewDataAwsRoute53RecordsResourceRecordSetsGeolocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsRoute53RecordsResourceRecordSetsGeolocationOutputReference
 ```
@@ -1685,7 +1720,7 @@ func InternalValue() DataAwsRoute53RecordsResourceRecordSetsGeolocation
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsResourceRecordSetsGeoproximityLocationCoordinatesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 dataawsroute53records.NewDataAwsRoute53RecordsResourceRecordSetsGeoproximityLocationCoordinatesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsRoute53RecordsResourceRecordSetsGeoproximityLocationCoordinatesOutputReference
 ```
@@ -1956,7 +1991,7 @@ func InternalValue() DataAwsRoute53RecordsResourceRecordSetsGeoproximityLocation
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsResourceRecordSetsGeoproximityLocationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 dataawsroute53records.NewDataAwsRoute53RecordsResourceRecordSetsGeoproximityLocationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DataAwsRoute53RecordsResourceRecordSetsGeoproximityLocationOutputReference
 ```
@@ -2249,7 +2284,7 @@ func InternalValue() DataAwsRoute53RecordsResourceRecordSetsGeoproximityLocation
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsResourceRecordSetsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 dataawsroute53records.NewDataAwsRoute53RecordsResourceRecordSetsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsRoute53RecordsResourceRecordSetsList
 ```
@@ -2398,7 +2433,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsResourceRecordSetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 dataawsroute53records.NewDataAwsRoute53RecordsResourceRecordSetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsRoute53RecordsResourceRecordSetsOutputReference
 ```
@@ -2830,7 +2865,7 @@ func InternalValue() DataAwsRoute53RecordsResourceRecordSets
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsResourceRecordSetsResourceRecordsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 dataawsroute53records.NewDataAwsRoute53RecordsResourceRecordSetsResourceRecordsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataAwsRoute53RecordsResourceRecordSetsResourceRecordsList
 ```
@@ -2979,7 +3014,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsRoute53Records.DataAwsRoute53RecordsResourceRecordSetsResourceRecordsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/dataawsroute53records"
+import "github.com/cdktn-io/cdktn-provider-aws-go/route53/v27/dataawsroute53records"
 
 dataawsroute53records.NewDataAwsRoute53RecordsResourceRecordSetsResourceRecordsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataAwsRoute53RecordsResourceRecordSetsResourceRecordsOutputReference
 ```

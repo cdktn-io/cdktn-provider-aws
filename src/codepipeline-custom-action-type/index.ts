@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,90 +13,90 @@ import * as cdktn from 'cdktn';
 
 export interface CodepipelineCustomActionTypeConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#category CodepipelineCustomActionType#category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#category CodepipelineCustomActionType#category}
   */
   readonly category: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#id CodepipelineCustomActionType#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#id CodepipelineCustomActionType#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#provider_name CodepipelineCustomActionType#provider_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#provider_name CodepipelineCustomActionType#provider_name}
   */
   readonly providerName: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#region CodepipelineCustomActionType#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#region CodepipelineCustomActionType#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#tags CodepipelineCustomActionType#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#tags CodepipelineCustomActionType#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#tags_all CodepipelineCustomActionType#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#tags_all CodepipelineCustomActionType#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#version CodepipelineCustomActionType#version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#version CodepipelineCustomActionType#version}
   */
   readonly version: string;
   /**
   * configuration_property block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#configuration_property CodepipelineCustomActionType#configuration_property}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#configuration_property CodepipelineCustomActionType#configuration_property}
   */
   readonly configurationProperty?: CodepipelineCustomActionTypeConfigurationProperty[] | cdktn.IResolvable;
   /**
   * input_artifact_details block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#input_artifact_details CodepipelineCustomActionType#input_artifact_details}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#input_artifact_details CodepipelineCustomActionType#input_artifact_details}
   */
   readonly inputArtifactDetails: CodepipelineCustomActionTypeInputArtifactDetails;
   /**
   * output_artifact_details block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#output_artifact_details CodepipelineCustomActionType#output_artifact_details}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#output_artifact_details CodepipelineCustomActionType#output_artifact_details}
   */
   readonly outputArtifactDetails: CodepipelineCustomActionTypeOutputArtifactDetails;
   /**
   * settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#settings CodepipelineCustomActionType#settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#settings CodepipelineCustomActionType#settings}
   */
   readonly settings?: CodepipelineCustomActionTypeSettings;
 }
 export interface CodepipelineCustomActionTypeConfigurationProperty {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#description CodepipelineCustomActionType#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#description CodepipelineCustomActionType#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#key CodepipelineCustomActionType#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#key CodepipelineCustomActionType#key}
   */
   readonly key: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#name CodepipelineCustomActionType#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#name CodepipelineCustomActionType#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#queryable CodepipelineCustomActionType#queryable}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#queryable CodepipelineCustomActionType#queryable}
   */
   readonly queryable?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#required CodepipelineCustomActionType#required}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#required CodepipelineCustomActionType#required}
   */
   readonly required: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#secret CodepipelineCustomActionType#secret}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#secret CodepipelineCustomActionType#secret}
   */
   readonly secret: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#type CodepipelineCustomActionType#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#type CodepipelineCustomActionType#type}
   */
   readonly type?: string;
 }
@@ -374,11 +374,11 @@ export class CodepipelineCustomActionTypeConfigurationPropertyList extends cdktn
 }
 export interface CodepipelineCustomActionTypeInputArtifactDetails {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#maximum_count CodepipelineCustomActionType#maximum_count}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#maximum_count CodepipelineCustomActionType#maximum_count}
   */
   readonly maximumCount: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#minimum_count CodepipelineCustomActionType#minimum_count}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#minimum_count CodepipelineCustomActionType#minimum_count}
   */
   readonly minimumCount: number;
 }
@@ -485,130 +485,37 @@ export class CodepipelineCustomActionTypeInputArtifactDetailsOutputReference ext
 }
 export interface CodepipelineCustomActionTypeOutputArtifactDetails {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#maximum_count CodepipelineCustomActionType#maximum_count}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#maximum_count CodepipelineCustomActionType#maximum_count}
   */
   readonly maximumCount: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#minimum_count CodepipelineCustomActionType#minimum_count}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#minimum_count CodepipelineCustomActionType#minimum_count}
   */
   readonly minimumCount: number;
 }
 
-export function codepipelineCustomActionTypeOutputArtifactDetailsToTerraform(struct?: CodepipelineCustomActionTypeOutputArtifactDetailsOutputReference | CodepipelineCustomActionTypeOutputArtifactDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    maximum_count: cdktn.numberToTerraform(struct!.maximumCount),
-    minimum_count: cdktn.numberToTerraform(struct!.minimumCount),
-  }
+export function codepipelineCustomActionTypeOutputArtifactDetailsToTerraform(struct?: CodepipelineCustomActionTypeInputArtifactDetailsOutputReference | CodepipelineCustomActionTypeOutputArtifactDetails): any {
+  return codepipelineCustomActionTypeInputArtifactDetailsToTerraform(struct);
 }
 
-
-export function codepipelineCustomActionTypeOutputArtifactDetailsToHclTerraform(struct?: CodepipelineCustomActionTypeOutputArtifactDetailsOutputReference | CodepipelineCustomActionTypeOutputArtifactDetails): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    maximum_count: {
-      value: cdktn.numberToHclTerraform(struct!.maximumCount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    minimum_count: {
-      value: cdktn.numberToHclTerraform(struct!.minimumCount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelineCustomActionTypeOutputArtifactDetailsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CodepipelineCustomActionTypeOutputArtifactDetails | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maximumCount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maximumCount = this._maximumCount;
-    }
-    if (this._minimumCount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minimumCount = this._minimumCount;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelineCustomActionTypeOutputArtifactDetails | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._maximumCount = undefined;
-      this._minimumCount = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._maximumCount = value.maximumCount;
-      this._minimumCount = value.minimumCount;
-    }
-  }
-
-  // maximum_count - computed: false, optional: false, required: true
-  private _maximumCount?: number; 
-  public get maximumCount() {
-    return this.getNumberAttribute('maximum_count');
-  }
-  public set maximumCount(value: number) {
-    this._maximumCount = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maximumCountInput() {
-    return this._maximumCount;
-  }
-
-  // minimum_count - computed: false, optional: false, required: true
-  private _minimumCount?: number; 
-  public get minimumCount() {
-    return this.getNumberAttribute('minimum_count');
-  }
-  public set minimumCount(value: number) {
-    this._minimumCount = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minimumCountInput() {
-    return this._minimumCount;
-  }
+export function codepipelineCustomActionTypeOutputArtifactDetailsToHclTerraform(struct?: CodepipelineCustomActionTypeInputArtifactDetailsOutputReference | CodepipelineCustomActionTypeOutputArtifactDetails): any {
+  return codepipelineCustomActionTypeInputArtifactDetailsToHclTerraform(struct);
 }
 export interface CodepipelineCustomActionTypeSettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#entity_url_template CodepipelineCustomActionType#entity_url_template}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#entity_url_template CodepipelineCustomActionType#entity_url_template}
   */
   readonly entityUrlTemplate?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#execution_url_template CodepipelineCustomActionType#execution_url_template}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#execution_url_template CodepipelineCustomActionType#execution_url_template}
   */
   readonly executionUrlTemplate?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#revision_url_template CodepipelineCustomActionType#revision_url_template}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#revision_url_template CodepipelineCustomActionType#revision_url_template}
   */
   readonly revisionUrlTemplate?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#third_party_configuration_url CodepipelineCustomActionType#third_party_configuration_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#third_party_configuration_url CodepipelineCustomActionType#third_party_configuration_url}
   */
   readonly thirdPartyConfigurationUrl?: string;
 }
@@ -779,7 +686,7 @@ export class CodepipelineCustomActionTypeSettingsOutputReference extends cdktn.C
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type aws_codepipeline_custom_action_type}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type aws_codepipeline_custom_action_type}
 */
 export class CodepipelineCustomActionType extends cdktn.TerraformResource {
 
@@ -795,7 +702,7 @@ export class CodepipelineCustomActionType extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a CodepipelineCustomActionType resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the CodepipelineCustomActionType to import
-  * @param importFromId The id of the existing CodepipelineCustomActionType that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing CodepipelineCustomActionType that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the CodepipelineCustomActionType to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -807,7 +714,7 @@ export class CodepipelineCustomActionType extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline_custom_action_type aws_codepipeline_custom_action_type} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline_custom_action_type aws_codepipeline_custom_action_type} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -818,7 +725,7 @@ export class CodepipelineCustomActionType extends cdktn.TerraformResource {
       terraformResourceType: 'aws_codepipeline_custom_action_type',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -989,7 +896,7 @@ export class CodepipelineCustomActionType extends cdktn.TerraformResource {
   }
 
   // output_artifact_details - computed: false, optional: false, required: true
-  private _outputArtifactDetails = new CodepipelineCustomActionTypeOutputArtifactDetailsOutputReference(this, "output_artifact_details");
+  private _outputArtifactDetails = new CodepipelineCustomActionTypeInputArtifactDetailsOutputReference(this, "output_artifact_details");
   public get outputArtifactDetails() {
     return this._outputArtifactDetails;
   }
@@ -997,7 +904,7 @@ export class CodepipelineCustomActionType extends cdktn.TerraformResource {
     this._outputArtifactDetails.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get outputArtifactDetailsInput() {
+  public get outputArtifactDetailsInput(): CodepipelineCustomActionTypeOutputArtifactDetails | undefined {
     return this._outputArtifactDetails.internalValue;
   }
 
@@ -1032,7 +939,7 @@ export class CodepipelineCustomActionType extends cdktn.TerraformResource {
       version: cdktn.stringToTerraform(this._version),
       configuration_property: cdktn.listMapper(codepipelineCustomActionTypeConfigurationPropertyToTerraform, true)(this._configurationProperty.internalValue),
       input_artifact_details: codepipelineCustomActionTypeInputArtifactDetailsToTerraform(this._inputArtifactDetails.internalValue),
-      output_artifact_details: codepipelineCustomActionTypeOutputArtifactDetailsToTerraform(this._outputArtifactDetails.internalValue),
+      output_artifact_details: codepipelineCustomActionTypeInputArtifactDetailsToTerraform(this._outputArtifactDetails.internalValue),
       settings: codepipelineCustomActionTypeSettingsToTerraform(this._settings.internalValue),
     };
   }
@@ -1094,10 +1001,10 @@ export class CodepipelineCustomActionType extends cdktn.TerraformResource {
         storageClassType: "CodepipelineCustomActionTypeInputArtifactDetailsList",
       },
       output_artifact_details: {
-        value: codepipelineCustomActionTypeOutputArtifactDetailsToHclTerraform(this._outputArtifactDetails.internalValue),
+        value: codepipelineCustomActionTypeInputArtifactDetailsToHclTerraform(this._outputArtifactDetails.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "CodepipelineCustomActionTypeOutputArtifactDetailsList",
+        storageClassType: "CodepipelineCustomActionTypeInputArtifactDetailsList",
       },
       settings: {
         value: codepipelineCustomActionTypeSettingsToHclTerraform(this._settings.internalValue),

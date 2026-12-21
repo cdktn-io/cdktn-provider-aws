@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmincidents_replication_set
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmincidents_replication_set
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,46 +13,46 @@ import * as cdktn from 'cdktn';
 
 export interface SsmincidentsReplicationSetConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmincidents_replication_set#id SsmincidentsReplicationSet#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmincidents_replication_set#id SsmincidentsReplicationSet#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmincidents_replication_set#tags SsmincidentsReplicationSet#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmincidents_replication_set#tags SsmincidentsReplicationSet#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmincidents_replication_set#tags_all SsmincidentsReplicationSet#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmincidents_replication_set#tags_all SsmincidentsReplicationSet#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
   * region block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmincidents_replication_set#region SsmincidentsReplicationSet#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmincidents_replication_set#region SsmincidentsReplicationSet#region}
   */
   readonly region?: SsmincidentsReplicationSetRegion[] | cdktn.IResolvable;
   /**
   * regions block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmincidents_replication_set#regions SsmincidentsReplicationSet#regions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmincidents_replication_set#regions SsmincidentsReplicationSet#regions}
   */
   readonly regions?: SsmincidentsReplicationSetRegions[] | cdktn.IResolvable;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmincidents_replication_set#timeouts SsmincidentsReplicationSet#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmincidents_replication_set#timeouts SsmincidentsReplicationSet#timeouts}
   */
   readonly timeouts?: SsmincidentsReplicationSetTimeouts;
 }
 export interface SsmincidentsReplicationSetRegion {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmincidents_replication_set#kms_key_arn SsmincidentsReplicationSet#kms_key_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmincidents_replication_set#kms_key_arn SsmincidentsReplicationSet#kms_key_arn}
   */
   readonly kmsKeyArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmincidents_replication_set#name SsmincidentsReplicationSet#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmincidents_replication_set#name SsmincidentsReplicationSet#name}
   */
   readonly name: string;
 }
@@ -204,171 +204,33 @@ export class SsmincidentsReplicationSetRegionList extends cdktn.ComplexList {
 }
 export interface SsmincidentsReplicationSetRegions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmincidents_replication_set#kms_key_arn SsmincidentsReplicationSet#kms_key_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmincidents_replication_set#kms_key_arn SsmincidentsReplicationSet#kms_key_arn}
   */
   readonly kmsKeyArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmincidents_replication_set#name SsmincidentsReplicationSet#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmincidents_replication_set#name SsmincidentsReplicationSet#name}
   */
   readonly name: string;
 }
 
 export function ssmincidentsReplicationSetRegionsToTerraform(struct?: SsmincidentsReplicationSetRegions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_arn: cdktn.stringToTerraform(struct!.kmsKeyArn),
-    name: cdktn.stringToTerraform(struct!.name),
-  }
+  return ssmincidentsReplicationSetRegionToTerraform(struct);
 }
-
 
 export function ssmincidentsReplicationSetRegionsToHclTerraform(struct?: SsmincidentsReplicationSetRegions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_arn: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SsmincidentsReplicationSetRegionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SsmincidentsReplicationSetRegions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeyArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyArn = this._kmsKeyArn;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SsmincidentsReplicationSetRegions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._kmsKeyArn = undefined;
-      this._name = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._kmsKeyArn = value.kmsKeyArn;
-      this._name = value.name;
-    }
-  }
-
-  // kms_key_arn - computed: false, optional: true, required: false
-  private _kmsKeyArn?: string; 
-  public get kmsKeyArn() {
-    return this.getStringAttribute('kms_key_arn');
-  }
-  public set kmsKeyArn(value: string) {
-    this._kmsKeyArn = value;
-  }
-  public resetKmsKeyArn() {
-    this._kmsKeyArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyArnInput() {
-    return this._kmsKeyArn;
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // status - computed: true, optional: false, required: false
-  public get status() {
-    return this.getStringAttribute('status');
-  }
-
-  // status_message - computed: true, optional: false, required: false
-  public get statusMessage() {
-    return this.getStringAttribute('status_message');
-  }
-}
-
-export class SsmincidentsReplicationSetRegionsList extends cdktn.ComplexList {
-  public internalValue? : SsmincidentsReplicationSetRegions[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SsmincidentsReplicationSetRegionsOutputReference {
-    return new SsmincidentsReplicationSetRegionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ssmincidentsReplicationSetRegionToHclTerraform(struct);
 }
 export interface SsmincidentsReplicationSetTimeouts {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmincidents_replication_set#create SsmincidentsReplicationSet#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmincidents_replication_set#create SsmincidentsReplicationSet#create}
   */
   readonly create?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmincidents_replication_set#delete SsmincidentsReplicationSet#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmincidents_replication_set#delete SsmincidentsReplicationSet#delete}
   */
   readonly delete?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmincidents_replication_set#update SsmincidentsReplicationSet#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmincidents_replication_set#update SsmincidentsReplicationSet#update}
   */
   readonly update?: string;
 }
@@ -520,7 +382,7 @@ export class SsmincidentsReplicationSetTimeoutsOutputReference extends cdktn.Com
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmincidents_replication_set aws_ssmincidents_replication_set}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmincidents_replication_set aws_ssmincidents_replication_set}
 */
 export class SsmincidentsReplicationSet extends cdktn.TerraformResource {
 
@@ -536,7 +398,7 @@ export class SsmincidentsReplicationSet extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a SsmincidentsReplicationSet resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the SsmincidentsReplicationSet to import
-  * @param importFromId The id of the existing SsmincidentsReplicationSet that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmincidents_replication_set#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing SsmincidentsReplicationSet that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmincidents_replication_set#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the SsmincidentsReplicationSet to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -548,7 +410,7 @@ export class SsmincidentsReplicationSet extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmincidents_replication_set aws_ssmincidents_replication_set} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmincidents_replication_set aws_ssmincidents_replication_set} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -559,7 +421,7 @@ export class SsmincidentsReplicationSet extends cdktn.TerraformResource {
       terraformResourceType: 'aws_ssmincidents_replication_set',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -672,7 +534,7 @@ export class SsmincidentsReplicationSet extends cdktn.TerraformResource {
   }
 
   // regions - computed: false, optional: true, required: false
-  private _regions = new SsmincidentsReplicationSetRegionsList(this, "regions", true);
+  private _regions = new SsmincidentsReplicationSetRegionList(this, "regions", true);
   public get regions() {
     return this._regions;
   }
@@ -683,7 +545,7 @@ export class SsmincidentsReplicationSet extends cdktn.TerraformResource {
     this._regions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get regionsInput() {
+  public get regionsInput(): SsmincidentsReplicationSetRegions[] | cdktn.IResolvable | undefined {
     return this._regions.internalValue;
   }
 
@@ -713,7 +575,7 @@ export class SsmincidentsReplicationSet extends cdktn.TerraformResource {
       tags: cdktn.hashMapper(cdktn.stringToTerraform)(this._tags),
       tags_all: cdktn.hashMapper(cdktn.stringToTerraform)(this._tagsAll),
       region: cdktn.listMapper(ssmincidentsReplicationSetRegionToTerraform, true)(this._region.internalValue),
-      regions: cdktn.listMapper(ssmincidentsReplicationSetRegionsToTerraform, true)(this._regions.internalValue),
+      regions: cdktn.listMapper(ssmincidentsReplicationSetRegionToTerraform, true)(this._regions.internalValue),
       timeouts: ssmincidentsReplicationSetTimeoutsToTerraform(this._timeouts.internalValue),
     };
   }
@@ -745,10 +607,10 @@ export class SsmincidentsReplicationSet extends cdktn.TerraformResource {
         storageClassType: "SsmincidentsReplicationSetRegionList",
       },
       regions: {
-        value: cdktn.listMapperHcl(ssmincidentsReplicationSetRegionsToHclTerraform, true)(this._regions.internalValue),
+        value: cdktn.listMapperHcl(ssmincidentsReplicationSetRegionToHclTerraform, true)(this._regions.internalValue),
         isBlock: true,
         type: "set",
-        storageClassType: "SsmincidentsReplicationSetRegionsList",
+        storageClassType: "SsmincidentsReplicationSetRegionList",
       },
       timeouts: {
         value: ssmincidentsReplicationSetTimeoutsToHclTerraform(this._timeouts.internalValue),

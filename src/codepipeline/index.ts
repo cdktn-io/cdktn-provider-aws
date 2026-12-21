@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,64 +13,64 @@ import * as cdktn from 'cdktn';
 
 export interface CodepipelineConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#execution_mode Codepipeline#execution_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#execution_mode Codepipeline#execution_mode}
   */
   readonly executionMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#id Codepipeline#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#id Codepipeline#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#name Codepipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#name Codepipeline#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#pipeline_type Codepipeline#pipeline_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#pipeline_type Codepipeline#pipeline_type}
   */
   readonly pipelineType?: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#region Codepipeline#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#region Codepipeline#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#role_arn Codepipeline#role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#role_arn Codepipeline#role_arn}
   */
   readonly roleArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#tags Codepipeline#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#tags Codepipeline#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#tags_all Codepipeline#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#tags_all Codepipeline#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
   * artifact_store block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#artifact_store Codepipeline#artifact_store}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#artifact_store Codepipeline#artifact_store}
   */
   readonly artifactStore: CodepipelineArtifactStore[] | cdktn.IResolvable;
   /**
   * stage block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#stage Codepipeline#stage}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#stage Codepipeline#stage}
   */
   readonly stage: CodepipelineStage[] | cdktn.IResolvable;
   /**
   * trigger block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#trigger Codepipeline#trigger}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#trigger Codepipeline#trigger}
   */
   readonly trigger?: CodepipelineTrigger[] | cdktn.IResolvable;
   /**
   * variable block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#variable Codepipeline#variable}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#variable Codepipeline#variable}
   */
   readonly variable?: CodepipelineVariable[] | cdktn.IResolvable;
 }
@@ -78,161 +78,21 @@ export interface CodepipelineTriggerAllGitConfigurationPullRequestBranches {
 }
 
 export function codepipelineTriggerAllGitConfigurationPullRequestBranchesToTerraform(struct?: CodepipelineTriggerAllGitConfigurationPullRequestBranches): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return codepipelineTriggerAllGitConfigurationPushTagsToTerraform(struct);
 }
-
 
 export function codepipelineTriggerAllGitConfigurationPullRequestBranchesToHclTerraform(struct?: CodepipelineTriggerAllGitConfigurationPullRequestBranches): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CodepipelineTriggerAllGitConfigurationPullRequestBranchesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CodepipelineTriggerAllGitConfigurationPullRequestBranches | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelineTriggerAllGitConfigurationPullRequestBranches | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // excludes - computed: true, optional: false, required: false
-  public get excludes() {
-    return this.getListAttribute('excludes');
-  }
-
-  // includes - computed: true, optional: false, required: false
-  public get includes() {
-    return this.getListAttribute('includes');
-  }
-}
-
-export class CodepipelineTriggerAllGitConfigurationPullRequestBranchesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CodepipelineTriggerAllGitConfigurationPullRequestBranchesOutputReference {
-    return new CodepipelineTriggerAllGitConfigurationPullRequestBranchesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return codepipelineTriggerAllGitConfigurationPushTagsToHclTerraform(struct);
 }
 export interface CodepipelineTriggerAllGitConfigurationPullRequestFilePaths {
 }
 
 export function codepipelineTriggerAllGitConfigurationPullRequestFilePathsToTerraform(struct?: CodepipelineTriggerAllGitConfigurationPullRequestFilePaths): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return codepipelineTriggerAllGitConfigurationPushTagsToTerraform(struct);
 }
-
 
 export function codepipelineTriggerAllGitConfigurationPullRequestFilePathsToHclTerraform(struct?: CodepipelineTriggerAllGitConfigurationPullRequestFilePaths): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CodepipelineTriggerAllGitConfigurationPullRequestFilePathsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CodepipelineTriggerAllGitConfigurationPullRequestFilePaths | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelineTriggerAllGitConfigurationPullRequestFilePaths | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // excludes - computed: true, optional: false, required: false
-  public get excludes() {
-    return this.getListAttribute('excludes');
-  }
-
-  // includes - computed: true, optional: false, required: false
-  public get includes() {
-    return this.getListAttribute('includes');
-  }
-}
-
-export class CodepipelineTriggerAllGitConfigurationPullRequestFilePathsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CodepipelineTriggerAllGitConfigurationPullRequestFilePathsOutputReference {
-    return new CodepipelineTriggerAllGitConfigurationPullRequestFilePathsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return codepipelineTriggerAllGitConfigurationPushTagsToHclTerraform(struct);
 }
 export interface CodepipelineTriggerAllGitConfigurationPullRequest {
 }
@@ -286,7 +146,7 @@ export class CodepipelineTriggerAllGitConfigurationPullRequestOutputReference ex
   }
 
   // branches - computed: true, optional: false, required: false
-  private _branches = new CodepipelineTriggerAllGitConfigurationPullRequestBranchesList(this, "branches", false);
+  private _branches = new CodepipelineTriggerAllGitConfigurationPushTagsList(this, "branches", false);
   public get branches() {
     return this._branches;
   }
@@ -297,7 +157,7 @@ export class CodepipelineTriggerAllGitConfigurationPullRequestOutputReference ex
   }
 
   // file_paths - computed: true, optional: false, required: false
-  private _filePaths = new CodepipelineTriggerAllGitConfigurationPullRequestFilePathsList(this, "file_paths", false);
+  private _filePaths = new CodepipelineTriggerAllGitConfigurationPushTagsList(this, "file_paths", false);
   public get filePaths() {
     return this._filePaths;
   }
@@ -325,161 +185,21 @@ export interface CodepipelineTriggerAllGitConfigurationPushBranches {
 }
 
 export function codepipelineTriggerAllGitConfigurationPushBranchesToTerraform(struct?: CodepipelineTriggerAllGitConfigurationPushBranches): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return codepipelineTriggerAllGitConfigurationPushTagsToTerraform(struct);
 }
-
 
 export function codepipelineTriggerAllGitConfigurationPushBranchesToHclTerraform(struct?: CodepipelineTriggerAllGitConfigurationPushBranches): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CodepipelineTriggerAllGitConfigurationPushBranchesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CodepipelineTriggerAllGitConfigurationPushBranches | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelineTriggerAllGitConfigurationPushBranches | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // excludes - computed: true, optional: false, required: false
-  public get excludes() {
-    return this.getListAttribute('excludes');
-  }
-
-  // includes - computed: true, optional: false, required: false
-  public get includes() {
-    return this.getListAttribute('includes');
-  }
-}
-
-export class CodepipelineTriggerAllGitConfigurationPushBranchesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CodepipelineTriggerAllGitConfigurationPushBranchesOutputReference {
-    return new CodepipelineTriggerAllGitConfigurationPushBranchesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return codepipelineTriggerAllGitConfigurationPushTagsToHclTerraform(struct);
 }
 export interface CodepipelineTriggerAllGitConfigurationPushFilePaths {
 }
 
 export function codepipelineTriggerAllGitConfigurationPushFilePathsToTerraform(struct?: CodepipelineTriggerAllGitConfigurationPushFilePaths): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return codepipelineTriggerAllGitConfigurationPushTagsToTerraform(struct);
 }
-
 
 export function codepipelineTriggerAllGitConfigurationPushFilePathsToHclTerraform(struct?: CodepipelineTriggerAllGitConfigurationPushFilePaths): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class CodepipelineTriggerAllGitConfigurationPushFilePathsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CodepipelineTriggerAllGitConfigurationPushFilePaths | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelineTriggerAllGitConfigurationPushFilePaths | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // excludes - computed: true, optional: false, required: false
-  public get excludes() {
-    return this.getListAttribute('excludes');
-  }
-
-  // includes - computed: true, optional: false, required: false
-  public get includes() {
-    return this.getListAttribute('includes');
-  }
-}
-
-export class CodepipelineTriggerAllGitConfigurationPushFilePathsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CodepipelineTriggerAllGitConfigurationPushFilePathsOutputReference {
-    return new CodepipelineTriggerAllGitConfigurationPushFilePathsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return codepipelineTriggerAllGitConfigurationPushTagsToHclTerraform(struct);
 }
 export interface CodepipelineTriggerAllGitConfigurationPushTags {
 }
@@ -613,13 +333,13 @@ export class CodepipelineTriggerAllGitConfigurationPushOutputReference extends c
   }
 
   // branches - computed: true, optional: false, required: false
-  private _branches = new CodepipelineTriggerAllGitConfigurationPushBranchesList(this, "branches", false);
+  private _branches = new CodepipelineTriggerAllGitConfigurationPushTagsList(this, "branches", false);
   public get branches() {
     return this._branches;
   }
 
   // file_paths - computed: true, optional: false, required: false
-  private _filePaths = new CodepipelineTriggerAllGitConfigurationPushFilePathsList(this, "file_paths", false);
+  private _filePaths = new CodepipelineTriggerAllGitConfigurationPushTagsList(this, "file_paths", false);
   public get filePaths() {
     return this._filePaths;
   }
@@ -819,14 +539,14 @@ export class CodepipelineTriggerAllList extends cdktn.ComplexList {
 }
 export interface CodepipelineArtifactStoreEncryptionKey {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#id Codepipeline#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#id Codepipeline#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#type Codepipeline#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#type Codepipeline#type}
   */
   readonly type: string;
 }
@@ -933,21 +653,21 @@ export class CodepipelineArtifactStoreEncryptionKeyOutputReference extends cdktn
 }
 export interface CodepipelineArtifactStore {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#location Codepipeline#location}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#location Codepipeline#location}
   */
   readonly location: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#region Codepipeline#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#region Codepipeline#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#type Codepipeline#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#type Codepipeline#type}
   */
   readonly type: string;
   /**
   * encryption_key block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#encryption_key Codepipeline#encryption_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#encryption_key Codepipeline#encryption_key}
   */
   readonly encryptionKey?: CodepipelineArtifactStoreEncryptionKey;
 }
@@ -1144,11 +864,11 @@ export class CodepipelineArtifactStoreList extends cdktn.ComplexList {
 }
 export interface CodepipelineStageActionOutputArtifactsForComputeAction {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#files Codepipeline#files}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#files Codepipeline#files}
   */
   readonly files?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#name Codepipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#name Codepipeline#name}
   */
   readonly name: string;
 }
@@ -1290,69 +1010,69 @@ export class CodepipelineStageActionOutputArtifactsForComputeActionList extends 
 }
 export interface CodepipelineStageAction {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#category Codepipeline#category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#category Codepipeline#category}
   */
   readonly category: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#commands Codepipeline#commands}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#commands Codepipeline#commands}
   */
   readonly commands?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#configuration Codepipeline#configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#configuration Codepipeline#configuration}
   */
   readonly configuration?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#input_artifacts Codepipeline#input_artifacts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#input_artifacts Codepipeline#input_artifacts}
   */
   readonly inputArtifacts?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#name Codepipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#name Codepipeline#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#namespace Codepipeline#namespace}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#namespace Codepipeline#namespace}
   */
   readonly namespace?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#output_artifacts Codepipeline#output_artifacts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#output_artifacts Codepipeline#output_artifacts}
   */
   readonly outputArtifacts?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#output_variables Codepipeline#output_variables}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#output_variables Codepipeline#output_variables}
   */
   readonly outputVariables?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#owner Codepipeline#owner}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#owner Codepipeline#owner}
   */
   readonly owner: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#provider Codepipeline#provider}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#provider Codepipeline#provider}
   */
   readonly provider: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#region Codepipeline#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#region Codepipeline#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#role_arn Codepipeline#role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#role_arn Codepipeline#role_arn}
   */
   readonly roleArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#run_order Codepipeline#run_order}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#run_order Codepipeline#run_order}
   */
   readonly runOrder?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#timeout_in_minutes Codepipeline#timeout_in_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#timeout_in_minutes Codepipeline#timeout_in_minutes}
   */
   readonly timeoutInMinutes?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#version Codepipeline#version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#version Codepipeline#version}
   */
   readonly version: string;
   /**
   * output_artifacts_for_compute_action block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#output_artifacts_for_compute_action Codepipeline#output_artifacts_for_compute_action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#output_artifacts_for_compute_action Codepipeline#output_artifacts_for_compute_action}
   */
   readonly outputArtifactsForComputeAction?: CodepipelineStageActionOutputArtifactsForComputeAction[] | cdktn.IResolvable;
 }
@@ -1888,738 +1608,125 @@ export class CodepipelineStageActionList extends cdktn.ComplexList {
 }
 export interface CodepipelineStageBeforeEntryConditionRuleRuleTypeId {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#category Codepipeline#category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#category Codepipeline#category}
   */
   readonly category: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#owner Codepipeline#owner}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#owner Codepipeline#owner}
   */
   readonly owner?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#provider Codepipeline#provider}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#provider Codepipeline#provider}
   */
   readonly provider: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#version Codepipeline#version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#version Codepipeline#version}
   */
   readonly version?: string;
 }
 
-export function codepipelineStageBeforeEntryConditionRuleRuleTypeIdToTerraform(struct?: CodepipelineStageBeforeEntryConditionRuleRuleTypeIdOutputReference | CodepipelineStageBeforeEntryConditionRuleRuleTypeId): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    category: cdktn.stringToTerraform(struct!.category),
-    owner: cdktn.stringToTerraform(struct!.owner),
-    provider: cdktn.stringToTerraform(struct!.provider),
-    version: cdktn.stringToTerraform(struct!.version),
-  }
+export function codepipelineStageBeforeEntryConditionRuleRuleTypeIdToTerraform(struct?: CodepipelineStageOnFailureConditionRuleRuleTypeIdOutputReference | CodepipelineStageBeforeEntryConditionRuleRuleTypeId): any {
+  return codepipelineStageOnFailureConditionRuleRuleTypeIdToTerraform(struct);
 }
 
-
-export function codepipelineStageBeforeEntryConditionRuleRuleTypeIdToHclTerraform(struct?: CodepipelineStageBeforeEntryConditionRuleRuleTypeIdOutputReference | CodepipelineStageBeforeEntryConditionRuleRuleTypeId): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    category: {
-      value: cdktn.stringToHclTerraform(struct!.category),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    owner: {
-      value: cdktn.stringToHclTerraform(struct!.owner),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    provider: {
-      value: cdktn.stringToHclTerraform(struct!.provider),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    version: {
-      value: cdktn.stringToHclTerraform(struct!.version),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelineStageBeforeEntryConditionRuleRuleTypeIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CodepipelineStageBeforeEntryConditionRuleRuleTypeId | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._category !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.category = this._category;
-    }
-    if (this._owner !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.owner = this._owner;
-    }
-    if (this._provider !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provider = this._provider;
-    }
-    if (this._version !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.version = this._version;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelineStageBeforeEntryConditionRuleRuleTypeId | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._category = undefined;
-      this._owner = undefined;
-      this._provider = undefined;
-      this._version = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._category = value.category;
-      this._owner = value.owner;
-      this._provider = value.provider;
-      this._version = value.version;
-    }
-  }
-
-  // category - computed: false, optional: false, required: true
-  private _category?: string; 
-  public get category() {
-    return this.getStringAttribute('category');
-  }
-  public set category(value: string) {
-    this._category = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get categoryInput() {
-    return this._category;
-  }
-
-  // owner - computed: false, optional: true, required: false
-  private _owner?: string; 
-  public get owner() {
-    return this.getStringAttribute('owner');
-  }
-  public set owner(value: string) {
-    this._owner = value;
-  }
-  public resetOwner() {
-    this._owner = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ownerInput() {
-    return this._owner;
-  }
-
-  // provider - computed: false, optional: false, required: true
-  private _provider?: string; 
-  public get provider() {
-    return this.getStringAttribute('provider');
-  }
-  public set provider(value: string) {
-    this._provider = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get providerInput() {
-    return this._provider;
-  }
-
-  // version - computed: false, optional: true, required: false
-  private _version?: string; 
-  public get version() {
-    return this.getStringAttribute('version');
-  }
-  public set version(value: string) {
-    this._version = value;
-  }
-  public resetVersion() {
-    this._version = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get versionInput() {
-    return this._version;
-  }
+export function codepipelineStageBeforeEntryConditionRuleRuleTypeIdToHclTerraform(struct?: CodepipelineStageOnFailureConditionRuleRuleTypeIdOutputReference | CodepipelineStageBeforeEntryConditionRuleRuleTypeId): any {
+  return codepipelineStageOnFailureConditionRuleRuleTypeIdToHclTerraform(struct);
 }
 export interface CodepipelineStageBeforeEntryConditionRule {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#commands Codepipeline#commands}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#commands Codepipeline#commands}
   */
   readonly commands?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#configuration Codepipeline#configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#configuration Codepipeline#configuration}
   */
   readonly configuration?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#input_artifacts Codepipeline#input_artifacts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#input_artifacts Codepipeline#input_artifacts}
   */
   readonly inputArtifacts?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#name Codepipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#name Codepipeline#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#region Codepipeline#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#region Codepipeline#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#role_arn Codepipeline#role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#role_arn Codepipeline#role_arn}
   */
   readonly roleArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#timeout_in_minutes Codepipeline#timeout_in_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#timeout_in_minutes Codepipeline#timeout_in_minutes}
   */
   readonly timeoutInMinutes?: number;
   /**
   * rule_type_id block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#rule_type_id Codepipeline#rule_type_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#rule_type_id Codepipeline#rule_type_id}
   */
   readonly ruleTypeId: CodepipelineStageBeforeEntryConditionRuleRuleTypeId;
 }
 
 export function codepipelineStageBeforeEntryConditionRuleToTerraform(struct?: CodepipelineStageBeforeEntryConditionRule | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    commands: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.commands),
-    configuration: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.configuration),
-    input_artifacts: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.inputArtifacts),
-    name: cdktn.stringToTerraform(struct!.name),
-    region: cdktn.stringToTerraform(struct!.region),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    timeout_in_minutes: cdktn.numberToTerraform(struct!.timeoutInMinutes),
-    rule_type_id: codepipelineStageBeforeEntryConditionRuleRuleTypeIdToTerraform(struct!.ruleTypeId),
-  }
+  return codepipelineStageOnFailureConditionRuleToTerraform(struct);
 }
-
 
 export function codepipelineStageBeforeEntryConditionRuleToHclTerraform(struct?: CodepipelineStageBeforeEntryConditionRule | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    commands: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.commands),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    configuration: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.configuration),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    input_artifacts: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.inputArtifacts),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    region: {
-      value: cdktn.stringToHclTerraform(struct!.region),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    timeout_in_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutInMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    rule_type_id: {
-      value: codepipelineStageBeforeEntryConditionRuleRuleTypeIdToHclTerraform(struct!.ruleTypeId),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CodepipelineStageBeforeEntryConditionRuleRuleTypeIdList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelineStageBeforeEntryConditionRuleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CodepipelineStageBeforeEntryConditionRule | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._commands !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.commands = this._commands;
-    }
-    if (this._configuration !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.configuration = this._configuration;
-    }
-    if (this._inputArtifacts !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.inputArtifacts = this._inputArtifacts;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._region !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.region = this._region;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._timeoutInMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutInMinutes = this._timeoutInMinutes;
-    }
-    if (this._ruleTypeId?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ruleTypeId = this._ruleTypeId?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelineStageBeforeEntryConditionRule | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._commands = undefined;
-      this._configuration = undefined;
-      this._inputArtifacts = undefined;
-      this._name = undefined;
-      this._region = undefined;
-      this._roleArn = undefined;
-      this._timeoutInMinutes = undefined;
-      this._ruleTypeId.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._commands = value.commands;
-      this._configuration = value.configuration;
-      this._inputArtifacts = value.inputArtifacts;
-      this._name = value.name;
-      this._region = value.region;
-      this._roleArn = value.roleArn;
-      this._timeoutInMinutes = value.timeoutInMinutes;
-      this._ruleTypeId.internalValue = value.ruleTypeId;
-    }
-  }
-
-  // commands - computed: false, optional: true, required: false
-  private _commands?: string[]; 
-  public get commands() {
-    return this.getListAttribute('commands');
-  }
-  public set commands(value: string[]) {
-    this._commands = value;
-  }
-  public resetCommands() {
-    this._commands = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get commandsInput() {
-    return this._commands;
-  }
-
-  // configuration - computed: false, optional: true, required: false
-  private _configuration?: { [key: string]: string }; 
-  public get configuration() {
-    return this.getStringMapAttribute('configuration');
-  }
-  public set configuration(value: { [key: string]: string }) {
-    this._configuration = value;
-  }
-  public resetConfiguration() {
-    this._configuration = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get configurationInput() {
-    return this._configuration;
-  }
-
-  // input_artifacts - computed: false, optional: true, required: false
-  private _inputArtifacts?: string[]; 
-  public get inputArtifacts() {
-    return this.getListAttribute('input_artifacts');
-  }
-  public set inputArtifacts(value: string[]) {
-    this._inputArtifacts = value;
-  }
-  public resetInputArtifacts() {
-    this._inputArtifacts = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get inputArtifactsInput() {
-    return this._inputArtifacts;
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // region - computed: false, optional: true, required: false
-  private _region?: string; 
-  public get region() {
-    return this.getStringAttribute('region');
-  }
-  public set region(value: string) {
-    this._region = value;
-  }
-  public resetRegion() {
-    this._region = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionInput() {
-    return this._region;
-  }
-
-  // role_arn - computed: false, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // timeout_in_minutes - computed: false, optional: true, required: false
-  private _timeoutInMinutes?: number; 
-  public get timeoutInMinutes() {
-    return this.getNumberAttribute('timeout_in_minutes');
-  }
-  public set timeoutInMinutes(value: number) {
-    this._timeoutInMinutes = value;
-  }
-  public resetTimeoutInMinutes() {
-    this._timeoutInMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutInMinutesInput() {
-    return this._timeoutInMinutes;
-  }
-
-  // rule_type_id - computed: false, optional: false, required: true
-  private _ruleTypeId = new CodepipelineStageBeforeEntryConditionRuleRuleTypeIdOutputReference(this, "rule_type_id");
-  public get ruleTypeId() {
-    return this._ruleTypeId;
-  }
-  public putRuleTypeId(value: CodepipelineStageBeforeEntryConditionRuleRuleTypeId) {
-    this._ruleTypeId.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ruleTypeIdInput() {
-    return this._ruleTypeId.internalValue;
-  }
-}
-
-export class CodepipelineStageBeforeEntryConditionRuleList extends cdktn.ComplexList {
-  public internalValue? : CodepipelineStageBeforeEntryConditionRule[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CodepipelineStageBeforeEntryConditionRuleOutputReference {
-    return new CodepipelineStageBeforeEntryConditionRuleOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return codepipelineStageOnFailureConditionRuleToHclTerraform(struct);
 }
 export interface CodepipelineStageBeforeEntryCondition {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#result Codepipeline#result}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#result Codepipeline#result}
   */
   readonly result?: string;
   /**
   * rule block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#rule Codepipeline#rule}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#rule Codepipeline#rule}
   */
   readonly rule: CodepipelineStageBeforeEntryConditionRule[] | cdktn.IResolvable;
 }
 
-export function codepipelineStageBeforeEntryConditionToTerraform(struct?: CodepipelineStageBeforeEntryConditionOutputReference | CodepipelineStageBeforeEntryCondition): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    result: cdktn.stringToTerraform(struct!.result),
-    rule: cdktn.listMapper(codepipelineStageBeforeEntryConditionRuleToTerraform, true)(struct!.rule),
-  }
+export function codepipelineStageBeforeEntryConditionToTerraform(struct?: CodepipelineStageOnFailureConditionOutputReference | CodepipelineStageBeforeEntryCondition): any {
+  return codepipelineStageOnFailureConditionToTerraform(struct);
 }
 
-
-export function codepipelineStageBeforeEntryConditionToHclTerraform(struct?: CodepipelineStageBeforeEntryConditionOutputReference | CodepipelineStageBeforeEntryCondition): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    result: {
-      value: cdktn.stringToHclTerraform(struct!.result),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rule: {
-      value: cdktn.listMapperHcl(codepipelineStageBeforeEntryConditionRuleToHclTerraform, true)(struct!.rule),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CodepipelineStageBeforeEntryConditionRuleList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelineStageBeforeEntryConditionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CodepipelineStageBeforeEntryCondition | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._result !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.result = this._result;
-    }
-    if (this._rule?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rule = this._rule?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelineStageBeforeEntryCondition | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._result = undefined;
-      this._rule.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._result = value.result;
-      this._rule.internalValue = value.rule;
-    }
-  }
-
-  // result - computed: false, optional: true, required: false
-  private _result?: string; 
-  public get result() {
-    return this.getStringAttribute('result');
-  }
-  public set result(value: string) {
-    this._result = value;
-  }
-  public resetResult() {
-    this._result = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resultInput() {
-    return this._result;
-  }
-
-  // rule - computed: false, optional: false, required: true
-  private _rule = new CodepipelineStageBeforeEntryConditionRuleList(this, "rule", false);
-  public get rule() {
-    return this._rule;
-  }
-  public putRule(value: CodepipelineStageBeforeEntryConditionRule[] | cdktn.IResolvable) {
-    this._rule.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ruleInput() {
-    return this._rule.internalValue;
-  }
+export function codepipelineStageBeforeEntryConditionToHclTerraform(struct?: CodepipelineStageOnFailureConditionOutputReference | CodepipelineStageBeforeEntryCondition): any {
+  return codepipelineStageOnFailureConditionToHclTerraform(struct);
 }
 export interface CodepipelineStageBeforeEntry {
   /**
   * condition block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#condition Codepipeline#condition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#condition Codepipeline#condition}
   */
   readonly condition: CodepipelineStageBeforeEntryCondition;
 }
 
-export function codepipelineStageBeforeEntryToTerraform(struct?: CodepipelineStageBeforeEntryOutputReference | CodepipelineStageBeforeEntry): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    condition: codepipelineStageBeforeEntryConditionToTerraform(struct!.condition),
-  }
+export function codepipelineStageBeforeEntryToTerraform(struct?: CodepipelineStageOnSuccessOutputReference | CodepipelineStageBeforeEntry): any {
+  return codepipelineStageOnSuccessToTerraform(struct);
 }
 
-
-export function codepipelineStageBeforeEntryToHclTerraform(struct?: CodepipelineStageBeforeEntryOutputReference | CodepipelineStageBeforeEntry): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    condition: {
-      value: codepipelineStageBeforeEntryConditionToHclTerraform(struct!.condition),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CodepipelineStageBeforeEntryConditionList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelineStageBeforeEntryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CodepipelineStageBeforeEntry | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._condition?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.condition = this._condition?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelineStageBeforeEntry | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._condition.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._condition.internalValue = value.condition;
-    }
-  }
-
-  // condition - computed: false, optional: false, required: true
-  private _condition = new CodepipelineStageBeforeEntryConditionOutputReference(this, "condition");
-  public get condition() {
-    return this._condition;
-  }
-  public putCondition(value: CodepipelineStageBeforeEntryCondition) {
-    this._condition.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get conditionInput() {
-    return this._condition.internalValue;
-  }
+export function codepipelineStageBeforeEntryToHclTerraform(struct?: CodepipelineStageOnSuccessOutputReference | CodepipelineStageBeforeEntry): any {
+  return codepipelineStageOnSuccessToHclTerraform(struct);
 }
 export interface CodepipelineStageOnFailureConditionRuleRuleTypeId {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#category Codepipeline#category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#category Codepipeline#category}
   */
   readonly category: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#owner Codepipeline#owner}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#owner Codepipeline#owner}
   */
   readonly owner?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#provider Codepipeline#provider}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#provider Codepipeline#provider}
   */
   readonly provider: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#version Codepipeline#version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#version Codepipeline#version}
   */
   readonly version?: string;
 }
@@ -2784,37 +1891,37 @@ export class CodepipelineStageOnFailureConditionRuleRuleTypeIdOutputReference ex
 }
 export interface CodepipelineStageOnFailureConditionRule {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#commands Codepipeline#commands}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#commands Codepipeline#commands}
   */
   readonly commands?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#configuration Codepipeline#configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#configuration Codepipeline#configuration}
   */
   readonly configuration?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#input_artifacts Codepipeline#input_artifacts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#input_artifacts Codepipeline#input_artifacts}
   */
   readonly inputArtifacts?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#name Codepipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#name Codepipeline#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#region Codepipeline#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#region Codepipeline#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#role_arn Codepipeline#role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#role_arn Codepipeline#role_arn}
   */
   readonly roleArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#timeout_in_minutes Codepipeline#timeout_in_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#timeout_in_minutes Codepipeline#timeout_in_minutes}
   */
   readonly timeoutInMinutes?: number;
   /**
   * rule_type_id block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#rule_type_id Codepipeline#rule_type_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#rule_type_id Codepipeline#rule_type_id}
   */
   readonly ruleTypeId: CodepipelineStageOnFailureConditionRuleRuleTypeId;
 }
@@ -3127,13 +2234,13 @@ export class CodepipelineStageOnFailureConditionRuleList extends cdktn.ComplexLi
 }
 export interface CodepipelineStageOnFailureCondition {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#result Codepipeline#result}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#result Codepipeline#result}
   */
   readonly result?: string;
   /**
   * rule block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#rule Codepipeline#rule}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#rule Codepipeline#rule}
   */
   readonly rule: CodepipelineStageOnFailureConditionRule[] | cdktn.IResolvable;
 }
@@ -3243,7 +2350,7 @@ export class CodepipelineStageOnFailureConditionOutputReference extends cdktn.Co
 }
 export interface CodepipelineStageOnFailureRetryConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#retry_mode Codepipeline#retry_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#retry_mode Codepipeline#retry_mode}
   */
   readonly retryMode?: string;
 }
@@ -3327,19 +2434,19 @@ export class CodepipelineStageOnFailureRetryConfigurationOutputReference extends
 }
 export interface CodepipelineStageOnFailure {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#result Codepipeline#result}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#result Codepipeline#result}
   */
   readonly result?: string;
   /**
   * condition block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#condition Codepipeline#condition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#condition Codepipeline#condition}
   */
   readonly condition?: CodepipelineStageOnFailureCondition;
   /**
   * retry_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#retry_configuration Codepipeline#retry_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#retry_configuration Codepipeline#retry_configuration}
   */
   readonly retryConfiguration?: CodepipelineStageOnFailureRetryConfiguration;
 }
@@ -3481,645 +2588,99 @@ export class CodepipelineStageOnFailureOutputReference extends cdktn.ComplexObje
 }
 export interface CodepipelineStageOnSuccessConditionRuleRuleTypeId {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#category Codepipeline#category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#category Codepipeline#category}
   */
   readonly category: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#owner Codepipeline#owner}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#owner Codepipeline#owner}
   */
   readonly owner?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#provider Codepipeline#provider}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#provider Codepipeline#provider}
   */
   readonly provider: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#version Codepipeline#version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#version Codepipeline#version}
   */
   readonly version?: string;
 }
 
-export function codepipelineStageOnSuccessConditionRuleRuleTypeIdToTerraform(struct?: CodepipelineStageOnSuccessConditionRuleRuleTypeIdOutputReference | CodepipelineStageOnSuccessConditionRuleRuleTypeId): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    category: cdktn.stringToTerraform(struct!.category),
-    owner: cdktn.stringToTerraform(struct!.owner),
-    provider: cdktn.stringToTerraform(struct!.provider),
-    version: cdktn.stringToTerraform(struct!.version),
-  }
+export function codepipelineStageOnSuccessConditionRuleRuleTypeIdToTerraform(struct?: CodepipelineStageOnFailureConditionRuleRuleTypeIdOutputReference | CodepipelineStageOnSuccessConditionRuleRuleTypeId): any {
+  return codepipelineStageOnFailureConditionRuleRuleTypeIdToTerraform(struct);
 }
 
-
-export function codepipelineStageOnSuccessConditionRuleRuleTypeIdToHclTerraform(struct?: CodepipelineStageOnSuccessConditionRuleRuleTypeIdOutputReference | CodepipelineStageOnSuccessConditionRuleRuleTypeId): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    category: {
-      value: cdktn.stringToHclTerraform(struct!.category),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    owner: {
-      value: cdktn.stringToHclTerraform(struct!.owner),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    provider: {
-      value: cdktn.stringToHclTerraform(struct!.provider),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    version: {
-      value: cdktn.stringToHclTerraform(struct!.version),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelineStageOnSuccessConditionRuleRuleTypeIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CodepipelineStageOnSuccessConditionRuleRuleTypeId | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._category !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.category = this._category;
-    }
-    if (this._owner !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.owner = this._owner;
-    }
-    if (this._provider !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provider = this._provider;
-    }
-    if (this._version !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.version = this._version;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelineStageOnSuccessConditionRuleRuleTypeId | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._category = undefined;
-      this._owner = undefined;
-      this._provider = undefined;
-      this._version = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._category = value.category;
-      this._owner = value.owner;
-      this._provider = value.provider;
-      this._version = value.version;
-    }
-  }
-
-  // category - computed: false, optional: false, required: true
-  private _category?: string; 
-  public get category() {
-    return this.getStringAttribute('category');
-  }
-  public set category(value: string) {
-    this._category = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get categoryInput() {
-    return this._category;
-  }
-
-  // owner - computed: false, optional: true, required: false
-  private _owner?: string; 
-  public get owner() {
-    return this.getStringAttribute('owner');
-  }
-  public set owner(value: string) {
-    this._owner = value;
-  }
-  public resetOwner() {
-    this._owner = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ownerInput() {
-    return this._owner;
-  }
-
-  // provider - computed: false, optional: false, required: true
-  private _provider?: string; 
-  public get provider() {
-    return this.getStringAttribute('provider');
-  }
-  public set provider(value: string) {
-    this._provider = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get providerInput() {
-    return this._provider;
-  }
-
-  // version - computed: false, optional: true, required: false
-  private _version?: string; 
-  public get version() {
-    return this.getStringAttribute('version');
-  }
-  public set version(value: string) {
-    this._version = value;
-  }
-  public resetVersion() {
-    this._version = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get versionInput() {
-    return this._version;
-  }
+export function codepipelineStageOnSuccessConditionRuleRuleTypeIdToHclTerraform(struct?: CodepipelineStageOnFailureConditionRuleRuleTypeIdOutputReference | CodepipelineStageOnSuccessConditionRuleRuleTypeId): any {
+  return codepipelineStageOnFailureConditionRuleRuleTypeIdToHclTerraform(struct);
 }
 export interface CodepipelineStageOnSuccessConditionRule {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#commands Codepipeline#commands}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#commands Codepipeline#commands}
   */
   readonly commands?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#configuration Codepipeline#configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#configuration Codepipeline#configuration}
   */
   readonly configuration?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#input_artifacts Codepipeline#input_artifacts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#input_artifacts Codepipeline#input_artifacts}
   */
   readonly inputArtifacts?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#name Codepipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#name Codepipeline#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#region Codepipeline#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#region Codepipeline#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#role_arn Codepipeline#role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#role_arn Codepipeline#role_arn}
   */
   readonly roleArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#timeout_in_minutes Codepipeline#timeout_in_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#timeout_in_minutes Codepipeline#timeout_in_minutes}
   */
   readonly timeoutInMinutes?: number;
   /**
   * rule_type_id block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#rule_type_id Codepipeline#rule_type_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#rule_type_id Codepipeline#rule_type_id}
   */
   readonly ruleTypeId: CodepipelineStageOnSuccessConditionRuleRuleTypeId;
 }
 
 export function codepipelineStageOnSuccessConditionRuleToTerraform(struct?: CodepipelineStageOnSuccessConditionRule | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    commands: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.commands),
-    configuration: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.configuration),
-    input_artifacts: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.inputArtifacts),
-    name: cdktn.stringToTerraform(struct!.name),
-    region: cdktn.stringToTerraform(struct!.region),
-    role_arn: cdktn.stringToTerraform(struct!.roleArn),
-    timeout_in_minutes: cdktn.numberToTerraform(struct!.timeoutInMinutes),
-    rule_type_id: codepipelineStageOnSuccessConditionRuleRuleTypeIdToTerraform(struct!.ruleTypeId),
-  }
+  return codepipelineStageOnFailureConditionRuleToTerraform(struct);
 }
-
 
 export function codepipelineStageOnSuccessConditionRuleToHclTerraform(struct?: CodepipelineStageOnSuccessConditionRule | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    commands: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.commands),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    configuration: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.configuration),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    input_artifacts: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.inputArtifacts),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    region: {
-      value: cdktn.stringToHclTerraform(struct!.region),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.roleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    timeout_in_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutInMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    rule_type_id: {
-      value: codepipelineStageOnSuccessConditionRuleRuleTypeIdToHclTerraform(struct!.ruleTypeId),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CodepipelineStageOnSuccessConditionRuleRuleTypeIdList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelineStageOnSuccessConditionRuleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CodepipelineStageOnSuccessConditionRule | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._commands !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.commands = this._commands;
-    }
-    if (this._configuration !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.configuration = this._configuration;
-    }
-    if (this._inputArtifacts !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.inputArtifacts = this._inputArtifacts;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._region !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.region = this._region;
-    }
-    if (this._roleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.roleArn = this._roleArn;
-    }
-    if (this._timeoutInMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutInMinutes = this._timeoutInMinutes;
-    }
-    if (this._ruleTypeId?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ruleTypeId = this._ruleTypeId?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelineStageOnSuccessConditionRule | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._commands = undefined;
-      this._configuration = undefined;
-      this._inputArtifacts = undefined;
-      this._name = undefined;
-      this._region = undefined;
-      this._roleArn = undefined;
-      this._timeoutInMinutes = undefined;
-      this._ruleTypeId.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._commands = value.commands;
-      this._configuration = value.configuration;
-      this._inputArtifacts = value.inputArtifacts;
-      this._name = value.name;
-      this._region = value.region;
-      this._roleArn = value.roleArn;
-      this._timeoutInMinutes = value.timeoutInMinutes;
-      this._ruleTypeId.internalValue = value.ruleTypeId;
-    }
-  }
-
-  // commands - computed: false, optional: true, required: false
-  private _commands?: string[]; 
-  public get commands() {
-    return this.getListAttribute('commands');
-  }
-  public set commands(value: string[]) {
-    this._commands = value;
-  }
-  public resetCommands() {
-    this._commands = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get commandsInput() {
-    return this._commands;
-  }
-
-  // configuration - computed: false, optional: true, required: false
-  private _configuration?: { [key: string]: string }; 
-  public get configuration() {
-    return this.getStringMapAttribute('configuration');
-  }
-  public set configuration(value: { [key: string]: string }) {
-    this._configuration = value;
-  }
-  public resetConfiguration() {
-    this._configuration = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get configurationInput() {
-    return this._configuration;
-  }
-
-  // input_artifacts - computed: false, optional: true, required: false
-  private _inputArtifacts?: string[]; 
-  public get inputArtifacts() {
-    return this.getListAttribute('input_artifacts');
-  }
-  public set inputArtifacts(value: string[]) {
-    this._inputArtifacts = value;
-  }
-  public resetInputArtifacts() {
-    this._inputArtifacts = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get inputArtifactsInput() {
-    return this._inputArtifacts;
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // region - computed: false, optional: true, required: false
-  private _region?: string; 
-  public get region() {
-    return this.getStringAttribute('region');
-  }
-  public set region(value: string) {
-    this._region = value;
-  }
-  public resetRegion() {
-    this._region = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionInput() {
-    return this._region;
-  }
-
-  // role_arn - computed: false, optional: true, required: false
-  private _roleArn?: string; 
-  public get roleArn() {
-    return this.getStringAttribute('role_arn');
-  }
-  public set roleArn(value: string) {
-    this._roleArn = value;
-  }
-  public resetRoleArn() {
-    this._roleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleArnInput() {
-    return this._roleArn;
-  }
-
-  // timeout_in_minutes - computed: false, optional: true, required: false
-  private _timeoutInMinutes?: number; 
-  public get timeoutInMinutes() {
-    return this.getNumberAttribute('timeout_in_minutes');
-  }
-  public set timeoutInMinutes(value: number) {
-    this._timeoutInMinutes = value;
-  }
-  public resetTimeoutInMinutes() {
-    this._timeoutInMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutInMinutesInput() {
-    return this._timeoutInMinutes;
-  }
-
-  // rule_type_id - computed: false, optional: false, required: true
-  private _ruleTypeId = new CodepipelineStageOnSuccessConditionRuleRuleTypeIdOutputReference(this, "rule_type_id");
-  public get ruleTypeId() {
-    return this._ruleTypeId;
-  }
-  public putRuleTypeId(value: CodepipelineStageOnSuccessConditionRuleRuleTypeId) {
-    this._ruleTypeId.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ruleTypeIdInput() {
-    return this._ruleTypeId.internalValue;
-  }
-}
-
-export class CodepipelineStageOnSuccessConditionRuleList extends cdktn.ComplexList {
-  public internalValue? : CodepipelineStageOnSuccessConditionRule[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CodepipelineStageOnSuccessConditionRuleOutputReference {
-    return new CodepipelineStageOnSuccessConditionRuleOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return codepipelineStageOnFailureConditionRuleToHclTerraform(struct);
 }
 export interface CodepipelineStageOnSuccessCondition {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#result Codepipeline#result}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#result Codepipeline#result}
   */
   readonly result?: string;
   /**
   * rule block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#rule Codepipeline#rule}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#rule Codepipeline#rule}
   */
   readonly rule: CodepipelineStageOnSuccessConditionRule[] | cdktn.IResolvable;
 }
 
-export function codepipelineStageOnSuccessConditionToTerraform(struct?: CodepipelineStageOnSuccessConditionOutputReference | CodepipelineStageOnSuccessCondition): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    result: cdktn.stringToTerraform(struct!.result),
-    rule: cdktn.listMapper(codepipelineStageOnSuccessConditionRuleToTerraform, true)(struct!.rule),
-  }
+export function codepipelineStageOnSuccessConditionToTerraform(struct?: CodepipelineStageOnFailureConditionOutputReference | CodepipelineStageOnSuccessCondition): any {
+  return codepipelineStageOnFailureConditionToTerraform(struct);
 }
 
-
-export function codepipelineStageOnSuccessConditionToHclTerraform(struct?: CodepipelineStageOnSuccessConditionOutputReference | CodepipelineStageOnSuccessCondition): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    result: {
-      value: cdktn.stringToHclTerraform(struct!.result),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rule: {
-      value: cdktn.listMapperHcl(codepipelineStageOnSuccessConditionRuleToHclTerraform, true)(struct!.rule),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CodepipelineStageOnSuccessConditionRuleList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelineStageOnSuccessConditionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CodepipelineStageOnSuccessCondition | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._result !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.result = this._result;
-    }
-    if (this._rule?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rule = this._rule?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelineStageOnSuccessCondition | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._result = undefined;
-      this._rule.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._result = value.result;
-      this._rule.internalValue = value.rule;
-    }
-  }
-
-  // result - computed: false, optional: true, required: false
-  private _result?: string; 
-  public get result() {
-    return this.getStringAttribute('result');
-  }
-  public set result(value: string) {
-    this._result = value;
-  }
-  public resetResult() {
-    this._result = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resultInput() {
-    return this._result;
-  }
-
-  // rule - computed: false, optional: false, required: true
-  private _rule = new CodepipelineStageOnSuccessConditionRuleList(this, "rule", false);
-  public get rule() {
-    return this._rule;
-  }
-  public putRule(value: CodepipelineStageOnSuccessConditionRule[] | cdktn.IResolvable) {
-    this._rule.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ruleInput() {
-    return this._rule.internalValue;
-  }
+export function codepipelineStageOnSuccessConditionToHclTerraform(struct?: CodepipelineStageOnFailureConditionOutputReference | CodepipelineStageOnSuccessCondition): any {
+  return codepipelineStageOnFailureConditionToHclTerraform(struct);
 }
 export interface CodepipelineStageOnSuccess {
   /**
   * condition block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#condition Codepipeline#condition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#condition Codepipeline#condition}
   */
   readonly condition: CodepipelineStageOnSuccessCondition;
 }
@@ -4130,7 +2691,7 @@ export function codepipelineStageOnSuccessToTerraform(struct?: CodepipelineStage
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    condition: codepipelineStageOnSuccessConditionToTerraform(struct!.condition),
+    condition: codepipelineStageOnFailureConditionToTerraform(struct!.condition),
   }
 }
 
@@ -4142,10 +2703,10 @@ export function codepipelineStageOnSuccessToHclTerraform(struct?: CodepipelineSt
   }
   const attrs = {
     condition: {
-      value: codepipelineStageOnSuccessConditionToHclTerraform(struct!.condition),
+      value: codepipelineStageOnFailureConditionToHclTerraform(struct!.condition),
       isBlock: true,
       type: "list",
-      storageClassType: "CodepipelineStageOnSuccessConditionList",
+      storageClassType: "CodepipelineStageOnFailureConditionList",
     },
   };
 
@@ -4186,7 +2747,7 @@ export class CodepipelineStageOnSuccessOutputReference extends cdktn.ComplexObje
   }
 
   // condition - computed: false, optional: false, required: true
-  private _condition = new CodepipelineStageOnSuccessConditionOutputReference(this, "condition");
+  private _condition = new CodepipelineStageOnFailureConditionOutputReference(this, "condition");
   public get condition() {
     return this._condition;
   }
@@ -4194,37 +2755,37 @@ export class CodepipelineStageOnSuccessOutputReference extends cdktn.ComplexObje
     this._condition.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get conditionInput() {
+  public get conditionInput(): CodepipelineStageOnSuccessCondition | undefined {
     return this._condition.internalValue;
   }
 }
 export interface CodepipelineStage {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#name Codepipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#name Codepipeline#name}
   */
   readonly name: string;
   /**
   * action block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#action Codepipeline#action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#action Codepipeline#action}
   */
   readonly action: CodepipelineStageAction[] | cdktn.IResolvable;
   /**
   * before_entry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#before_entry Codepipeline#before_entry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#before_entry Codepipeline#before_entry}
   */
   readonly beforeEntry?: CodepipelineStageBeforeEntry;
   /**
   * on_failure block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#on_failure Codepipeline#on_failure}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#on_failure Codepipeline#on_failure}
   */
   readonly onFailure?: CodepipelineStageOnFailure;
   /**
   * on_success block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#on_success Codepipeline#on_success}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#on_success Codepipeline#on_success}
   */
   readonly onSuccess?: CodepipelineStageOnSuccess;
 }
@@ -4237,7 +2798,7 @@ export function codepipelineStageToTerraform(struct?: CodepipelineStage | cdktn.
   return {
     name: cdktn.stringToTerraform(struct!.name),
     action: cdktn.listMapper(codepipelineStageActionToTerraform, true)(struct!.action),
-    before_entry: codepipelineStageBeforeEntryToTerraform(struct!.beforeEntry),
+    before_entry: codepipelineStageOnSuccessToTerraform(struct!.beforeEntry),
     on_failure: codepipelineStageOnFailureToTerraform(struct!.onFailure),
     on_success: codepipelineStageOnSuccessToTerraform(struct!.onSuccess),
   }
@@ -4263,10 +2824,10 @@ export function codepipelineStageToHclTerraform(struct?: CodepipelineStage | cdk
       storageClassType: "CodepipelineStageActionList",
     },
     before_entry: {
-      value: codepipelineStageBeforeEntryToHclTerraform(struct!.beforeEntry),
+      value: codepipelineStageOnSuccessToHclTerraform(struct!.beforeEntry),
       isBlock: true,
       type: "list",
-      storageClassType: "CodepipelineStageBeforeEntryList",
+      storageClassType: "CodepipelineStageOnSuccessList",
     },
     on_failure: {
       value: codepipelineStageOnFailureToHclTerraform(struct!.onFailure),
@@ -4381,7 +2942,7 @@ export class CodepipelineStageOutputReference extends cdktn.ComplexObject {
   }
 
   // before_entry - computed: false, optional: true, required: false
-  private _beforeEntry = new CodepipelineStageBeforeEntryOutputReference(this, "before_entry");
+  private _beforeEntry = new CodepipelineStageOnSuccessOutputReference(this, "before_entry");
   public get beforeEntry() {
     return this._beforeEntry;
   }
@@ -4392,7 +2953,7 @@ export class CodepipelineStageOutputReference extends cdktn.ComplexObject {
     this._beforeEntry.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get beforeEntryInput() {
+  public get beforeEntryInput(): CodepipelineStageBeforeEntry | undefined {
     return this._beforeEntry.internalValue;
   }
 
@@ -4450,253 +3011,55 @@ export class CodepipelineStageList extends cdktn.ComplexList {
 }
 export interface CodepipelineTriggerGitConfigurationPullRequestBranches {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#excludes Codepipeline#excludes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#excludes Codepipeline#excludes}
   */
   readonly excludes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#includes Codepipeline#includes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#includes Codepipeline#includes}
   */
   readonly includes?: string[];
 }
 
-export function codepipelineTriggerGitConfigurationPullRequestBranchesToTerraform(struct?: CodepipelineTriggerGitConfigurationPullRequestBranchesOutputReference | CodepipelineTriggerGitConfigurationPullRequestBranches): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    excludes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.excludes),
-    includes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.includes),
-  }
+export function codepipelineTriggerGitConfigurationPullRequestBranchesToTerraform(struct?: CodepipelineTriggerGitConfigurationPushTagsOutputReference | CodepipelineTriggerGitConfigurationPullRequestBranches): any {
+  return codepipelineTriggerGitConfigurationPushTagsToTerraform(struct);
 }
 
-
-export function codepipelineTriggerGitConfigurationPullRequestBranchesToHclTerraform(struct?: CodepipelineTriggerGitConfigurationPullRequestBranchesOutputReference | CodepipelineTriggerGitConfigurationPullRequestBranches): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    excludes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.excludes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    includes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.includes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelineTriggerGitConfigurationPullRequestBranchesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CodepipelineTriggerGitConfigurationPullRequestBranches | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._excludes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.excludes = this._excludes;
-    }
-    if (this._includes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.includes = this._includes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelineTriggerGitConfigurationPullRequestBranches | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._excludes = undefined;
-      this._includes = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._excludes = value.excludes;
-      this._includes = value.includes;
-    }
-  }
-
-  // excludes - computed: false, optional: true, required: false
-  private _excludes?: string[]; 
-  public get excludes() {
-    return this.getListAttribute('excludes');
-  }
-  public set excludes(value: string[]) {
-    this._excludes = value;
-  }
-  public resetExcludes() {
-    this._excludes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get excludesInput() {
-    return this._excludes;
-  }
-
-  // includes - computed: false, optional: true, required: false
-  private _includes?: string[]; 
-  public get includes() {
-    return this.getListAttribute('includes');
-  }
-  public set includes(value: string[]) {
-    this._includes = value;
-  }
-  public resetIncludes() {
-    this._includes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includesInput() {
-    return this._includes;
-  }
+export function codepipelineTriggerGitConfigurationPullRequestBranchesToHclTerraform(struct?: CodepipelineTriggerGitConfigurationPushTagsOutputReference | CodepipelineTriggerGitConfigurationPullRequestBranches): any {
+  return codepipelineTriggerGitConfigurationPushTagsToHclTerraform(struct);
 }
 export interface CodepipelineTriggerGitConfigurationPullRequestFilePaths {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#excludes Codepipeline#excludes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#excludes Codepipeline#excludes}
   */
   readonly excludes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#includes Codepipeline#includes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#includes Codepipeline#includes}
   */
   readonly includes?: string[];
 }
 
-export function codepipelineTriggerGitConfigurationPullRequestFilePathsToTerraform(struct?: CodepipelineTriggerGitConfigurationPullRequestFilePathsOutputReference | CodepipelineTriggerGitConfigurationPullRequestFilePaths): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    excludes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.excludes),
-    includes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.includes),
-  }
+export function codepipelineTriggerGitConfigurationPullRequestFilePathsToTerraform(struct?: CodepipelineTriggerGitConfigurationPushTagsOutputReference | CodepipelineTriggerGitConfigurationPullRequestFilePaths): any {
+  return codepipelineTriggerGitConfigurationPushTagsToTerraform(struct);
 }
 
-
-export function codepipelineTriggerGitConfigurationPullRequestFilePathsToHclTerraform(struct?: CodepipelineTriggerGitConfigurationPullRequestFilePathsOutputReference | CodepipelineTriggerGitConfigurationPullRequestFilePaths): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    excludes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.excludes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    includes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.includes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelineTriggerGitConfigurationPullRequestFilePathsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CodepipelineTriggerGitConfigurationPullRequestFilePaths | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._excludes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.excludes = this._excludes;
-    }
-    if (this._includes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.includes = this._includes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelineTriggerGitConfigurationPullRequestFilePaths | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._excludes = undefined;
-      this._includes = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._excludes = value.excludes;
-      this._includes = value.includes;
-    }
-  }
-
-  // excludes - computed: false, optional: true, required: false
-  private _excludes?: string[]; 
-  public get excludes() {
-    return this.getListAttribute('excludes');
-  }
-  public set excludes(value: string[]) {
-    this._excludes = value;
-  }
-  public resetExcludes() {
-    this._excludes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get excludesInput() {
-    return this._excludes;
-  }
-
-  // includes - computed: false, optional: true, required: false
-  private _includes?: string[]; 
-  public get includes() {
-    return this.getListAttribute('includes');
-  }
-  public set includes(value: string[]) {
-    this._includes = value;
-  }
-  public resetIncludes() {
-    this._includes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includesInput() {
-    return this._includes;
-  }
+export function codepipelineTriggerGitConfigurationPullRequestFilePathsToHclTerraform(struct?: CodepipelineTriggerGitConfigurationPushTagsOutputReference | CodepipelineTriggerGitConfigurationPullRequestFilePaths): any {
+  return codepipelineTriggerGitConfigurationPushTagsToHclTerraform(struct);
 }
 export interface CodepipelineTriggerGitConfigurationPullRequest {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#events Codepipeline#events}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#events Codepipeline#events}
   */
   readonly events?: string[];
   /**
   * branches block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#branches Codepipeline#branches}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#branches Codepipeline#branches}
   */
   readonly branches?: CodepipelineTriggerGitConfigurationPullRequestBranches;
   /**
   * file_paths block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#file_paths Codepipeline#file_paths}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#file_paths Codepipeline#file_paths}
   */
   readonly filePaths?: CodepipelineTriggerGitConfigurationPullRequestFilePaths;
 }
@@ -4708,8 +3071,8 @@ export function codepipelineTriggerGitConfigurationPullRequestToTerraform(struct
   }
   return {
     events: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.events),
-    branches: codepipelineTriggerGitConfigurationPullRequestBranchesToTerraform(struct!.branches),
-    file_paths: codepipelineTriggerGitConfigurationPullRequestFilePathsToTerraform(struct!.filePaths),
+    branches: codepipelineTriggerGitConfigurationPushTagsToTerraform(struct!.branches),
+    file_paths: codepipelineTriggerGitConfigurationPushTagsToTerraform(struct!.filePaths),
   }
 }
 
@@ -4727,16 +3090,16 @@ export function codepipelineTriggerGitConfigurationPullRequestToHclTerraform(str
       storageClassType: "stringList",
     },
     branches: {
-      value: codepipelineTriggerGitConfigurationPullRequestBranchesToHclTerraform(struct!.branches),
+      value: codepipelineTriggerGitConfigurationPushTagsToHclTerraform(struct!.branches),
       isBlock: true,
       type: "list",
-      storageClassType: "CodepipelineTriggerGitConfigurationPullRequestBranchesList",
+      storageClassType: "CodepipelineTriggerGitConfigurationPushTagsList",
     },
     file_paths: {
-      value: codepipelineTriggerGitConfigurationPullRequestFilePathsToHclTerraform(struct!.filePaths),
+      value: codepipelineTriggerGitConfigurationPushTagsToHclTerraform(struct!.filePaths),
       isBlock: true,
       type: "list",
-      storageClassType: "CodepipelineTriggerGitConfigurationPullRequestFilePathsList",
+      storageClassType: "CodepipelineTriggerGitConfigurationPushTagsList",
     },
   };
 
@@ -4817,7 +3180,7 @@ export class CodepipelineTriggerGitConfigurationPullRequestOutputReference exten
   }
 
   // branches - computed: false, optional: true, required: false
-  private _branches = new CodepipelineTriggerGitConfigurationPullRequestBranchesOutputReference(this, "branches");
+  private _branches = new CodepipelineTriggerGitConfigurationPushTagsOutputReference(this, "branches");
   public get branches() {
     return this._branches;
   }
@@ -4828,12 +3191,12 @@ export class CodepipelineTriggerGitConfigurationPullRequestOutputReference exten
     this._branches.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get branchesInput() {
+  public get branchesInput(): CodepipelineTriggerGitConfigurationPullRequestBranches | undefined {
     return this._branches.internalValue;
   }
 
   // file_paths - computed: false, optional: true, required: false
-  private _filePaths = new CodepipelineTriggerGitConfigurationPullRequestFilePathsOutputReference(this, "file_paths");
+  private _filePaths = new CodepipelineTriggerGitConfigurationPushTagsOutputReference(this, "file_paths");
   public get filePaths() {
     return this._filePaths;
   }
@@ -4844,7 +3207,7 @@ export class CodepipelineTriggerGitConfigurationPullRequestOutputReference exten
     this._filePaths.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get filePathsInput() {
+  public get filePathsInput(): CodepipelineTriggerGitConfigurationPullRequestFilePaths | undefined {
     return this._filePaths.internalValue;
   }
 }
@@ -4870,245 +3233,47 @@ export class CodepipelineTriggerGitConfigurationPullRequestList extends cdktn.Co
 }
 export interface CodepipelineTriggerGitConfigurationPushBranches {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#excludes Codepipeline#excludes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#excludes Codepipeline#excludes}
   */
   readonly excludes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#includes Codepipeline#includes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#includes Codepipeline#includes}
   */
   readonly includes?: string[];
 }
 
-export function codepipelineTriggerGitConfigurationPushBranchesToTerraform(struct?: CodepipelineTriggerGitConfigurationPushBranchesOutputReference | CodepipelineTriggerGitConfigurationPushBranches): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    excludes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.excludes),
-    includes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.includes),
-  }
+export function codepipelineTriggerGitConfigurationPushBranchesToTerraform(struct?: CodepipelineTriggerGitConfigurationPushTagsOutputReference | CodepipelineTriggerGitConfigurationPushBranches): any {
+  return codepipelineTriggerGitConfigurationPushTagsToTerraform(struct);
 }
 
-
-export function codepipelineTriggerGitConfigurationPushBranchesToHclTerraform(struct?: CodepipelineTriggerGitConfigurationPushBranchesOutputReference | CodepipelineTriggerGitConfigurationPushBranches): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    excludes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.excludes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    includes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.includes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelineTriggerGitConfigurationPushBranchesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CodepipelineTriggerGitConfigurationPushBranches | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._excludes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.excludes = this._excludes;
-    }
-    if (this._includes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.includes = this._includes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelineTriggerGitConfigurationPushBranches | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._excludes = undefined;
-      this._includes = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._excludes = value.excludes;
-      this._includes = value.includes;
-    }
-  }
-
-  // excludes - computed: false, optional: true, required: false
-  private _excludes?: string[]; 
-  public get excludes() {
-    return this.getListAttribute('excludes');
-  }
-  public set excludes(value: string[]) {
-    this._excludes = value;
-  }
-  public resetExcludes() {
-    this._excludes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get excludesInput() {
-    return this._excludes;
-  }
-
-  // includes - computed: false, optional: true, required: false
-  private _includes?: string[]; 
-  public get includes() {
-    return this.getListAttribute('includes');
-  }
-  public set includes(value: string[]) {
-    this._includes = value;
-  }
-  public resetIncludes() {
-    this._includes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includesInput() {
-    return this._includes;
-  }
+export function codepipelineTriggerGitConfigurationPushBranchesToHclTerraform(struct?: CodepipelineTriggerGitConfigurationPushTagsOutputReference | CodepipelineTriggerGitConfigurationPushBranches): any {
+  return codepipelineTriggerGitConfigurationPushTagsToHclTerraform(struct);
 }
 export interface CodepipelineTriggerGitConfigurationPushFilePaths {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#excludes Codepipeline#excludes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#excludes Codepipeline#excludes}
   */
   readonly excludes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#includes Codepipeline#includes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#includes Codepipeline#includes}
   */
   readonly includes?: string[];
 }
 
-export function codepipelineTriggerGitConfigurationPushFilePathsToTerraform(struct?: CodepipelineTriggerGitConfigurationPushFilePathsOutputReference | CodepipelineTriggerGitConfigurationPushFilePaths): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    excludes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.excludes),
-    includes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.includes),
-  }
+export function codepipelineTriggerGitConfigurationPushFilePathsToTerraform(struct?: CodepipelineTriggerGitConfigurationPushTagsOutputReference | CodepipelineTriggerGitConfigurationPushFilePaths): any {
+  return codepipelineTriggerGitConfigurationPushTagsToTerraform(struct);
 }
 
-
-export function codepipelineTriggerGitConfigurationPushFilePathsToHclTerraform(struct?: CodepipelineTriggerGitConfigurationPushFilePathsOutputReference | CodepipelineTriggerGitConfigurationPushFilePaths): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    excludes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.excludes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    includes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.includes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CodepipelineTriggerGitConfigurationPushFilePathsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CodepipelineTriggerGitConfigurationPushFilePaths | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._excludes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.excludes = this._excludes;
-    }
-    if (this._includes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.includes = this._includes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CodepipelineTriggerGitConfigurationPushFilePaths | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._excludes = undefined;
-      this._includes = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._excludes = value.excludes;
-      this._includes = value.includes;
-    }
-  }
-
-  // excludes - computed: false, optional: true, required: false
-  private _excludes?: string[]; 
-  public get excludes() {
-    return this.getListAttribute('excludes');
-  }
-  public set excludes(value: string[]) {
-    this._excludes = value;
-  }
-  public resetExcludes() {
-    this._excludes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get excludesInput() {
-    return this._excludes;
-  }
-
-  // includes - computed: false, optional: true, required: false
-  private _includes?: string[]; 
-  public get includes() {
-    return this.getListAttribute('includes');
-  }
-  public set includes(value: string[]) {
-    this._includes = value;
-  }
-  public resetIncludes() {
-    this._includes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includesInput() {
-    return this._includes;
-  }
+export function codepipelineTriggerGitConfigurationPushFilePathsToHclTerraform(struct?: CodepipelineTriggerGitConfigurationPushTagsOutputReference | CodepipelineTriggerGitConfigurationPushFilePaths): any {
+  return codepipelineTriggerGitConfigurationPushTagsToHclTerraform(struct);
 }
 export interface CodepipelineTriggerGitConfigurationPushTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#excludes Codepipeline#excludes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#excludes Codepipeline#excludes}
   */
   readonly excludes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#includes Codepipeline#includes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#includes Codepipeline#includes}
   */
   readonly includes?: string[];
 }
@@ -5223,19 +3388,19 @@ export interface CodepipelineTriggerGitConfigurationPush {
   /**
   * branches block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#branches Codepipeline#branches}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#branches Codepipeline#branches}
   */
   readonly branches?: CodepipelineTriggerGitConfigurationPushBranches;
   /**
   * file_paths block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#file_paths Codepipeline#file_paths}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#file_paths Codepipeline#file_paths}
   */
   readonly filePaths?: CodepipelineTriggerGitConfigurationPushFilePaths;
   /**
   * tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#tags Codepipeline#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#tags Codepipeline#tags}
   */
   readonly tags?: CodepipelineTriggerGitConfigurationPushTags;
 }
@@ -5246,8 +3411,8 @@ export function codepipelineTriggerGitConfigurationPushToTerraform(struct?: Code
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    branches: codepipelineTriggerGitConfigurationPushBranchesToTerraform(struct!.branches),
-    file_paths: codepipelineTriggerGitConfigurationPushFilePathsToTerraform(struct!.filePaths),
+    branches: codepipelineTriggerGitConfigurationPushTagsToTerraform(struct!.branches),
+    file_paths: codepipelineTriggerGitConfigurationPushTagsToTerraform(struct!.filePaths),
     tags: codepipelineTriggerGitConfigurationPushTagsToTerraform(struct!.tags),
   }
 }
@@ -5260,16 +3425,16 @@ export function codepipelineTriggerGitConfigurationPushToHclTerraform(struct?: C
   }
   const attrs = {
     branches: {
-      value: codepipelineTriggerGitConfigurationPushBranchesToHclTerraform(struct!.branches),
+      value: codepipelineTriggerGitConfigurationPushTagsToHclTerraform(struct!.branches),
       isBlock: true,
       type: "list",
-      storageClassType: "CodepipelineTriggerGitConfigurationPushBranchesList",
+      storageClassType: "CodepipelineTriggerGitConfigurationPushTagsList",
     },
     file_paths: {
-      value: codepipelineTriggerGitConfigurationPushFilePathsToHclTerraform(struct!.filePaths),
+      value: codepipelineTriggerGitConfigurationPushTagsToHclTerraform(struct!.filePaths),
       isBlock: true,
       type: "list",
-      storageClassType: "CodepipelineTriggerGitConfigurationPushFilePathsList",
+      storageClassType: "CodepipelineTriggerGitConfigurationPushTagsList",
     },
     tags: {
       value: codepipelineTriggerGitConfigurationPushTagsToHclTerraform(struct!.tags),
@@ -5340,7 +3505,7 @@ export class CodepipelineTriggerGitConfigurationPushOutputReference extends cdkt
   }
 
   // branches - computed: false, optional: true, required: false
-  private _branches = new CodepipelineTriggerGitConfigurationPushBranchesOutputReference(this, "branches");
+  private _branches = new CodepipelineTriggerGitConfigurationPushTagsOutputReference(this, "branches");
   public get branches() {
     return this._branches;
   }
@@ -5351,12 +3516,12 @@ export class CodepipelineTriggerGitConfigurationPushOutputReference extends cdkt
     this._branches.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get branchesInput() {
+  public get branchesInput(): CodepipelineTriggerGitConfigurationPushBranches | undefined {
     return this._branches.internalValue;
   }
 
   // file_paths - computed: false, optional: true, required: false
-  private _filePaths = new CodepipelineTriggerGitConfigurationPushFilePathsOutputReference(this, "file_paths");
+  private _filePaths = new CodepipelineTriggerGitConfigurationPushTagsOutputReference(this, "file_paths");
   public get filePaths() {
     return this._filePaths;
   }
@@ -5367,7 +3532,7 @@ export class CodepipelineTriggerGitConfigurationPushOutputReference extends cdkt
     this._filePaths.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get filePathsInput() {
+  public get filePathsInput(): CodepipelineTriggerGitConfigurationPushFilePaths | undefined {
     return this._filePaths.internalValue;
   }
 
@@ -5409,19 +3574,19 @@ export class CodepipelineTriggerGitConfigurationPushList extends cdktn.ComplexLi
 }
 export interface CodepipelineTriggerGitConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#source_action_name Codepipeline#source_action_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#source_action_name Codepipeline#source_action_name}
   */
   readonly sourceActionName: string;
   /**
   * pull_request block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#pull_request Codepipeline#pull_request}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#pull_request Codepipeline#pull_request}
   */
   readonly pullRequest?: CodepipelineTriggerGitConfigurationPullRequest[] | cdktn.IResolvable;
   /**
   * push block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#push Codepipeline#push}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#push Codepipeline#push}
   */
   readonly push?: CodepipelineTriggerGitConfigurationPush[] | cdktn.IResolvable;
 }
@@ -5560,13 +3725,13 @@ export class CodepipelineTriggerGitConfigurationOutputReference extends cdktn.Co
 }
 export interface CodepipelineTrigger {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#provider_type Codepipeline#provider_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#provider_type Codepipeline#provider_type}
   */
   readonly providerType: string;
   /**
   * git_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#git_configuration Codepipeline#git_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#git_configuration Codepipeline#git_configuration}
   */
   readonly gitConfiguration: CodepipelineTriggerGitConfiguration;
 }
@@ -5705,15 +3870,15 @@ export class CodepipelineTriggerList extends cdktn.ComplexList {
 }
 export interface CodepipelineVariable {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#default_value Codepipeline#default_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#default_value Codepipeline#default_value}
   */
   readonly defaultValue?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#description Codepipeline#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#description Codepipeline#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#name Codepipeline#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#name Codepipeline#name}
   */
   readonly name: string;
 }
@@ -5884,7 +4049,7 @@ export class CodepipelineVariableList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline aws_codepipeline}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline aws_codepipeline}
 */
 export class Codepipeline extends cdktn.TerraformResource {
 
@@ -5900,7 +4065,7 @@ export class Codepipeline extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a Codepipeline resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the Codepipeline to import
-  * @param importFromId The id of the existing Codepipeline that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing Codepipeline that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the Codepipeline to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -5912,7 +4077,7 @@ export class Codepipeline extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/codepipeline aws_codepipeline} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/codepipeline aws_codepipeline} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -5923,7 +4088,7 @@ export class Codepipeline extends cdktn.TerraformResource {
       terraformResourceType: 'aws_codepipeline',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

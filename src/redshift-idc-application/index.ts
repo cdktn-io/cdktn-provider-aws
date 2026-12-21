@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,59 +13,59 @@ import * as cdktn from 'cdktn';
 
 export interface RedshiftIdcApplicationConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#application_type RedshiftIdcApplication#application_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#application_type RedshiftIdcApplication#application_type}
   */
   readonly applicationType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#iam_role_arn RedshiftIdcApplication#iam_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#iam_role_arn RedshiftIdcApplication#iam_role_arn}
   */
   readonly iamRoleArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#idc_display_name RedshiftIdcApplication#idc_display_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#idc_display_name RedshiftIdcApplication#idc_display_name}
   */
   readonly idcDisplayName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#idc_instance_arn RedshiftIdcApplication#idc_instance_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#idc_instance_arn RedshiftIdcApplication#idc_instance_arn}
   */
   readonly idcInstanceArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#identity_namespace RedshiftIdcApplication#identity_namespace}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#identity_namespace RedshiftIdcApplication#identity_namespace}
   */
   readonly identityNamespace?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#redshift_idc_application_name RedshiftIdcApplication#redshift_idc_application_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#redshift_idc_application_name RedshiftIdcApplication#redshift_idc_application_name}
   */
   readonly redshiftIdcApplicationName: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#region RedshiftIdcApplication#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#region RedshiftIdcApplication#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#tags RedshiftIdcApplication#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#tags RedshiftIdcApplication#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * authorized_token_issuer block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#authorized_token_issuer RedshiftIdcApplication#authorized_token_issuer}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#authorized_token_issuer RedshiftIdcApplication#authorized_token_issuer}
   */
   readonly authorizedTokenIssuer?: RedshiftIdcApplicationAuthorizedTokenIssuer[] | cdktn.IResolvable;
   /**
   * service_integration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#service_integration RedshiftIdcApplication#service_integration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#service_integration RedshiftIdcApplication#service_integration}
   */
   readonly serviceIntegration?: RedshiftIdcApplicationServiceIntegration[] | cdktn.IResolvable;
 }
 export interface RedshiftIdcApplicationAuthorizedTokenIssuer {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#authorized_audiences_list RedshiftIdcApplication#authorized_audiences_list}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#authorized_audiences_list RedshiftIdcApplication#authorized_audiences_list}
   */
   readonly authorizedAudiencesList?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#trusted_token_issuer_arn RedshiftIdcApplication#trusted_token_issuer_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#trusted_token_issuer_arn RedshiftIdcApplication#trusted_token_issuer_arn}
   */
   readonly trustedTokenIssuerArn?: string;
 }
@@ -210,122 +210,23 @@ export class RedshiftIdcApplicationAuthorizedTokenIssuerList extends cdktn.Compl
 }
 export interface RedshiftIdcApplicationServiceIntegrationLakeFormationLakeFormationQuery {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#authorization RedshiftIdcApplication#authorization}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#authorization RedshiftIdcApplication#authorization}
   */
   readonly authorization: string;
 }
 
 export function redshiftIdcApplicationServiceIntegrationLakeFormationLakeFormationQueryToTerraform(struct?: RedshiftIdcApplicationServiceIntegrationLakeFormationLakeFormationQuery | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    authorization: cdktn.stringToTerraform(struct!.authorization),
-  }
+  return redshiftIdcApplicationServiceIntegrationRedshiftConnectToTerraform(struct);
 }
-
 
 export function redshiftIdcApplicationServiceIntegrationLakeFormationLakeFormationQueryToHclTerraform(struct?: RedshiftIdcApplicationServiceIntegrationLakeFormationLakeFormationQuery | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    authorization: {
-      value: cdktn.stringToHclTerraform(struct!.authorization),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class RedshiftIdcApplicationServiceIntegrationLakeFormationLakeFormationQueryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): RedshiftIdcApplicationServiceIntegrationLakeFormationLakeFormationQuery | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authorization !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authorization = this._authorization;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: RedshiftIdcApplicationServiceIntegrationLakeFormationLakeFormationQuery | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authorization = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authorization = value.authorization;
-    }
-  }
-
-  // authorization - computed: false, optional: false, required: true
-  private _authorization?: string; 
-  public get authorization() {
-    return this.getStringAttribute('authorization');
-  }
-  public set authorization(value: string) {
-    this._authorization = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authorizationInput() {
-    return this._authorization;
-  }
-}
-
-export class RedshiftIdcApplicationServiceIntegrationLakeFormationLakeFormationQueryList extends cdktn.ComplexList {
-  public internalValue? : RedshiftIdcApplicationServiceIntegrationLakeFormationLakeFormationQuery[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): RedshiftIdcApplicationServiceIntegrationLakeFormationLakeFormationQueryOutputReference {
-    return new RedshiftIdcApplicationServiceIntegrationLakeFormationLakeFormationQueryOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return redshiftIdcApplicationServiceIntegrationRedshiftConnectToHclTerraform(struct);
 }
 export interface RedshiftIdcApplicationServiceIntegrationLakeFormation {
   /**
   * lake_formation_query block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#lake_formation_query RedshiftIdcApplication#lake_formation_query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#lake_formation_query RedshiftIdcApplication#lake_formation_query}
   */
   readonly lakeFormationQuery?: RedshiftIdcApplicationServiceIntegrationLakeFormationLakeFormationQuery[] | cdktn.IResolvable;
 }
@@ -336,7 +237,7 @@ export function redshiftIdcApplicationServiceIntegrationLakeFormationToTerraform
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    lake_formation_query: cdktn.listMapper(redshiftIdcApplicationServiceIntegrationLakeFormationLakeFormationQueryToTerraform, true)(struct!.lakeFormationQuery),
+    lake_formation_query: cdktn.listMapper(redshiftIdcApplicationServiceIntegrationRedshiftConnectToTerraform, true)(struct!.lakeFormationQuery),
   }
 }
 
@@ -348,10 +249,10 @@ export function redshiftIdcApplicationServiceIntegrationLakeFormationToHclTerraf
   }
   const attrs = {
     lake_formation_query: {
-      value: cdktn.listMapperHcl(redshiftIdcApplicationServiceIntegrationLakeFormationLakeFormationQueryToHclTerraform, true)(struct!.lakeFormationQuery),
+      value: cdktn.listMapperHcl(redshiftIdcApplicationServiceIntegrationRedshiftConnectToHclTerraform, true)(struct!.lakeFormationQuery),
       isBlock: true,
       type: "list",
-      storageClassType: "RedshiftIdcApplicationServiceIntegrationLakeFormationLakeFormationQueryList",
+      storageClassType: "RedshiftIdcApplicationServiceIntegrationRedshiftConnectList",
     },
   };
 
@@ -404,7 +305,7 @@ export class RedshiftIdcApplicationServiceIntegrationLakeFormationOutputReferenc
   }
 
   // lake_formation_query - computed: false, optional: true, required: false
-  private _lakeFormationQuery = new RedshiftIdcApplicationServiceIntegrationLakeFormationLakeFormationQueryList(this, "lake_formation_query", false);
+  private _lakeFormationQuery = new RedshiftIdcApplicationServiceIntegrationRedshiftConnectList(this, "lake_formation_query", false);
   public get lakeFormationQuery() {
     return this._lakeFormationQuery;
   }
@@ -415,7 +316,7 @@ export class RedshiftIdcApplicationServiceIntegrationLakeFormationOutputReferenc
     this._lakeFormationQuery.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get lakeFormationQueryInput() {
+  public get lakeFormationQueryInput(): RedshiftIdcApplicationServiceIntegrationLakeFormationLakeFormationQuery[] | cdktn.IResolvable | undefined {
     return this._lakeFormationQuery.internalValue;
   }
 }
@@ -441,7 +342,7 @@ export class RedshiftIdcApplicationServiceIntegrationLakeFormationList extends c
 }
 export interface RedshiftIdcApplicationServiceIntegrationRedshiftConnect {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#authorization RedshiftIdcApplication#authorization}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#authorization RedshiftIdcApplication#authorization}
   */
   readonly authorization: string;
 }
@@ -556,7 +457,7 @@ export interface RedshiftIdcApplicationServiceIntegrationRedshift {
   /**
   * connect block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#connect RedshiftIdcApplication#connect}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#connect RedshiftIdcApplication#connect}
   */
   readonly connect?: RedshiftIdcApplicationServiceIntegrationRedshiftConnect[] | cdktn.IResolvable;
 }
@@ -672,122 +573,23 @@ export class RedshiftIdcApplicationServiceIntegrationRedshiftList extends cdktn.
 }
 export interface RedshiftIdcApplicationServiceIntegrationS3AccessGrantsReadWriteAccess {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#authorization RedshiftIdcApplication#authorization}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#authorization RedshiftIdcApplication#authorization}
   */
   readonly authorization: string;
 }
 
 export function redshiftIdcApplicationServiceIntegrationS3AccessGrantsReadWriteAccessToTerraform(struct?: RedshiftIdcApplicationServiceIntegrationS3AccessGrantsReadWriteAccess | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    authorization: cdktn.stringToTerraform(struct!.authorization),
-  }
+  return redshiftIdcApplicationServiceIntegrationRedshiftConnectToTerraform(struct);
 }
-
 
 export function redshiftIdcApplicationServiceIntegrationS3AccessGrantsReadWriteAccessToHclTerraform(struct?: RedshiftIdcApplicationServiceIntegrationS3AccessGrantsReadWriteAccess | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    authorization: {
-      value: cdktn.stringToHclTerraform(struct!.authorization),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class RedshiftIdcApplicationServiceIntegrationS3AccessGrantsReadWriteAccessOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): RedshiftIdcApplicationServiceIntegrationS3AccessGrantsReadWriteAccess | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authorization !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authorization = this._authorization;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: RedshiftIdcApplicationServiceIntegrationS3AccessGrantsReadWriteAccess | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authorization = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authorization = value.authorization;
-    }
-  }
-
-  // authorization - computed: false, optional: false, required: true
-  private _authorization?: string; 
-  public get authorization() {
-    return this.getStringAttribute('authorization');
-  }
-  public set authorization(value: string) {
-    this._authorization = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authorizationInput() {
-    return this._authorization;
-  }
-}
-
-export class RedshiftIdcApplicationServiceIntegrationS3AccessGrantsReadWriteAccessList extends cdktn.ComplexList {
-  public internalValue? : RedshiftIdcApplicationServiceIntegrationS3AccessGrantsReadWriteAccess[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): RedshiftIdcApplicationServiceIntegrationS3AccessGrantsReadWriteAccessOutputReference {
-    return new RedshiftIdcApplicationServiceIntegrationS3AccessGrantsReadWriteAccessOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return redshiftIdcApplicationServiceIntegrationRedshiftConnectToHclTerraform(struct);
 }
 export interface RedshiftIdcApplicationServiceIntegrationS3AccessGrants {
   /**
   * read_write_access block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#read_write_access RedshiftIdcApplication#read_write_access}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#read_write_access RedshiftIdcApplication#read_write_access}
   */
   readonly readWriteAccess?: RedshiftIdcApplicationServiceIntegrationS3AccessGrantsReadWriteAccess[] | cdktn.IResolvable;
 }
@@ -798,7 +600,7 @@ export function redshiftIdcApplicationServiceIntegrationS3AccessGrantsToTerrafor
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    read_write_access: cdktn.listMapper(redshiftIdcApplicationServiceIntegrationS3AccessGrantsReadWriteAccessToTerraform, true)(struct!.readWriteAccess),
+    read_write_access: cdktn.listMapper(redshiftIdcApplicationServiceIntegrationRedshiftConnectToTerraform, true)(struct!.readWriteAccess),
   }
 }
 
@@ -810,10 +612,10 @@ export function redshiftIdcApplicationServiceIntegrationS3AccessGrantsToHclTerra
   }
   const attrs = {
     read_write_access: {
-      value: cdktn.listMapperHcl(redshiftIdcApplicationServiceIntegrationS3AccessGrantsReadWriteAccessToHclTerraform, true)(struct!.readWriteAccess),
+      value: cdktn.listMapperHcl(redshiftIdcApplicationServiceIntegrationRedshiftConnectToHclTerraform, true)(struct!.readWriteAccess),
       isBlock: true,
       type: "list",
-      storageClassType: "RedshiftIdcApplicationServiceIntegrationS3AccessGrantsReadWriteAccessList",
+      storageClassType: "RedshiftIdcApplicationServiceIntegrationRedshiftConnectList",
     },
   };
 
@@ -866,7 +668,7 @@ export class RedshiftIdcApplicationServiceIntegrationS3AccessGrantsOutputReferen
   }
 
   // read_write_access - computed: false, optional: true, required: false
-  private _readWriteAccess = new RedshiftIdcApplicationServiceIntegrationS3AccessGrantsReadWriteAccessList(this, "read_write_access", false);
+  private _readWriteAccess = new RedshiftIdcApplicationServiceIntegrationRedshiftConnectList(this, "read_write_access", false);
   public get readWriteAccess() {
     return this._readWriteAccess;
   }
@@ -877,7 +679,7 @@ export class RedshiftIdcApplicationServiceIntegrationS3AccessGrantsOutputReferen
     this._readWriteAccess.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get readWriteAccessInput() {
+  public get readWriteAccessInput(): RedshiftIdcApplicationServiceIntegrationS3AccessGrantsReadWriteAccess[] | cdktn.IResolvable | undefined {
     return this._readWriteAccess.internalValue;
   }
 }
@@ -905,19 +707,19 @@ export interface RedshiftIdcApplicationServiceIntegration {
   /**
   * lake_formation block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#lake_formation RedshiftIdcApplication#lake_formation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#lake_formation RedshiftIdcApplication#lake_formation}
   */
   readonly lakeFormation?: RedshiftIdcApplicationServiceIntegrationLakeFormation[] | cdktn.IResolvable;
   /**
   * redshift block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#redshift RedshiftIdcApplication#redshift}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#redshift RedshiftIdcApplication#redshift}
   */
   readonly redshift?: RedshiftIdcApplicationServiceIntegrationRedshift[] | cdktn.IResolvable;
   /**
   * s3_access_grants block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#s3_access_grants RedshiftIdcApplication#s3_access_grants}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#s3_access_grants RedshiftIdcApplication#s3_access_grants}
   */
   readonly s3AccessGrants?: RedshiftIdcApplicationServiceIntegrationS3AccessGrants[] | cdktn.IResolvable;
 }
@@ -1091,7 +893,7 @@ export class RedshiftIdcApplicationServiceIntegrationList extends cdktn.ComplexL
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application aws_redshift_idc_application}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application aws_redshift_idc_application}
 */
 export class RedshiftIdcApplication extends cdktn.TerraformResource {
 
@@ -1107,7 +909,7 @@ export class RedshiftIdcApplication extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a RedshiftIdcApplication resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the RedshiftIdcApplication to import
-  * @param importFromId The id of the existing RedshiftIdcApplication that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing RedshiftIdcApplication that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the RedshiftIdcApplication to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1119,7 +921,7 @@ export class RedshiftIdcApplication extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/redshift_idc_application aws_redshift_idc_application} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/redshift_idc_application aws_redshift_idc_application} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1130,7 +932,7 @@ export class RedshiftIdcApplication extends cdktn.TerraformResource {
       terraformResourceType: 'aws_redshift_idc_application',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -1306,7 +1108,7 @@ export class RedshiftIdcApplication extends cdktn.TerraformResource {
   }
 
   // service_integration - computed: false, optional: true, required: false
-  private _serviceIntegration = new RedshiftIdcApplicationServiceIntegrationList(this, "service_integration", false);
+  private _serviceIntegration = new RedshiftIdcApplicationServiceIntegrationList(this, "service_integration", true);
   public get serviceIntegration() {
     return this._serviceIntegration;
   }
@@ -1399,7 +1201,7 @@ export class RedshiftIdcApplication extends cdktn.TerraformResource {
       service_integration: {
         value: cdktn.listMapperHcl(redshiftIdcApplicationServiceIntegrationToHclTerraform, true)(this._serviceIntegration.internalValue),
         isBlock: true,
-        type: "list",
+        type: "set",
         storageClassType: "RedshiftIdcApplicationServiceIntegrationList",
       },
     };

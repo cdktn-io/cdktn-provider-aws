@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,41 +13,41 @@ import * as cdktn from 'cdktn';
 
 export interface AppsyncApiConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#name AppsyncApi#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#name AppsyncApi#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#owner_contact AppsyncApi#owner_contact}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#owner_contact AppsyncApi#owner_contact}
   */
   readonly ownerContact?: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#region AppsyncApi#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#region AppsyncApi#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#tags AppsyncApi#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#tags AppsyncApi#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * event_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#event_config AppsyncApi#event_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#event_config AppsyncApi#event_config}
   */
   readonly eventConfig?: AppsyncApiEventConfig[] | cdktn.IResolvable;
 }
 export interface AppsyncApiEventConfigAuthProviderCognitoConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#app_id_client_regex AppsyncApi#app_id_client_regex}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#app_id_client_regex AppsyncApi#app_id_client_regex}
   */
   readonly appIdClientRegex?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#aws_region AppsyncApi#aws_region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#aws_region AppsyncApi#aws_region}
   */
   readonly awsRegion: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#user_pool_id AppsyncApi#user_pool_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#user_pool_id AppsyncApi#user_pool_id}
   */
   readonly userPoolId: string;
 }
@@ -215,15 +215,15 @@ export class AppsyncApiEventConfigAuthProviderCognitoConfigList extends cdktn.Co
 }
 export interface AppsyncApiEventConfigAuthProviderLambdaAuthorizerConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#authorizer_result_ttl_in_seconds AppsyncApi#authorizer_result_ttl_in_seconds}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#authorizer_result_ttl_in_seconds AppsyncApi#authorizer_result_ttl_in_seconds}
   */
   readonly authorizerResultTtlInSeconds?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#authorizer_uri AppsyncApi#authorizer_uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#authorizer_uri AppsyncApi#authorizer_uri}
   */
   readonly authorizerUri: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#identity_validation_expression AppsyncApi#identity_validation_expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#identity_validation_expression AppsyncApi#identity_validation_expression}
   */
   readonly identityValidationExpression?: string;
 }
@@ -394,19 +394,19 @@ export class AppsyncApiEventConfigAuthProviderLambdaAuthorizerConfigList extends
 }
 export interface AppsyncApiEventConfigAuthProviderOpenidConnectConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#auth_ttl AppsyncApi#auth_ttl}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#auth_ttl AppsyncApi#auth_ttl}
   */
   readonly authTtl?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#client_id AppsyncApi#client_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#client_id AppsyncApi#client_id}
   */
   readonly clientId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#iat_ttl AppsyncApi#iat_ttl}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#iat_ttl AppsyncApi#iat_ttl}
   */
   readonly iatTtl?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#issuer AppsyncApi#issuer}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#issuer AppsyncApi#issuer}
   */
   readonly issuer: string;
 }
@@ -606,25 +606,25 @@ export class AppsyncApiEventConfigAuthProviderOpenidConnectConfigList extends cd
 }
 export interface AppsyncApiEventConfigAuthProvider {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#auth_type AppsyncApi#auth_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#auth_type AppsyncApi#auth_type}
   */
   readonly authType: string;
   /**
   * cognito_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#cognito_config AppsyncApi#cognito_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#cognito_config AppsyncApi#cognito_config}
   */
   readonly cognitoConfig?: AppsyncApiEventConfigAuthProviderCognitoConfig[] | cdktn.IResolvable;
   /**
   * lambda_authorizer_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#lambda_authorizer_config AppsyncApi#lambda_authorizer_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#lambda_authorizer_config AppsyncApi#lambda_authorizer_config}
   */
   readonly lambdaAuthorizerConfig?: AppsyncApiEventConfigAuthProviderLambdaAuthorizerConfig[] | cdktn.IResolvable;
   /**
   * openid_connect_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#openid_connect_config AppsyncApi#openid_connect_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#openid_connect_config AppsyncApi#openid_connect_config}
   */
   readonly openidConnectConfig?: AppsyncApiEventConfigAuthProviderOpenidConnectConfig[] | cdktn.IResolvable;
 }
@@ -824,7 +824,7 @@ export class AppsyncApiEventConfigAuthProviderList extends cdktn.ComplexList {
 }
 export interface AppsyncApiEventConfigConnectionAuthMode {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#auth_type AppsyncApi#auth_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#auth_type AppsyncApi#auth_type}
   */
   readonly authType: string;
 }
@@ -937,237 +937,39 @@ export class AppsyncApiEventConfigConnectionAuthModeList extends cdktn.ComplexLi
 }
 export interface AppsyncApiEventConfigDefaultPublishAuthMode {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#auth_type AppsyncApi#auth_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#auth_type AppsyncApi#auth_type}
   */
   readonly authType: string;
 }
 
 export function appsyncApiEventConfigDefaultPublishAuthModeToTerraform(struct?: AppsyncApiEventConfigDefaultPublishAuthMode | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auth_type: cdktn.stringToTerraform(struct!.authType),
-  }
+  return appsyncApiEventConfigConnectionAuthModeToTerraform(struct);
 }
-
 
 export function appsyncApiEventConfigDefaultPublishAuthModeToHclTerraform(struct?: AppsyncApiEventConfigDefaultPublishAuthMode | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auth_type: {
-      value: cdktn.stringToHclTerraform(struct!.authType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppsyncApiEventConfigDefaultPublishAuthModeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AppsyncApiEventConfigDefaultPublishAuthMode | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authType = this._authType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppsyncApiEventConfigDefaultPublishAuthMode | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authType = value.authType;
-    }
-  }
-
-  // auth_type - computed: false, optional: false, required: true
-  private _authType?: string; 
-  public get authType() {
-    return this.getStringAttribute('auth_type');
-  }
-  public set authType(value: string) {
-    this._authType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authTypeInput() {
-    return this._authType;
-  }
-}
-
-export class AppsyncApiEventConfigDefaultPublishAuthModeList extends cdktn.ComplexList {
-  public internalValue? : AppsyncApiEventConfigDefaultPublishAuthMode[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AppsyncApiEventConfigDefaultPublishAuthModeOutputReference {
-    return new AppsyncApiEventConfigDefaultPublishAuthModeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return appsyncApiEventConfigConnectionAuthModeToHclTerraform(struct);
 }
 export interface AppsyncApiEventConfigDefaultSubscribeAuthMode {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#auth_type AppsyncApi#auth_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#auth_type AppsyncApi#auth_type}
   */
   readonly authType: string;
 }
 
 export function appsyncApiEventConfigDefaultSubscribeAuthModeToTerraform(struct?: AppsyncApiEventConfigDefaultSubscribeAuthMode | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auth_type: cdktn.stringToTerraform(struct!.authType),
-  }
+  return appsyncApiEventConfigConnectionAuthModeToTerraform(struct);
 }
-
 
 export function appsyncApiEventConfigDefaultSubscribeAuthModeToHclTerraform(struct?: AppsyncApiEventConfigDefaultSubscribeAuthMode | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auth_type: {
-      value: cdktn.stringToHclTerraform(struct!.authType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppsyncApiEventConfigDefaultSubscribeAuthModeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AppsyncApiEventConfigDefaultSubscribeAuthMode | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authType = this._authType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppsyncApiEventConfigDefaultSubscribeAuthMode | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authType = value.authType;
-    }
-  }
-
-  // auth_type - computed: false, optional: false, required: true
-  private _authType?: string; 
-  public get authType() {
-    return this.getStringAttribute('auth_type');
-  }
-  public set authType(value: string) {
-    this._authType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authTypeInput() {
-    return this._authType;
-  }
-}
-
-export class AppsyncApiEventConfigDefaultSubscribeAuthModeList extends cdktn.ComplexList {
-  public internalValue? : AppsyncApiEventConfigDefaultSubscribeAuthMode[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AppsyncApiEventConfigDefaultSubscribeAuthModeOutputReference {
-    return new AppsyncApiEventConfigDefaultSubscribeAuthModeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return appsyncApiEventConfigConnectionAuthModeToHclTerraform(struct);
 }
 export interface AppsyncApiEventConfigLogConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#cloudwatch_logs_role_arn AppsyncApi#cloudwatch_logs_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#cloudwatch_logs_role_arn AppsyncApi#cloudwatch_logs_role_arn}
   */
   readonly cloudwatchLogsRoleArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#log_level AppsyncApi#log_level}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#log_level AppsyncApi#log_level}
   */
   readonly logLevel: string;
 }
@@ -1308,31 +1110,31 @@ export interface AppsyncApiEventConfig {
   /**
   * auth_provider block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#auth_provider AppsyncApi#auth_provider}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#auth_provider AppsyncApi#auth_provider}
   */
   readonly authProvider?: AppsyncApiEventConfigAuthProvider[] | cdktn.IResolvable;
   /**
   * connection_auth_mode block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#connection_auth_mode AppsyncApi#connection_auth_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#connection_auth_mode AppsyncApi#connection_auth_mode}
   */
   readonly connectionAuthMode?: AppsyncApiEventConfigConnectionAuthMode[] | cdktn.IResolvable;
   /**
   * default_publish_auth_mode block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#default_publish_auth_mode AppsyncApi#default_publish_auth_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#default_publish_auth_mode AppsyncApi#default_publish_auth_mode}
   */
   readonly defaultPublishAuthMode?: AppsyncApiEventConfigDefaultPublishAuthMode[] | cdktn.IResolvable;
   /**
   * default_subscribe_auth_mode block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#default_subscribe_auth_mode AppsyncApi#default_subscribe_auth_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#default_subscribe_auth_mode AppsyncApi#default_subscribe_auth_mode}
   */
   readonly defaultSubscribeAuthMode?: AppsyncApiEventConfigDefaultSubscribeAuthMode[] | cdktn.IResolvable;
   /**
   * log_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#log_config AppsyncApi#log_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#log_config AppsyncApi#log_config}
   */
   readonly logConfig?: AppsyncApiEventConfigLogConfig[] | cdktn.IResolvable;
 }
@@ -1345,8 +1147,8 @@ export function appsyncApiEventConfigToTerraform(struct?: AppsyncApiEventConfig 
   return {
     auth_provider: cdktn.listMapper(appsyncApiEventConfigAuthProviderToTerraform, true)(struct!.authProvider),
     connection_auth_mode: cdktn.listMapper(appsyncApiEventConfigConnectionAuthModeToTerraform, true)(struct!.connectionAuthMode),
-    default_publish_auth_mode: cdktn.listMapper(appsyncApiEventConfigDefaultPublishAuthModeToTerraform, true)(struct!.defaultPublishAuthMode),
-    default_subscribe_auth_mode: cdktn.listMapper(appsyncApiEventConfigDefaultSubscribeAuthModeToTerraform, true)(struct!.defaultSubscribeAuthMode),
+    default_publish_auth_mode: cdktn.listMapper(appsyncApiEventConfigConnectionAuthModeToTerraform, true)(struct!.defaultPublishAuthMode),
+    default_subscribe_auth_mode: cdktn.listMapper(appsyncApiEventConfigConnectionAuthModeToTerraform, true)(struct!.defaultSubscribeAuthMode),
     log_config: cdktn.listMapper(appsyncApiEventConfigLogConfigToTerraform, true)(struct!.logConfig),
   }
 }
@@ -1371,16 +1173,16 @@ export function appsyncApiEventConfigToHclTerraform(struct?: AppsyncApiEventConf
       storageClassType: "AppsyncApiEventConfigConnectionAuthModeList",
     },
     default_publish_auth_mode: {
-      value: cdktn.listMapperHcl(appsyncApiEventConfigDefaultPublishAuthModeToHclTerraform, true)(struct!.defaultPublishAuthMode),
+      value: cdktn.listMapperHcl(appsyncApiEventConfigConnectionAuthModeToHclTerraform, true)(struct!.defaultPublishAuthMode),
       isBlock: true,
       type: "list",
-      storageClassType: "AppsyncApiEventConfigDefaultPublishAuthModeList",
+      storageClassType: "AppsyncApiEventConfigConnectionAuthModeList",
     },
     default_subscribe_auth_mode: {
-      value: cdktn.listMapperHcl(appsyncApiEventConfigDefaultSubscribeAuthModeToHclTerraform, true)(struct!.defaultSubscribeAuthMode),
+      value: cdktn.listMapperHcl(appsyncApiEventConfigConnectionAuthModeToHclTerraform, true)(struct!.defaultSubscribeAuthMode),
       isBlock: true,
       type: "list",
-      storageClassType: "AppsyncApiEventConfigDefaultSubscribeAuthModeList",
+      storageClassType: "AppsyncApiEventConfigConnectionAuthModeList",
     },
     log_config: {
       value: cdktn.listMapperHcl(appsyncApiEventConfigLogConfigToHclTerraform, true)(struct!.logConfig),
@@ -1495,7 +1297,7 @@ export class AppsyncApiEventConfigOutputReference extends cdktn.ComplexObject {
   }
 
   // default_publish_auth_mode - computed: false, optional: true, required: false
-  private _defaultPublishAuthMode = new AppsyncApiEventConfigDefaultPublishAuthModeList(this, "default_publish_auth_mode", false);
+  private _defaultPublishAuthMode = new AppsyncApiEventConfigConnectionAuthModeList(this, "default_publish_auth_mode", false);
   public get defaultPublishAuthMode() {
     return this._defaultPublishAuthMode;
   }
@@ -1506,12 +1308,12 @@ export class AppsyncApiEventConfigOutputReference extends cdktn.ComplexObject {
     this._defaultPublishAuthMode.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get defaultPublishAuthModeInput() {
+  public get defaultPublishAuthModeInput(): AppsyncApiEventConfigDefaultPublishAuthMode[] | cdktn.IResolvable | undefined {
     return this._defaultPublishAuthMode.internalValue;
   }
 
   // default_subscribe_auth_mode - computed: false, optional: true, required: false
-  private _defaultSubscribeAuthMode = new AppsyncApiEventConfigDefaultSubscribeAuthModeList(this, "default_subscribe_auth_mode", false);
+  private _defaultSubscribeAuthMode = new AppsyncApiEventConfigConnectionAuthModeList(this, "default_subscribe_auth_mode", false);
   public get defaultSubscribeAuthMode() {
     return this._defaultSubscribeAuthMode;
   }
@@ -1522,7 +1324,7 @@ export class AppsyncApiEventConfigOutputReference extends cdktn.ComplexObject {
     this._defaultSubscribeAuthMode.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get defaultSubscribeAuthModeInput() {
+  public get defaultSubscribeAuthModeInput(): AppsyncApiEventConfigDefaultSubscribeAuthMode[] | cdktn.IResolvable | undefined {
     return this._defaultSubscribeAuthMode.internalValue;
   }
 
@@ -1564,7 +1366,7 @@ export class AppsyncApiEventConfigList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api aws_appsync_api}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api aws_appsync_api}
 */
 export class AppsyncApi extends cdktn.TerraformResource {
 
@@ -1580,7 +1382,7 @@ export class AppsyncApi extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a AppsyncApi resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the AppsyncApi to import
-  * @param importFromId The id of the existing AppsyncApi that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing AppsyncApi that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the AppsyncApi to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1592,7 +1394,7 @@ export class AppsyncApi extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_api aws_appsync_api} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_api aws_appsync_api} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1603,7 +1405,7 @@ export class AppsyncApi extends cdktn.TerraformResource {
       terraformResourceType: 'aws_appsync_api',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

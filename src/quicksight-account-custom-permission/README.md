@@ -1,3 +1,3 @@
 # `aws_quicksight_account_custom_permission`
 
-Refer to the Terraform Registry for docs: [`aws_quicksight_account_custom_permission`](https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_account_custom_permission).
+Refer to the Terraform Registry for docs: [`aws_quicksight_account_custom_permission`](https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_account_custom_permission).

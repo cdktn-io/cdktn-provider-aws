@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,85 +13,85 @@ import * as cdktn from 'cdktn';
 
 export interface M2EnvironmentConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#apply_changes_during_maintenance_window M2Environment#apply_changes_during_maintenance_window}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#apply_changes_during_maintenance_window M2Environment#apply_changes_during_maintenance_window}
   */
   readonly applyChangesDuringMaintenanceWindow?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#description M2Environment#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#description M2Environment#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#engine_type M2Environment#engine_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#engine_type M2Environment#engine_type}
   */
   readonly engineType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#engine_version M2Environment#engine_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#engine_version M2Environment#engine_version}
   */
   readonly engineVersion?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#force_update M2Environment#force_update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#force_update M2Environment#force_update}
   */
   readonly forceUpdate?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#instance_type M2Environment#instance_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#instance_type M2Environment#instance_type}
   */
   readonly instanceType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#kms_key_id M2Environment#kms_key_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#kms_key_id M2Environment#kms_key_id}
   */
   readonly kmsKeyId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#name M2Environment#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#name M2Environment#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#preferred_maintenance_window M2Environment#preferred_maintenance_window}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#preferred_maintenance_window M2Environment#preferred_maintenance_window}
   */
   readonly preferredMaintenanceWindow?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#publicly_accessible M2Environment#publicly_accessible}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#publicly_accessible M2Environment#publicly_accessible}
   */
   readonly publiclyAccessible?: boolean | cdktn.IResolvable;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#region M2Environment#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#region M2Environment#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#security_group_ids M2Environment#security_group_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#security_group_ids M2Environment#security_group_ids}
   */
   readonly securityGroupIds?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#subnet_ids M2Environment#subnet_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#subnet_ids M2Environment#subnet_ids}
   */
   readonly subnetIds?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#tags M2Environment#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#tags M2Environment#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * high_availability_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#high_availability_config M2Environment#high_availability_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#high_availability_config M2Environment#high_availability_config}
   */
   readonly highAvailabilityConfig?: M2EnvironmentHighAvailabilityConfig[] | cdktn.IResolvable;
   /**
   * storage_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#storage_configuration M2Environment#storage_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#storage_configuration M2Environment#storage_configuration}
   */
   readonly storageConfiguration?: M2EnvironmentStorageConfiguration[] | cdktn.IResolvable;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#timeouts M2Environment#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#timeouts M2Environment#timeouts}
   */
   readonly timeouts?: M2EnvironmentTimeouts;
 }
 export interface M2EnvironmentHighAvailabilityConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#desired_capacity M2Environment#desired_capacity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#desired_capacity M2Environment#desired_capacity}
   */
   readonly desiredCapacity: number;
 }
@@ -204,11 +204,11 @@ export class M2EnvironmentHighAvailabilityConfigList extends cdktn.ComplexList {
 }
 export interface M2EnvironmentStorageConfigurationEfs {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#file_system_id M2Environment#file_system_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#file_system_id M2Environment#file_system_id}
   */
   readonly fileSystemId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#mount_point M2Environment#mount_point}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#mount_point M2Environment#mount_point}
   */
   readonly mountPoint: string;
 }
@@ -347,158 +347,33 @@ export class M2EnvironmentStorageConfigurationEfsList extends cdktn.ComplexList 
 }
 export interface M2EnvironmentStorageConfigurationFsx {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#file_system_id M2Environment#file_system_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#file_system_id M2Environment#file_system_id}
   */
   readonly fileSystemId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#mount_point M2Environment#mount_point}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#mount_point M2Environment#mount_point}
   */
   readonly mountPoint: string;
 }
 
 export function m2EnvironmentStorageConfigurationFsxToTerraform(struct?: M2EnvironmentStorageConfigurationFsx | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    file_system_id: cdktn.stringToTerraform(struct!.fileSystemId),
-    mount_point: cdktn.stringToTerraform(struct!.mountPoint),
-  }
+  return m2EnvironmentStorageConfigurationEfsToTerraform(struct);
 }
-
 
 export function m2EnvironmentStorageConfigurationFsxToHclTerraform(struct?: M2EnvironmentStorageConfigurationFsx | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    file_system_id: {
-      value: cdktn.stringToHclTerraform(struct!.fileSystemId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mount_point: {
-      value: cdktn.stringToHclTerraform(struct!.mountPoint),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class M2EnvironmentStorageConfigurationFsxOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): M2EnvironmentStorageConfigurationFsx | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fileSystemId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileSystemId = this._fileSystemId;
-    }
-    if (this._mountPoint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mountPoint = this._mountPoint;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: M2EnvironmentStorageConfigurationFsx | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._fileSystemId = undefined;
-      this._mountPoint = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._fileSystemId = value.fileSystemId;
-      this._mountPoint = value.mountPoint;
-    }
-  }
-
-  // file_system_id - computed: false, optional: false, required: true
-  private _fileSystemId?: string; 
-  public get fileSystemId() {
-    return this.getStringAttribute('file_system_id');
-  }
-  public set fileSystemId(value: string) {
-    this._fileSystemId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileSystemIdInput() {
-    return this._fileSystemId;
-  }
-
-  // mount_point - computed: false, optional: false, required: true
-  private _mountPoint?: string; 
-  public get mountPoint() {
-    return this.getStringAttribute('mount_point');
-  }
-  public set mountPoint(value: string) {
-    this._mountPoint = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mountPointInput() {
-    return this._mountPoint;
-  }
-}
-
-export class M2EnvironmentStorageConfigurationFsxList extends cdktn.ComplexList {
-  public internalValue? : M2EnvironmentStorageConfigurationFsx[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): M2EnvironmentStorageConfigurationFsxOutputReference {
-    return new M2EnvironmentStorageConfigurationFsxOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return m2EnvironmentStorageConfigurationEfsToHclTerraform(struct);
 }
 export interface M2EnvironmentStorageConfiguration {
   /**
   * efs block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#efs M2Environment#efs}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#efs M2Environment#efs}
   */
   readonly efs?: M2EnvironmentStorageConfigurationEfs[] | cdktn.IResolvable;
   /**
   * fsx block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#fsx M2Environment#fsx}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#fsx M2Environment#fsx}
   */
   readonly fsx?: M2EnvironmentStorageConfigurationFsx[] | cdktn.IResolvable;
 }
@@ -510,7 +385,7 @@ export function m2EnvironmentStorageConfigurationToTerraform(struct?: M2Environm
   }
   return {
     efs: cdktn.listMapper(m2EnvironmentStorageConfigurationEfsToTerraform, true)(struct!.efs),
-    fsx: cdktn.listMapper(m2EnvironmentStorageConfigurationFsxToTerraform, true)(struct!.fsx),
+    fsx: cdktn.listMapper(m2EnvironmentStorageConfigurationEfsToTerraform, true)(struct!.fsx),
   }
 }
 
@@ -528,10 +403,10 @@ export function m2EnvironmentStorageConfigurationToHclTerraform(struct?: M2Envir
       storageClassType: "M2EnvironmentStorageConfigurationEfsList",
     },
     fsx: {
-      value: cdktn.listMapperHcl(m2EnvironmentStorageConfigurationFsxToHclTerraform, true)(struct!.fsx),
+      value: cdktn.listMapperHcl(m2EnvironmentStorageConfigurationEfsToHclTerraform, true)(struct!.fsx),
       isBlock: true,
       type: "list",
-      storageClassType: "M2EnvironmentStorageConfigurationFsxList",
+      storageClassType: "M2EnvironmentStorageConfigurationEfsList",
     },
   };
 
@@ -606,7 +481,7 @@ export class M2EnvironmentStorageConfigurationOutputReference extends cdktn.Comp
   }
 
   // fsx - computed: false, optional: true, required: false
-  private _fsx = new M2EnvironmentStorageConfigurationFsxList(this, "fsx", false);
+  private _fsx = new M2EnvironmentStorageConfigurationEfsList(this, "fsx", false);
   public get fsx() {
     return this._fsx;
   }
@@ -617,7 +492,7 @@ export class M2EnvironmentStorageConfigurationOutputReference extends cdktn.Comp
     this._fsx.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fsxInput() {
+  public get fsxInput(): M2EnvironmentStorageConfigurationFsx[] | cdktn.IResolvable | undefined {
     return this._fsx.internalValue;
   }
 }
@@ -645,19 +520,19 @@ export interface M2EnvironmentTimeouts {
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#create M2Environment#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#create M2Environment#create}
   */
   readonly create?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Setting a timeout for a Delete operation is only applicable if changes are saved into state before the destroy operation occurs.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#delete M2Environment#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#delete M2Environment#delete}
   */
   readonly delete?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#update M2Environment#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#update M2Environment#update}
   */
   readonly update?: string;
 }
@@ -809,7 +684,7 @@ export class M2EnvironmentTimeoutsOutputReference extends cdktn.ComplexObject {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment aws_m2_environment}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment aws_m2_environment}
 */
 export class M2Environment extends cdktn.TerraformResource {
 
@@ -825,7 +700,7 @@ export class M2Environment extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a M2Environment resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the M2Environment to import
-  * @param importFromId The id of the existing M2Environment that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing M2Environment that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the M2Environment to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -837,7 +712,7 @@ export class M2Environment extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/m2_environment aws_m2_environment} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/m2_environment aws_m2_environment} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -848,7 +723,7 @@ export class M2Environment extends cdktn.TerraformResource {
       terraformResourceType: 'aws_m2_environment',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

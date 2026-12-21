@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,2774 +13,387 @@ import * as cdktn from 'cdktn';
 
 export interface Inspector2FilterConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#action Inspector2Filter#action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#action Inspector2Filter#action}
   */
   readonly action: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#description Inspector2Filter#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#description Inspector2Filter#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#name Inspector2Filter#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#name Inspector2Filter#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#reason Inspector2Filter#reason}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#reason Inspector2Filter#reason}
   */
   readonly reason?: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#region Inspector2Filter#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#region Inspector2Filter#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#tags Inspector2Filter#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#tags Inspector2Filter#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * filter_criteria block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#filter_criteria Inspector2Filter#filter_criteria}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#filter_criteria Inspector2Filter#filter_criteria}
   */
   readonly filterCriteria?: Inspector2FilterFilterCriteria[] | cdktn.IResolvable;
 }
 export interface Inspector2FilterFilterCriteriaAwsAccountId {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaAwsAccountIdToTerraform(struct?: Inspector2FilterFilterCriteriaAwsAccountId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaAwsAccountIdToHclTerraform(struct?: Inspector2FilterFilterCriteriaAwsAccountId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaAwsAccountIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaAwsAccountId | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaAwsAccountId | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaAwsAccountIdList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaAwsAccountId[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaAwsAccountIdOutputReference {
-    return new Inspector2FilterFilterCriteriaAwsAccountIdOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaCodeRepositoryProjectName {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaCodeRepositoryProjectNameToTerraform(struct?: Inspector2FilterFilterCriteriaCodeRepositoryProjectName | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaCodeRepositoryProjectNameToHclTerraform(struct?: Inspector2FilterFilterCriteriaCodeRepositoryProjectName | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaCodeRepositoryProjectNameOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaCodeRepositoryProjectName | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaCodeRepositoryProjectName | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaCodeRepositoryProjectNameList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaCodeRepositoryProjectName[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaCodeRepositoryProjectNameOutputReference {
-    return new Inspector2FilterFilterCriteriaCodeRepositoryProjectNameOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaCodeRepositoryProviderType {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaCodeRepositoryProviderTypeToTerraform(struct?: Inspector2FilterFilterCriteriaCodeRepositoryProviderType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaCodeRepositoryProviderTypeToHclTerraform(struct?: Inspector2FilterFilterCriteriaCodeRepositoryProviderType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaCodeRepositoryProviderTypeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaCodeRepositoryProviderType | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaCodeRepositoryProviderType | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaCodeRepositoryProviderTypeList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaCodeRepositoryProviderType[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaCodeRepositoryProviderTypeOutputReference {
-    return new Inspector2FilterFilterCriteriaCodeRepositoryProviderTypeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorName {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaCodeVulnerabilityDetectorNameToTerraform(struct?: Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorName | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaCodeVulnerabilityDetectorNameToHclTerraform(struct?: Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorName | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorNameOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorName | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorName | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorNameList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorName[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorNameOutputReference {
-    return new Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorNameOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaCodeVulnerabilityDetectorTagsToTerraform(struct?: Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaCodeVulnerabilityDetectorTagsToHclTerraform(struct?: Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorTags | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorTags | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorTagsList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorTags[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorTagsOutputReference {
-    return new Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaCodeVulnerabilityFilePath {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaCodeVulnerabilityFilePathToTerraform(struct?: Inspector2FilterFilterCriteriaCodeVulnerabilityFilePath | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaCodeVulnerabilityFilePathToHclTerraform(struct?: Inspector2FilterFilterCriteriaCodeVulnerabilityFilePath | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaCodeVulnerabilityFilePathOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaCodeVulnerabilityFilePath | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaCodeVulnerabilityFilePath | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaCodeVulnerabilityFilePathList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaCodeVulnerabilityFilePath[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaCodeVulnerabilityFilePathOutputReference {
-    return new Inspector2FilterFilterCriteriaCodeVulnerabilityFilePathOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaComponentId {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaComponentIdToTerraform(struct?: Inspector2FilterFilterCriteriaComponentId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaComponentIdToHclTerraform(struct?: Inspector2FilterFilterCriteriaComponentId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaComponentIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaComponentId | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaComponentId | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaComponentIdList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaComponentId[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaComponentIdOutputReference {
-    return new Inspector2FilterFilterCriteriaComponentIdOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaComponentType {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaComponentTypeToTerraform(struct?: Inspector2FilterFilterCriteriaComponentType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaComponentTypeToHclTerraform(struct?: Inspector2FilterFilterCriteriaComponentType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaComponentTypeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaComponentType | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaComponentType | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaComponentTypeList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaComponentType[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaComponentTypeOutputReference {
-    return new Inspector2FilterFilterCriteriaComponentTypeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaEc2InstanceImageId {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaEc2InstanceImageIdToTerraform(struct?: Inspector2FilterFilterCriteriaEc2InstanceImageId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaEc2InstanceImageIdToHclTerraform(struct?: Inspector2FilterFilterCriteriaEc2InstanceImageId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaEc2InstanceImageIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaEc2InstanceImageId | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaEc2InstanceImageId | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaEc2InstanceImageIdList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaEc2InstanceImageId[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaEc2InstanceImageIdOutputReference {
-    return new Inspector2FilterFilterCriteriaEc2InstanceImageIdOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaEc2InstanceSubnetId {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaEc2InstanceSubnetIdToTerraform(struct?: Inspector2FilterFilterCriteriaEc2InstanceSubnetId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaEc2InstanceSubnetIdToHclTerraform(struct?: Inspector2FilterFilterCriteriaEc2InstanceSubnetId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaEc2InstanceSubnetIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaEc2InstanceSubnetId | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaEc2InstanceSubnetId | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaEc2InstanceSubnetIdList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaEc2InstanceSubnetId[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaEc2InstanceSubnetIdOutputReference {
-    return new Inspector2FilterFilterCriteriaEc2InstanceSubnetIdOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaEc2InstanceVpcId {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaEc2InstanceVpcIdToTerraform(struct?: Inspector2FilterFilterCriteriaEc2InstanceVpcId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaEc2InstanceVpcIdToHclTerraform(struct?: Inspector2FilterFilterCriteriaEc2InstanceVpcId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaEc2InstanceVpcIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaEc2InstanceVpcId | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaEc2InstanceVpcId | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaEc2InstanceVpcIdList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaEc2InstanceVpcId[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaEc2InstanceVpcIdOutputReference {
-    return new Inspector2FilterFilterCriteriaEc2InstanceVpcIdOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaEcrImageArchitecture {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaEcrImageArchitectureToTerraform(struct?: Inspector2FilterFilterCriteriaEcrImageArchitecture | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaEcrImageArchitectureToHclTerraform(struct?: Inspector2FilterFilterCriteriaEcrImageArchitecture | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaEcrImageArchitectureOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaEcrImageArchitecture | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaEcrImageArchitecture | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaEcrImageArchitectureList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaEcrImageArchitecture[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaEcrImageArchitectureOutputReference {
-    return new Inspector2FilterFilterCriteriaEcrImageArchitectureOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaEcrImageHash {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaEcrImageHashToTerraform(struct?: Inspector2FilterFilterCriteriaEcrImageHash | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaEcrImageHashToHclTerraform(struct?: Inspector2FilterFilterCriteriaEcrImageHash | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaEcrImageHashOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaEcrImageHash | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaEcrImageHash | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaEcrImageHashList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaEcrImageHash[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaEcrImageHashOutputReference {
-    return new Inspector2FilterFilterCriteriaEcrImageHashOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaEcrImageInUseCount {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#lower_inclusive Inspector2Filter#lower_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#lower_inclusive Inspector2Filter#lower_inclusive}
   */
   readonly lowerInclusive: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#upper_inclusive Inspector2Filter#upper_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#upper_inclusive Inspector2Filter#upper_inclusive}
   */
   readonly upperInclusive: number;
 }
 
 export function inspector2FilterFilterCriteriaEcrImageInUseCountToTerraform(struct?: Inspector2FilterFilterCriteriaEcrImageInUseCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    lower_inclusive: cdktn.numberToTerraform(struct!.lowerInclusive),
-    upper_inclusive: cdktn.numberToTerraform(struct!.upperInclusive),
-  }
+  return inspector2FilterFilterCriteriaEpssScoreToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaEcrImageInUseCountToHclTerraform(struct?: Inspector2FilterFilterCriteriaEcrImageInUseCount | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    lower_inclusive: {
-      value: cdktn.numberToHclTerraform(struct!.lowerInclusive),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    upper_inclusive: {
-      value: cdktn.numberToHclTerraform(struct!.upperInclusive),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaEcrImageInUseCountOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaEcrImageInUseCount | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._lowerInclusive !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lowerInclusive = this._lowerInclusive;
-    }
-    if (this._upperInclusive !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.upperInclusive = this._upperInclusive;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaEcrImageInUseCount | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._lowerInclusive = undefined;
-      this._upperInclusive = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._lowerInclusive = value.lowerInclusive;
-      this._upperInclusive = value.upperInclusive;
-    }
-  }
-
-  // lower_inclusive - computed: false, optional: false, required: true
-  private _lowerInclusive?: number; 
-  public get lowerInclusive() {
-    return this.getNumberAttribute('lower_inclusive');
-  }
-  public set lowerInclusive(value: number) {
-    this._lowerInclusive = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lowerInclusiveInput() {
-    return this._lowerInclusive;
-  }
-
-  // upper_inclusive - computed: false, optional: false, required: true
-  private _upperInclusive?: number; 
-  public get upperInclusive() {
-    return this.getNumberAttribute('upper_inclusive');
-  }
-  public set upperInclusive(value: number) {
-    this._upperInclusive = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get upperInclusiveInput() {
-    return this._upperInclusive;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaEcrImageInUseCountList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaEcrImageInUseCount[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaEcrImageInUseCountOutputReference {
-    return new Inspector2FilterFilterCriteriaEcrImageInUseCountOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaEpssScoreToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaEcrImageLastInUseAt {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#end_inclusive Inspector2Filter#end_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#end_inclusive Inspector2Filter#end_inclusive}
   */
   readonly endInclusive?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#start_inclusive Inspector2Filter#start_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#start_inclusive Inspector2Filter#start_inclusive}
   */
   readonly startInclusive?: string;
 }
 
 export function inspector2FilterFilterCriteriaEcrImageLastInUseAtToTerraform(struct?: Inspector2FilterFilterCriteriaEcrImageLastInUseAt | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end_inclusive: cdktn.stringToTerraform(struct!.endInclusive),
-    start_inclusive: cdktn.stringToTerraform(struct!.startInclusive),
-  }
+  return inspector2FilterFilterCriteriaUpdatedAtToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaEcrImageLastInUseAtToHclTerraform(struct?: Inspector2FilterFilterCriteriaEcrImageLastInUseAt | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end_inclusive: {
-      value: cdktn.stringToHclTerraform(struct!.endInclusive),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    start_inclusive: {
-      value: cdktn.stringToHclTerraform(struct!.startInclusive),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaEcrImageLastInUseAtOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaEcrImageLastInUseAt | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endInclusive !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endInclusive = this._endInclusive;
-    }
-    if (this._startInclusive !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.startInclusive = this._startInclusive;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaEcrImageLastInUseAt | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._endInclusive = undefined;
-      this._startInclusive = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._endInclusive = value.endInclusive;
-      this._startInclusive = value.startInclusive;
-    }
-  }
-
-  // end_inclusive - computed: false, optional: true, required: false
-  private _endInclusive?: string; 
-  public get endInclusive() {
-    return this.getStringAttribute('end_inclusive');
-  }
-  public set endInclusive(value: string) {
-    this._endInclusive = value;
-  }
-  public resetEndInclusive() {
-    this._endInclusive = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endInclusiveInput() {
-    return this._endInclusive;
-  }
-
-  // start_inclusive - computed: false, optional: true, required: false
-  private _startInclusive?: string; 
-  public get startInclusive() {
-    return this.getStringAttribute('start_inclusive');
-  }
-  public set startInclusive(value: string) {
-    this._startInclusive = value;
-  }
-  public resetStartInclusive() {
-    this._startInclusive = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startInclusiveInput() {
-    return this._startInclusive;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaEcrImageLastInUseAtList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaEcrImageLastInUseAt[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaEcrImageLastInUseAtOutputReference {
-    return new Inspector2FilterFilterCriteriaEcrImageLastInUseAtOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaUpdatedAtToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaEcrImagePushedAt {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#end_inclusive Inspector2Filter#end_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#end_inclusive Inspector2Filter#end_inclusive}
   */
   readonly endInclusive?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#start_inclusive Inspector2Filter#start_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#start_inclusive Inspector2Filter#start_inclusive}
   */
   readonly startInclusive?: string;
 }
 
 export function inspector2FilterFilterCriteriaEcrImagePushedAtToTerraform(struct?: Inspector2FilterFilterCriteriaEcrImagePushedAt | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end_inclusive: cdktn.stringToTerraform(struct!.endInclusive),
-    start_inclusive: cdktn.stringToTerraform(struct!.startInclusive),
-  }
+  return inspector2FilterFilterCriteriaUpdatedAtToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaEcrImagePushedAtToHclTerraform(struct?: Inspector2FilterFilterCriteriaEcrImagePushedAt | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end_inclusive: {
-      value: cdktn.stringToHclTerraform(struct!.endInclusive),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    start_inclusive: {
-      value: cdktn.stringToHclTerraform(struct!.startInclusive),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaEcrImagePushedAtOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaEcrImagePushedAt | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endInclusive !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endInclusive = this._endInclusive;
-    }
-    if (this._startInclusive !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.startInclusive = this._startInclusive;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaEcrImagePushedAt | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._endInclusive = undefined;
-      this._startInclusive = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._endInclusive = value.endInclusive;
-      this._startInclusive = value.startInclusive;
-    }
-  }
-
-  // end_inclusive - computed: false, optional: true, required: false
-  private _endInclusive?: string; 
-  public get endInclusive() {
-    return this.getStringAttribute('end_inclusive');
-  }
-  public set endInclusive(value: string) {
-    this._endInclusive = value;
-  }
-  public resetEndInclusive() {
-    this._endInclusive = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endInclusiveInput() {
-    return this._endInclusive;
-  }
-
-  // start_inclusive - computed: false, optional: true, required: false
-  private _startInclusive?: string; 
-  public get startInclusive() {
-    return this.getStringAttribute('start_inclusive');
-  }
-  public set startInclusive(value: string) {
-    this._startInclusive = value;
-  }
-  public resetStartInclusive() {
-    this._startInclusive = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startInclusiveInput() {
-    return this._startInclusive;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaEcrImagePushedAtList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaEcrImagePushedAt[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaEcrImagePushedAtOutputReference {
-    return new Inspector2FilterFilterCriteriaEcrImagePushedAtOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaUpdatedAtToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaEcrImageRegistry {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaEcrImageRegistryToTerraform(struct?: Inspector2FilterFilterCriteriaEcrImageRegistry | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaEcrImageRegistryToHclTerraform(struct?: Inspector2FilterFilterCriteriaEcrImageRegistry | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaEcrImageRegistryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaEcrImageRegistry | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaEcrImageRegistry | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaEcrImageRegistryList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaEcrImageRegistry[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaEcrImageRegistryOutputReference {
-    return new Inspector2FilterFilterCriteriaEcrImageRegistryOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaEcrImageRepositoryName {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaEcrImageRepositoryNameToTerraform(struct?: Inspector2FilterFilterCriteriaEcrImageRepositoryName | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaEcrImageRepositoryNameToHclTerraform(struct?: Inspector2FilterFilterCriteriaEcrImageRepositoryName | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaEcrImageRepositoryNameOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaEcrImageRepositoryName | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaEcrImageRepositoryName | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaEcrImageRepositoryNameList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaEcrImageRepositoryName[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaEcrImageRepositoryNameOutputReference {
-    return new Inspector2FilterFilterCriteriaEcrImageRepositoryNameOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaEcrImageTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaEcrImageTagsToTerraform(struct?: Inspector2FilterFilterCriteriaEcrImageTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaEcrImageTagsToHclTerraform(struct?: Inspector2FilterFilterCriteriaEcrImageTags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaEcrImageTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaEcrImageTags | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaEcrImageTags | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaEcrImageTagsList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaEcrImageTags[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaEcrImageTagsOutputReference {
-    return new Inspector2FilterFilterCriteriaEcrImageTagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaEpssScore {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#lower_inclusive Inspector2Filter#lower_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#lower_inclusive Inspector2Filter#lower_inclusive}
   */
   readonly lowerInclusive: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#upper_inclusive Inspector2Filter#upper_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#upper_inclusive Inspector2Filter#upper_inclusive}
   */
   readonly upperInclusive: number;
 }
@@ -2919,2031 +532,263 @@ export class Inspector2FilterFilterCriteriaEpssScoreList extends cdktn.ComplexLi
 }
 export interface Inspector2FilterFilterCriteriaExploitAvailable {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaExploitAvailableToTerraform(struct?: Inspector2FilterFilterCriteriaExploitAvailable | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaExploitAvailableToHclTerraform(struct?: Inspector2FilterFilterCriteriaExploitAvailable | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaExploitAvailableOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaExploitAvailable | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaExploitAvailable | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaExploitAvailableList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaExploitAvailable[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaExploitAvailableOutputReference {
-    return new Inspector2FilterFilterCriteriaExploitAvailableOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaFindingArn {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaFindingArnToTerraform(struct?: Inspector2FilterFilterCriteriaFindingArn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaFindingArnToHclTerraform(struct?: Inspector2FilterFilterCriteriaFindingArn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaFindingArnOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaFindingArn | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaFindingArn | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaFindingArnList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaFindingArn[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaFindingArnOutputReference {
-    return new Inspector2FilterFilterCriteriaFindingArnOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaFindingStatus {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaFindingStatusToTerraform(struct?: Inspector2FilterFilterCriteriaFindingStatus | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaFindingStatusToHclTerraform(struct?: Inspector2FilterFilterCriteriaFindingStatus | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaFindingStatusOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaFindingStatus | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaFindingStatus | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaFindingStatusList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaFindingStatus[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaFindingStatusOutputReference {
-    return new Inspector2FilterFilterCriteriaFindingStatusOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaFindingType {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaFindingTypeToTerraform(struct?: Inspector2FilterFilterCriteriaFindingType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaFindingTypeToHclTerraform(struct?: Inspector2FilterFilterCriteriaFindingType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaFindingTypeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaFindingType | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaFindingType | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaFindingTypeList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaFindingType[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaFindingTypeOutputReference {
-    return new Inspector2FilterFilterCriteriaFindingTypeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaFirstObservedAt {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#end_inclusive Inspector2Filter#end_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#end_inclusive Inspector2Filter#end_inclusive}
   */
   readonly endInclusive?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#start_inclusive Inspector2Filter#start_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#start_inclusive Inspector2Filter#start_inclusive}
   */
   readonly startInclusive?: string;
 }
 
 export function inspector2FilterFilterCriteriaFirstObservedAtToTerraform(struct?: Inspector2FilterFilterCriteriaFirstObservedAt | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end_inclusive: cdktn.stringToTerraform(struct!.endInclusive),
-    start_inclusive: cdktn.stringToTerraform(struct!.startInclusive),
-  }
+  return inspector2FilterFilterCriteriaUpdatedAtToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaFirstObservedAtToHclTerraform(struct?: Inspector2FilterFilterCriteriaFirstObservedAt | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end_inclusive: {
-      value: cdktn.stringToHclTerraform(struct!.endInclusive),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    start_inclusive: {
-      value: cdktn.stringToHclTerraform(struct!.startInclusive),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaFirstObservedAtOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaFirstObservedAt | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endInclusive !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endInclusive = this._endInclusive;
-    }
-    if (this._startInclusive !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.startInclusive = this._startInclusive;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaFirstObservedAt | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._endInclusive = undefined;
-      this._startInclusive = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._endInclusive = value.endInclusive;
-      this._startInclusive = value.startInclusive;
-    }
-  }
-
-  // end_inclusive - computed: false, optional: true, required: false
-  private _endInclusive?: string; 
-  public get endInclusive() {
-    return this.getStringAttribute('end_inclusive');
-  }
-  public set endInclusive(value: string) {
-    this._endInclusive = value;
-  }
-  public resetEndInclusive() {
-    this._endInclusive = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endInclusiveInput() {
-    return this._endInclusive;
-  }
-
-  // start_inclusive - computed: false, optional: true, required: false
-  private _startInclusive?: string; 
-  public get startInclusive() {
-    return this.getStringAttribute('start_inclusive');
-  }
-  public set startInclusive(value: string) {
-    this._startInclusive = value;
-  }
-  public resetStartInclusive() {
-    this._startInclusive = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startInclusiveInput() {
-    return this._startInclusive;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaFirstObservedAtList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaFirstObservedAt[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaFirstObservedAtOutputReference {
-    return new Inspector2FilterFilterCriteriaFirstObservedAtOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaUpdatedAtToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaFixAvailable {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaFixAvailableToTerraform(struct?: Inspector2FilterFilterCriteriaFixAvailable | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaFixAvailableToHclTerraform(struct?: Inspector2FilterFilterCriteriaFixAvailable | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaFixAvailableOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaFixAvailable | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaFixAvailable | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaFixAvailableList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaFixAvailable[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaFixAvailableOutputReference {
-    return new Inspector2FilterFilterCriteriaFixAvailableOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaInspectorScore {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#lower_inclusive Inspector2Filter#lower_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#lower_inclusive Inspector2Filter#lower_inclusive}
   */
   readonly lowerInclusive: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#upper_inclusive Inspector2Filter#upper_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#upper_inclusive Inspector2Filter#upper_inclusive}
   */
   readonly upperInclusive: number;
 }
 
 export function inspector2FilterFilterCriteriaInspectorScoreToTerraform(struct?: Inspector2FilterFilterCriteriaInspectorScore | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    lower_inclusive: cdktn.numberToTerraform(struct!.lowerInclusive),
-    upper_inclusive: cdktn.numberToTerraform(struct!.upperInclusive),
-  }
+  return inspector2FilterFilterCriteriaEpssScoreToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaInspectorScoreToHclTerraform(struct?: Inspector2FilterFilterCriteriaInspectorScore | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    lower_inclusive: {
-      value: cdktn.numberToHclTerraform(struct!.lowerInclusive),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    upper_inclusive: {
-      value: cdktn.numberToHclTerraform(struct!.upperInclusive),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaInspectorScoreOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaInspectorScore | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._lowerInclusive !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lowerInclusive = this._lowerInclusive;
-    }
-    if (this._upperInclusive !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.upperInclusive = this._upperInclusive;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaInspectorScore | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._lowerInclusive = undefined;
-      this._upperInclusive = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._lowerInclusive = value.lowerInclusive;
-      this._upperInclusive = value.upperInclusive;
-    }
-  }
-
-  // lower_inclusive - computed: false, optional: false, required: true
-  private _lowerInclusive?: number; 
-  public get lowerInclusive() {
-    return this.getNumberAttribute('lower_inclusive');
-  }
-  public set lowerInclusive(value: number) {
-    this._lowerInclusive = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lowerInclusiveInput() {
-    return this._lowerInclusive;
-  }
-
-  // upper_inclusive - computed: false, optional: false, required: true
-  private _upperInclusive?: number; 
-  public get upperInclusive() {
-    return this.getNumberAttribute('upper_inclusive');
-  }
-  public set upperInclusive(value: number) {
-    this._upperInclusive = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get upperInclusiveInput() {
-    return this._upperInclusive;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaInspectorScoreList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaInspectorScore[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaInspectorScoreOutputReference {
-    return new Inspector2FilterFilterCriteriaInspectorScoreOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaEpssScoreToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaLambdaFunctionExecutionRoleArn {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaLambdaFunctionExecutionRoleArnToTerraform(struct?: Inspector2FilterFilterCriteriaLambdaFunctionExecutionRoleArn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaLambdaFunctionExecutionRoleArnToHclTerraform(struct?: Inspector2FilterFilterCriteriaLambdaFunctionExecutionRoleArn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaLambdaFunctionExecutionRoleArnOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaLambdaFunctionExecutionRoleArn | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaLambdaFunctionExecutionRoleArn | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaLambdaFunctionExecutionRoleArnList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaLambdaFunctionExecutionRoleArn[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaLambdaFunctionExecutionRoleArnOutputReference {
-    return new Inspector2FilterFilterCriteriaLambdaFunctionExecutionRoleArnOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaLambdaFunctionLastModifiedAt {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#end_inclusive Inspector2Filter#end_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#end_inclusive Inspector2Filter#end_inclusive}
   */
   readonly endInclusive?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#start_inclusive Inspector2Filter#start_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#start_inclusive Inspector2Filter#start_inclusive}
   */
   readonly startInclusive?: string;
 }
 
 export function inspector2FilterFilterCriteriaLambdaFunctionLastModifiedAtToTerraform(struct?: Inspector2FilterFilterCriteriaLambdaFunctionLastModifiedAt | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end_inclusive: cdktn.stringToTerraform(struct!.endInclusive),
-    start_inclusive: cdktn.stringToTerraform(struct!.startInclusive),
-  }
+  return inspector2FilterFilterCriteriaUpdatedAtToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaLambdaFunctionLastModifiedAtToHclTerraform(struct?: Inspector2FilterFilterCriteriaLambdaFunctionLastModifiedAt | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end_inclusive: {
-      value: cdktn.stringToHclTerraform(struct!.endInclusive),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    start_inclusive: {
-      value: cdktn.stringToHclTerraform(struct!.startInclusive),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaLambdaFunctionLastModifiedAtOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaLambdaFunctionLastModifiedAt | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endInclusive !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endInclusive = this._endInclusive;
-    }
-    if (this._startInclusive !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.startInclusive = this._startInclusive;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaLambdaFunctionLastModifiedAt | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._endInclusive = undefined;
-      this._startInclusive = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._endInclusive = value.endInclusive;
-      this._startInclusive = value.startInclusive;
-    }
-  }
-
-  // end_inclusive - computed: false, optional: true, required: false
-  private _endInclusive?: string; 
-  public get endInclusive() {
-    return this.getStringAttribute('end_inclusive');
-  }
-  public set endInclusive(value: string) {
-    this._endInclusive = value;
-  }
-  public resetEndInclusive() {
-    this._endInclusive = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endInclusiveInput() {
-    return this._endInclusive;
-  }
-
-  // start_inclusive - computed: false, optional: true, required: false
-  private _startInclusive?: string; 
-  public get startInclusive() {
-    return this.getStringAttribute('start_inclusive');
-  }
-  public set startInclusive(value: string) {
-    this._startInclusive = value;
-  }
-  public resetStartInclusive() {
-    this._startInclusive = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startInclusiveInput() {
-    return this._startInclusive;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaLambdaFunctionLastModifiedAtList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaLambdaFunctionLastModifiedAt[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaLambdaFunctionLastModifiedAtOutputReference {
-    return new Inspector2FilterFilterCriteriaLambdaFunctionLastModifiedAtOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaUpdatedAtToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaLambdaFunctionLayers {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaLambdaFunctionLayersToTerraform(struct?: Inspector2FilterFilterCriteriaLambdaFunctionLayers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaLambdaFunctionLayersToHclTerraform(struct?: Inspector2FilterFilterCriteriaLambdaFunctionLayers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaLambdaFunctionLayersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaLambdaFunctionLayers | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaLambdaFunctionLayers | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaLambdaFunctionLayersList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaLambdaFunctionLayers[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaLambdaFunctionLayersOutputReference {
-    return new Inspector2FilterFilterCriteriaLambdaFunctionLayersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaLambdaFunctionName {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaLambdaFunctionNameToTerraform(struct?: Inspector2FilterFilterCriteriaLambdaFunctionName | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaLambdaFunctionNameToHclTerraform(struct?: Inspector2FilterFilterCriteriaLambdaFunctionName | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaLambdaFunctionNameOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaLambdaFunctionName | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaLambdaFunctionName | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaLambdaFunctionNameList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaLambdaFunctionName[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaLambdaFunctionNameOutputReference {
-    return new Inspector2FilterFilterCriteriaLambdaFunctionNameOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaLambdaFunctionRuntime {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaLambdaFunctionRuntimeToTerraform(struct?: Inspector2FilterFilterCriteriaLambdaFunctionRuntime | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaLambdaFunctionRuntimeToHclTerraform(struct?: Inspector2FilterFilterCriteriaLambdaFunctionRuntime | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaLambdaFunctionRuntimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaLambdaFunctionRuntime | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaLambdaFunctionRuntime | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaLambdaFunctionRuntimeList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaLambdaFunctionRuntime[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaLambdaFunctionRuntimeOutputReference {
-    return new Inspector2FilterFilterCriteriaLambdaFunctionRuntimeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaLastObservedAt {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#end_inclusive Inspector2Filter#end_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#end_inclusive Inspector2Filter#end_inclusive}
   */
   readonly endInclusive?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#start_inclusive Inspector2Filter#start_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#start_inclusive Inspector2Filter#start_inclusive}
   */
   readonly startInclusive?: string;
 }
 
 export function inspector2FilterFilterCriteriaLastObservedAtToTerraform(struct?: Inspector2FilterFilterCriteriaLastObservedAt | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end_inclusive: cdktn.stringToTerraform(struct!.endInclusive),
-    start_inclusive: cdktn.stringToTerraform(struct!.startInclusive),
-  }
+  return inspector2FilterFilterCriteriaUpdatedAtToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaLastObservedAtToHclTerraform(struct?: Inspector2FilterFilterCriteriaLastObservedAt | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end_inclusive: {
-      value: cdktn.stringToHclTerraform(struct!.endInclusive),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    start_inclusive: {
-      value: cdktn.stringToHclTerraform(struct!.startInclusive),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaLastObservedAtOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaLastObservedAt | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endInclusive !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endInclusive = this._endInclusive;
-    }
-    if (this._startInclusive !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.startInclusive = this._startInclusive;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaLastObservedAt | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._endInclusive = undefined;
-      this._startInclusive = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._endInclusive = value.endInclusive;
-      this._startInclusive = value.startInclusive;
-    }
-  }
-
-  // end_inclusive - computed: false, optional: true, required: false
-  private _endInclusive?: string; 
-  public get endInclusive() {
-    return this.getStringAttribute('end_inclusive');
-  }
-  public set endInclusive(value: string) {
-    this._endInclusive = value;
-  }
-  public resetEndInclusive() {
-    this._endInclusive = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endInclusiveInput() {
-    return this._endInclusive;
-  }
-
-  // start_inclusive - computed: false, optional: true, required: false
-  private _startInclusive?: string; 
-  public get startInclusive() {
-    return this.getStringAttribute('start_inclusive');
-  }
-  public set startInclusive(value: string) {
-    this._startInclusive = value;
-  }
-  public resetStartInclusive() {
-    this._startInclusive = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startInclusiveInput() {
-    return this._startInclusive;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaLastObservedAtList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaLastObservedAt[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaLastObservedAtOutputReference {
-    return new Inspector2FilterFilterCriteriaLastObservedAtOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaUpdatedAtToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaNetworkProtocol {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaNetworkProtocolToTerraform(struct?: Inspector2FilterFilterCriteriaNetworkProtocol | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaNetworkProtocolToHclTerraform(struct?: Inspector2FilterFilterCriteriaNetworkProtocol | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaNetworkProtocolOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaNetworkProtocol | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaNetworkProtocol | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaNetworkProtocolList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaNetworkProtocol[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaNetworkProtocolOutputReference {
-    return new Inspector2FilterFilterCriteriaNetworkProtocolOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaPortRange {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#begin_inclusive Inspector2Filter#begin_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#begin_inclusive Inspector2Filter#begin_inclusive}
   */
   readonly beginInclusive: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#end_inclusive Inspector2Filter#end_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#end_inclusive Inspector2Filter#end_inclusive}
   */
   readonly endInclusive: number;
 }
@@ -5082,301 +927,51 @@ export class Inspector2FilterFilterCriteriaPortRangeList extends cdktn.ComplexLi
 }
 export interface Inspector2FilterFilterCriteriaRelatedVulnerabilities {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaRelatedVulnerabilitiesToTerraform(struct?: Inspector2FilterFilterCriteriaRelatedVulnerabilities | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaRelatedVulnerabilitiesToHclTerraform(struct?: Inspector2FilterFilterCriteriaRelatedVulnerabilities | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaRelatedVulnerabilitiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaRelatedVulnerabilities | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaRelatedVulnerabilities | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaRelatedVulnerabilitiesList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaRelatedVulnerabilities[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaRelatedVulnerabilitiesOutputReference {
-    return new Inspector2FilterFilterCriteriaRelatedVulnerabilitiesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaResourceId {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaResourceIdToTerraform(struct?: Inspector2FilterFilterCriteriaResourceId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaResourceIdToHclTerraform(struct?: Inspector2FilterFilterCriteriaResourceId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaResourceIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaResourceId | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaResourceId | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaResourceIdList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaResourceId[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaResourceIdOutputReference {
-    return new Inspector2FilterFilterCriteriaResourceIdOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaResourceTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#key Inspector2Filter#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#key Inspector2Filter#key}
   */
   readonly key: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
@@ -5541,297 +1136,47 @@ export class Inspector2FilterFilterCriteriaResourceTagsList extends cdktn.Comple
 }
 export interface Inspector2FilterFilterCriteriaResourceType {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaResourceTypeToTerraform(struct?: Inspector2FilterFilterCriteriaResourceType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaResourceTypeToHclTerraform(struct?: Inspector2FilterFilterCriteriaResourceType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaResourceTypeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaResourceType | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaResourceType | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaResourceTypeList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaResourceType[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaResourceTypeOutputReference {
-    return new Inspector2FilterFilterCriteriaResourceTypeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaSeverity {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaSeverityToTerraform(struct?: Inspector2FilterFilterCriteriaSeverity | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaSeverityToHclTerraform(struct?: Inspector2FilterFilterCriteriaSeverity | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaSeverityOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaSeverity | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaSeverity | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaSeverityList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaSeverity[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaSeverityOutputReference {
-    return new Inspector2FilterFilterCriteriaSeverityOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaTitle {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
@@ -5970,11 +1315,11 @@ export class Inspector2FilterFilterCriteriaTitleList extends cdktn.ComplexList {
 }
 export interface Inspector2FilterFilterCriteriaUpdatedAt {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#end_inclusive Inspector2Filter#end_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#end_inclusive Inspector2Filter#end_inclusive}
   */
   readonly endInclusive?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#start_inclusive Inspector2Filter#start_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#start_inclusive Inspector2Filter#start_inclusive}
   */
   readonly startInclusive?: string;
 }
@@ -6119,583 +1464,83 @@ export class Inspector2FilterFilterCriteriaUpdatedAtList extends cdktn.ComplexLi
 }
 export interface Inspector2FilterFilterCriteriaVendorSeverity {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaVendorSeverityToTerraform(struct?: Inspector2FilterFilterCriteriaVendorSeverity | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaVendorSeverityToHclTerraform(struct?: Inspector2FilterFilterCriteriaVendorSeverity | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaVendorSeverityOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaVendorSeverity | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaVendorSeverity | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaVendorSeverityList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaVendorSeverity[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaVendorSeverityOutputReference {
-    return new Inspector2FilterFilterCriteriaVendorSeverityOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaVulnerabilityId {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaVulnerabilityIdToTerraform(struct?: Inspector2FilterFilterCriteriaVulnerabilityId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaVulnerabilityIdToHclTerraform(struct?: Inspector2FilterFilterCriteriaVulnerabilityId | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaVulnerabilityIdOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaVulnerabilityId | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaVulnerabilityId | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaVulnerabilityIdList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaVulnerabilityId[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaVulnerabilityIdOutputReference {
-    return new Inspector2FilterFilterCriteriaVulnerabilityIdOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaVulnerabilitySource {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaVulnerabilitySourceToTerraform(struct?: Inspector2FilterFilterCriteriaVulnerabilitySource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaTitleToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaVulnerabilitySourceToHclTerraform(struct?: Inspector2FilterFilterCriteriaVulnerabilitySource | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaVulnerabilitySourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaVulnerabilitySource | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaVulnerabilitySource | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaVulnerabilitySourceList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaVulnerabilitySource[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaVulnerabilitySourceOutputReference {
-    return new Inspector2FilterFilterCriteriaVulnerabilitySourceOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaTitleToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaVulnerablePackagesArchitecture {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaVulnerablePackagesArchitectureToTerraform(struct?: Inspector2FilterFilterCriteriaVulnerablePackagesArchitecture | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaVulnerablePackagesNameToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaVulnerablePackagesArchitectureToHclTerraform(struct?: Inspector2FilterFilterCriteriaVulnerablePackagesArchitecture | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaVulnerablePackagesArchitectureOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaVulnerablePackagesArchitecture | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaVulnerablePackagesArchitecture | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaVulnerablePackagesArchitectureList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaVulnerablePackagesArchitecture[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaVulnerablePackagesArchitectureOutputReference {
-    return new Inspector2FilterFilterCriteriaVulnerablePackagesArchitectureOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaVulnerablePackagesNameToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaVulnerablePackagesEpoch {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#lower_inclusive Inspector2Filter#lower_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#lower_inclusive Inspector2Filter#lower_inclusive}
   */
   readonly lowerInclusive: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#upper_inclusive Inspector2Filter#upper_inclusive}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#upper_inclusive Inspector2Filter#upper_inclusive}
   */
   readonly upperInclusive: number;
 }
@@ -6834,154 +1679,29 @@ export class Inspector2FilterFilterCriteriaVulnerablePackagesEpochList extends c
 }
 export interface Inspector2FilterFilterCriteriaVulnerablePackagesFilePath {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaVulnerablePackagesFilePathToTerraform(struct?: Inspector2FilterFilterCriteriaVulnerablePackagesFilePath | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaVulnerablePackagesNameToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaVulnerablePackagesFilePathToHclTerraform(struct?: Inspector2FilterFilterCriteriaVulnerablePackagesFilePath | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaVulnerablePackagesFilePathOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaVulnerablePackagesFilePath | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaVulnerablePackagesFilePath | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaVulnerablePackagesFilePathList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaVulnerablePackagesFilePath[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaVulnerablePackagesFilePathOutputReference {
-    return new Inspector2FilterFilterCriteriaVulnerablePackagesFilePathOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaVulnerablePackagesNameToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaVulnerablePackagesName {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
@@ -7120,623 +1840,123 @@ export class Inspector2FilterFilterCriteriaVulnerablePackagesNameList extends cd
 }
 export interface Inspector2FilterFilterCriteriaVulnerablePackagesRelease {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaVulnerablePackagesReleaseToTerraform(struct?: Inspector2FilterFilterCriteriaVulnerablePackagesRelease | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaVulnerablePackagesNameToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaVulnerablePackagesReleaseToHclTerraform(struct?: Inspector2FilterFilterCriteriaVulnerablePackagesRelease | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaVulnerablePackagesReleaseOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaVulnerablePackagesRelease | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaVulnerablePackagesRelease | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaVulnerablePackagesReleaseList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaVulnerablePackagesRelease[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaVulnerablePackagesReleaseOutputReference {
-    return new Inspector2FilterFilterCriteriaVulnerablePackagesReleaseOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaVulnerablePackagesNameToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaVulnerablePackagesSourceLambdaLayerArn {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaVulnerablePackagesSourceLambdaLayerArnToTerraform(struct?: Inspector2FilterFilterCriteriaVulnerablePackagesSourceLambdaLayerArn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaVulnerablePackagesNameToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaVulnerablePackagesSourceLambdaLayerArnToHclTerraform(struct?: Inspector2FilterFilterCriteriaVulnerablePackagesSourceLambdaLayerArn | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaVulnerablePackagesSourceLambdaLayerArnOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaVulnerablePackagesSourceLambdaLayerArn | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaVulnerablePackagesSourceLambdaLayerArn | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaVulnerablePackagesSourceLambdaLayerArnList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaVulnerablePackagesSourceLambdaLayerArn[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaVulnerablePackagesSourceLambdaLayerArnOutputReference {
-    return new Inspector2FilterFilterCriteriaVulnerablePackagesSourceLambdaLayerArnOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaVulnerablePackagesNameToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaVulnerablePackagesSourceLayerHash {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaVulnerablePackagesSourceLayerHashToTerraform(struct?: Inspector2FilterFilterCriteriaVulnerablePackagesSourceLayerHash | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaVulnerablePackagesNameToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaVulnerablePackagesSourceLayerHashToHclTerraform(struct?: Inspector2FilterFilterCriteriaVulnerablePackagesSourceLayerHash | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaVulnerablePackagesSourceLayerHashOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaVulnerablePackagesSourceLayerHash | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaVulnerablePackagesSourceLayerHash | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaVulnerablePackagesSourceLayerHashList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaVulnerablePackagesSourceLayerHash[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaVulnerablePackagesSourceLayerHashOutputReference {
-    return new Inspector2FilterFilterCriteriaVulnerablePackagesSourceLayerHashOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaVulnerablePackagesNameToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaVulnerablePackagesVersion {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#comparison Inspector2Filter#comparison}
   */
   readonly comparison: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#value Inspector2Filter#value}
   */
   readonly value: string;
 }
 
 export function inspector2FilterFilterCriteriaVulnerablePackagesVersionToTerraform(struct?: Inspector2FilterFilterCriteriaVulnerablePackagesVersion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    comparison: cdktn.stringToTerraform(struct!.comparison),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return inspector2FilterFilterCriteriaVulnerablePackagesNameToTerraform(struct);
 }
-
 
 export function inspector2FilterFilterCriteriaVulnerablePackagesVersionToHclTerraform(struct?: Inspector2FilterFilterCriteriaVulnerablePackagesVersion | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    comparison: {
-      value: cdktn.stringToHclTerraform(struct!.comparison),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Inspector2FilterFilterCriteriaVulnerablePackagesVersionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Inspector2FilterFilterCriteriaVulnerablePackagesVersion | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._comparison !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.comparison = this._comparison;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Inspector2FilterFilterCriteriaVulnerablePackagesVersion | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._comparison = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._comparison = value.comparison;
-      this._value = value.value;
-    }
-  }
-
-  // comparison - computed: false, optional: false, required: true
-  private _comparison?: string; 
-  public get comparison() {
-    return this.getStringAttribute('comparison');
-  }
-  public set comparison(value: string) {
-    this._comparison = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get comparisonInput() {
-    return this._comparison;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Inspector2FilterFilterCriteriaVulnerablePackagesVersionList extends cdktn.ComplexList {
-  public internalValue? : Inspector2FilterFilterCriteriaVulnerablePackagesVersion[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Inspector2FilterFilterCriteriaVulnerablePackagesVersionOutputReference {
-    return new Inspector2FilterFilterCriteriaVulnerablePackagesVersionOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return inspector2FilterFilterCriteriaVulnerablePackagesNameToHclTerraform(struct);
 }
 export interface Inspector2FilterFilterCriteriaVulnerablePackages {
   /**
   * architecture block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#architecture Inspector2Filter#architecture}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#architecture Inspector2Filter#architecture}
   */
   readonly architecture?: Inspector2FilterFilterCriteriaVulnerablePackagesArchitecture[] | cdktn.IResolvable;
   /**
   * epoch block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#epoch Inspector2Filter#epoch}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#epoch Inspector2Filter#epoch}
   */
   readonly epoch?: Inspector2FilterFilterCriteriaVulnerablePackagesEpoch[] | cdktn.IResolvable;
   /**
   * file_path block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#file_path Inspector2Filter#file_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#file_path Inspector2Filter#file_path}
   */
   readonly filePath?: Inspector2FilterFilterCriteriaVulnerablePackagesFilePath[] | cdktn.IResolvable;
   /**
   * name block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#name Inspector2Filter#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#name Inspector2Filter#name}
   */
   readonly name?: Inspector2FilterFilterCriteriaVulnerablePackagesName[] | cdktn.IResolvable;
   /**
   * release block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#release Inspector2Filter#release}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#release Inspector2Filter#release}
   */
   readonly release?: Inspector2FilterFilterCriteriaVulnerablePackagesRelease[] | cdktn.IResolvable;
   /**
   * source_lambda_layer_arn block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#source_lambda_layer_arn Inspector2Filter#source_lambda_layer_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#source_lambda_layer_arn Inspector2Filter#source_lambda_layer_arn}
   */
   readonly sourceLambdaLayerArn?: Inspector2FilterFilterCriteriaVulnerablePackagesSourceLambdaLayerArn[] | cdktn.IResolvable;
   /**
   * source_layer_hash block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#source_layer_hash Inspector2Filter#source_layer_hash}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#source_layer_hash Inspector2Filter#source_layer_hash}
   */
   readonly sourceLayerHash?: Inspector2FilterFilterCriteriaVulnerablePackagesSourceLayerHash[] | cdktn.IResolvable;
   /**
   * version block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#version Inspector2Filter#version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#version Inspector2Filter#version}
   */
   readonly version?: Inspector2FilterFilterCriteriaVulnerablePackagesVersion[] | cdktn.IResolvable;
 }
@@ -7747,14 +1967,14 @@ export function inspector2FilterFilterCriteriaVulnerablePackagesToTerraform(stru
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    architecture: cdktn.listMapper(inspector2FilterFilterCriteriaVulnerablePackagesArchitectureToTerraform, true)(struct!.architecture),
+    architecture: cdktn.listMapper(inspector2FilterFilterCriteriaVulnerablePackagesNameToTerraform, true)(struct!.architecture),
     epoch: cdktn.listMapper(inspector2FilterFilterCriteriaVulnerablePackagesEpochToTerraform, true)(struct!.epoch),
-    file_path: cdktn.listMapper(inspector2FilterFilterCriteriaVulnerablePackagesFilePathToTerraform, true)(struct!.filePath),
+    file_path: cdktn.listMapper(inspector2FilterFilterCriteriaVulnerablePackagesNameToTerraform, true)(struct!.filePath),
     name: cdktn.listMapper(inspector2FilterFilterCriteriaVulnerablePackagesNameToTerraform, true)(struct!.name),
-    release: cdktn.listMapper(inspector2FilterFilterCriteriaVulnerablePackagesReleaseToTerraform, true)(struct!.release),
-    source_lambda_layer_arn: cdktn.listMapper(inspector2FilterFilterCriteriaVulnerablePackagesSourceLambdaLayerArnToTerraform, true)(struct!.sourceLambdaLayerArn),
-    source_layer_hash: cdktn.listMapper(inspector2FilterFilterCriteriaVulnerablePackagesSourceLayerHashToTerraform, true)(struct!.sourceLayerHash),
-    version: cdktn.listMapper(inspector2FilterFilterCriteriaVulnerablePackagesVersionToTerraform, true)(struct!.version),
+    release: cdktn.listMapper(inspector2FilterFilterCriteriaVulnerablePackagesNameToTerraform, true)(struct!.release),
+    source_lambda_layer_arn: cdktn.listMapper(inspector2FilterFilterCriteriaVulnerablePackagesNameToTerraform, true)(struct!.sourceLambdaLayerArn),
+    source_layer_hash: cdktn.listMapper(inspector2FilterFilterCriteriaVulnerablePackagesNameToTerraform, true)(struct!.sourceLayerHash),
+    version: cdktn.listMapper(inspector2FilterFilterCriteriaVulnerablePackagesNameToTerraform, true)(struct!.version),
   }
 }
 
@@ -7766,10 +1986,10 @@ export function inspector2FilterFilterCriteriaVulnerablePackagesToHclTerraform(s
   }
   const attrs = {
     architecture: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaVulnerablePackagesArchitectureToHclTerraform, true)(struct!.architecture),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaVulnerablePackagesNameToHclTerraform, true)(struct!.architecture),
       isBlock: true,
       type: "list",
-      storageClassType: "Inspector2FilterFilterCriteriaVulnerablePackagesArchitectureList",
+      storageClassType: "Inspector2FilterFilterCriteriaVulnerablePackagesNameList",
     },
     epoch: {
       value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaVulnerablePackagesEpochToHclTerraform, true)(struct!.epoch),
@@ -7778,10 +1998,10 @@ export function inspector2FilterFilterCriteriaVulnerablePackagesToHclTerraform(s
       storageClassType: "Inspector2FilterFilterCriteriaVulnerablePackagesEpochList",
     },
     file_path: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaVulnerablePackagesFilePathToHclTerraform, true)(struct!.filePath),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaVulnerablePackagesNameToHclTerraform, true)(struct!.filePath),
       isBlock: true,
       type: "list",
-      storageClassType: "Inspector2FilterFilterCriteriaVulnerablePackagesFilePathList",
+      storageClassType: "Inspector2FilterFilterCriteriaVulnerablePackagesNameList",
     },
     name: {
       value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaVulnerablePackagesNameToHclTerraform, true)(struct!.name),
@@ -7790,28 +2010,28 @@ export function inspector2FilterFilterCriteriaVulnerablePackagesToHclTerraform(s
       storageClassType: "Inspector2FilterFilterCriteriaVulnerablePackagesNameList",
     },
     release: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaVulnerablePackagesReleaseToHclTerraform, true)(struct!.release),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaVulnerablePackagesNameToHclTerraform, true)(struct!.release),
       isBlock: true,
       type: "list",
-      storageClassType: "Inspector2FilterFilterCriteriaVulnerablePackagesReleaseList",
+      storageClassType: "Inspector2FilterFilterCriteriaVulnerablePackagesNameList",
     },
     source_lambda_layer_arn: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaVulnerablePackagesSourceLambdaLayerArnToHclTerraform, true)(struct!.sourceLambdaLayerArn),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaVulnerablePackagesNameToHclTerraform, true)(struct!.sourceLambdaLayerArn),
       isBlock: true,
       type: "list",
-      storageClassType: "Inspector2FilterFilterCriteriaVulnerablePackagesSourceLambdaLayerArnList",
+      storageClassType: "Inspector2FilterFilterCriteriaVulnerablePackagesNameList",
     },
     source_layer_hash: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaVulnerablePackagesSourceLayerHashToHclTerraform, true)(struct!.sourceLayerHash),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaVulnerablePackagesNameToHclTerraform, true)(struct!.sourceLayerHash),
       isBlock: true,
       type: "list",
-      storageClassType: "Inspector2FilterFilterCriteriaVulnerablePackagesSourceLayerHashList",
+      storageClassType: "Inspector2FilterFilterCriteriaVulnerablePackagesNameList",
     },
     version: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaVulnerablePackagesVersionToHclTerraform, true)(struct!.version),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaVulnerablePackagesNameToHclTerraform, true)(struct!.version),
       isBlock: true,
       type: "list",
-      storageClassType: "Inspector2FilterFilterCriteriaVulnerablePackagesVersionList",
+      storageClassType: "Inspector2FilterFilterCriteriaVulnerablePackagesNameList",
     },
   };
 
@@ -7906,7 +2126,7 @@ export class Inspector2FilterFilterCriteriaVulnerablePackagesOutputReference ext
   }
 
   // architecture - computed: false, optional: true, required: false
-  private _architecture = new Inspector2FilterFilterCriteriaVulnerablePackagesArchitectureList(this, "architecture", false);
+  private _architecture = new Inspector2FilterFilterCriteriaVulnerablePackagesNameList(this, "architecture", false);
   public get architecture() {
     return this._architecture;
   }
@@ -7917,7 +2137,7 @@ export class Inspector2FilterFilterCriteriaVulnerablePackagesOutputReference ext
     this._architecture.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get architectureInput() {
+  public get architectureInput(): Inspector2FilterFilterCriteriaVulnerablePackagesArchitecture[] | cdktn.IResolvable | undefined {
     return this._architecture.internalValue;
   }
 
@@ -7938,7 +2158,7 @@ export class Inspector2FilterFilterCriteriaVulnerablePackagesOutputReference ext
   }
 
   // file_path - computed: false, optional: true, required: false
-  private _filePath = new Inspector2FilterFilterCriteriaVulnerablePackagesFilePathList(this, "file_path", false);
+  private _filePath = new Inspector2FilterFilterCriteriaVulnerablePackagesNameList(this, "file_path", false);
   public get filePath() {
     return this._filePath;
   }
@@ -7949,7 +2169,7 @@ export class Inspector2FilterFilterCriteriaVulnerablePackagesOutputReference ext
     this._filePath.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get filePathInput() {
+  public get filePathInput(): Inspector2FilterFilterCriteriaVulnerablePackagesFilePath[] | cdktn.IResolvable | undefined {
     return this._filePath.internalValue;
   }
 
@@ -7970,7 +2190,7 @@ export class Inspector2FilterFilterCriteriaVulnerablePackagesOutputReference ext
   }
 
   // release - computed: false, optional: true, required: false
-  private _release = new Inspector2FilterFilterCriteriaVulnerablePackagesReleaseList(this, "release", false);
+  private _release = new Inspector2FilterFilterCriteriaVulnerablePackagesNameList(this, "release", false);
   public get release() {
     return this._release;
   }
@@ -7981,12 +2201,12 @@ export class Inspector2FilterFilterCriteriaVulnerablePackagesOutputReference ext
     this._release.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get releaseInput() {
+  public get releaseInput(): Inspector2FilterFilterCriteriaVulnerablePackagesRelease[] | cdktn.IResolvable | undefined {
     return this._release.internalValue;
   }
 
   // source_lambda_layer_arn - computed: false, optional: true, required: false
-  private _sourceLambdaLayerArn = new Inspector2FilterFilterCriteriaVulnerablePackagesSourceLambdaLayerArnList(this, "source_lambda_layer_arn", false);
+  private _sourceLambdaLayerArn = new Inspector2FilterFilterCriteriaVulnerablePackagesNameList(this, "source_lambda_layer_arn", false);
   public get sourceLambdaLayerArn() {
     return this._sourceLambdaLayerArn;
   }
@@ -7997,12 +2217,12 @@ export class Inspector2FilterFilterCriteriaVulnerablePackagesOutputReference ext
     this._sourceLambdaLayerArn.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourceLambdaLayerArnInput() {
+  public get sourceLambdaLayerArnInput(): Inspector2FilterFilterCriteriaVulnerablePackagesSourceLambdaLayerArn[] | cdktn.IResolvable | undefined {
     return this._sourceLambdaLayerArn.internalValue;
   }
 
   // source_layer_hash - computed: false, optional: true, required: false
-  private _sourceLayerHash = new Inspector2FilterFilterCriteriaVulnerablePackagesSourceLayerHashList(this, "source_layer_hash", false);
+  private _sourceLayerHash = new Inspector2FilterFilterCriteriaVulnerablePackagesNameList(this, "source_layer_hash", false);
   public get sourceLayerHash() {
     return this._sourceLayerHash;
   }
@@ -8013,12 +2233,12 @@ export class Inspector2FilterFilterCriteriaVulnerablePackagesOutputReference ext
     this._sourceLayerHash.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourceLayerHashInput() {
+  public get sourceLayerHashInput(): Inspector2FilterFilterCriteriaVulnerablePackagesSourceLayerHash[] | cdktn.IResolvable | undefined {
     return this._sourceLayerHash.internalValue;
   }
 
   // version - computed: false, optional: true, required: false
-  private _version = new Inspector2FilterFilterCriteriaVulnerablePackagesVersionList(this, "version", false);
+  private _version = new Inspector2FilterFilterCriteriaVulnerablePackagesNameList(this, "version", false);
   public get version() {
     return this._version;
   }
@@ -8029,7 +2249,7 @@ export class Inspector2FilterFilterCriteriaVulnerablePackagesOutputReference ext
     this._version.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get versionInput() {
+  public get versionInput(): Inspector2FilterFilterCriteriaVulnerablePackagesVersion[] | cdktn.IResolvable | undefined {
     return this._version.internalValue;
   }
 }
@@ -8057,277 +2277,277 @@ export interface Inspector2FilterFilterCriteria {
   /**
   * aws_account_id block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#aws_account_id Inspector2Filter#aws_account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#aws_account_id Inspector2Filter#aws_account_id}
   */
   readonly awsAccountId?: Inspector2FilterFilterCriteriaAwsAccountId[] | cdktn.IResolvable;
   /**
   * code_repository_project_name block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#code_repository_project_name Inspector2Filter#code_repository_project_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#code_repository_project_name Inspector2Filter#code_repository_project_name}
   */
   readonly codeRepositoryProjectName?: Inspector2FilterFilterCriteriaCodeRepositoryProjectName[] | cdktn.IResolvable;
   /**
   * code_repository_provider_type block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#code_repository_provider_type Inspector2Filter#code_repository_provider_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#code_repository_provider_type Inspector2Filter#code_repository_provider_type}
   */
   readonly codeRepositoryProviderType?: Inspector2FilterFilterCriteriaCodeRepositoryProviderType[] | cdktn.IResolvable;
   /**
   * code_vulnerability_detector_name block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#code_vulnerability_detector_name Inspector2Filter#code_vulnerability_detector_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#code_vulnerability_detector_name Inspector2Filter#code_vulnerability_detector_name}
   */
   readonly codeVulnerabilityDetectorName?: Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorName[] | cdktn.IResolvable;
   /**
   * code_vulnerability_detector_tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#code_vulnerability_detector_tags Inspector2Filter#code_vulnerability_detector_tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#code_vulnerability_detector_tags Inspector2Filter#code_vulnerability_detector_tags}
   */
   readonly codeVulnerabilityDetectorTags?: Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorTags[] | cdktn.IResolvable;
   /**
   * code_vulnerability_file_path block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#code_vulnerability_file_path Inspector2Filter#code_vulnerability_file_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#code_vulnerability_file_path Inspector2Filter#code_vulnerability_file_path}
   */
   readonly codeVulnerabilityFilePath?: Inspector2FilterFilterCriteriaCodeVulnerabilityFilePath[] | cdktn.IResolvable;
   /**
   * component_id block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#component_id Inspector2Filter#component_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#component_id Inspector2Filter#component_id}
   */
   readonly componentId?: Inspector2FilterFilterCriteriaComponentId[] | cdktn.IResolvable;
   /**
   * component_type block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#component_type Inspector2Filter#component_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#component_type Inspector2Filter#component_type}
   */
   readonly componentType?: Inspector2FilterFilterCriteriaComponentType[] | cdktn.IResolvable;
   /**
   * ec2_instance_image_id block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#ec2_instance_image_id Inspector2Filter#ec2_instance_image_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#ec2_instance_image_id Inspector2Filter#ec2_instance_image_id}
   */
   readonly ec2InstanceImageId?: Inspector2FilterFilterCriteriaEc2InstanceImageId[] | cdktn.IResolvable;
   /**
   * ec2_instance_subnet_id block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#ec2_instance_subnet_id Inspector2Filter#ec2_instance_subnet_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#ec2_instance_subnet_id Inspector2Filter#ec2_instance_subnet_id}
   */
   readonly ec2InstanceSubnetId?: Inspector2FilterFilterCriteriaEc2InstanceSubnetId[] | cdktn.IResolvable;
   /**
   * ec2_instance_vpc_id block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#ec2_instance_vpc_id Inspector2Filter#ec2_instance_vpc_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#ec2_instance_vpc_id Inspector2Filter#ec2_instance_vpc_id}
   */
   readonly ec2InstanceVpcId?: Inspector2FilterFilterCriteriaEc2InstanceVpcId[] | cdktn.IResolvable;
   /**
   * ecr_image_architecture block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#ecr_image_architecture Inspector2Filter#ecr_image_architecture}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#ecr_image_architecture Inspector2Filter#ecr_image_architecture}
   */
   readonly ecrImageArchitecture?: Inspector2FilterFilterCriteriaEcrImageArchitecture[] | cdktn.IResolvable;
   /**
   * ecr_image_hash block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#ecr_image_hash Inspector2Filter#ecr_image_hash}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#ecr_image_hash Inspector2Filter#ecr_image_hash}
   */
   readonly ecrImageHash?: Inspector2FilterFilterCriteriaEcrImageHash[] | cdktn.IResolvable;
   /**
   * ecr_image_in_use_count block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#ecr_image_in_use_count Inspector2Filter#ecr_image_in_use_count}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#ecr_image_in_use_count Inspector2Filter#ecr_image_in_use_count}
   */
   readonly ecrImageInUseCount?: Inspector2FilterFilterCriteriaEcrImageInUseCount[] | cdktn.IResolvable;
   /**
   * ecr_image_last_in_use_at block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#ecr_image_last_in_use_at Inspector2Filter#ecr_image_last_in_use_at}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#ecr_image_last_in_use_at Inspector2Filter#ecr_image_last_in_use_at}
   */
   readonly ecrImageLastInUseAt?: Inspector2FilterFilterCriteriaEcrImageLastInUseAt[] | cdktn.IResolvable;
   /**
   * ecr_image_pushed_at block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#ecr_image_pushed_at Inspector2Filter#ecr_image_pushed_at}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#ecr_image_pushed_at Inspector2Filter#ecr_image_pushed_at}
   */
   readonly ecrImagePushedAt?: Inspector2FilterFilterCriteriaEcrImagePushedAt[] | cdktn.IResolvable;
   /**
   * ecr_image_registry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#ecr_image_registry Inspector2Filter#ecr_image_registry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#ecr_image_registry Inspector2Filter#ecr_image_registry}
   */
   readonly ecrImageRegistry?: Inspector2FilterFilterCriteriaEcrImageRegistry[] | cdktn.IResolvable;
   /**
   * ecr_image_repository_name block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#ecr_image_repository_name Inspector2Filter#ecr_image_repository_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#ecr_image_repository_name Inspector2Filter#ecr_image_repository_name}
   */
   readonly ecrImageRepositoryName?: Inspector2FilterFilterCriteriaEcrImageRepositoryName[] | cdktn.IResolvable;
   /**
   * ecr_image_tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#ecr_image_tags Inspector2Filter#ecr_image_tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#ecr_image_tags Inspector2Filter#ecr_image_tags}
   */
   readonly ecrImageTags?: Inspector2FilterFilterCriteriaEcrImageTags[] | cdktn.IResolvable;
   /**
   * epss_score block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#epss_score Inspector2Filter#epss_score}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#epss_score Inspector2Filter#epss_score}
   */
   readonly epssScore?: Inspector2FilterFilterCriteriaEpssScore[] | cdktn.IResolvable;
   /**
   * exploit_available block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#exploit_available Inspector2Filter#exploit_available}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#exploit_available Inspector2Filter#exploit_available}
   */
   readonly exploitAvailable?: Inspector2FilterFilterCriteriaExploitAvailable[] | cdktn.IResolvable;
   /**
   * finding_arn block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#finding_arn Inspector2Filter#finding_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#finding_arn Inspector2Filter#finding_arn}
   */
   readonly findingArn?: Inspector2FilterFilterCriteriaFindingArn[] | cdktn.IResolvable;
   /**
   * finding_status block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#finding_status Inspector2Filter#finding_status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#finding_status Inspector2Filter#finding_status}
   */
   readonly findingStatus?: Inspector2FilterFilterCriteriaFindingStatus[] | cdktn.IResolvable;
   /**
   * finding_type block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#finding_type Inspector2Filter#finding_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#finding_type Inspector2Filter#finding_type}
   */
   readonly findingType?: Inspector2FilterFilterCriteriaFindingType[] | cdktn.IResolvable;
   /**
   * first_observed_at block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#first_observed_at Inspector2Filter#first_observed_at}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#first_observed_at Inspector2Filter#first_observed_at}
   */
   readonly firstObservedAt?: Inspector2FilterFilterCriteriaFirstObservedAt[] | cdktn.IResolvable;
   /**
   * fix_available block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#fix_available Inspector2Filter#fix_available}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#fix_available Inspector2Filter#fix_available}
   */
   readonly fixAvailable?: Inspector2FilterFilterCriteriaFixAvailable[] | cdktn.IResolvable;
   /**
   * inspector_score block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#inspector_score Inspector2Filter#inspector_score}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#inspector_score Inspector2Filter#inspector_score}
   */
   readonly inspectorScore?: Inspector2FilterFilterCriteriaInspectorScore[] | cdktn.IResolvable;
   /**
   * lambda_function_execution_role_arn block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#lambda_function_execution_role_arn Inspector2Filter#lambda_function_execution_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#lambda_function_execution_role_arn Inspector2Filter#lambda_function_execution_role_arn}
   */
   readonly lambdaFunctionExecutionRoleArn?: Inspector2FilterFilterCriteriaLambdaFunctionExecutionRoleArn[] | cdktn.IResolvable;
   /**
   * lambda_function_last_modified_at block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#lambda_function_last_modified_at Inspector2Filter#lambda_function_last_modified_at}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#lambda_function_last_modified_at Inspector2Filter#lambda_function_last_modified_at}
   */
   readonly lambdaFunctionLastModifiedAt?: Inspector2FilterFilterCriteriaLambdaFunctionLastModifiedAt[] | cdktn.IResolvable;
   /**
   * lambda_function_layers block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#lambda_function_layers Inspector2Filter#lambda_function_layers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#lambda_function_layers Inspector2Filter#lambda_function_layers}
   */
   readonly lambdaFunctionLayers?: Inspector2FilterFilterCriteriaLambdaFunctionLayers[] | cdktn.IResolvable;
   /**
   * lambda_function_name block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#lambda_function_name Inspector2Filter#lambda_function_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#lambda_function_name Inspector2Filter#lambda_function_name}
   */
   readonly lambdaFunctionName?: Inspector2FilterFilterCriteriaLambdaFunctionName[] | cdktn.IResolvable;
   /**
   * lambda_function_runtime block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#lambda_function_runtime Inspector2Filter#lambda_function_runtime}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#lambda_function_runtime Inspector2Filter#lambda_function_runtime}
   */
   readonly lambdaFunctionRuntime?: Inspector2FilterFilterCriteriaLambdaFunctionRuntime[] | cdktn.IResolvable;
   /**
   * last_observed_at block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#last_observed_at Inspector2Filter#last_observed_at}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#last_observed_at Inspector2Filter#last_observed_at}
   */
   readonly lastObservedAt?: Inspector2FilterFilterCriteriaLastObservedAt[] | cdktn.IResolvable;
   /**
   * network_protocol block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#network_protocol Inspector2Filter#network_protocol}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#network_protocol Inspector2Filter#network_protocol}
   */
   readonly networkProtocol?: Inspector2FilterFilterCriteriaNetworkProtocol[] | cdktn.IResolvable;
   /**
   * port_range block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#port_range Inspector2Filter#port_range}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#port_range Inspector2Filter#port_range}
   */
   readonly portRange?: Inspector2FilterFilterCriteriaPortRange[] | cdktn.IResolvable;
   /**
   * related_vulnerabilities block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#related_vulnerabilities Inspector2Filter#related_vulnerabilities}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#related_vulnerabilities Inspector2Filter#related_vulnerabilities}
   */
   readonly relatedVulnerabilities?: Inspector2FilterFilterCriteriaRelatedVulnerabilities[] | cdktn.IResolvable;
   /**
   * resource_id block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#resource_id Inspector2Filter#resource_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#resource_id Inspector2Filter#resource_id}
   */
   readonly resourceId?: Inspector2FilterFilterCriteriaResourceId[] | cdktn.IResolvable;
   /**
   * resource_tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#resource_tags Inspector2Filter#resource_tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#resource_tags Inspector2Filter#resource_tags}
   */
   readonly resourceTags?: Inspector2FilterFilterCriteriaResourceTags[] | cdktn.IResolvable;
   /**
   * resource_type block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#resource_type Inspector2Filter#resource_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#resource_type Inspector2Filter#resource_type}
   */
   readonly resourceType?: Inspector2FilterFilterCriteriaResourceType[] | cdktn.IResolvable;
   /**
   * severity block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#severity Inspector2Filter#severity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#severity Inspector2Filter#severity}
   */
   readonly severity?: Inspector2FilterFilterCriteriaSeverity[] | cdktn.IResolvable;
   /**
   * title block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#title Inspector2Filter#title}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#title Inspector2Filter#title}
   */
   readonly title?: Inspector2FilterFilterCriteriaTitle[] | cdktn.IResolvable;
   /**
   * updated_at block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#updated_at Inspector2Filter#updated_at}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#updated_at Inspector2Filter#updated_at}
   */
   readonly updatedAt?: Inspector2FilterFilterCriteriaUpdatedAt[] | cdktn.IResolvable;
   /**
   * vendor_severity block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#vendor_severity Inspector2Filter#vendor_severity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#vendor_severity Inspector2Filter#vendor_severity}
   */
   readonly vendorSeverity?: Inspector2FilterFilterCriteriaVendorSeverity[] | cdktn.IResolvable;
   /**
   * vulnerability_id block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#vulnerability_id Inspector2Filter#vulnerability_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#vulnerability_id Inspector2Filter#vulnerability_id}
   */
   readonly vulnerabilityId?: Inspector2FilterFilterCriteriaVulnerabilityId[] | cdktn.IResolvable;
   /**
   * vulnerability_source block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#vulnerability_source Inspector2Filter#vulnerability_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#vulnerability_source Inspector2Filter#vulnerability_source}
   */
   readonly vulnerabilitySource?: Inspector2FilterFilterCriteriaVulnerabilitySource[] | cdktn.IResolvable;
   /**
   * vulnerable_packages block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#vulnerable_packages Inspector2Filter#vulnerable_packages}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#vulnerable_packages Inspector2Filter#vulnerable_packages}
   */
   readonly vulnerablePackages?: Inspector2FilterFilterCriteriaVulnerablePackages[] | cdktn.IResolvable;
 }
@@ -8338,51 +2558,51 @@ export function inspector2FilterFilterCriteriaToTerraform(struct?: Inspector2Fil
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    aws_account_id: cdktn.listMapper(inspector2FilterFilterCriteriaAwsAccountIdToTerraform, true)(struct!.awsAccountId),
-    code_repository_project_name: cdktn.listMapper(inspector2FilterFilterCriteriaCodeRepositoryProjectNameToTerraform, true)(struct!.codeRepositoryProjectName),
-    code_repository_provider_type: cdktn.listMapper(inspector2FilterFilterCriteriaCodeRepositoryProviderTypeToTerraform, true)(struct!.codeRepositoryProviderType),
-    code_vulnerability_detector_name: cdktn.listMapper(inspector2FilterFilterCriteriaCodeVulnerabilityDetectorNameToTerraform, true)(struct!.codeVulnerabilityDetectorName),
-    code_vulnerability_detector_tags: cdktn.listMapper(inspector2FilterFilterCriteriaCodeVulnerabilityDetectorTagsToTerraform, true)(struct!.codeVulnerabilityDetectorTags),
-    code_vulnerability_file_path: cdktn.listMapper(inspector2FilterFilterCriteriaCodeVulnerabilityFilePathToTerraform, true)(struct!.codeVulnerabilityFilePath),
-    component_id: cdktn.listMapper(inspector2FilterFilterCriteriaComponentIdToTerraform, true)(struct!.componentId),
-    component_type: cdktn.listMapper(inspector2FilterFilterCriteriaComponentTypeToTerraform, true)(struct!.componentType),
-    ec2_instance_image_id: cdktn.listMapper(inspector2FilterFilterCriteriaEc2InstanceImageIdToTerraform, true)(struct!.ec2InstanceImageId),
-    ec2_instance_subnet_id: cdktn.listMapper(inspector2FilterFilterCriteriaEc2InstanceSubnetIdToTerraform, true)(struct!.ec2InstanceSubnetId),
-    ec2_instance_vpc_id: cdktn.listMapper(inspector2FilterFilterCriteriaEc2InstanceVpcIdToTerraform, true)(struct!.ec2InstanceVpcId),
-    ecr_image_architecture: cdktn.listMapper(inspector2FilterFilterCriteriaEcrImageArchitectureToTerraform, true)(struct!.ecrImageArchitecture),
-    ecr_image_hash: cdktn.listMapper(inspector2FilterFilterCriteriaEcrImageHashToTerraform, true)(struct!.ecrImageHash),
-    ecr_image_in_use_count: cdktn.listMapper(inspector2FilterFilterCriteriaEcrImageInUseCountToTerraform, true)(struct!.ecrImageInUseCount),
-    ecr_image_last_in_use_at: cdktn.listMapper(inspector2FilterFilterCriteriaEcrImageLastInUseAtToTerraform, true)(struct!.ecrImageLastInUseAt),
-    ecr_image_pushed_at: cdktn.listMapper(inspector2FilterFilterCriteriaEcrImagePushedAtToTerraform, true)(struct!.ecrImagePushedAt),
-    ecr_image_registry: cdktn.listMapper(inspector2FilterFilterCriteriaEcrImageRegistryToTerraform, true)(struct!.ecrImageRegistry),
-    ecr_image_repository_name: cdktn.listMapper(inspector2FilterFilterCriteriaEcrImageRepositoryNameToTerraform, true)(struct!.ecrImageRepositoryName),
-    ecr_image_tags: cdktn.listMapper(inspector2FilterFilterCriteriaEcrImageTagsToTerraform, true)(struct!.ecrImageTags),
+    aws_account_id: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.awsAccountId),
+    code_repository_project_name: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.codeRepositoryProjectName),
+    code_repository_provider_type: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.codeRepositoryProviderType),
+    code_vulnerability_detector_name: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.codeVulnerabilityDetectorName),
+    code_vulnerability_detector_tags: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.codeVulnerabilityDetectorTags),
+    code_vulnerability_file_path: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.codeVulnerabilityFilePath),
+    component_id: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.componentId),
+    component_type: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.componentType),
+    ec2_instance_image_id: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.ec2InstanceImageId),
+    ec2_instance_subnet_id: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.ec2InstanceSubnetId),
+    ec2_instance_vpc_id: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.ec2InstanceVpcId),
+    ecr_image_architecture: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.ecrImageArchitecture),
+    ecr_image_hash: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.ecrImageHash),
+    ecr_image_in_use_count: cdktn.listMapper(inspector2FilterFilterCriteriaEpssScoreToTerraform, true)(struct!.ecrImageInUseCount),
+    ecr_image_last_in_use_at: cdktn.listMapper(inspector2FilterFilterCriteriaUpdatedAtToTerraform, true)(struct!.ecrImageLastInUseAt),
+    ecr_image_pushed_at: cdktn.listMapper(inspector2FilterFilterCriteriaUpdatedAtToTerraform, true)(struct!.ecrImagePushedAt),
+    ecr_image_registry: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.ecrImageRegistry),
+    ecr_image_repository_name: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.ecrImageRepositoryName),
+    ecr_image_tags: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.ecrImageTags),
     epss_score: cdktn.listMapper(inspector2FilterFilterCriteriaEpssScoreToTerraform, true)(struct!.epssScore),
-    exploit_available: cdktn.listMapper(inspector2FilterFilterCriteriaExploitAvailableToTerraform, true)(struct!.exploitAvailable),
-    finding_arn: cdktn.listMapper(inspector2FilterFilterCriteriaFindingArnToTerraform, true)(struct!.findingArn),
-    finding_status: cdktn.listMapper(inspector2FilterFilterCriteriaFindingStatusToTerraform, true)(struct!.findingStatus),
-    finding_type: cdktn.listMapper(inspector2FilterFilterCriteriaFindingTypeToTerraform, true)(struct!.findingType),
-    first_observed_at: cdktn.listMapper(inspector2FilterFilterCriteriaFirstObservedAtToTerraform, true)(struct!.firstObservedAt),
-    fix_available: cdktn.listMapper(inspector2FilterFilterCriteriaFixAvailableToTerraform, true)(struct!.fixAvailable),
-    inspector_score: cdktn.listMapper(inspector2FilterFilterCriteriaInspectorScoreToTerraform, true)(struct!.inspectorScore),
-    lambda_function_execution_role_arn: cdktn.listMapper(inspector2FilterFilterCriteriaLambdaFunctionExecutionRoleArnToTerraform, true)(struct!.lambdaFunctionExecutionRoleArn),
-    lambda_function_last_modified_at: cdktn.listMapper(inspector2FilterFilterCriteriaLambdaFunctionLastModifiedAtToTerraform, true)(struct!.lambdaFunctionLastModifiedAt),
-    lambda_function_layers: cdktn.listMapper(inspector2FilterFilterCriteriaLambdaFunctionLayersToTerraform, true)(struct!.lambdaFunctionLayers),
-    lambda_function_name: cdktn.listMapper(inspector2FilterFilterCriteriaLambdaFunctionNameToTerraform, true)(struct!.lambdaFunctionName),
-    lambda_function_runtime: cdktn.listMapper(inspector2FilterFilterCriteriaLambdaFunctionRuntimeToTerraform, true)(struct!.lambdaFunctionRuntime),
-    last_observed_at: cdktn.listMapper(inspector2FilterFilterCriteriaLastObservedAtToTerraform, true)(struct!.lastObservedAt),
-    network_protocol: cdktn.listMapper(inspector2FilterFilterCriteriaNetworkProtocolToTerraform, true)(struct!.networkProtocol),
+    exploit_available: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.exploitAvailable),
+    finding_arn: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.findingArn),
+    finding_status: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.findingStatus),
+    finding_type: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.findingType),
+    first_observed_at: cdktn.listMapper(inspector2FilterFilterCriteriaUpdatedAtToTerraform, true)(struct!.firstObservedAt),
+    fix_available: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.fixAvailable),
+    inspector_score: cdktn.listMapper(inspector2FilterFilterCriteriaEpssScoreToTerraform, true)(struct!.inspectorScore),
+    lambda_function_execution_role_arn: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.lambdaFunctionExecutionRoleArn),
+    lambda_function_last_modified_at: cdktn.listMapper(inspector2FilterFilterCriteriaUpdatedAtToTerraform, true)(struct!.lambdaFunctionLastModifiedAt),
+    lambda_function_layers: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.lambdaFunctionLayers),
+    lambda_function_name: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.lambdaFunctionName),
+    lambda_function_runtime: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.lambdaFunctionRuntime),
+    last_observed_at: cdktn.listMapper(inspector2FilterFilterCriteriaUpdatedAtToTerraform, true)(struct!.lastObservedAt),
+    network_protocol: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.networkProtocol),
     port_range: cdktn.listMapper(inspector2FilterFilterCriteriaPortRangeToTerraform, true)(struct!.portRange),
-    related_vulnerabilities: cdktn.listMapper(inspector2FilterFilterCriteriaRelatedVulnerabilitiesToTerraform, true)(struct!.relatedVulnerabilities),
-    resource_id: cdktn.listMapper(inspector2FilterFilterCriteriaResourceIdToTerraform, true)(struct!.resourceId),
+    related_vulnerabilities: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.relatedVulnerabilities),
+    resource_id: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.resourceId),
     resource_tags: cdktn.listMapper(inspector2FilterFilterCriteriaResourceTagsToTerraform, true)(struct!.resourceTags),
-    resource_type: cdktn.listMapper(inspector2FilterFilterCriteriaResourceTypeToTerraform, true)(struct!.resourceType),
-    severity: cdktn.listMapper(inspector2FilterFilterCriteriaSeverityToTerraform, true)(struct!.severity),
+    resource_type: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.resourceType),
+    severity: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.severity),
     title: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.title),
     updated_at: cdktn.listMapper(inspector2FilterFilterCriteriaUpdatedAtToTerraform, true)(struct!.updatedAt),
-    vendor_severity: cdktn.listMapper(inspector2FilterFilterCriteriaVendorSeverityToTerraform, true)(struct!.vendorSeverity),
-    vulnerability_id: cdktn.listMapper(inspector2FilterFilterCriteriaVulnerabilityIdToTerraform, true)(struct!.vulnerabilityId),
-    vulnerability_source: cdktn.listMapper(inspector2FilterFilterCriteriaVulnerabilitySourceToTerraform, true)(struct!.vulnerabilitySource),
+    vendor_severity: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.vendorSeverity),
+    vulnerability_id: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.vulnerabilityId),
+    vulnerability_source: cdktn.listMapper(inspector2FilterFilterCriteriaTitleToTerraform, true)(struct!.vulnerabilitySource),
     vulnerable_packages: cdktn.listMapper(inspector2FilterFilterCriteriaVulnerablePackagesToTerraform, true)(struct!.vulnerablePackages),
   }
 }
@@ -8395,118 +2615,118 @@ export function inspector2FilterFilterCriteriaToHclTerraform(struct?: Inspector2
   }
   const attrs = {
     aws_account_id: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaAwsAccountIdToHclTerraform, true)(struct!.awsAccountId),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.awsAccountId),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaAwsAccountIdList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     code_repository_project_name: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaCodeRepositoryProjectNameToHclTerraform, true)(struct!.codeRepositoryProjectName),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.codeRepositoryProjectName),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaCodeRepositoryProjectNameList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     code_repository_provider_type: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaCodeRepositoryProviderTypeToHclTerraform, true)(struct!.codeRepositoryProviderType),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.codeRepositoryProviderType),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaCodeRepositoryProviderTypeList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     code_vulnerability_detector_name: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaCodeVulnerabilityDetectorNameToHclTerraform, true)(struct!.codeVulnerabilityDetectorName),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.codeVulnerabilityDetectorName),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorNameList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     code_vulnerability_detector_tags: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaCodeVulnerabilityDetectorTagsToHclTerraform, true)(struct!.codeVulnerabilityDetectorTags),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.codeVulnerabilityDetectorTags),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorTagsList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     code_vulnerability_file_path: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaCodeVulnerabilityFilePathToHclTerraform, true)(struct!.codeVulnerabilityFilePath),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.codeVulnerabilityFilePath),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaCodeVulnerabilityFilePathList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     component_id: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaComponentIdToHclTerraform, true)(struct!.componentId),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.componentId),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaComponentIdList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     component_type: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaComponentTypeToHclTerraform, true)(struct!.componentType),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.componentType),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaComponentTypeList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     ec2_instance_image_id: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaEc2InstanceImageIdToHclTerraform, true)(struct!.ec2InstanceImageId),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.ec2InstanceImageId),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaEc2InstanceImageIdList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     ec2_instance_subnet_id: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaEc2InstanceSubnetIdToHclTerraform, true)(struct!.ec2InstanceSubnetId),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.ec2InstanceSubnetId),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaEc2InstanceSubnetIdList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     ec2_instance_vpc_id: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaEc2InstanceVpcIdToHclTerraform, true)(struct!.ec2InstanceVpcId),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.ec2InstanceVpcId),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaEc2InstanceVpcIdList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     ecr_image_architecture: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaEcrImageArchitectureToHclTerraform, true)(struct!.ecrImageArchitecture),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.ecrImageArchitecture),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaEcrImageArchitectureList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     ecr_image_hash: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaEcrImageHashToHclTerraform, true)(struct!.ecrImageHash),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.ecrImageHash),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaEcrImageHashList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     ecr_image_in_use_count: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaEcrImageInUseCountToHclTerraform, true)(struct!.ecrImageInUseCount),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaEpssScoreToHclTerraform, true)(struct!.ecrImageInUseCount),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaEcrImageInUseCountList",
+      storageClassType: "Inspector2FilterFilterCriteriaEpssScoreList",
     },
     ecr_image_last_in_use_at: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaEcrImageLastInUseAtToHclTerraform, true)(struct!.ecrImageLastInUseAt),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaUpdatedAtToHclTerraform, true)(struct!.ecrImageLastInUseAt),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaEcrImageLastInUseAtList",
+      storageClassType: "Inspector2FilterFilterCriteriaUpdatedAtList",
     },
     ecr_image_pushed_at: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaEcrImagePushedAtToHclTerraform, true)(struct!.ecrImagePushedAt),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaUpdatedAtToHclTerraform, true)(struct!.ecrImagePushedAt),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaEcrImagePushedAtList",
+      storageClassType: "Inspector2FilterFilterCriteriaUpdatedAtList",
     },
     ecr_image_registry: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaEcrImageRegistryToHclTerraform, true)(struct!.ecrImageRegistry),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.ecrImageRegistry),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaEcrImageRegistryList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     ecr_image_repository_name: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaEcrImageRepositoryNameToHclTerraform, true)(struct!.ecrImageRepositoryName),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.ecrImageRepositoryName),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaEcrImageRepositoryNameList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     ecr_image_tags: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaEcrImageTagsToHclTerraform, true)(struct!.ecrImageTags),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.ecrImageTags),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaEcrImageTagsList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     epss_score: {
       value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaEpssScoreToHclTerraform, true)(struct!.epssScore),
@@ -8515,88 +2735,88 @@ export function inspector2FilterFilterCriteriaToHclTerraform(struct?: Inspector2
       storageClassType: "Inspector2FilterFilterCriteriaEpssScoreList",
     },
     exploit_available: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaExploitAvailableToHclTerraform, true)(struct!.exploitAvailable),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.exploitAvailable),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaExploitAvailableList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     finding_arn: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaFindingArnToHclTerraform, true)(struct!.findingArn),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.findingArn),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaFindingArnList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     finding_status: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaFindingStatusToHclTerraform, true)(struct!.findingStatus),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.findingStatus),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaFindingStatusList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     finding_type: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaFindingTypeToHclTerraform, true)(struct!.findingType),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.findingType),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaFindingTypeList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     first_observed_at: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaFirstObservedAtToHclTerraform, true)(struct!.firstObservedAt),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaUpdatedAtToHclTerraform, true)(struct!.firstObservedAt),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaFirstObservedAtList",
+      storageClassType: "Inspector2FilterFilterCriteriaUpdatedAtList",
     },
     fix_available: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaFixAvailableToHclTerraform, true)(struct!.fixAvailable),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.fixAvailable),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaFixAvailableList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     inspector_score: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaInspectorScoreToHclTerraform, true)(struct!.inspectorScore),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaEpssScoreToHclTerraform, true)(struct!.inspectorScore),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaInspectorScoreList",
+      storageClassType: "Inspector2FilterFilterCriteriaEpssScoreList",
     },
     lambda_function_execution_role_arn: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaLambdaFunctionExecutionRoleArnToHclTerraform, true)(struct!.lambdaFunctionExecutionRoleArn),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.lambdaFunctionExecutionRoleArn),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaLambdaFunctionExecutionRoleArnList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     lambda_function_last_modified_at: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaLambdaFunctionLastModifiedAtToHclTerraform, true)(struct!.lambdaFunctionLastModifiedAt),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaUpdatedAtToHclTerraform, true)(struct!.lambdaFunctionLastModifiedAt),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaLambdaFunctionLastModifiedAtList",
+      storageClassType: "Inspector2FilterFilterCriteriaUpdatedAtList",
     },
     lambda_function_layers: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaLambdaFunctionLayersToHclTerraform, true)(struct!.lambdaFunctionLayers),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.lambdaFunctionLayers),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaLambdaFunctionLayersList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     lambda_function_name: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaLambdaFunctionNameToHclTerraform, true)(struct!.lambdaFunctionName),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.lambdaFunctionName),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaLambdaFunctionNameList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     lambda_function_runtime: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaLambdaFunctionRuntimeToHclTerraform, true)(struct!.lambdaFunctionRuntime),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.lambdaFunctionRuntime),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaLambdaFunctionRuntimeList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     last_observed_at: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaLastObservedAtToHclTerraform, true)(struct!.lastObservedAt),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaUpdatedAtToHclTerraform, true)(struct!.lastObservedAt),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaLastObservedAtList",
+      storageClassType: "Inspector2FilterFilterCriteriaUpdatedAtList",
     },
     network_protocol: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaNetworkProtocolToHclTerraform, true)(struct!.networkProtocol),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.networkProtocol),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaNetworkProtocolList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     port_range: {
       value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaPortRangeToHclTerraform, true)(struct!.portRange),
@@ -8605,16 +2825,16 @@ export function inspector2FilterFilterCriteriaToHclTerraform(struct?: Inspector2
       storageClassType: "Inspector2FilterFilterCriteriaPortRangeList",
     },
     related_vulnerabilities: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaRelatedVulnerabilitiesToHclTerraform, true)(struct!.relatedVulnerabilities),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.relatedVulnerabilities),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaRelatedVulnerabilitiesList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     resource_id: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaResourceIdToHclTerraform, true)(struct!.resourceId),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.resourceId),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaResourceIdList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     resource_tags: {
       value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaResourceTagsToHclTerraform, true)(struct!.resourceTags),
@@ -8623,16 +2843,16 @@ export function inspector2FilterFilterCriteriaToHclTerraform(struct?: Inspector2
       storageClassType: "Inspector2FilterFilterCriteriaResourceTagsList",
     },
     resource_type: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaResourceTypeToHclTerraform, true)(struct!.resourceType),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.resourceType),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaResourceTypeList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     severity: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaSeverityToHclTerraform, true)(struct!.severity),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.severity),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaSeverityList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     title: {
       value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.title),
@@ -8647,22 +2867,22 @@ export function inspector2FilterFilterCriteriaToHclTerraform(struct?: Inspector2
       storageClassType: "Inspector2FilterFilterCriteriaUpdatedAtList",
     },
     vendor_severity: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaVendorSeverityToHclTerraform, true)(struct!.vendorSeverity),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.vendorSeverity),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaVendorSeverityList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     vulnerability_id: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaVulnerabilityIdToHclTerraform, true)(struct!.vulnerabilityId),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.vulnerabilityId),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaVulnerabilityIdList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     vulnerability_source: {
-      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaVulnerabilitySourceToHclTerraform, true)(struct!.vulnerabilitySource),
+      value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaTitleToHclTerraform, true)(struct!.vulnerabilitySource),
       isBlock: true,
       type: "set",
-      storageClassType: "Inspector2FilterFilterCriteriaVulnerabilitySourceList",
+      storageClassType: "Inspector2FilterFilterCriteriaTitleList",
     },
     vulnerable_packages: {
       value: cdktn.listMapperHcl(inspector2FilterFilterCriteriaVulnerablePackagesToHclTerraform, true)(struct!.vulnerablePackages),
@@ -8991,7 +3211,7 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
   }
 
   // aws_account_id - computed: false, optional: true, required: false
-  private _awsAccountId = new Inspector2FilterFilterCriteriaAwsAccountIdList(this, "aws_account_id", true);
+  private _awsAccountId = new Inspector2FilterFilterCriteriaTitleList(this, "aws_account_id", true);
   public get awsAccountId() {
     return this._awsAccountId;
   }
@@ -9002,12 +3222,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._awsAccountId.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get awsAccountIdInput() {
+  public get awsAccountIdInput(): Inspector2FilterFilterCriteriaAwsAccountId[] | cdktn.IResolvable | undefined {
     return this._awsAccountId.internalValue;
   }
 
   // code_repository_project_name - computed: false, optional: true, required: false
-  private _codeRepositoryProjectName = new Inspector2FilterFilterCriteriaCodeRepositoryProjectNameList(this, "code_repository_project_name", true);
+  private _codeRepositoryProjectName = new Inspector2FilterFilterCriteriaTitleList(this, "code_repository_project_name", true);
   public get codeRepositoryProjectName() {
     return this._codeRepositoryProjectName;
   }
@@ -9018,12 +3238,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._codeRepositoryProjectName.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get codeRepositoryProjectNameInput() {
+  public get codeRepositoryProjectNameInput(): Inspector2FilterFilterCriteriaCodeRepositoryProjectName[] | cdktn.IResolvable | undefined {
     return this._codeRepositoryProjectName.internalValue;
   }
 
   // code_repository_provider_type - computed: false, optional: true, required: false
-  private _codeRepositoryProviderType = new Inspector2FilterFilterCriteriaCodeRepositoryProviderTypeList(this, "code_repository_provider_type", true);
+  private _codeRepositoryProviderType = new Inspector2FilterFilterCriteriaTitleList(this, "code_repository_provider_type", true);
   public get codeRepositoryProviderType() {
     return this._codeRepositoryProviderType;
   }
@@ -9034,12 +3254,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._codeRepositoryProviderType.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get codeRepositoryProviderTypeInput() {
+  public get codeRepositoryProviderTypeInput(): Inspector2FilterFilterCriteriaCodeRepositoryProviderType[] | cdktn.IResolvable | undefined {
     return this._codeRepositoryProviderType.internalValue;
   }
 
   // code_vulnerability_detector_name - computed: false, optional: true, required: false
-  private _codeVulnerabilityDetectorName = new Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorNameList(this, "code_vulnerability_detector_name", true);
+  private _codeVulnerabilityDetectorName = new Inspector2FilterFilterCriteriaTitleList(this, "code_vulnerability_detector_name", true);
   public get codeVulnerabilityDetectorName() {
     return this._codeVulnerabilityDetectorName;
   }
@@ -9050,12 +3270,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._codeVulnerabilityDetectorName.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get codeVulnerabilityDetectorNameInput() {
+  public get codeVulnerabilityDetectorNameInput(): Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorName[] | cdktn.IResolvable | undefined {
     return this._codeVulnerabilityDetectorName.internalValue;
   }
 
   // code_vulnerability_detector_tags - computed: false, optional: true, required: false
-  private _codeVulnerabilityDetectorTags = new Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorTagsList(this, "code_vulnerability_detector_tags", true);
+  private _codeVulnerabilityDetectorTags = new Inspector2FilterFilterCriteriaTitleList(this, "code_vulnerability_detector_tags", true);
   public get codeVulnerabilityDetectorTags() {
     return this._codeVulnerabilityDetectorTags;
   }
@@ -9066,12 +3286,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._codeVulnerabilityDetectorTags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get codeVulnerabilityDetectorTagsInput() {
+  public get codeVulnerabilityDetectorTagsInput(): Inspector2FilterFilterCriteriaCodeVulnerabilityDetectorTags[] | cdktn.IResolvable | undefined {
     return this._codeVulnerabilityDetectorTags.internalValue;
   }
 
   // code_vulnerability_file_path - computed: false, optional: true, required: false
-  private _codeVulnerabilityFilePath = new Inspector2FilterFilterCriteriaCodeVulnerabilityFilePathList(this, "code_vulnerability_file_path", true);
+  private _codeVulnerabilityFilePath = new Inspector2FilterFilterCriteriaTitleList(this, "code_vulnerability_file_path", true);
   public get codeVulnerabilityFilePath() {
     return this._codeVulnerabilityFilePath;
   }
@@ -9082,12 +3302,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._codeVulnerabilityFilePath.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get codeVulnerabilityFilePathInput() {
+  public get codeVulnerabilityFilePathInput(): Inspector2FilterFilterCriteriaCodeVulnerabilityFilePath[] | cdktn.IResolvable | undefined {
     return this._codeVulnerabilityFilePath.internalValue;
   }
 
   // component_id - computed: false, optional: true, required: false
-  private _componentId = new Inspector2FilterFilterCriteriaComponentIdList(this, "component_id", true);
+  private _componentId = new Inspector2FilterFilterCriteriaTitleList(this, "component_id", true);
   public get componentId() {
     return this._componentId;
   }
@@ -9098,12 +3318,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._componentId.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get componentIdInput() {
+  public get componentIdInput(): Inspector2FilterFilterCriteriaComponentId[] | cdktn.IResolvable | undefined {
     return this._componentId.internalValue;
   }
 
   // component_type - computed: false, optional: true, required: false
-  private _componentType = new Inspector2FilterFilterCriteriaComponentTypeList(this, "component_type", true);
+  private _componentType = new Inspector2FilterFilterCriteriaTitleList(this, "component_type", true);
   public get componentType() {
     return this._componentType;
   }
@@ -9114,12 +3334,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._componentType.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get componentTypeInput() {
+  public get componentTypeInput(): Inspector2FilterFilterCriteriaComponentType[] | cdktn.IResolvable | undefined {
     return this._componentType.internalValue;
   }
 
   // ec2_instance_image_id - computed: false, optional: true, required: false
-  private _ec2InstanceImageId = new Inspector2FilterFilterCriteriaEc2InstanceImageIdList(this, "ec2_instance_image_id", true);
+  private _ec2InstanceImageId = new Inspector2FilterFilterCriteriaTitleList(this, "ec2_instance_image_id", true);
   public get ec2InstanceImageId() {
     return this._ec2InstanceImageId;
   }
@@ -9130,12 +3350,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._ec2InstanceImageId.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ec2InstanceImageIdInput() {
+  public get ec2InstanceImageIdInput(): Inspector2FilterFilterCriteriaEc2InstanceImageId[] | cdktn.IResolvable | undefined {
     return this._ec2InstanceImageId.internalValue;
   }
 
   // ec2_instance_subnet_id - computed: false, optional: true, required: false
-  private _ec2InstanceSubnetId = new Inspector2FilterFilterCriteriaEc2InstanceSubnetIdList(this, "ec2_instance_subnet_id", true);
+  private _ec2InstanceSubnetId = new Inspector2FilterFilterCriteriaTitleList(this, "ec2_instance_subnet_id", true);
   public get ec2InstanceSubnetId() {
     return this._ec2InstanceSubnetId;
   }
@@ -9146,12 +3366,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._ec2InstanceSubnetId.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ec2InstanceSubnetIdInput() {
+  public get ec2InstanceSubnetIdInput(): Inspector2FilterFilterCriteriaEc2InstanceSubnetId[] | cdktn.IResolvable | undefined {
     return this._ec2InstanceSubnetId.internalValue;
   }
 
   // ec2_instance_vpc_id - computed: false, optional: true, required: false
-  private _ec2InstanceVpcId = new Inspector2FilterFilterCriteriaEc2InstanceVpcIdList(this, "ec2_instance_vpc_id", true);
+  private _ec2InstanceVpcId = new Inspector2FilterFilterCriteriaTitleList(this, "ec2_instance_vpc_id", true);
   public get ec2InstanceVpcId() {
     return this._ec2InstanceVpcId;
   }
@@ -9162,12 +3382,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._ec2InstanceVpcId.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ec2InstanceVpcIdInput() {
+  public get ec2InstanceVpcIdInput(): Inspector2FilterFilterCriteriaEc2InstanceVpcId[] | cdktn.IResolvable | undefined {
     return this._ec2InstanceVpcId.internalValue;
   }
 
   // ecr_image_architecture - computed: false, optional: true, required: false
-  private _ecrImageArchitecture = new Inspector2FilterFilterCriteriaEcrImageArchitectureList(this, "ecr_image_architecture", true);
+  private _ecrImageArchitecture = new Inspector2FilterFilterCriteriaTitleList(this, "ecr_image_architecture", true);
   public get ecrImageArchitecture() {
     return this._ecrImageArchitecture;
   }
@@ -9178,12 +3398,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._ecrImageArchitecture.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ecrImageArchitectureInput() {
+  public get ecrImageArchitectureInput(): Inspector2FilterFilterCriteriaEcrImageArchitecture[] | cdktn.IResolvable | undefined {
     return this._ecrImageArchitecture.internalValue;
   }
 
   // ecr_image_hash - computed: false, optional: true, required: false
-  private _ecrImageHash = new Inspector2FilterFilterCriteriaEcrImageHashList(this, "ecr_image_hash", true);
+  private _ecrImageHash = new Inspector2FilterFilterCriteriaTitleList(this, "ecr_image_hash", true);
   public get ecrImageHash() {
     return this._ecrImageHash;
   }
@@ -9194,12 +3414,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._ecrImageHash.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ecrImageHashInput() {
+  public get ecrImageHashInput(): Inspector2FilterFilterCriteriaEcrImageHash[] | cdktn.IResolvable | undefined {
     return this._ecrImageHash.internalValue;
   }
 
   // ecr_image_in_use_count - computed: false, optional: true, required: false
-  private _ecrImageInUseCount = new Inspector2FilterFilterCriteriaEcrImageInUseCountList(this, "ecr_image_in_use_count", true);
+  private _ecrImageInUseCount = new Inspector2FilterFilterCriteriaEpssScoreList(this, "ecr_image_in_use_count", true);
   public get ecrImageInUseCount() {
     return this._ecrImageInUseCount;
   }
@@ -9210,12 +3430,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._ecrImageInUseCount.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ecrImageInUseCountInput() {
+  public get ecrImageInUseCountInput(): Inspector2FilterFilterCriteriaEcrImageInUseCount[] | cdktn.IResolvable | undefined {
     return this._ecrImageInUseCount.internalValue;
   }
 
   // ecr_image_last_in_use_at - computed: false, optional: true, required: false
-  private _ecrImageLastInUseAt = new Inspector2FilterFilterCriteriaEcrImageLastInUseAtList(this, "ecr_image_last_in_use_at", true);
+  private _ecrImageLastInUseAt = new Inspector2FilterFilterCriteriaUpdatedAtList(this, "ecr_image_last_in_use_at", true);
   public get ecrImageLastInUseAt() {
     return this._ecrImageLastInUseAt;
   }
@@ -9226,12 +3446,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._ecrImageLastInUseAt.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ecrImageLastInUseAtInput() {
+  public get ecrImageLastInUseAtInput(): Inspector2FilterFilterCriteriaEcrImageLastInUseAt[] | cdktn.IResolvable | undefined {
     return this._ecrImageLastInUseAt.internalValue;
   }
 
   // ecr_image_pushed_at - computed: false, optional: true, required: false
-  private _ecrImagePushedAt = new Inspector2FilterFilterCriteriaEcrImagePushedAtList(this, "ecr_image_pushed_at", true);
+  private _ecrImagePushedAt = new Inspector2FilterFilterCriteriaUpdatedAtList(this, "ecr_image_pushed_at", true);
   public get ecrImagePushedAt() {
     return this._ecrImagePushedAt;
   }
@@ -9242,12 +3462,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._ecrImagePushedAt.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ecrImagePushedAtInput() {
+  public get ecrImagePushedAtInput(): Inspector2FilterFilterCriteriaEcrImagePushedAt[] | cdktn.IResolvable | undefined {
     return this._ecrImagePushedAt.internalValue;
   }
 
   // ecr_image_registry - computed: false, optional: true, required: false
-  private _ecrImageRegistry = new Inspector2FilterFilterCriteriaEcrImageRegistryList(this, "ecr_image_registry", true);
+  private _ecrImageRegistry = new Inspector2FilterFilterCriteriaTitleList(this, "ecr_image_registry", true);
   public get ecrImageRegistry() {
     return this._ecrImageRegistry;
   }
@@ -9258,12 +3478,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._ecrImageRegistry.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ecrImageRegistryInput() {
+  public get ecrImageRegistryInput(): Inspector2FilterFilterCriteriaEcrImageRegistry[] | cdktn.IResolvable | undefined {
     return this._ecrImageRegistry.internalValue;
   }
 
   // ecr_image_repository_name - computed: false, optional: true, required: false
-  private _ecrImageRepositoryName = new Inspector2FilterFilterCriteriaEcrImageRepositoryNameList(this, "ecr_image_repository_name", true);
+  private _ecrImageRepositoryName = new Inspector2FilterFilterCriteriaTitleList(this, "ecr_image_repository_name", true);
   public get ecrImageRepositoryName() {
     return this._ecrImageRepositoryName;
   }
@@ -9274,12 +3494,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._ecrImageRepositoryName.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ecrImageRepositoryNameInput() {
+  public get ecrImageRepositoryNameInput(): Inspector2FilterFilterCriteriaEcrImageRepositoryName[] | cdktn.IResolvable | undefined {
     return this._ecrImageRepositoryName.internalValue;
   }
 
   // ecr_image_tags - computed: false, optional: true, required: false
-  private _ecrImageTags = new Inspector2FilterFilterCriteriaEcrImageTagsList(this, "ecr_image_tags", true);
+  private _ecrImageTags = new Inspector2FilterFilterCriteriaTitleList(this, "ecr_image_tags", true);
   public get ecrImageTags() {
     return this._ecrImageTags;
   }
@@ -9290,7 +3510,7 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._ecrImageTags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ecrImageTagsInput() {
+  public get ecrImageTagsInput(): Inspector2FilterFilterCriteriaEcrImageTags[] | cdktn.IResolvable | undefined {
     return this._ecrImageTags.internalValue;
   }
 
@@ -9311,7 +3531,7 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
   }
 
   // exploit_available - computed: false, optional: true, required: false
-  private _exploitAvailable = new Inspector2FilterFilterCriteriaExploitAvailableList(this, "exploit_available", true);
+  private _exploitAvailable = new Inspector2FilterFilterCriteriaTitleList(this, "exploit_available", true);
   public get exploitAvailable() {
     return this._exploitAvailable;
   }
@@ -9322,12 +3542,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._exploitAvailable.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get exploitAvailableInput() {
+  public get exploitAvailableInput(): Inspector2FilterFilterCriteriaExploitAvailable[] | cdktn.IResolvable | undefined {
     return this._exploitAvailable.internalValue;
   }
 
   // finding_arn - computed: false, optional: true, required: false
-  private _findingArn = new Inspector2FilterFilterCriteriaFindingArnList(this, "finding_arn", true);
+  private _findingArn = new Inspector2FilterFilterCriteriaTitleList(this, "finding_arn", true);
   public get findingArn() {
     return this._findingArn;
   }
@@ -9338,12 +3558,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._findingArn.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get findingArnInput() {
+  public get findingArnInput(): Inspector2FilterFilterCriteriaFindingArn[] | cdktn.IResolvable | undefined {
     return this._findingArn.internalValue;
   }
 
   // finding_status - computed: false, optional: true, required: false
-  private _findingStatus = new Inspector2FilterFilterCriteriaFindingStatusList(this, "finding_status", true);
+  private _findingStatus = new Inspector2FilterFilterCriteriaTitleList(this, "finding_status", true);
   public get findingStatus() {
     return this._findingStatus;
   }
@@ -9354,12 +3574,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._findingStatus.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get findingStatusInput() {
+  public get findingStatusInput(): Inspector2FilterFilterCriteriaFindingStatus[] | cdktn.IResolvable | undefined {
     return this._findingStatus.internalValue;
   }
 
   // finding_type - computed: false, optional: true, required: false
-  private _findingType = new Inspector2FilterFilterCriteriaFindingTypeList(this, "finding_type", true);
+  private _findingType = new Inspector2FilterFilterCriteriaTitleList(this, "finding_type", true);
   public get findingType() {
     return this._findingType;
   }
@@ -9370,12 +3590,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._findingType.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get findingTypeInput() {
+  public get findingTypeInput(): Inspector2FilterFilterCriteriaFindingType[] | cdktn.IResolvable | undefined {
     return this._findingType.internalValue;
   }
 
   // first_observed_at - computed: false, optional: true, required: false
-  private _firstObservedAt = new Inspector2FilterFilterCriteriaFirstObservedAtList(this, "first_observed_at", true);
+  private _firstObservedAt = new Inspector2FilterFilterCriteriaUpdatedAtList(this, "first_observed_at", true);
   public get firstObservedAt() {
     return this._firstObservedAt;
   }
@@ -9386,12 +3606,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._firstObservedAt.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get firstObservedAtInput() {
+  public get firstObservedAtInput(): Inspector2FilterFilterCriteriaFirstObservedAt[] | cdktn.IResolvable | undefined {
     return this._firstObservedAt.internalValue;
   }
 
   // fix_available - computed: false, optional: true, required: false
-  private _fixAvailable = new Inspector2FilterFilterCriteriaFixAvailableList(this, "fix_available", true);
+  private _fixAvailable = new Inspector2FilterFilterCriteriaTitleList(this, "fix_available", true);
   public get fixAvailable() {
     return this._fixAvailable;
   }
@@ -9402,12 +3622,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._fixAvailable.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fixAvailableInput() {
+  public get fixAvailableInput(): Inspector2FilterFilterCriteriaFixAvailable[] | cdktn.IResolvable | undefined {
     return this._fixAvailable.internalValue;
   }
 
   // inspector_score - computed: false, optional: true, required: false
-  private _inspectorScore = new Inspector2FilterFilterCriteriaInspectorScoreList(this, "inspector_score", true);
+  private _inspectorScore = new Inspector2FilterFilterCriteriaEpssScoreList(this, "inspector_score", true);
   public get inspectorScore() {
     return this._inspectorScore;
   }
@@ -9418,12 +3638,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._inspectorScore.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get inspectorScoreInput() {
+  public get inspectorScoreInput(): Inspector2FilterFilterCriteriaInspectorScore[] | cdktn.IResolvable | undefined {
     return this._inspectorScore.internalValue;
   }
 
   // lambda_function_execution_role_arn - computed: false, optional: true, required: false
-  private _lambdaFunctionExecutionRoleArn = new Inspector2FilterFilterCriteriaLambdaFunctionExecutionRoleArnList(this, "lambda_function_execution_role_arn", true);
+  private _lambdaFunctionExecutionRoleArn = new Inspector2FilterFilterCriteriaTitleList(this, "lambda_function_execution_role_arn", true);
   public get lambdaFunctionExecutionRoleArn() {
     return this._lambdaFunctionExecutionRoleArn;
   }
@@ -9434,12 +3654,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._lambdaFunctionExecutionRoleArn.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get lambdaFunctionExecutionRoleArnInput() {
+  public get lambdaFunctionExecutionRoleArnInput(): Inspector2FilterFilterCriteriaLambdaFunctionExecutionRoleArn[] | cdktn.IResolvable | undefined {
     return this._lambdaFunctionExecutionRoleArn.internalValue;
   }
 
   // lambda_function_last_modified_at - computed: false, optional: true, required: false
-  private _lambdaFunctionLastModifiedAt = new Inspector2FilterFilterCriteriaLambdaFunctionLastModifiedAtList(this, "lambda_function_last_modified_at", true);
+  private _lambdaFunctionLastModifiedAt = new Inspector2FilterFilterCriteriaUpdatedAtList(this, "lambda_function_last_modified_at", true);
   public get lambdaFunctionLastModifiedAt() {
     return this._lambdaFunctionLastModifiedAt;
   }
@@ -9450,12 +3670,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._lambdaFunctionLastModifiedAt.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get lambdaFunctionLastModifiedAtInput() {
+  public get lambdaFunctionLastModifiedAtInput(): Inspector2FilterFilterCriteriaLambdaFunctionLastModifiedAt[] | cdktn.IResolvable | undefined {
     return this._lambdaFunctionLastModifiedAt.internalValue;
   }
 
   // lambda_function_layers - computed: false, optional: true, required: false
-  private _lambdaFunctionLayers = new Inspector2FilterFilterCriteriaLambdaFunctionLayersList(this, "lambda_function_layers", true);
+  private _lambdaFunctionLayers = new Inspector2FilterFilterCriteriaTitleList(this, "lambda_function_layers", true);
   public get lambdaFunctionLayers() {
     return this._lambdaFunctionLayers;
   }
@@ -9466,12 +3686,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._lambdaFunctionLayers.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get lambdaFunctionLayersInput() {
+  public get lambdaFunctionLayersInput(): Inspector2FilterFilterCriteriaLambdaFunctionLayers[] | cdktn.IResolvable | undefined {
     return this._lambdaFunctionLayers.internalValue;
   }
 
   // lambda_function_name - computed: false, optional: true, required: false
-  private _lambdaFunctionName = new Inspector2FilterFilterCriteriaLambdaFunctionNameList(this, "lambda_function_name", true);
+  private _lambdaFunctionName = new Inspector2FilterFilterCriteriaTitleList(this, "lambda_function_name", true);
   public get lambdaFunctionName() {
     return this._lambdaFunctionName;
   }
@@ -9482,12 +3702,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._lambdaFunctionName.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get lambdaFunctionNameInput() {
+  public get lambdaFunctionNameInput(): Inspector2FilterFilterCriteriaLambdaFunctionName[] | cdktn.IResolvable | undefined {
     return this._lambdaFunctionName.internalValue;
   }
 
   // lambda_function_runtime - computed: false, optional: true, required: false
-  private _lambdaFunctionRuntime = new Inspector2FilterFilterCriteriaLambdaFunctionRuntimeList(this, "lambda_function_runtime", true);
+  private _lambdaFunctionRuntime = new Inspector2FilterFilterCriteriaTitleList(this, "lambda_function_runtime", true);
   public get lambdaFunctionRuntime() {
     return this._lambdaFunctionRuntime;
   }
@@ -9498,12 +3718,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._lambdaFunctionRuntime.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get lambdaFunctionRuntimeInput() {
+  public get lambdaFunctionRuntimeInput(): Inspector2FilterFilterCriteriaLambdaFunctionRuntime[] | cdktn.IResolvable | undefined {
     return this._lambdaFunctionRuntime.internalValue;
   }
 
   // last_observed_at - computed: false, optional: true, required: false
-  private _lastObservedAt = new Inspector2FilterFilterCriteriaLastObservedAtList(this, "last_observed_at", true);
+  private _lastObservedAt = new Inspector2FilterFilterCriteriaUpdatedAtList(this, "last_observed_at", true);
   public get lastObservedAt() {
     return this._lastObservedAt;
   }
@@ -9514,12 +3734,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._lastObservedAt.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get lastObservedAtInput() {
+  public get lastObservedAtInput(): Inspector2FilterFilterCriteriaLastObservedAt[] | cdktn.IResolvable | undefined {
     return this._lastObservedAt.internalValue;
   }
 
   // network_protocol - computed: false, optional: true, required: false
-  private _networkProtocol = new Inspector2FilterFilterCriteriaNetworkProtocolList(this, "network_protocol", true);
+  private _networkProtocol = new Inspector2FilterFilterCriteriaTitleList(this, "network_protocol", true);
   public get networkProtocol() {
     return this._networkProtocol;
   }
@@ -9530,7 +3750,7 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._networkProtocol.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get networkProtocolInput() {
+  public get networkProtocolInput(): Inspector2FilterFilterCriteriaNetworkProtocol[] | cdktn.IResolvable | undefined {
     return this._networkProtocol.internalValue;
   }
 
@@ -9551,7 +3771,7 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
   }
 
   // related_vulnerabilities - computed: false, optional: true, required: false
-  private _relatedVulnerabilities = new Inspector2FilterFilterCriteriaRelatedVulnerabilitiesList(this, "related_vulnerabilities", true);
+  private _relatedVulnerabilities = new Inspector2FilterFilterCriteriaTitleList(this, "related_vulnerabilities", true);
   public get relatedVulnerabilities() {
     return this._relatedVulnerabilities;
   }
@@ -9562,12 +3782,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._relatedVulnerabilities.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get relatedVulnerabilitiesInput() {
+  public get relatedVulnerabilitiesInput(): Inspector2FilterFilterCriteriaRelatedVulnerabilities[] | cdktn.IResolvable | undefined {
     return this._relatedVulnerabilities.internalValue;
   }
 
   // resource_id - computed: false, optional: true, required: false
-  private _resourceId = new Inspector2FilterFilterCriteriaResourceIdList(this, "resource_id", true);
+  private _resourceId = new Inspector2FilterFilterCriteriaTitleList(this, "resource_id", true);
   public get resourceId() {
     return this._resourceId;
   }
@@ -9578,7 +3798,7 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._resourceId.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get resourceIdInput() {
+  public get resourceIdInput(): Inspector2FilterFilterCriteriaResourceId[] | cdktn.IResolvable | undefined {
     return this._resourceId.internalValue;
   }
 
@@ -9599,7 +3819,7 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
   }
 
   // resource_type - computed: false, optional: true, required: false
-  private _resourceType = new Inspector2FilterFilterCriteriaResourceTypeList(this, "resource_type", true);
+  private _resourceType = new Inspector2FilterFilterCriteriaTitleList(this, "resource_type", true);
   public get resourceType() {
     return this._resourceType;
   }
@@ -9610,12 +3830,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._resourceType.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get resourceTypeInput() {
+  public get resourceTypeInput(): Inspector2FilterFilterCriteriaResourceType[] | cdktn.IResolvable | undefined {
     return this._resourceType.internalValue;
   }
 
   // severity - computed: false, optional: true, required: false
-  private _severity = new Inspector2FilterFilterCriteriaSeverityList(this, "severity", true);
+  private _severity = new Inspector2FilterFilterCriteriaTitleList(this, "severity", true);
   public get severity() {
     return this._severity;
   }
@@ -9626,7 +3846,7 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._severity.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get severityInput() {
+  public get severityInput(): Inspector2FilterFilterCriteriaSeverity[] | cdktn.IResolvable | undefined {
     return this._severity.internalValue;
   }
 
@@ -9663,7 +3883,7 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
   }
 
   // vendor_severity - computed: false, optional: true, required: false
-  private _vendorSeverity = new Inspector2FilterFilterCriteriaVendorSeverityList(this, "vendor_severity", true);
+  private _vendorSeverity = new Inspector2FilterFilterCriteriaTitleList(this, "vendor_severity", true);
   public get vendorSeverity() {
     return this._vendorSeverity;
   }
@@ -9674,12 +3894,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._vendorSeverity.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get vendorSeverityInput() {
+  public get vendorSeverityInput(): Inspector2FilterFilterCriteriaVendorSeverity[] | cdktn.IResolvable | undefined {
     return this._vendorSeverity.internalValue;
   }
 
   // vulnerability_id - computed: false, optional: true, required: false
-  private _vulnerabilityId = new Inspector2FilterFilterCriteriaVulnerabilityIdList(this, "vulnerability_id", true);
+  private _vulnerabilityId = new Inspector2FilterFilterCriteriaTitleList(this, "vulnerability_id", true);
   public get vulnerabilityId() {
     return this._vulnerabilityId;
   }
@@ -9690,12 +3910,12 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._vulnerabilityId.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get vulnerabilityIdInput() {
+  public get vulnerabilityIdInput(): Inspector2FilterFilterCriteriaVulnerabilityId[] | cdktn.IResolvable | undefined {
     return this._vulnerabilityId.internalValue;
   }
 
   // vulnerability_source - computed: false, optional: true, required: false
-  private _vulnerabilitySource = new Inspector2FilterFilterCriteriaVulnerabilitySourceList(this, "vulnerability_source", true);
+  private _vulnerabilitySource = new Inspector2FilterFilterCriteriaTitleList(this, "vulnerability_source", true);
   public get vulnerabilitySource() {
     return this._vulnerabilitySource;
   }
@@ -9706,7 +3926,7 @@ export class Inspector2FilterFilterCriteriaOutputReference extends cdktn.Complex
     this._vulnerabilitySource.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get vulnerabilitySourceInput() {
+  public get vulnerabilitySourceInput(): Inspector2FilterFilterCriteriaVulnerabilitySource[] | cdktn.IResolvable | undefined {
     return this._vulnerabilitySource.internalValue;
   }
 
@@ -9748,7 +3968,7 @@ export class Inspector2FilterFilterCriteriaList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter aws_inspector2_filter}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter aws_inspector2_filter}
 */
 export class Inspector2Filter extends cdktn.TerraformResource {
 
@@ -9764,7 +3984,7 @@ export class Inspector2Filter extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a Inspector2Filter resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the Inspector2Filter to import
-  * @param importFromId The id of the existing Inspector2Filter that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing Inspector2Filter that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the Inspector2Filter to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -9776,7 +3996,7 @@ export class Inspector2Filter extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/inspector2_filter aws_inspector2_filter} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/inspector2_filter aws_inspector2_filter} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -9787,7 +4007,7 @@ export class Inspector2Filter extends cdktn.TerraformResource {
       terraformResourceType: 'aws_inspector2_filter',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

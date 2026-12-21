@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,1444 +13,260 @@ import * as cdktn from 'cdktn';
 
 export interface DataAwsCeTagsConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#id DataAwsCeTags#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#id DataAwsCeTags#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#search_string DataAwsCeTags#search_string}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#search_string DataAwsCeTags#search_string}
   */
   readonly searchString?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#tag_key DataAwsCeTags#tag_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#tag_key DataAwsCeTags#tag_key}
   */
   readonly tagKey?: string;
   /**
   * filter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#filter DataAwsCeTags#filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#filter DataAwsCeTags#filter}
   */
   readonly filter?: DataAwsCeTagsFilter;
   /**
   * sort_by block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#sort_by DataAwsCeTags#sort_by}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#sort_by DataAwsCeTags#sort_by}
   */
   readonly sortBy?: DataAwsCeTagsSortBy[] | cdktn.IResolvable;
   /**
   * time_period block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#time_period DataAwsCeTags#time_period}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#time_period DataAwsCeTags#time_period}
   */
   readonly timePeriod: DataAwsCeTagsTimePeriod;
 }
 export interface DataAwsCeTagsFilterAndCostCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
   */
   readonly values?: string[];
 }
 
-export function dataAwsCeTagsFilterAndCostCategoryToTerraform(struct?: DataAwsCeTagsFilterAndCostCategoryOutputReference | DataAwsCeTagsFilterAndCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function dataAwsCeTagsFilterAndCostCategoryToTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterAndCostCategory): any {
+  return dataAwsCeTagsFilterTagsToTerraform(struct);
 }
 
-
-export function dataAwsCeTagsFilterAndCostCategoryToHclTerraform(struct?: DataAwsCeTagsFilterAndCostCategoryOutputReference | DataAwsCeTagsFilterAndCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataAwsCeTagsFilterAndCostCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataAwsCeTagsFilterAndCostCategory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsCeTagsFilterAndCostCategory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function dataAwsCeTagsFilterAndCostCategoryToHclTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterAndCostCategory): any {
+  return dataAwsCeTagsFilterTagsToHclTerraform(struct);
 }
 export interface DataAwsCeTagsFilterAndDimension {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
   */
   readonly values?: string[];
 }
 
-export function dataAwsCeTagsFilterAndDimensionToTerraform(struct?: DataAwsCeTagsFilterAndDimensionOutputReference | DataAwsCeTagsFilterAndDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function dataAwsCeTagsFilterAndDimensionToTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterAndDimension): any {
+  return dataAwsCeTagsFilterTagsToTerraform(struct);
 }
 
-
-export function dataAwsCeTagsFilterAndDimensionToHclTerraform(struct?: DataAwsCeTagsFilterAndDimensionOutputReference | DataAwsCeTagsFilterAndDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataAwsCeTagsFilterAndDimensionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataAwsCeTagsFilterAndDimension | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsCeTagsFilterAndDimension | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function dataAwsCeTagsFilterAndDimensionToHclTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterAndDimension): any {
+  return dataAwsCeTagsFilterTagsToHclTerraform(struct);
 }
 export interface DataAwsCeTagsFilterAndTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
   */
   readonly values?: string[];
 }
 
-export function dataAwsCeTagsFilterAndTagsToTerraform(struct?: DataAwsCeTagsFilterAndTagsOutputReference | DataAwsCeTagsFilterAndTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function dataAwsCeTagsFilterAndTagsToTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterAndTags): any {
+  return dataAwsCeTagsFilterTagsToTerraform(struct);
 }
 
-
-export function dataAwsCeTagsFilterAndTagsToHclTerraform(struct?: DataAwsCeTagsFilterAndTagsOutputReference | DataAwsCeTagsFilterAndTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataAwsCeTagsFilterAndTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataAwsCeTagsFilterAndTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsCeTagsFilterAndTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function dataAwsCeTagsFilterAndTagsToHclTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterAndTags): any {
+  return dataAwsCeTagsFilterTagsToHclTerraform(struct);
 }
 export interface DataAwsCeTagsFilterAnd {
   /**
   * cost_category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#cost_category DataAwsCeTags#cost_category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#cost_category DataAwsCeTags#cost_category}
   */
   readonly costCategory?: DataAwsCeTagsFilterAndCostCategory;
   /**
   * dimension block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#dimension DataAwsCeTags#dimension}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#dimension DataAwsCeTags#dimension}
   */
   readonly dimension?: DataAwsCeTagsFilterAndDimension;
   /**
   * tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#tags DataAwsCeTags#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#tags DataAwsCeTags#tags}
   */
   readonly tags?: DataAwsCeTagsFilterAndTags;
 }
 
 export function dataAwsCeTagsFilterAndToTerraform(struct?: DataAwsCeTagsFilterAnd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cost_category: dataAwsCeTagsFilterAndCostCategoryToTerraform(struct!.costCategory),
-    dimension: dataAwsCeTagsFilterAndDimensionToTerraform(struct!.dimension),
-    tags: dataAwsCeTagsFilterAndTagsToTerraform(struct!.tags),
-  }
+  return dataAwsCeTagsFilterOrToTerraform(struct);
 }
-
 
 export function dataAwsCeTagsFilterAndToHclTerraform(struct?: DataAwsCeTagsFilterAnd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cost_category: {
-      value: dataAwsCeTagsFilterAndCostCategoryToHclTerraform(struct!.costCategory),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataAwsCeTagsFilterAndCostCategoryList",
-    },
-    dimension: {
-      value: dataAwsCeTagsFilterAndDimensionToHclTerraform(struct!.dimension),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataAwsCeTagsFilterAndDimensionList",
-    },
-    tags: {
-      value: dataAwsCeTagsFilterAndTagsToHclTerraform(struct!.tags),
-      isBlock: true,
-      type: "list",
-      storageClassType: "DataAwsCeTagsFilterAndTagsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataAwsCeTagsFilterAndOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsCeTagsFilterAnd | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._costCategory?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.costCategory = this._costCategory?.internalValue;
-    }
-    if (this._dimension?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dimension = this._dimension?.internalValue;
-    }
-    if (this._tags?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tags = this._tags?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsCeTagsFilterAnd | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._costCategory.internalValue = undefined;
-      this._dimension.internalValue = undefined;
-      this._tags.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._costCategory.internalValue = value.costCategory;
-      this._dimension.internalValue = value.dimension;
-      this._tags.internalValue = value.tags;
-    }
-  }
-
-  // cost_category - computed: false, optional: true, required: false
-  private _costCategory = new DataAwsCeTagsFilterAndCostCategoryOutputReference(this, "cost_category");
-  public get costCategory() {
-    return this._costCategory;
-  }
-  public putCostCategory(value: DataAwsCeTagsFilterAndCostCategory) {
-    this._costCategory.internalValue = value;
-  }
-  public resetCostCategory() {
-    this._costCategory.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get costCategoryInput() {
-    return this._costCategory.internalValue;
-  }
-
-  // dimension - computed: false, optional: true, required: false
-  private _dimension = new DataAwsCeTagsFilterAndDimensionOutputReference(this, "dimension");
-  public get dimension() {
-    return this._dimension;
-  }
-  public putDimension(value: DataAwsCeTagsFilterAndDimension) {
-    this._dimension.internalValue = value;
-  }
-  public resetDimension() {
-    this._dimension.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dimensionInput() {
-    return this._dimension.internalValue;
-  }
-
-  // tags - computed: false, optional: true, required: false
-  private _tags = new DataAwsCeTagsFilterAndTagsOutputReference(this, "tags");
-  public get tags() {
-    return this._tags;
-  }
-  public putTags(value: DataAwsCeTagsFilterAndTags) {
-    this._tags.internalValue = value;
-  }
-  public resetTags() {
-    this._tags.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
-    return this._tags.internalValue;
-  }
-}
-
-export class DataAwsCeTagsFilterAndList extends cdktn.ComplexList {
-  public internalValue? : DataAwsCeTagsFilterAnd[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsCeTagsFilterAndOutputReference {
-    return new DataAwsCeTagsFilterAndOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsCeTagsFilterOrToHclTerraform(struct);
 }
 export interface DataAwsCeTagsFilterCostCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
   */
   readonly values?: string[];
 }
 
-export function dataAwsCeTagsFilterCostCategoryToTerraform(struct?: DataAwsCeTagsFilterCostCategoryOutputReference | DataAwsCeTagsFilterCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function dataAwsCeTagsFilterCostCategoryToTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterCostCategory): any {
+  return dataAwsCeTagsFilterTagsToTerraform(struct);
 }
 
-
-export function dataAwsCeTagsFilterCostCategoryToHclTerraform(struct?: DataAwsCeTagsFilterCostCategoryOutputReference | DataAwsCeTagsFilterCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataAwsCeTagsFilterCostCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataAwsCeTagsFilterCostCategory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsCeTagsFilterCostCategory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function dataAwsCeTagsFilterCostCategoryToHclTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterCostCategory): any {
+  return dataAwsCeTagsFilterTagsToHclTerraform(struct);
 }
 export interface DataAwsCeTagsFilterDimension {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
   */
   readonly values?: string[];
 }
 
-export function dataAwsCeTagsFilterDimensionToTerraform(struct?: DataAwsCeTagsFilterDimensionOutputReference | DataAwsCeTagsFilterDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function dataAwsCeTagsFilterDimensionToTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterDimension): any {
+  return dataAwsCeTagsFilterTagsToTerraform(struct);
 }
 
-
-export function dataAwsCeTagsFilterDimensionToHclTerraform(struct?: DataAwsCeTagsFilterDimensionOutputReference | DataAwsCeTagsFilterDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataAwsCeTagsFilterDimensionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataAwsCeTagsFilterDimension | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsCeTagsFilterDimension | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function dataAwsCeTagsFilterDimensionToHclTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterDimension): any {
+  return dataAwsCeTagsFilterTagsToHclTerraform(struct);
 }
 export interface DataAwsCeTagsFilterNotCostCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
   */
   readonly values?: string[];
 }
 
-export function dataAwsCeTagsFilterNotCostCategoryToTerraform(struct?: DataAwsCeTagsFilterNotCostCategoryOutputReference | DataAwsCeTagsFilterNotCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function dataAwsCeTagsFilterNotCostCategoryToTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterNotCostCategory): any {
+  return dataAwsCeTagsFilterTagsToTerraform(struct);
 }
 
-
-export function dataAwsCeTagsFilterNotCostCategoryToHclTerraform(struct?: DataAwsCeTagsFilterNotCostCategoryOutputReference | DataAwsCeTagsFilterNotCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataAwsCeTagsFilterNotCostCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataAwsCeTagsFilterNotCostCategory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsCeTagsFilterNotCostCategory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function dataAwsCeTagsFilterNotCostCategoryToHclTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterNotCostCategory): any {
+  return dataAwsCeTagsFilterTagsToHclTerraform(struct);
 }
 export interface DataAwsCeTagsFilterNotDimension {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
   */
   readonly values?: string[];
 }
 
-export function dataAwsCeTagsFilterNotDimensionToTerraform(struct?: DataAwsCeTagsFilterNotDimensionOutputReference | DataAwsCeTagsFilterNotDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function dataAwsCeTagsFilterNotDimensionToTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterNotDimension): any {
+  return dataAwsCeTagsFilterTagsToTerraform(struct);
 }
 
-
-export function dataAwsCeTagsFilterNotDimensionToHclTerraform(struct?: DataAwsCeTagsFilterNotDimensionOutputReference | DataAwsCeTagsFilterNotDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataAwsCeTagsFilterNotDimensionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataAwsCeTagsFilterNotDimension | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsCeTagsFilterNotDimension | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function dataAwsCeTagsFilterNotDimensionToHclTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterNotDimension): any {
+  return dataAwsCeTagsFilterTagsToHclTerraform(struct);
 }
 export interface DataAwsCeTagsFilterNotTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
   */
   readonly values?: string[];
 }
 
-export function dataAwsCeTagsFilterNotTagsToTerraform(struct?: DataAwsCeTagsFilterNotTagsOutputReference | DataAwsCeTagsFilterNotTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function dataAwsCeTagsFilterNotTagsToTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterNotTags): any {
+  return dataAwsCeTagsFilterTagsToTerraform(struct);
 }
 
-
-export function dataAwsCeTagsFilterNotTagsToHclTerraform(struct?: DataAwsCeTagsFilterNotTagsOutputReference | DataAwsCeTagsFilterNotTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataAwsCeTagsFilterNotTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataAwsCeTagsFilterNotTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsCeTagsFilterNotTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function dataAwsCeTagsFilterNotTagsToHclTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterNotTags): any {
+  return dataAwsCeTagsFilterTagsToHclTerraform(struct);
 }
 export interface DataAwsCeTagsFilterNot {
   /**
   * cost_category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#cost_category DataAwsCeTags#cost_category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#cost_category DataAwsCeTags#cost_category}
   */
   readonly costCategory?: DataAwsCeTagsFilterNotCostCategory;
   /**
   * dimension block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#dimension DataAwsCeTags#dimension}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#dimension DataAwsCeTags#dimension}
   */
   readonly dimension?: DataAwsCeTagsFilterNotDimension;
   /**
   * tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#tags DataAwsCeTags#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#tags DataAwsCeTags#tags}
   */
   readonly tags?: DataAwsCeTagsFilterNotTags;
 }
@@ -1461,9 +277,9 @@ export function dataAwsCeTagsFilterNotToTerraform(struct?: DataAwsCeTagsFilterNo
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    cost_category: dataAwsCeTagsFilterNotCostCategoryToTerraform(struct!.costCategory),
-    dimension: dataAwsCeTagsFilterNotDimensionToTerraform(struct!.dimension),
-    tags: dataAwsCeTagsFilterNotTagsToTerraform(struct!.tags),
+    cost_category: dataAwsCeTagsFilterTagsToTerraform(struct!.costCategory),
+    dimension: dataAwsCeTagsFilterTagsToTerraform(struct!.dimension),
+    tags: dataAwsCeTagsFilterTagsToTerraform(struct!.tags),
   }
 }
 
@@ -1475,22 +291,22 @@ export function dataAwsCeTagsFilterNotToHclTerraform(struct?: DataAwsCeTagsFilte
   }
   const attrs = {
     cost_category: {
-      value: dataAwsCeTagsFilterNotCostCategoryToHclTerraform(struct!.costCategory),
+      value: dataAwsCeTagsFilterTagsToHclTerraform(struct!.costCategory),
       isBlock: true,
       type: "list",
-      storageClassType: "DataAwsCeTagsFilterNotCostCategoryList",
+      storageClassType: "DataAwsCeTagsFilterTagsList",
     },
     dimension: {
-      value: dataAwsCeTagsFilterNotDimensionToHclTerraform(struct!.dimension),
+      value: dataAwsCeTagsFilterTagsToHclTerraform(struct!.dimension),
       isBlock: true,
       type: "list",
-      storageClassType: "DataAwsCeTagsFilterNotDimensionList",
+      storageClassType: "DataAwsCeTagsFilterTagsList",
     },
     tags: {
-      value: dataAwsCeTagsFilterNotTagsToHclTerraform(struct!.tags),
+      value: dataAwsCeTagsFilterTagsToHclTerraform(struct!.tags),
       isBlock: true,
       type: "list",
-      storageClassType: "DataAwsCeTagsFilterNotTagsList",
+      storageClassType: "DataAwsCeTagsFilterTagsList",
     },
   };
 
@@ -1543,7 +359,7 @@ export class DataAwsCeTagsFilterNotOutputReference extends cdktn.ComplexObject {
   }
 
   // cost_category - computed: false, optional: true, required: false
-  private _costCategory = new DataAwsCeTagsFilterNotCostCategoryOutputReference(this, "cost_category");
+  private _costCategory = new DataAwsCeTagsFilterTagsOutputReference(this, "cost_category");
   public get costCategory() {
     return this._costCategory;
   }
@@ -1554,12 +370,12 @@ export class DataAwsCeTagsFilterNotOutputReference extends cdktn.ComplexObject {
     this._costCategory.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get costCategoryInput() {
+  public get costCategoryInput(): DataAwsCeTagsFilterNotCostCategory | undefined {
     return this._costCategory.internalValue;
   }
 
   // dimension - computed: false, optional: true, required: false
-  private _dimension = new DataAwsCeTagsFilterNotDimensionOutputReference(this, "dimension");
+  private _dimension = new DataAwsCeTagsFilterTagsOutputReference(this, "dimension");
   public get dimension() {
     return this._dimension;
   }
@@ -1570,12 +386,12 @@ export class DataAwsCeTagsFilterNotOutputReference extends cdktn.ComplexObject {
     this._dimension.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dimensionInput() {
+  public get dimensionInput(): DataAwsCeTagsFilterNotDimension | undefined {
     return this._dimension.internalValue;
   }
 
   // tags - computed: false, optional: true, required: false
-  private _tags = new DataAwsCeTagsFilterNotTagsOutputReference(this, "tags");
+  private _tags = new DataAwsCeTagsFilterTagsOutputReference(this, "tags");
   public get tags() {
     return this._tags;
   }
@@ -1586,477 +402,93 @@ export class DataAwsCeTagsFilterNotOutputReference extends cdktn.ComplexObject {
     this._tags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
+  public get tagsInput(): DataAwsCeTagsFilterNotTags | undefined {
     return this._tags.internalValue;
   }
 }
 export interface DataAwsCeTagsFilterOrCostCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
   */
   readonly values?: string[];
 }
 
-export function dataAwsCeTagsFilterOrCostCategoryToTerraform(struct?: DataAwsCeTagsFilterOrCostCategoryOutputReference | DataAwsCeTagsFilterOrCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function dataAwsCeTagsFilterOrCostCategoryToTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterOrCostCategory): any {
+  return dataAwsCeTagsFilterTagsToTerraform(struct);
 }
 
-
-export function dataAwsCeTagsFilterOrCostCategoryToHclTerraform(struct?: DataAwsCeTagsFilterOrCostCategoryOutputReference | DataAwsCeTagsFilterOrCostCategory): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataAwsCeTagsFilterOrCostCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataAwsCeTagsFilterOrCostCategory | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsCeTagsFilterOrCostCategory | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function dataAwsCeTagsFilterOrCostCategoryToHclTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterOrCostCategory): any {
+  return dataAwsCeTagsFilterTagsToHclTerraform(struct);
 }
 export interface DataAwsCeTagsFilterOrDimension {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
   */
   readonly values?: string[];
 }
 
-export function dataAwsCeTagsFilterOrDimensionToTerraform(struct?: DataAwsCeTagsFilterOrDimensionOutputReference | DataAwsCeTagsFilterOrDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function dataAwsCeTagsFilterOrDimensionToTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterOrDimension): any {
+  return dataAwsCeTagsFilterTagsToTerraform(struct);
 }
 
-
-export function dataAwsCeTagsFilterOrDimensionToHclTerraform(struct?: DataAwsCeTagsFilterOrDimensionOutputReference | DataAwsCeTagsFilterOrDimension): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataAwsCeTagsFilterOrDimensionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataAwsCeTagsFilterOrDimension | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsCeTagsFilterOrDimension | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function dataAwsCeTagsFilterOrDimensionToHclTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterOrDimension): any {
+  return dataAwsCeTagsFilterTagsToHclTerraform(struct);
 }
 export interface DataAwsCeTagsFilterOrTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
   */
   readonly values?: string[];
 }
 
-export function dataAwsCeTagsFilterOrTagsToTerraform(struct?: DataAwsCeTagsFilterOrTagsOutputReference | DataAwsCeTagsFilterOrTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    match_options: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.matchOptions),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function dataAwsCeTagsFilterOrTagsToTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterOrTags): any {
+  return dataAwsCeTagsFilterTagsToTerraform(struct);
 }
 
-
-export function dataAwsCeTagsFilterOrTagsToHclTerraform(struct?: DataAwsCeTagsFilterOrTagsOutputReference | DataAwsCeTagsFilterOrTags): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    match_options: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.matchOptions),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DataAwsCeTagsFilterOrTagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): DataAwsCeTagsFilterOrTags | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._matchOptions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.matchOptions = this._matchOptions;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsCeTagsFilterOrTags | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._key = undefined;
-      this._matchOptions = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._key = value.key;
-      this._matchOptions = value.matchOptions;
-      this._values = value.values;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // match_options - computed: false, optional: true, required: false
-  private _matchOptions?: string[]; 
-  public get matchOptions() {
-    return cdktn.Fn.tolist(this.getListAttribute('match_options'));
-  }
-  public set matchOptions(value: string[]) {
-    this._matchOptions = value;
-  }
-  public resetMatchOptions() {
-    this._matchOptions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get matchOptionsInput() {
-    return this._matchOptions;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function dataAwsCeTagsFilterOrTagsToHclTerraform(struct?: DataAwsCeTagsFilterTagsOutputReference | DataAwsCeTagsFilterOrTags): any {
+  return dataAwsCeTagsFilterTagsToHclTerraform(struct);
 }
 export interface DataAwsCeTagsFilterOr {
   /**
   * cost_category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#cost_category DataAwsCeTags#cost_category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#cost_category DataAwsCeTags#cost_category}
   */
   readonly costCategory?: DataAwsCeTagsFilterOrCostCategory;
   /**
   * dimension block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#dimension DataAwsCeTags#dimension}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#dimension DataAwsCeTags#dimension}
   */
   readonly dimension?: DataAwsCeTagsFilterOrDimension;
   /**
   * tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#tags DataAwsCeTags#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#tags DataAwsCeTags#tags}
   */
   readonly tags?: DataAwsCeTagsFilterOrTags;
 }
@@ -2067,9 +499,9 @@ export function dataAwsCeTagsFilterOrToTerraform(struct?: DataAwsCeTagsFilterOr 
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    cost_category: dataAwsCeTagsFilterOrCostCategoryToTerraform(struct!.costCategory),
-    dimension: dataAwsCeTagsFilterOrDimensionToTerraform(struct!.dimension),
-    tags: dataAwsCeTagsFilterOrTagsToTerraform(struct!.tags),
+    cost_category: dataAwsCeTagsFilterTagsToTerraform(struct!.costCategory),
+    dimension: dataAwsCeTagsFilterTagsToTerraform(struct!.dimension),
+    tags: dataAwsCeTagsFilterTagsToTerraform(struct!.tags),
   }
 }
 
@@ -2081,22 +513,22 @@ export function dataAwsCeTagsFilterOrToHclTerraform(struct?: DataAwsCeTagsFilter
   }
   const attrs = {
     cost_category: {
-      value: dataAwsCeTagsFilterOrCostCategoryToHclTerraform(struct!.costCategory),
+      value: dataAwsCeTagsFilterTagsToHclTerraform(struct!.costCategory),
       isBlock: true,
       type: "list",
-      storageClassType: "DataAwsCeTagsFilterOrCostCategoryList",
+      storageClassType: "DataAwsCeTagsFilterTagsList",
     },
     dimension: {
-      value: dataAwsCeTagsFilterOrDimensionToHclTerraform(struct!.dimension),
+      value: dataAwsCeTagsFilterTagsToHclTerraform(struct!.dimension),
       isBlock: true,
       type: "list",
-      storageClassType: "DataAwsCeTagsFilterOrDimensionList",
+      storageClassType: "DataAwsCeTagsFilterTagsList",
     },
     tags: {
-      value: dataAwsCeTagsFilterOrTagsToHclTerraform(struct!.tags),
+      value: dataAwsCeTagsFilterTagsToHclTerraform(struct!.tags),
       isBlock: true,
       type: "list",
-      storageClassType: "DataAwsCeTagsFilterOrTagsList",
+      storageClassType: "DataAwsCeTagsFilterTagsList",
     },
   };
 
@@ -2161,7 +593,7 @@ export class DataAwsCeTagsFilterOrOutputReference extends cdktn.ComplexObject {
   }
 
   // cost_category - computed: false, optional: true, required: false
-  private _costCategory = new DataAwsCeTagsFilterOrCostCategoryOutputReference(this, "cost_category");
+  private _costCategory = new DataAwsCeTagsFilterTagsOutputReference(this, "cost_category");
   public get costCategory() {
     return this._costCategory;
   }
@@ -2172,12 +604,12 @@ export class DataAwsCeTagsFilterOrOutputReference extends cdktn.ComplexObject {
     this._costCategory.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get costCategoryInput() {
+  public get costCategoryInput(): DataAwsCeTagsFilterOrCostCategory | undefined {
     return this._costCategory.internalValue;
   }
 
   // dimension - computed: false, optional: true, required: false
-  private _dimension = new DataAwsCeTagsFilterOrDimensionOutputReference(this, "dimension");
+  private _dimension = new DataAwsCeTagsFilterTagsOutputReference(this, "dimension");
   public get dimension() {
     return this._dimension;
   }
@@ -2188,12 +620,12 @@ export class DataAwsCeTagsFilterOrOutputReference extends cdktn.ComplexObject {
     this._dimension.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dimensionInput() {
+  public get dimensionInput(): DataAwsCeTagsFilterOrDimension | undefined {
     return this._dimension.internalValue;
   }
 
   // tags - computed: false, optional: true, required: false
-  private _tags = new DataAwsCeTagsFilterOrTagsOutputReference(this, "tags");
+  private _tags = new DataAwsCeTagsFilterTagsOutputReference(this, "tags");
   public get tags() {
     return this._tags;
   }
@@ -2204,7 +636,7 @@ export class DataAwsCeTagsFilterOrOutputReference extends cdktn.ComplexObject {
     this._tags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tagsInput() {
+  public get tagsInput(): DataAwsCeTagsFilterOrTags | undefined {
     return this._tags.internalValue;
   }
 }
@@ -2230,15 +662,15 @@ export class DataAwsCeTagsFilterOrList extends cdktn.ComplexList {
 }
 export interface DataAwsCeTagsFilterTags {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#match_options DataAwsCeTags#match_options}
   */
   readonly matchOptions?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#values DataAwsCeTags#values}
   */
   readonly values?: string[];
 }
@@ -2382,37 +814,37 @@ export interface DataAwsCeTagsFilter {
   /**
   * and block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#and DataAwsCeTags#and}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#and DataAwsCeTags#and}
   */
   readonly and?: DataAwsCeTagsFilterAnd[] | cdktn.IResolvable;
   /**
   * cost_category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#cost_category DataAwsCeTags#cost_category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#cost_category DataAwsCeTags#cost_category}
   */
   readonly costCategory?: DataAwsCeTagsFilterCostCategory;
   /**
   * dimension block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#dimension DataAwsCeTags#dimension}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#dimension DataAwsCeTags#dimension}
   */
   readonly dimension?: DataAwsCeTagsFilterDimension;
   /**
   * not block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#not DataAwsCeTags#not}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#not DataAwsCeTags#not}
   */
   readonly not?: DataAwsCeTagsFilterNot;
   /**
   * or block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#or DataAwsCeTags#or}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#or DataAwsCeTags#or}
   */
   readonly or?: DataAwsCeTagsFilterOr[] | cdktn.IResolvable;
   /**
   * tags block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#tags DataAwsCeTags#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#tags DataAwsCeTags#tags}
   */
   readonly tags?: DataAwsCeTagsFilterTags;
 }
@@ -2423,9 +855,9 @@ export function dataAwsCeTagsFilterToTerraform(struct?: DataAwsCeTagsFilterOutpu
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    and: cdktn.listMapper(dataAwsCeTagsFilterAndToTerraform, true)(struct!.and),
-    cost_category: dataAwsCeTagsFilterCostCategoryToTerraform(struct!.costCategory),
-    dimension: dataAwsCeTagsFilterDimensionToTerraform(struct!.dimension),
+    and: cdktn.listMapper(dataAwsCeTagsFilterOrToTerraform, true)(struct!.and),
+    cost_category: dataAwsCeTagsFilterTagsToTerraform(struct!.costCategory),
+    dimension: dataAwsCeTagsFilterTagsToTerraform(struct!.dimension),
     not: dataAwsCeTagsFilterNotToTerraform(struct!.not),
     or: cdktn.listMapper(dataAwsCeTagsFilterOrToTerraform, true)(struct!.or),
     tags: dataAwsCeTagsFilterTagsToTerraform(struct!.tags),
@@ -2440,22 +872,22 @@ export function dataAwsCeTagsFilterToHclTerraform(struct?: DataAwsCeTagsFilterOu
   }
   const attrs = {
     and: {
-      value: cdktn.listMapperHcl(dataAwsCeTagsFilterAndToHclTerraform, true)(struct!.and),
+      value: cdktn.listMapperHcl(dataAwsCeTagsFilterOrToHclTerraform, true)(struct!.and),
       isBlock: true,
       type: "set",
-      storageClassType: "DataAwsCeTagsFilterAndList",
+      storageClassType: "DataAwsCeTagsFilterOrList",
     },
     cost_category: {
-      value: dataAwsCeTagsFilterCostCategoryToHclTerraform(struct!.costCategory),
+      value: dataAwsCeTagsFilterTagsToHclTerraform(struct!.costCategory),
       isBlock: true,
       type: "list",
-      storageClassType: "DataAwsCeTagsFilterCostCategoryList",
+      storageClassType: "DataAwsCeTagsFilterTagsList",
     },
     dimension: {
-      value: dataAwsCeTagsFilterDimensionToHclTerraform(struct!.dimension),
+      value: dataAwsCeTagsFilterTagsToHclTerraform(struct!.dimension),
       isBlock: true,
       type: "list",
-      storageClassType: "DataAwsCeTagsFilterDimensionList",
+      storageClassType: "DataAwsCeTagsFilterTagsList",
     },
     not: {
       value: dataAwsCeTagsFilterNotToHclTerraform(struct!.not),
@@ -2544,7 +976,7 @@ export class DataAwsCeTagsFilterOutputReference extends cdktn.ComplexObject {
   }
 
   // and - computed: false, optional: true, required: false
-  private _and = new DataAwsCeTagsFilterAndList(this, "and", true);
+  private _and = new DataAwsCeTagsFilterOrList(this, "and", true);
   public get and() {
     return this._and;
   }
@@ -2555,12 +987,12 @@ export class DataAwsCeTagsFilterOutputReference extends cdktn.ComplexObject {
     this._and.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get andInput() {
+  public get andInput(): DataAwsCeTagsFilterAnd[] | cdktn.IResolvable | undefined {
     return this._and.internalValue;
   }
 
   // cost_category - computed: false, optional: true, required: false
-  private _costCategory = new DataAwsCeTagsFilterCostCategoryOutputReference(this, "cost_category");
+  private _costCategory = new DataAwsCeTagsFilterTagsOutputReference(this, "cost_category");
   public get costCategory() {
     return this._costCategory;
   }
@@ -2571,12 +1003,12 @@ export class DataAwsCeTagsFilterOutputReference extends cdktn.ComplexObject {
     this._costCategory.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get costCategoryInput() {
+  public get costCategoryInput(): DataAwsCeTagsFilterCostCategory | undefined {
     return this._costCategory.internalValue;
   }
 
   // dimension - computed: false, optional: true, required: false
-  private _dimension = new DataAwsCeTagsFilterDimensionOutputReference(this, "dimension");
+  private _dimension = new DataAwsCeTagsFilterTagsOutputReference(this, "dimension");
   public get dimension() {
     return this._dimension;
   }
@@ -2587,7 +1019,7 @@ export class DataAwsCeTagsFilterOutputReference extends cdktn.ComplexObject {
     this._dimension.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dimensionInput() {
+  public get dimensionInput(): DataAwsCeTagsFilterDimension | undefined {
     return this._dimension.internalValue;
   }
 
@@ -2641,11 +1073,11 @@ export class DataAwsCeTagsFilterOutputReference extends cdktn.ComplexObject {
 }
 export interface DataAwsCeTagsSortBy {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#key DataAwsCeTags#key}
   */
   readonly key?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#sort_order DataAwsCeTags#sort_order}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#sort_order DataAwsCeTags#sort_order}
   */
   readonly sortOrder?: string;
 }
@@ -2790,11 +1222,11 @@ export class DataAwsCeTagsSortByList extends cdktn.ComplexList {
 }
 export interface DataAwsCeTagsTimePeriod {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#end DataAwsCeTags#end}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#end DataAwsCeTags#end}
   */
   readonly end: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#start DataAwsCeTags#start}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#start DataAwsCeTags#start}
   */
   readonly start: string;
 }
@@ -2901,7 +1333,7 @@ export class DataAwsCeTagsTimePeriodOutputReference extends cdktn.ComplexObject 
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags aws_ce_tags}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags aws_ce_tags}
 */
 export class DataAwsCeTags extends cdktn.TerraformDataSource {
 
@@ -2917,7 +1349,7 @@ export class DataAwsCeTags extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataAwsCeTags resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataAwsCeTags to import
-  * @param importFromId The id of the existing DataAwsCeTags that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataAwsCeTags that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataAwsCeTags to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -2929,7 +1361,7 @@ export class DataAwsCeTags extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/ce_tags aws_ce_tags} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/ce_tags aws_ce_tags} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -2940,7 +1372,7 @@ export class DataAwsCeTags extends cdktn.TerraformDataSource {
       terraformResourceType: 'aws_ce_tags',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

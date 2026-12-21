@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,23 +13,23 @@ import * as cdktn from 'cdktn';
 
 export interface CustomerprofilesDomainConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#dead_letter_queue_url CustomerprofilesDomain#dead_letter_queue_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#dead_letter_queue_url CustomerprofilesDomain#dead_letter_queue_url}
   */
   readonly deadLetterQueueUrl?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#default_encryption_key CustomerprofilesDomain#default_encryption_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#default_encryption_key CustomerprofilesDomain#default_encryption_key}
   */
   readonly defaultEncryptionKey?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#default_expiration_days CustomerprofilesDomain#default_expiration_days}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#default_expiration_days CustomerprofilesDomain#default_expiration_days}
   */
   readonly defaultExpirationDays: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#domain_name CustomerprofilesDomain#domain_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#domain_name CustomerprofilesDomain#domain_name}
   */
   readonly domainName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#id CustomerprofilesDomain#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#id CustomerprofilesDomain#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -38,147 +38,51 @@ export interface CustomerprofilesDomainConfig extends cdktn.TerraformMetaArgumen
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#region CustomerprofilesDomain#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#region CustomerprofilesDomain#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#tags CustomerprofilesDomain#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#tags CustomerprofilesDomain#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#tags_all CustomerprofilesDomain#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#tags_all CustomerprofilesDomain#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
   * matching block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#matching CustomerprofilesDomain#matching}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#matching CustomerprofilesDomain#matching}
   */
   readonly matching?: CustomerprofilesDomainMatching;
   /**
   * rule_based_matching block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#rule_based_matching CustomerprofilesDomain#rule_based_matching}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#rule_based_matching CustomerprofilesDomain#rule_based_matching}
   */
   readonly ruleBasedMatching?: CustomerprofilesDomainRuleBasedMatching;
 }
 export interface CustomerprofilesDomainMatchingAutoMergingConflictResolution {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#conflict_resolving_model CustomerprofilesDomain#conflict_resolving_model}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#conflict_resolving_model CustomerprofilesDomain#conflict_resolving_model}
   */
   readonly conflictResolvingModel: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#source_name CustomerprofilesDomain#source_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#source_name CustomerprofilesDomain#source_name}
   */
   readonly sourceName?: string;
 }
 
-export function customerprofilesDomainMatchingAutoMergingConflictResolutionToTerraform(struct?: CustomerprofilesDomainMatchingAutoMergingConflictResolutionOutputReference | CustomerprofilesDomainMatchingAutoMergingConflictResolution): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    conflict_resolving_model: cdktn.stringToTerraform(struct!.conflictResolvingModel),
-    source_name: cdktn.stringToTerraform(struct!.sourceName),
-  }
+export function customerprofilesDomainMatchingAutoMergingConflictResolutionToTerraform(struct?: CustomerprofilesDomainRuleBasedMatchingConflictResolutionOutputReference | CustomerprofilesDomainMatchingAutoMergingConflictResolution): any {
+  return customerprofilesDomainRuleBasedMatchingConflictResolutionToTerraform(struct);
 }
 
-
-export function customerprofilesDomainMatchingAutoMergingConflictResolutionToHclTerraform(struct?: CustomerprofilesDomainMatchingAutoMergingConflictResolutionOutputReference | CustomerprofilesDomainMatchingAutoMergingConflictResolution): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    conflict_resolving_model: {
-      value: cdktn.stringToHclTerraform(struct!.conflictResolvingModel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    source_name: {
-      value: cdktn.stringToHclTerraform(struct!.sourceName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CustomerprofilesDomainMatchingAutoMergingConflictResolutionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CustomerprofilesDomainMatchingAutoMergingConflictResolution | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._conflictResolvingModel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.conflictResolvingModel = this._conflictResolvingModel;
-    }
-    if (this._sourceName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sourceName = this._sourceName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CustomerprofilesDomainMatchingAutoMergingConflictResolution | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._conflictResolvingModel = undefined;
-      this._sourceName = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._conflictResolvingModel = value.conflictResolvingModel;
-      this._sourceName = value.sourceName;
-    }
-  }
-
-  // conflict_resolving_model - computed: false, optional: false, required: true
-  private _conflictResolvingModel?: string; 
-  public get conflictResolvingModel() {
-    return this.getStringAttribute('conflict_resolving_model');
-  }
-  public set conflictResolvingModel(value: string) {
-    this._conflictResolvingModel = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get conflictResolvingModelInput() {
-    return this._conflictResolvingModel;
-  }
-
-  // source_name - computed: false, optional: true, required: false
-  private _sourceName?: string; 
-  public get sourceName() {
-    return this.getStringAttribute('source_name');
-  }
-  public set sourceName(value: string) {
-    this._sourceName = value;
-  }
-  public resetSourceName() {
-    this._sourceName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceNameInput() {
-    return this._sourceName;
-  }
+export function customerprofilesDomainMatchingAutoMergingConflictResolutionToHclTerraform(struct?: CustomerprofilesDomainRuleBasedMatchingConflictResolutionOutputReference | CustomerprofilesDomainMatchingAutoMergingConflictResolution): any {
+  return customerprofilesDomainRuleBasedMatchingConflictResolutionToHclTerraform(struct);
 }
 export interface CustomerprofilesDomainMatchingAutoMergingConsolidation {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#matching_attributes_list CustomerprofilesDomain#matching_attributes_list}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#matching_attributes_list CustomerprofilesDomain#matching_attributes_list}
   */
   readonly matchingAttributesList: string[][] | cdktn.IResolvable;
 }
@@ -259,23 +163,23 @@ export class CustomerprofilesDomainMatchingAutoMergingConsolidationOutputReferen
 }
 export interface CustomerprofilesDomainMatchingAutoMerging {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#enabled CustomerprofilesDomain#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#enabled CustomerprofilesDomain#enabled}
   */
   readonly enabled: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#min_allowed_confidence_score_for_merging CustomerprofilesDomain#min_allowed_confidence_score_for_merging}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#min_allowed_confidence_score_for_merging CustomerprofilesDomain#min_allowed_confidence_score_for_merging}
   */
   readonly minAllowedConfidenceScoreForMerging?: number;
   /**
   * conflict_resolution block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#conflict_resolution CustomerprofilesDomain#conflict_resolution}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#conflict_resolution CustomerprofilesDomain#conflict_resolution}
   */
   readonly conflictResolution?: CustomerprofilesDomainMatchingAutoMergingConflictResolution;
   /**
   * consolidation block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#consolidation CustomerprofilesDomain#consolidation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#consolidation CustomerprofilesDomain#consolidation}
   */
   readonly consolidation?: CustomerprofilesDomainMatchingAutoMergingConsolidation;
 }
@@ -288,7 +192,7 @@ export function customerprofilesDomainMatchingAutoMergingToTerraform(struct?: Cu
   return {
     enabled: cdktn.booleanToTerraform(struct!.enabled),
     min_allowed_confidence_score_for_merging: cdktn.numberToTerraform(struct!.minAllowedConfidenceScoreForMerging),
-    conflict_resolution: customerprofilesDomainMatchingAutoMergingConflictResolutionToTerraform(struct!.conflictResolution),
+    conflict_resolution: customerprofilesDomainRuleBasedMatchingConflictResolutionToTerraform(struct!.conflictResolution),
     consolidation: customerprofilesDomainMatchingAutoMergingConsolidationToTerraform(struct!.consolidation),
   }
 }
@@ -313,10 +217,10 @@ export function customerprofilesDomainMatchingAutoMergingToHclTerraform(struct?:
       storageClassType: "number",
     },
     conflict_resolution: {
-      value: customerprofilesDomainMatchingAutoMergingConflictResolutionToHclTerraform(struct!.conflictResolution),
+      value: customerprofilesDomainRuleBasedMatchingConflictResolutionToHclTerraform(struct!.conflictResolution),
       isBlock: true,
       type: "list",
-      storageClassType: "CustomerprofilesDomainMatchingAutoMergingConflictResolutionList",
+      storageClassType: "CustomerprofilesDomainRuleBasedMatchingConflictResolutionList",
     },
     consolidation: {
       value: customerprofilesDomainMatchingAutoMergingConsolidationToHclTerraform(struct!.consolidation),
@@ -410,7 +314,7 @@ export class CustomerprofilesDomainMatchingAutoMergingOutputReference extends cd
   }
 
   // conflict_resolution - computed: false, optional: true, required: false
-  private _conflictResolution = new CustomerprofilesDomainMatchingAutoMergingConflictResolutionOutputReference(this, "conflict_resolution");
+  private _conflictResolution = new CustomerprofilesDomainRuleBasedMatchingConflictResolutionOutputReference(this, "conflict_resolution");
   public get conflictResolution() {
     return this._conflictResolution;
   }
@@ -421,7 +325,7 @@ export class CustomerprofilesDomainMatchingAutoMergingOutputReference extends cd
     this._conflictResolution.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get conflictResolutionInput() {
+  public get conflictResolutionInput(): CustomerprofilesDomainMatchingAutoMergingConflictResolution | undefined {
     return this._conflictResolution.internalValue;
   }
 
@@ -443,11 +347,11 @@ export class CustomerprofilesDomainMatchingAutoMergingOutputReference extends cd
 }
 export interface CustomerprofilesDomainMatchingExportingConfigS3Exporting {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#s3_bucket_name CustomerprofilesDomain#s3_bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#s3_bucket_name CustomerprofilesDomain#s3_bucket_name}
   */
   readonly s3BucketName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#s3_key_name CustomerprofilesDomain#s3_key_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#s3_key_name CustomerprofilesDomain#s3_key_name}
   */
   readonly s3KeyName?: string;
 }
@@ -559,7 +463,7 @@ export interface CustomerprofilesDomainMatchingExportingConfig {
   /**
   * s3_exporting block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#s3_exporting CustomerprofilesDomain#s3_exporting}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#s3_exporting CustomerprofilesDomain#s3_exporting}
   */
   readonly s3Exporting?: CustomerprofilesDomainMatchingExportingConfigS3Exporting;
 }
@@ -643,11 +547,11 @@ export class CustomerprofilesDomainMatchingExportingConfigOutputReference extend
 }
 export interface CustomerprofilesDomainMatchingJobSchedule {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#day_of_the_week CustomerprofilesDomain#day_of_the_week}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#day_of_the_week CustomerprofilesDomain#day_of_the_week}
   */
   readonly dayOfTheWeek: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#time CustomerprofilesDomain#time}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#time CustomerprofilesDomain#time}
   */
   readonly time: string;
 }
@@ -754,25 +658,25 @@ export class CustomerprofilesDomainMatchingJobScheduleOutputReference extends cd
 }
 export interface CustomerprofilesDomainMatching {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#enabled CustomerprofilesDomain#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#enabled CustomerprofilesDomain#enabled}
   */
   readonly enabled: boolean | cdktn.IResolvable;
   /**
   * auto_merging block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#auto_merging CustomerprofilesDomain#auto_merging}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#auto_merging CustomerprofilesDomain#auto_merging}
   */
   readonly autoMerging?: CustomerprofilesDomainMatchingAutoMerging;
   /**
   * exporting_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#exporting_config CustomerprofilesDomain#exporting_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#exporting_config CustomerprofilesDomain#exporting_config}
   */
   readonly exportingConfig?: CustomerprofilesDomainMatchingExportingConfig;
   /**
   * job_schedule block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#job_schedule CustomerprofilesDomain#job_schedule}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#job_schedule CustomerprofilesDomain#job_schedule}
   */
   readonly jobSchedule?: CustomerprofilesDomainMatchingJobSchedule;
 }
@@ -940,19 +844,19 @@ export class CustomerprofilesDomainMatchingOutputReference extends cdktn.Complex
 }
 export interface CustomerprofilesDomainRuleBasedMatchingAttributeTypesSelector {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#address CustomerprofilesDomain#address}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#address CustomerprofilesDomain#address}
   */
   readonly address?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#attribute_matching_model CustomerprofilesDomain#attribute_matching_model}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#attribute_matching_model CustomerprofilesDomain#attribute_matching_model}
   */
   readonly attributeMatchingModel: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#email_address CustomerprofilesDomain#email_address}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#email_address CustomerprofilesDomain#email_address}
   */
   readonly emailAddress?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#phone_number CustomerprofilesDomain#phone_number}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#phone_number CustomerprofilesDomain#phone_number}
   */
   readonly phoneNumber?: string[];
 }
@@ -1120,11 +1024,11 @@ export class CustomerprofilesDomainRuleBasedMatchingAttributeTypesSelectorOutput
 }
 export interface CustomerprofilesDomainRuleBasedMatchingConflictResolution {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#conflict_resolving_model CustomerprofilesDomain#conflict_resolving_model}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#conflict_resolving_model CustomerprofilesDomain#conflict_resolving_model}
   */
   readonly conflictResolvingModel: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#source_name CustomerprofilesDomain#source_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#source_name CustomerprofilesDomain#source_name}
   */
   readonly sourceName?: string;
 }
@@ -1234,207 +1138,41 @@ export class CustomerprofilesDomainRuleBasedMatchingConflictResolutionOutputRefe
 }
 export interface CustomerprofilesDomainRuleBasedMatchingExportingConfigS3Exporting {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#s3_bucket_name CustomerprofilesDomain#s3_bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#s3_bucket_name CustomerprofilesDomain#s3_bucket_name}
   */
   readonly s3BucketName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#s3_key_name CustomerprofilesDomain#s3_key_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#s3_key_name CustomerprofilesDomain#s3_key_name}
   */
   readonly s3KeyName?: string;
 }
 
-export function customerprofilesDomainRuleBasedMatchingExportingConfigS3ExportingToTerraform(struct?: CustomerprofilesDomainRuleBasedMatchingExportingConfigS3ExportingOutputReference | CustomerprofilesDomainRuleBasedMatchingExportingConfigS3Exporting): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    s3_bucket_name: cdktn.stringToTerraform(struct!.s3BucketName),
-    s3_key_name: cdktn.stringToTerraform(struct!.s3KeyName),
-  }
+export function customerprofilesDomainRuleBasedMatchingExportingConfigS3ExportingToTerraform(struct?: CustomerprofilesDomainMatchingExportingConfigS3ExportingOutputReference | CustomerprofilesDomainRuleBasedMatchingExportingConfigS3Exporting): any {
+  return customerprofilesDomainMatchingExportingConfigS3ExportingToTerraform(struct);
 }
 
-
-export function customerprofilesDomainRuleBasedMatchingExportingConfigS3ExportingToHclTerraform(struct?: CustomerprofilesDomainRuleBasedMatchingExportingConfigS3ExportingOutputReference | CustomerprofilesDomainRuleBasedMatchingExportingConfigS3Exporting): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    s3_bucket_name: {
-      value: cdktn.stringToHclTerraform(struct!.s3BucketName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    s3_key_name: {
-      value: cdktn.stringToHclTerraform(struct!.s3KeyName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CustomerprofilesDomainRuleBasedMatchingExportingConfigS3ExportingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CustomerprofilesDomainRuleBasedMatchingExportingConfigS3Exporting | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._s3BucketName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3BucketName = this._s3BucketName;
-    }
-    if (this._s3KeyName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3KeyName = this._s3KeyName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CustomerprofilesDomainRuleBasedMatchingExportingConfigS3Exporting | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._s3BucketName = undefined;
-      this._s3KeyName = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._s3BucketName = value.s3BucketName;
-      this._s3KeyName = value.s3KeyName;
-    }
-  }
-
-  // s3_bucket_name - computed: false, optional: false, required: true
-  private _s3BucketName?: string; 
-  public get s3BucketName() {
-    return this.getStringAttribute('s3_bucket_name');
-  }
-  public set s3BucketName(value: string) {
-    this._s3BucketName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3BucketNameInput() {
-    return this._s3BucketName;
-  }
-
-  // s3_key_name - computed: false, optional: true, required: false
-  private _s3KeyName?: string; 
-  public get s3KeyName() {
-    return this.getStringAttribute('s3_key_name');
-  }
-  public set s3KeyName(value: string) {
-    this._s3KeyName = value;
-  }
-  public resetS3KeyName() {
-    this._s3KeyName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3KeyNameInput() {
-    return this._s3KeyName;
-  }
+export function customerprofilesDomainRuleBasedMatchingExportingConfigS3ExportingToHclTerraform(struct?: CustomerprofilesDomainMatchingExportingConfigS3ExportingOutputReference | CustomerprofilesDomainRuleBasedMatchingExportingConfigS3Exporting): any {
+  return customerprofilesDomainMatchingExportingConfigS3ExportingToHclTerraform(struct);
 }
 export interface CustomerprofilesDomainRuleBasedMatchingExportingConfig {
   /**
   * s3_exporting block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#s3_exporting CustomerprofilesDomain#s3_exporting}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#s3_exporting CustomerprofilesDomain#s3_exporting}
   */
   readonly s3Exporting?: CustomerprofilesDomainRuleBasedMatchingExportingConfigS3Exporting;
 }
 
-export function customerprofilesDomainRuleBasedMatchingExportingConfigToTerraform(struct?: CustomerprofilesDomainRuleBasedMatchingExportingConfigOutputReference | CustomerprofilesDomainRuleBasedMatchingExportingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    s3_exporting: customerprofilesDomainRuleBasedMatchingExportingConfigS3ExportingToTerraform(struct!.s3Exporting),
-  }
+export function customerprofilesDomainRuleBasedMatchingExportingConfigToTerraform(struct?: CustomerprofilesDomainMatchingExportingConfigOutputReference | CustomerprofilesDomainRuleBasedMatchingExportingConfig): any {
+  return customerprofilesDomainMatchingExportingConfigToTerraform(struct);
 }
 
-
-export function customerprofilesDomainRuleBasedMatchingExportingConfigToHclTerraform(struct?: CustomerprofilesDomainRuleBasedMatchingExportingConfigOutputReference | CustomerprofilesDomainRuleBasedMatchingExportingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    s3_exporting: {
-      value: customerprofilesDomainRuleBasedMatchingExportingConfigS3ExportingToHclTerraform(struct!.s3Exporting),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CustomerprofilesDomainRuleBasedMatchingExportingConfigS3ExportingList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CustomerprofilesDomainRuleBasedMatchingExportingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CustomerprofilesDomainRuleBasedMatchingExportingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._s3Exporting?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3Exporting = this._s3Exporting?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CustomerprofilesDomainRuleBasedMatchingExportingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._s3Exporting.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._s3Exporting.internalValue = value.s3Exporting;
-    }
-  }
-
-  // s3_exporting - computed: false, optional: true, required: false
-  private _s3Exporting = new CustomerprofilesDomainRuleBasedMatchingExportingConfigS3ExportingOutputReference(this, "s3_exporting");
-  public get s3Exporting() {
-    return this._s3Exporting;
-  }
-  public putS3Exporting(value: CustomerprofilesDomainRuleBasedMatchingExportingConfigS3Exporting) {
-    this._s3Exporting.internalValue = value;
-  }
-  public resetS3Exporting() {
-    this._s3Exporting.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3ExportingInput() {
-    return this._s3Exporting.internalValue;
-  }
+export function customerprofilesDomainRuleBasedMatchingExportingConfigToHclTerraform(struct?: CustomerprofilesDomainMatchingExportingConfigOutputReference | CustomerprofilesDomainRuleBasedMatchingExportingConfig): any {
+  return customerprofilesDomainMatchingExportingConfigToHclTerraform(struct);
 }
 export interface CustomerprofilesDomainRuleBasedMatchingMatchingRules {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#rule CustomerprofilesDomain#rule}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#rule CustomerprofilesDomain#rule}
   */
   readonly rule: string[];
 }
@@ -1547,43 +1285,43 @@ export class CustomerprofilesDomainRuleBasedMatchingMatchingRulesList extends cd
 }
 export interface CustomerprofilesDomainRuleBasedMatching {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#enabled CustomerprofilesDomain#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#enabled CustomerprofilesDomain#enabled}
   */
   readonly enabled: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#max_allowed_rule_level_for_matching CustomerprofilesDomain#max_allowed_rule_level_for_matching}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#max_allowed_rule_level_for_matching CustomerprofilesDomain#max_allowed_rule_level_for_matching}
   */
   readonly maxAllowedRuleLevelForMatching?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#max_allowed_rule_level_for_merging CustomerprofilesDomain#max_allowed_rule_level_for_merging}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#max_allowed_rule_level_for_merging CustomerprofilesDomain#max_allowed_rule_level_for_merging}
   */
   readonly maxAllowedRuleLevelForMerging?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#status CustomerprofilesDomain#status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#status CustomerprofilesDomain#status}
   */
   readonly status?: string;
   /**
   * attribute_types_selector block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#attribute_types_selector CustomerprofilesDomain#attribute_types_selector}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#attribute_types_selector CustomerprofilesDomain#attribute_types_selector}
   */
   readonly attributeTypesSelector?: CustomerprofilesDomainRuleBasedMatchingAttributeTypesSelector;
   /**
   * conflict_resolution block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#conflict_resolution CustomerprofilesDomain#conflict_resolution}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#conflict_resolution CustomerprofilesDomain#conflict_resolution}
   */
   readonly conflictResolution?: CustomerprofilesDomainRuleBasedMatchingConflictResolution;
   /**
   * exporting_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#exporting_config CustomerprofilesDomain#exporting_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#exporting_config CustomerprofilesDomain#exporting_config}
   */
   readonly exportingConfig?: CustomerprofilesDomainRuleBasedMatchingExportingConfig;
   /**
   * matching_rules block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#matching_rules CustomerprofilesDomain#matching_rules}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#matching_rules CustomerprofilesDomain#matching_rules}
   */
   readonly matchingRules?: CustomerprofilesDomainRuleBasedMatchingMatchingRules[] | cdktn.IResolvable;
 }
@@ -1600,7 +1338,7 @@ export function customerprofilesDomainRuleBasedMatchingToTerraform(struct?: Cust
     status: cdktn.stringToTerraform(struct!.status),
     attribute_types_selector: customerprofilesDomainRuleBasedMatchingAttributeTypesSelectorToTerraform(struct!.attributeTypesSelector),
     conflict_resolution: customerprofilesDomainRuleBasedMatchingConflictResolutionToTerraform(struct!.conflictResolution),
-    exporting_config: customerprofilesDomainRuleBasedMatchingExportingConfigToTerraform(struct!.exportingConfig),
+    exporting_config: customerprofilesDomainMatchingExportingConfigToTerraform(struct!.exportingConfig),
     matching_rules: cdktn.listMapper(customerprofilesDomainRuleBasedMatchingMatchingRulesToTerraform, true)(struct!.matchingRules),
   }
 }
@@ -1649,10 +1387,10 @@ export function customerprofilesDomainRuleBasedMatchingToHclTerraform(struct?: C
       storageClassType: "CustomerprofilesDomainRuleBasedMatchingConflictResolutionList",
     },
     exporting_config: {
-      value: customerprofilesDomainRuleBasedMatchingExportingConfigToHclTerraform(struct!.exportingConfig),
+      value: customerprofilesDomainMatchingExportingConfigToHclTerraform(struct!.exportingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "CustomerprofilesDomainRuleBasedMatchingExportingConfigList",
+      storageClassType: "CustomerprofilesDomainMatchingExportingConfigList",
     },
     matching_rules: {
       value: cdktn.listMapperHcl(customerprofilesDomainRuleBasedMatchingMatchingRulesToHclTerraform, true)(struct!.matchingRules),
@@ -1834,7 +1572,7 @@ export class CustomerprofilesDomainRuleBasedMatchingOutputReference extends cdkt
   }
 
   // exporting_config - computed: false, optional: true, required: false
-  private _exportingConfig = new CustomerprofilesDomainRuleBasedMatchingExportingConfigOutputReference(this, "exporting_config");
+  private _exportingConfig = new CustomerprofilesDomainMatchingExportingConfigOutputReference(this, "exporting_config");
   public get exportingConfig() {
     return this._exportingConfig;
   }
@@ -1845,7 +1583,7 @@ export class CustomerprofilesDomainRuleBasedMatchingOutputReference extends cdkt
     this._exportingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get exportingConfigInput() {
+  public get exportingConfigInput(): CustomerprofilesDomainRuleBasedMatchingExportingConfig | undefined {
     return this._exportingConfig.internalValue;
   }
 
@@ -1867,7 +1605,7 @@ export class CustomerprofilesDomainRuleBasedMatchingOutputReference extends cdkt
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain aws_customerprofiles_domain}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain aws_customerprofiles_domain}
 */
 export class CustomerprofilesDomain extends cdktn.TerraformResource {
 
@@ -1883,7 +1621,7 @@ export class CustomerprofilesDomain extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a CustomerprofilesDomain resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the CustomerprofilesDomain to import
-  * @param importFromId The id of the existing CustomerprofilesDomain that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing CustomerprofilesDomain that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the CustomerprofilesDomain to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1895,7 +1633,7 @@ export class CustomerprofilesDomain extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/customerprofiles_domain aws_customerprofiles_domain} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/customerprofiles_domain aws_customerprofiles_domain} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1906,7 +1644,7 @@ export class CustomerprofilesDomain extends cdktn.TerraformResource {
       terraformResourceType: 'aws_customerprofiles_domain',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

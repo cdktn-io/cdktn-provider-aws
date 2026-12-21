@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/guardduty_detector
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/guardduty_detector
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,15 +13,15 @@ import * as cdktn from 'cdktn';
 
 export interface GuarddutyDetectorConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/guardduty_detector#enable GuarddutyDetector#enable}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/guardduty_detector#enable GuarddutyDetector#enable}
   */
   readonly enable?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/guardduty_detector#finding_publishing_frequency GuarddutyDetector#finding_publishing_frequency}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/guardduty_detector#finding_publishing_frequency GuarddutyDetector#finding_publishing_frequency}
   */
   readonly findingPublishingFrequency?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/guardduty_detector#id GuarddutyDetector#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/guardduty_detector#id GuarddutyDetector#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -30,110 +30,43 @@ export interface GuarddutyDetectorConfig extends cdktn.TerraformMetaArguments {
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/guardduty_detector#region GuarddutyDetector#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/guardduty_detector#region GuarddutyDetector#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/guardduty_detector#tags GuarddutyDetector#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/guardduty_detector#tags GuarddutyDetector#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/guardduty_detector#tags_all GuarddutyDetector#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/guardduty_detector#tags_all GuarddutyDetector#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
   * datasources block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/guardduty_detector#datasources GuarddutyDetector#datasources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/guardduty_detector#datasources GuarddutyDetector#datasources}
   */
   readonly datasources?: GuarddutyDetectorDatasources;
 }
 export interface GuarddutyDetectorDatasourcesKubernetesAuditLogs {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/guardduty_detector#enable GuarddutyDetector#enable}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/guardduty_detector#enable GuarddutyDetector#enable}
   */
   readonly enable: boolean | cdktn.IResolvable;
 }
 
-export function guarddutyDetectorDatasourcesKubernetesAuditLogsToTerraform(struct?: GuarddutyDetectorDatasourcesKubernetesAuditLogsOutputReference | GuarddutyDetectorDatasourcesKubernetesAuditLogs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enable: cdktn.booleanToTerraform(struct!.enable),
-  }
+export function guarddutyDetectorDatasourcesKubernetesAuditLogsToTerraform(struct?: GuarddutyDetectorDatasourcesS3LogsOutputReference | GuarddutyDetectorDatasourcesKubernetesAuditLogs): any {
+  return guarddutyDetectorDatasourcesS3LogsToTerraform(struct);
 }
 
-
-export function guarddutyDetectorDatasourcesKubernetesAuditLogsToHclTerraform(struct?: GuarddutyDetectorDatasourcesKubernetesAuditLogsOutputReference | GuarddutyDetectorDatasourcesKubernetesAuditLogs): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enable: {
-      value: cdktn.booleanToHclTerraform(struct!.enable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GuarddutyDetectorDatasourcesKubernetesAuditLogsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GuarddutyDetectorDatasourcesKubernetesAuditLogs | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enable = this._enable;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GuarddutyDetectorDatasourcesKubernetesAuditLogs | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enable = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enable = value.enable;
-    }
-  }
-
-  // enable - computed: false, optional: false, required: true
-  private _enable?: boolean | cdktn.IResolvable; 
-  public get enable() {
-    return this.getBooleanAttribute('enable');
-  }
-  public set enable(value: boolean | cdktn.IResolvable) {
-    this._enable = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enableInput() {
-    return this._enable;
-  }
+export function guarddutyDetectorDatasourcesKubernetesAuditLogsToHclTerraform(struct?: GuarddutyDetectorDatasourcesS3LogsOutputReference | GuarddutyDetectorDatasourcesKubernetesAuditLogs): any {
+  return guarddutyDetectorDatasourcesS3LogsToHclTerraform(struct);
 }
 export interface GuarddutyDetectorDatasourcesKubernetes {
   /**
   * audit_logs block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/guardduty_detector#audit_logs GuarddutyDetector#audit_logs}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/guardduty_detector#audit_logs GuarddutyDetector#audit_logs}
   */
   readonly auditLogs: GuarddutyDetectorDatasourcesKubernetesAuditLogs;
 }
@@ -144,7 +77,7 @@ export function guarddutyDetectorDatasourcesKubernetesToTerraform(struct?: Guard
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    audit_logs: guarddutyDetectorDatasourcesKubernetesAuditLogsToTerraform(struct!.auditLogs),
+    audit_logs: guarddutyDetectorDatasourcesS3LogsToTerraform(struct!.auditLogs),
   }
 }
 
@@ -156,10 +89,10 @@ export function guarddutyDetectorDatasourcesKubernetesToHclTerraform(struct?: Gu
   }
   const attrs = {
     audit_logs: {
-      value: guarddutyDetectorDatasourcesKubernetesAuditLogsToHclTerraform(struct!.auditLogs),
+      value: guarddutyDetectorDatasourcesS3LogsToHclTerraform(struct!.auditLogs),
       isBlock: true,
       type: "list",
-      storageClassType: "GuarddutyDetectorDatasourcesKubernetesAuditLogsList",
+      storageClassType: "GuarddutyDetectorDatasourcesS3LogsList",
     },
   };
 
@@ -200,7 +133,7 @@ export class GuarddutyDetectorDatasourcesKubernetesOutputReference extends cdktn
   }
 
   // audit_logs - computed: false, optional: false, required: true
-  private _auditLogs = new GuarddutyDetectorDatasourcesKubernetesAuditLogsOutputReference(this, "audit_logs");
+  private _auditLogs = new GuarddutyDetectorDatasourcesS3LogsOutputReference(this, "audit_logs");
   public get auditLogs() {
     return this._auditLogs;
   }
@@ -208,96 +141,29 @@ export class GuarddutyDetectorDatasourcesKubernetesOutputReference extends cdktn
     this._auditLogs.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get auditLogsInput() {
+  public get auditLogsInput(): GuarddutyDetectorDatasourcesKubernetesAuditLogs | undefined {
     return this._auditLogs.internalValue;
   }
 }
 export interface GuarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindingsEbsVolumes {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/guardduty_detector#enable GuarddutyDetector#enable}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/guardduty_detector#enable GuarddutyDetector#enable}
   */
   readonly enable: boolean | cdktn.IResolvable;
 }
 
-export function guarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindingsEbsVolumesToTerraform(struct?: GuarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindingsEbsVolumesOutputReference | GuarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindingsEbsVolumes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enable: cdktn.booleanToTerraform(struct!.enable),
-  }
+export function guarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindingsEbsVolumesToTerraform(struct?: GuarddutyDetectorDatasourcesS3LogsOutputReference | GuarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindingsEbsVolumes): any {
+  return guarddutyDetectorDatasourcesS3LogsToTerraform(struct);
 }
 
-
-export function guarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindingsEbsVolumesToHclTerraform(struct?: GuarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindingsEbsVolumesOutputReference | GuarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindingsEbsVolumes): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enable: {
-      value: cdktn.booleanToHclTerraform(struct!.enable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GuarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindingsEbsVolumesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GuarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindingsEbsVolumes | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enable = this._enable;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GuarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindingsEbsVolumes | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enable = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enable = value.enable;
-    }
-  }
-
-  // enable - computed: false, optional: false, required: true
-  private _enable?: boolean | cdktn.IResolvable; 
-  public get enable() {
-    return this.getBooleanAttribute('enable');
-  }
-  public set enable(value: boolean | cdktn.IResolvable) {
-    this._enable = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enableInput() {
-    return this._enable;
-  }
+export function guarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindingsEbsVolumesToHclTerraform(struct?: GuarddutyDetectorDatasourcesS3LogsOutputReference | GuarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindingsEbsVolumes): any {
+  return guarddutyDetectorDatasourcesS3LogsToHclTerraform(struct);
 }
 export interface GuarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindings {
   /**
   * ebs_volumes block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/guardduty_detector#ebs_volumes GuarddutyDetector#ebs_volumes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/guardduty_detector#ebs_volumes GuarddutyDetector#ebs_volumes}
   */
   readonly ebsVolumes: GuarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindingsEbsVolumes;
 }
@@ -308,7 +174,7 @@ export function guarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWith
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    ebs_volumes: guarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindingsEbsVolumesToTerraform(struct!.ebsVolumes),
+    ebs_volumes: guarddutyDetectorDatasourcesS3LogsToTerraform(struct!.ebsVolumes),
   }
 }
 
@@ -320,10 +186,10 @@ export function guarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWith
   }
   const attrs = {
     ebs_volumes: {
-      value: guarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindingsEbsVolumesToHclTerraform(struct!.ebsVolumes),
+      value: guarddutyDetectorDatasourcesS3LogsToHclTerraform(struct!.ebsVolumes),
       isBlock: true,
       type: "list",
-      storageClassType: "GuarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindingsEbsVolumesList",
+      storageClassType: "GuarddutyDetectorDatasourcesS3LogsList",
     },
   };
 
@@ -364,7 +230,7 @@ export class GuarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFin
   }
 
   // ebs_volumes - computed: false, optional: false, required: true
-  private _ebsVolumes = new GuarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindingsEbsVolumesOutputReference(this, "ebs_volumes");
+  private _ebsVolumes = new GuarddutyDetectorDatasourcesS3LogsOutputReference(this, "ebs_volumes");
   public get ebsVolumes() {
     return this._ebsVolumes;
   }
@@ -372,7 +238,7 @@ export class GuarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFin
     this._ebsVolumes.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get ebsVolumesInput() {
+  public get ebsVolumesInput(): GuarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindingsEbsVolumes | undefined {
     return this._ebsVolumes.internalValue;
   }
 }
@@ -380,7 +246,7 @@ export interface GuarddutyDetectorDatasourcesMalwareProtection {
   /**
   * scan_ec2_instance_with_findings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/guardduty_detector#scan_ec2_instance_with_findings GuarddutyDetector#scan_ec2_instance_with_findings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/guardduty_detector#scan_ec2_instance_with_findings GuarddutyDetector#scan_ec2_instance_with_findings}
   */
   readonly scanEc2InstanceWithFindings: GuarddutyDetectorDatasourcesMalwareProtectionScanEc2InstanceWithFindings;
 }
@@ -461,7 +327,7 @@ export class GuarddutyDetectorDatasourcesMalwareProtectionOutputReference extend
 }
 export interface GuarddutyDetectorDatasourcesS3Logs {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/guardduty_detector#enable GuarddutyDetector#enable}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/guardduty_detector#enable GuarddutyDetector#enable}
   */
   readonly enable: boolean | cdktn.IResolvable;
 }
@@ -544,19 +410,19 @@ export interface GuarddutyDetectorDatasources {
   /**
   * kubernetes block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/guardduty_detector#kubernetes GuarddutyDetector#kubernetes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/guardduty_detector#kubernetes GuarddutyDetector#kubernetes}
   */
   readonly kubernetes?: GuarddutyDetectorDatasourcesKubernetes;
   /**
   * malware_protection block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/guardduty_detector#malware_protection GuarddutyDetector#malware_protection}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/guardduty_detector#malware_protection GuarddutyDetector#malware_protection}
   */
   readonly malwareProtection?: GuarddutyDetectorDatasourcesMalwareProtection;
   /**
   * s3_logs block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/guardduty_detector#s3_logs GuarddutyDetector#s3_logs}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/guardduty_detector#s3_logs GuarddutyDetector#s3_logs}
   */
   readonly s3Logs?: GuarddutyDetectorDatasourcesS3Logs;
 }
@@ -698,7 +564,7 @@ export class GuarddutyDetectorDatasourcesOutputReference extends cdktn.ComplexOb
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/guardduty_detector aws_guardduty_detector}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/guardduty_detector aws_guardduty_detector}
 */
 export class GuarddutyDetector extends cdktn.TerraformResource {
 
@@ -714,7 +580,7 @@ export class GuarddutyDetector extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a GuarddutyDetector resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the GuarddutyDetector to import
-  * @param importFromId The id of the existing GuarddutyDetector that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/guardduty_detector#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing GuarddutyDetector that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/guardduty_detector#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the GuarddutyDetector to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -726,7 +592,7 @@ export class GuarddutyDetector extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/guardduty_detector aws_guardduty_detector} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/guardduty_detector aws_guardduty_detector} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -737,7 +603,7 @@ export class GuarddutyDetector extends cdktn.TerraformResource {
       terraformResourceType: 'aws_guardduty_detector',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

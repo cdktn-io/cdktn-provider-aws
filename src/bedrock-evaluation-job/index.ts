@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,71 +13,71 @@ import * as cdktn from 'cdktn';
 
 export interface BedrockEvaluationJobConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#application_type BedrockEvaluationJob#application_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#application_type BedrockEvaluationJob#application_type}
   */
   readonly applicationType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#customer_encryption_key_id BedrockEvaluationJob#customer_encryption_key_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#customer_encryption_key_id BedrockEvaluationJob#customer_encryption_key_id}
   */
   readonly customerEncryptionKeyId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#job_description BedrockEvaluationJob#job_description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#job_description BedrockEvaluationJob#job_description}
   */
   readonly jobDescription?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#job_name BedrockEvaluationJob#job_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#job_name BedrockEvaluationJob#job_name}
   */
   readonly jobName: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#region BedrockEvaluationJob#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#region BedrockEvaluationJob#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#role_arn BedrockEvaluationJob#role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#role_arn BedrockEvaluationJob#role_arn}
   */
   readonly roleArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#skip_destroy BedrockEvaluationJob#skip_destroy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#skip_destroy BedrockEvaluationJob#skip_destroy}
   */
   readonly skipDestroy?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#tags BedrockEvaluationJob#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#tags BedrockEvaluationJob#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * evaluation_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#evaluation_config BedrockEvaluationJob#evaluation_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#evaluation_config BedrockEvaluationJob#evaluation_config}
   */
   readonly evaluationConfig?: BedrockEvaluationJobEvaluationConfig[] | cdktn.IResolvable;
   /**
   * inference_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#inference_config BedrockEvaluationJob#inference_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#inference_config BedrockEvaluationJob#inference_config}
   */
   readonly inferenceConfig?: BedrockEvaluationJobInferenceConfig[] | cdktn.IResolvable;
   /**
   * output_data_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#output_data_config BedrockEvaluationJob#output_data_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#output_data_config BedrockEvaluationJob#output_data_config}
   */
   readonly outputDataConfig?: BedrockEvaluationJobOutputDataConfig[] | cdktn.IResolvable;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#timeouts BedrockEvaluationJob#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#timeouts BedrockEvaluationJob#timeouts}
   */
   readonly timeouts?: BedrockEvaluationJobTimeouts;
 }
 export interface BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigCustomMetricCustomMetricDefinitionRatingScaleValue {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#float_value BedrockEvaluationJob#float_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#float_value BedrockEvaluationJob#float_value}
   */
   readonly floatValue?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#string_value BedrockEvaluationJob#string_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#string_value BedrockEvaluationJob#string_value}
   */
   readonly stringValue?: string;
 }
@@ -222,13 +222,13 @@ export class BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigCust
 }
 export interface BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigCustomMetricCustomMetricDefinitionRatingScale {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#definition BedrockEvaluationJob#definition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#definition BedrockEvaluationJob#definition}
   */
   readonly definition: string;
   /**
   * value block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#value BedrockEvaluationJob#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#value BedrockEvaluationJob#value}
   */
   readonly value?: BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigCustomMetricCustomMetricDefinitionRatingScaleValue[] | cdktn.IResolvable;
 }
@@ -370,17 +370,17 @@ export class BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigCust
 }
 export interface BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigCustomMetricCustomMetricDefinition {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#instructions BedrockEvaluationJob#instructions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#instructions BedrockEvaluationJob#instructions}
   */
   readonly instructions: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#name BedrockEvaluationJob#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#name BedrockEvaluationJob#name}
   */
   readonly name: string;
   /**
   * rating_scale block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#rating_scale BedrockEvaluationJob#rating_scale}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#rating_scale BedrockEvaluationJob#rating_scale}
   */
   readonly ratingScale?: BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigCustomMetricCustomMetricDefinitionRatingScale[] | cdktn.IResolvable;
 }
@@ -550,7 +550,7 @@ export interface BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfig
   /**
   * custom_metric_definition block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#custom_metric_definition BedrockEvaluationJob#custom_metric_definition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#custom_metric_definition BedrockEvaluationJob#custom_metric_definition}
   */
   readonly customMetricDefinition?: BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigCustomMetricCustomMetricDefinition[] | cdktn.IResolvable;
 }
@@ -666,246 +666,45 @@ export class BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigCust
 }
 export interface BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigBedrockEvaluatorModel {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#model_identifier BedrockEvaluationJob#model_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#model_identifier BedrockEvaluationJob#model_identifier}
   */
   readonly modelIdentifier: string;
 }
 
 export function bedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigBedrockEvaluatorModelToTerraform(struct?: BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigBedrockEvaluatorModel | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    model_identifier: cdktn.stringToTerraform(struct!.modelIdentifier),
-  }
+  return bedrockEvaluationJobEvaluationConfigAutomatedEvaluatorModelConfigBedrockEvaluatorModelToTerraform(struct);
 }
-
 
 export function bedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigBedrockEvaluatorModelToHclTerraform(struct?: BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigBedrockEvaluatorModel | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    model_identifier: {
-      value: cdktn.stringToHclTerraform(struct!.modelIdentifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigBedrockEvaluatorModelOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigBedrockEvaluatorModel | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._modelIdentifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.modelIdentifier = this._modelIdentifier;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigBedrockEvaluatorModel | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._modelIdentifier = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._modelIdentifier = value.modelIdentifier;
-    }
-  }
-
-  // model_identifier - computed: false, optional: false, required: true
-  private _modelIdentifier?: string; 
-  public get modelIdentifier() {
-    return this.getStringAttribute('model_identifier');
-  }
-  public set modelIdentifier(value: string) {
-    this._modelIdentifier = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modelIdentifierInput() {
-    return this._modelIdentifier;
-  }
-}
-
-export class BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigBedrockEvaluatorModelList extends cdktn.ComplexList {
-  public internalValue? : BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigBedrockEvaluatorModel[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigBedrockEvaluatorModelOutputReference {
-    return new BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigBedrockEvaluatorModelOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockEvaluationJobEvaluationConfigAutomatedEvaluatorModelConfigBedrockEvaluatorModelToHclTerraform(struct);
 }
 export interface BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfig {
   /**
   * bedrock_evaluator_model block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#bedrock_evaluator_model BedrockEvaluationJob#bedrock_evaluator_model}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#bedrock_evaluator_model BedrockEvaluationJob#bedrock_evaluator_model}
   */
   readonly bedrockEvaluatorModel?: BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigBedrockEvaluatorModel[] | cdktn.IResolvable;
 }
 
 export function bedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigToTerraform(struct?: BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bedrock_evaluator_model: cdktn.listMapper(bedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigBedrockEvaluatorModelToTerraform, true)(struct!.bedrockEvaluatorModel),
-  }
+  return bedrockEvaluationJobEvaluationConfigAutomatedEvaluatorModelConfigToTerraform(struct);
 }
-
 
 export function bedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigToHclTerraform(struct?: BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bedrock_evaluator_model: {
-      value: cdktn.listMapperHcl(bedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigBedrockEvaluatorModelToHclTerraform, true)(struct!.bedrockEvaluatorModel),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigBedrockEvaluatorModelList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bedrockEvaluatorModel?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bedrockEvaluatorModel = this._bedrockEvaluatorModel?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bedrockEvaluatorModel.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bedrockEvaluatorModel.internalValue = value.bedrockEvaluatorModel;
-    }
-  }
-
-  // bedrock_evaluator_model - computed: false, optional: true, required: false
-  private _bedrockEvaluatorModel = new BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigBedrockEvaluatorModelList(this, "bedrock_evaluator_model", false);
-  public get bedrockEvaluatorModel() {
-    return this._bedrockEvaluatorModel;
-  }
-  public putBedrockEvaluatorModel(value: BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigBedrockEvaluatorModel[] | cdktn.IResolvable) {
-    this._bedrockEvaluatorModel.internalValue = value;
-  }
-  public resetBedrockEvaluatorModel() {
-    this._bedrockEvaluatorModel.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bedrockEvaluatorModelInput() {
-    return this._bedrockEvaluatorModel.internalValue;
-  }
-}
-
-export class BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigList extends cdktn.ComplexList {
-  public internalValue? : BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigOutputReference {
-    return new BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockEvaluationJobEvaluationConfigAutomatedEvaluatorModelConfigToHclTerraform(struct);
 }
 export interface BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfig {
   /**
   * custom_metric block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#custom_metric BedrockEvaluationJob#custom_metric}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#custom_metric BedrockEvaluationJob#custom_metric}
   */
   readonly customMetric?: BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigCustomMetric[] | cdktn.IResolvable;
   /**
   * evaluator_model_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#evaluator_model_config BedrockEvaluationJob#evaluator_model_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#evaluator_model_config BedrockEvaluationJob#evaluator_model_config}
   */
   readonly evaluatorModelConfig?: BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfig[] | cdktn.IResolvable;
 }
@@ -917,7 +716,7 @@ export function bedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigT
   }
   return {
     custom_metric: cdktn.listMapper(bedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigCustomMetricToTerraform, true)(struct!.customMetric),
-    evaluator_model_config: cdktn.listMapper(bedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigToTerraform, true)(struct!.evaluatorModelConfig),
+    evaluator_model_config: cdktn.listMapper(bedrockEvaluationJobEvaluationConfigAutomatedEvaluatorModelConfigToTerraform, true)(struct!.evaluatorModelConfig),
   }
 }
 
@@ -935,10 +734,10 @@ export function bedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigT
       storageClassType: "BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigCustomMetricList",
     },
     evaluator_model_config: {
-      value: cdktn.listMapperHcl(bedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigToHclTerraform, true)(struct!.evaluatorModelConfig),
+      value: cdktn.listMapperHcl(bedrockEvaluationJobEvaluationConfigAutomatedEvaluatorModelConfigToHclTerraform, true)(struct!.evaluatorModelConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigList",
+      storageClassType: "BedrockEvaluationJobEvaluationConfigAutomatedEvaluatorModelConfigList",
     },
   };
 
@@ -1013,7 +812,7 @@ export class BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigOutp
   }
 
   // evaluator_model_config - computed: false, optional: true, required: false
-  private _evaluatorModelConfig = new BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfigList(this, "evaluator_model_config", false);
+  private _evaluatorModelConfig = new BedrockEvaluationJobEvaluationConfigAutomatedEvaluatorModelConfigList(this, "evaluator_model_config", false);
   public get evaluatorModelConfig() {
     return this._evaluatorModelConfig;
   }
@@ -1024,7 +823,7 @@ export class BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigOutp
     this._evaluatorModelConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get evaluatorModelConfigInput() {
+  public get evaluatorModelConfigInput(): BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigEvaluatorModelConfig[] | cdktn.IResolvable | undefined {
     return this._evaluatorModelConfig.internalValue;
   }
 }
@@ -1050,446 +849,65 @@ export class BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigList
 }
 export interface BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetDatasetLocation {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#s3_uri BedrockEvaluationJob#s3_uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#s3_uri BedrockEvaluationJob#s3_uri}
   */
   readonly s3Uri: string;
 }
 
 export function bedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetDatasetLocationToTerraform(struct?: BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetDatasetLocation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    s3_uri: cdktn.stringToTerraform(struct!.s3Uri),
-  }
+  return bedrockEvaluationJobOutputDataConfigToTerraform(struct);
 }
-
 
 export function bedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetDatasetLocationToHclTerraform(struct?: BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetDatasetLocation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    s3_uri: {
-      value: cdktn.stringToHclTerraform(struct!.s3Uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetDatasetLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetDatasetLocation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._s3Uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3Uri = this._s3Uri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetDatasetLocation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._s3Uri = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._s3Uri = value.s3Uri;
-    }
-  }
-
-  // s3_uri - computed: false, optional: false, required: true
-  private _s3Uri?: string; 
-  public get s3Uri() {
-    return this.getStringAttribute('s3_uri');
-  }
-  public set s3Uri(value: string) {
-    this._s3Uri = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3UriInput() {
-    return this._s3Uri;
-  }
-}
-
-export class BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetDatasetLocationList extends cdktn.ComplexList {
-  public internalValue? : BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetDatasetLocation[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetDatasetLocationOutputReference {
-    return new BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetDatasetLocationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockEvaluationJobOutputDataConfigToHclTerraform(struct);
 }
 export interface BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDataset {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#name BedrockEvaluationJob#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#name BedrockEvaluationJob#name}
   */
   readonly name: string;
   /**
   * dataset_location block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#dataset_location BedrockEvaluationJob#dataset_location}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#dataset_location BedrockEvaluationJob#dataset_location}
   */
   readonly datasetLocation?: BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetDatasetLocation[] | cdktn.IResolvable;
 }
 
 export function bedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetToTerraform(struct?: BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDataset | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    dataset_location: cdktn.listMapper(bedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetDatasetLocationToTerraform, true)(struct!.datasetLocation),
-  }
+  return bedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDatasetToTerraform(struct);
 }
-
 
 export function bedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetToHclTerraform(struct?: BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDataset | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    dataset_location: {
-      value: cdktn.listMapperHcl(bedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetDatasetLocationToHclTerraform, true)(struct!.datasetLocation),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetDatasetLocationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDataset | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._datasetLocation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.datasetLocation = this._datasetLocation?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDataset | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._datasetLocation.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._datasetLocation.internalValue = value.datasetLocation;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // dataset_location - computed: false, optional: true, required: false
-  private _datasetLocation = new BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetDatasetLocationList(this, "dataset_location", false);
-  public get datasetLocation() {
-    return this._datasetLocation;
-  }
-  public putDatasetLocation(value: BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetDatasetLocation[] | cdktn.IResolvable) {
-    this._datasetLocation.internalValue = value;
-  }
-  public resetDatasetLocation() {
-    this._datasetLocation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get datasetLocationInput() {
-    return this._datasetLocation.internalValue;
-  }
-}
-
-export class BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetList extends cdktn.ComplexList {
-  public internalValue? : BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDataset[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetOutputReference {
-    return new BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDatasetToHclTerraform(struct);
 }
 export interface BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#metric_names BedrockEvaluationJob#metric_names}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#metric_names BedrockEvaluationJob#metric_names}
   */
   readonly metricNames: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#task_type BedrockEvaluationJob#task_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#task_type BedrockEvaluationJob#task_type}
   */
   readonly taskType: string;
   /**
   * dataset block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#dataset BedrockEvaluationJob#dataset}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#dataset BedrockEvaluationJob#dataset}
   */
   readonly dataset?: BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDataset[] | cdktn.IResolvable;
 }
 
 export function bedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigToTerraform(struct?: BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    metric_names: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.metricNames),
-    task_type: cdktn.stringToTerraform(struct!.taskType),
-    dataset: cdktn.listMapper(bedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetToTerraform, true)(struct!.dataset),
-  }
+  return bedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigToTerraform(struct);
 }
-
 
 export function bedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigToHclTerraform(struct?: BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    metric_names: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.metricNames),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    task_type: {
-      value: cdktn.stringToHclTerraform(struct!.taskType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    dataset: {
-      value: cdktn.listMapperHcl(bedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetToHclTerraform, true)(struct!.dataset),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._metricNames !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metricNames = this._metricNames;
-    }
-    if (this._taskType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.taskType = this._taskType;
-    }
-    if (this._dataset?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataset = this._dataset?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._metricNames = undefined;
-      this._taskType = undefined;
-      this._dataset.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._metricNames = value.metricNames;
-      this._taskType = value.taskType;
-      this._dataset.internalValue = value.dataset;
-    }
-  }
-
-  // metric_names - computed: false, optional: false, required: true
-  private _metricNames?: string[]; 
-  public get metricNames() {
-    return this.getListAttribute('metric_names');
-  }
-  public set metricNames(value: string[]) {
-    this._metricNames = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metricNamesInput() {
-    return this._metricNames;
-  }
-
-  // task_type - computed: false, optional: false, required: true
-  private _taskType?: string; 
-  public get taskType() {
-    return this.getStringAttribute('task_type');
-  }
-  public set taskType(value: string) {
-    this._taskType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get taskTypeInput() {
-    return this._taskType;
-  }
-
-  // dataset - computed: false, optional: true, required: false
-  private _dataset = new BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDatasetList(this, "dataset", false);
-  public get dataset() {
-    return this._dataset;
-  }
-  public putDataset(value: BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigDataset[] | cdktn.IResolvable) {
-    this._dataset.internalValue = value;
-  }
-  public resetDataset() {
-    this._dataset.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get datasetInput() {
-    return this._dataset.internalValue;
-  }
-}
-
-export class BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigList extends cdktn.ComplexList {
-  public internalValue? : BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigOutputReference {
-    return new BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigToHclTerraform(struct);
 }
 export interface BedrockEvaluationJobEvaluationConfigAutomatedEvaluatorModelConfigBedrockEvaluatorModel {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#model_identifier BedrockEvaluationJob#model_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#model_identifier BedrockEvaluationJob#model_identifier}
   */
   readonly modelIdentifier: string;
 }
@@ -1604,7 +1022,7 @@ export interface BedrockEvaluationJobEvaluationConfigAutomatedEvaluatorModelConf
   /**
   * bedrock_evaluator_model block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#bedrock_evaluator_model BedrockEvaluationJob#bedrock_evaluator_model}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#bedrock_evaluator_model BedrockEvaluationJob#bedrock_evaluator_model}
   */
   readonly bedrockEvaluatorModel?: BedrockEvaluationJobEvaluationConfigAutomatedEvaluatorModelConfigBedrockEvaluatorModel[] | cdktn.IResolvable;
 }
@@ -1722,19 +1140,19 @@ export interface BedrockEvaluationJobEvaluationConfigAutomated {
   /**
   * custom_metric_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#custom_metric_config BedrockEvaluationJob#custom_metric_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#custom_metric_config BedrockEvaluationJob#custom_metric_config}
   */
   readonly customMetricConfig?: BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfig[] | cdktn.IResolvable;
   /**
   * dataset_metric_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#dataset_metric_config BedrockEvaluationJob#dataset_metric_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#dataset_metric_config BedrockEvaluationJob#dataset_metric_config}
   */
   readonly datasetMetricConfig?: BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfig[] | cdktn.IResolvable;
   /**
   * evaluator_model_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#evaluator_model_config BedrockEvaluationJob#evaluator_model_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#evaluator_model_config BedrockEvaluationJob#evaluator_model_config}
   */
   readonly evaluatorModelConfig?: BedrockEvaluationJobEvaluationConfigAutomatedEvaluatorModelConfig[] | cdktn.IResolvable;
 }
@@ -1746,7 +1164,7 @@ export function bedrockEvaluationJobEvaluationConfigAutomatedToTerraform(struct?
   }
   return {
     custom_metric_config: cdktn.listMapper(bedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigToTerraform, true)(struct!.customMetricConfig),
-    dataset_metric_config: cdktn.listMapper(bedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigToTerraform, true)(struct!.datasetMetricConfig),
+    dataset_metric_config: cdktn.listMapper(bedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigToTerraform, true)(struct!.datasetMetricConfig),
     evaluator_model_config: cdktn.listMapper(bedrockEvaluationJobEvaluationConfigAutomatedEvaluatorModelConfigToTerraform, true)(struct!.evaluatorModelConfig),
   }
 }
@@ -1765,10 +1183,10 @@ export function bedrockEvaluationJobEvaluationConfigAutomatedToHclTerraform(stru
       storageClassType: "BedrockEvaluationJobEvaluationConfigAutomatedCustomMetricConfigList",
     },
     dataset_metric_config: {
-      value: cdktn.listMapperHcl(bedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigToHclTerraform, true)(struct!.datasetMetricConfig),
+      value: cdktn.listMapperHcl(bedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigToHclTerraform, true)(struct!.datasetMetricConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigList",
+      storageClassType: "BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigList",
     },
     evaluator_model_config: {
       value: cdktn.listMapperHcl(bedrockEvaluationJobEvaluationConfigAutomatedEvaluatorModelConfigToHclTerraform, true)(struct!.evaluatorModelConfig),
@@ -1855,7 +1273,7 @@ export class BedrockEvaluationJobEvaluationConfigAutomatedOutputReference extend
   }
 
   // dataset_metric_config - computed: false, optional: true, required: false
-  private _datasetMetricConfig = new BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfigList(this, "dataset_metric_config", false);
+  private _datasetMetricConfig = new BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigList(this, "dataset_metric_config", false);
   public get datasetMetricConfig() {
     return this._datasetMetricConfig;
   }
@@ -1866,7 +1284,7 @@ export class BedrockEvaluationJobEvaluationConfigAutomatedOutputReference extend
     this._datasetMetricConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get datasetMetricConfigInput() {
+  public get datasetMetricConfigInput(): BedrockEvaluationJobEvaluationConfigAutomatedDatasetMetricConfig[] | cdktn.IResolvable | undefined {
     return this._datasetMetricConfig.internalValue;
   }
 
@@ -1908,15 +1326,15 @@ export class BedrockEvaluationJobEvaluationConfigAutomatedList extends cdktn.Com
 }
 export interface BedrockEvaluationJobEvaluationConfigHumanCustomMetric {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#description BedrockEvaluationJob#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#description BedrockEvaluationJob#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#name BedrockEvaluationJob#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#name BedrockEvaluationJob#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#rating_method BedrockEvaluationJob#rating_method}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#rating_method BedrockEvaluationJob#rating_method}
   */
   readonly ratingMethod: string;
 }
@@ -2084,126 +1502,27 @@ export class BedrockEvaluationJobEvaluationConfigHumanCustomMetricList extends c
 }
 export interface BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDatasetDatasetLocation {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#s3_uri BedrockEvaluationJob#s3_uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#s3_uri BedrockEvaluationJob#s3_uri}
   */
   readonly s3Uri: string;
 }
 
 export function bedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDatasetDatasetLocationToTerraform(struct?: BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDatasetDatasetLocation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    s3_uri: cdktn.stringToTerraform(struct!.s3Uri),
-  }
+  return bedrockEvaluationJobOutputDataConfigToTerraform(struct);
 }
-
 
 export function bedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDatasetDatasetLocationToHclTerraform(struct?: BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDatasetDatasetLocation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    s3_uri: {
-      value: cdktn.stringToHclTerraform(struct!.s3Uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDatasetDatasetLocationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDatasetDatasetLocation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._s3Uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.s3Uri = this._s3Uri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDatasetDatasetLocation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._s3Uri = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._s3Uri = value.s3Uri;
-    }
-  }
-
-  // s3_uri - computed: false, optional: false, required: true
-  private _s3Uri?: string; 
-  public get s3Uri() {
-    return this.getStringAttribute('s3_uri');
-  }
-  public set s3Uri(value: string) {
-    this._s3Uri = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get s3UriInput() {
-    return this._s3Uri;
-  }
-}
-
-export class BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDatasetDatasetLocationList extends cdktn.ComplexList {
-  public internalValue? : BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDatasetDatasetLocation[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDatasetDatasetLocationOutputReference {
-    return new BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDatasetDatasetLocationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockEvaluationJobOutputDataConfigToHclTerraform(struct);
 }
 export interface BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDataset {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#name BedrockEvaluationJob#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#name BedrockEvaluationJob#name}
   */
   readonly name: string;
   /**
   * dataset_location block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#dataset_location BedrockEvaluationJob#dataset_location}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#dataset_location BedrockEvaluationJob#dataset_location}
   */
   readonly datasetLocation?: BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDatasetDatasetLocation[] | cdktn.IResolvable;
 }
@@ -2215,7 +1534,7 @@ export function bedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigData
   }
   return {
     name: cdktn.stringToTerraform(struct!.name),
-    dataset_location: cdktn.listMapper(bedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDatasetDatasetLocationToTerraform, true)(struct!.datasetLocation),
+    dataset_location: cdktn.listMapper(bedrockEvaluationJobOutputDataConfigToTerraform, true)(struct!.datasetLocation),
   }
 }
 
@@ -2233,10 +1552,10 @@ export function bedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigData
       storageClassType: "string",
     },
     dataset_location: {
-      value: cdktn.listMapperHcl(bedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDatasetDatasetLocationToHclTerraform, true)(struct!.datasetLocation),
+      value: cdktn.listMapperHcl(bedrockEvaluationJobOutputDataConfigToHclTerraform, true)(struct!.datasetLocation),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDatasetDatasetLocationList",
+      storageClassType: "BedrockEvaluationJobOutputDataConfigList",
     },
   };
 
@@ -2308,7 +1627,7 @@ export class BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDataset
   }
 
   // dataset_location - computed: false, optional: true, required: false
-  private _datasetLocation = new BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDatasetDatasetLocationList(this, "dataset_location", false);
+  private _datasetLocation = new BedrockEvaluationJobOutputDataConfigList(this, "dataset_location", false);
   public get datasetLocation() {
     return this._datasetLocation;
   }
@@ -2319,7 +1638,7 @@ export class BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDataset
     this._datasetLocation.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get datasetLocationInput() {
+  public get datasetLocationInput(): BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDatasetDatasetLocation[] | cdktn.IResolvable | undefined {
     return this._datasetLocation.internalValue;
   }
 }
@@ -2345,17 +1664,17 @@ export class BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDataset
 }
 export interface BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#metric_names BedrockEvaluationJob#metric_names}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#metric_names BedrockEvaluationJob#metric_names}
   */
   readonly metricNames: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#task_type BedrockEvaluationJob#task_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#task_type BedrockEvaluationJob#task_type}
   */
   readonly taskType: string;
   /**
   * dataset block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#dataset BedrockEvaluationJob#dataset}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#dataset BedrockEvaluationJob#dataset}
   */
   readonly dataset?: BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigDataset[] | cdktn.IResolvable;
 }
@@ -2523,11 +1842,11 @@ export class BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfigList ex
 }
 export interface BedrockEvaluationJobEvaluationConfigHumanHumanWorkflowConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#flow_definition_arn BedrockEvaluationJob#flow_definition_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#flow_definition_arn BedrockEvaluationJob#flow_definition_arn}
   */
   readonly flowDefinitionArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#instructions BedrockEvaluationJob#instructions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#instructions BedrockEvaluationJob#instructions}
   */
   readonly instructions?: string;
 }
@@ -2671,19 +1990,19 @@ export interface BedrockEvaluationJobEvaluationConfigHuman {
   /**
   * custom_metric block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#custom_metric BedrockEvaluationJob#custom_metric}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#custom_metric BedrockEvaluationJob#custom_metric}
   */
   readonly customMetric?: BedrockEvaluationJobEvaluationConfigHumanCustomMetric[] | cdktn.IResolvable;
   /**
   * dataset_metric_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#dataset_metric_config BedrockEvaluationJob#dataset_metric_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#dataset_metric_config BedrockEvaluationJob#dataset_metric_config}
   */
   readonly datasetMetricConfig?: BedrockEvaluationJobEvaluationConfigHumanDatasetMetricConfig[] | cdktn.IResolvable;
   /**
   * human_workflow_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#human_workflow_config BedrockEvaluationJob#human_workflow_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#human_workflow_config BedrockEvaluationJob#human_workflow_config}
   */
   readonly humanWorkflowConfig?: BedrockEvaluationJobEvaluationConfigHumanHumanWorkflowConfig[] | cdktn.IResolvable;
 }
@@ -2859,13 +2178,13 @@ export interface BedrockEvaluationJobEvaluationConfig {
   /**
   * automated block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#automated BedrockEvaluationJob#automated}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#automated BedrockEvaluationJob#automated}
   */
   readonly automated?: BedrockEvaluationJobEvaluationConfigAutomated[] | cdktn.IResolvable;
   /**
   * human block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#human BedrockEvaluationJob#human}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#human BedrockEvaluationJob#human}
   */
   readonly human?: BedrockEvaluationJobEvaluationConfigHuman[] | cdktn.IResolvable;
 }
@@ -3010,7 +2329,7 @@ export class BedrockEvaluationJobEvaluationConfigList extends cdktn.ComplexList 
 }
 export interface BedrockEvaluationJobInferenceConfigModelBedrockModelPerformanceConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#latency BedrockEvaluationJob#latency}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#latency BedrockEvaluationJob#latency}
   */
   readonly latency?: string;
 }
@@ -3126,17 +2445,17 @@ export class BedrockEvaluationJobInferenceConfigModelBedrockModelPerformanceConf
 }
 export interface BedrockEvaluationJobInferenceConfigModelBedrockModel {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#inference_params BedrockEvaluationJob#inference_params}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#inference_params BedrockEvaluationJob#inference_params}
   */
   readonly inferenceParams?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#model_identifier BedrockEvaluationJob#model_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#model_identifier BedrockEvaluationJob#model_identifier}
   */
   readonly modelIdentifier: string;
   /**
   * performance_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#performance_config BedrockEvaluationJob#performance_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#performance_config BedrockEvaluationJob#performance_config}
   */
   readonly performanceConfig?: BedrockEvaluationJobInferenceConfigModelBedrockModelPerformanceConfig[] | cdktn.IResolvable;
 }
@@ -3307,7 +2626,7 @@ export class BedrockEvaluationJobInferenceConfigModelBedrockModelList extends cd
 }
 export interface BedrockEvaluationJobInferenceConfigModelPrecomputedInferenceSource {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#inference_source_identifier BedrockEvaluationJob#inference_source_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#inference_source_identifier BedrockEvaluationJob#inference_source_identifier}
   */
   readonly inferenceSourceIdentifier: string;
 }
@@ -3422,13 +2741,13 @@ export interface BedrockEvaluationJobInferenceConfigModel {
   /**
   * bedrock_model block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#bedrock_model BedrockEvaluationJob#bedrock_model}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#bedrock_model BedrockEvaluationJob#bedrock_model}
   */
   readonly bedrockModel?: BedrockEvaluationJobInferenceConfigModelBedrockModel[] | cdktn.IResolvable;
   /**
   * precomputed_inference_source block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#precomputed_inference_source BedrockEvaluationJob#precomputed_inference_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#precomputed_inference_source BedrockEvaluationJob#precomputed_inference_source}
   */
   readonly precomputedInferenceSource?: BedrockEvaluationJobInferenceConfigModelPrecomputedInferenceSource[] | cdktn.IResolvable;
 }
@@ -3573,7 +2892,7 @@ export class BedrockEvaluationJobInferenceConfigModelList extends cdktn.ComplexL
 }
 export interface BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveAndGenerateConfigRetrievalConfigurationVectorSearchConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#number_of_results BedrockEvaluationJob#number_of_results}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#number_of_results BedrockEvaluationJob#number_of_results}
   */
   readonly numberOfResults?: number;
 }
@@ -3691,7 +3010,7 @@ export interface BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfig
   /**
   * vector_search_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#vector_search_configuration BedrockEvaluationJob#vector_search_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#vector_search_configuration BedrockEvaluationJob#vector_search_configuration}
   */
   readonly vectorSearchConfiguration?: BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveAndGenerateConfigRetrievalConfigurationVectorSearchConfiguration[] | cdktn.IResolvable;
 }
@@ -3807,17 +3126,17 @@ export class BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetr
 }
 export interface BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveAndGenerateConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#knowledge_base_id BedrockEvaluationJob#knowledge_base_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#knowledge_base_id BedrockEvaluationJob#knowledge_base_id}
   */
   readonly knowledgeBaseId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#model_arn BedrockEvaluationJob#model_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#model_arn BedrockEvaluationJob#model_arn}
   */
   readonly modelArn: string;
   /**
   * retrieval_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#retrieval_configuration BedrockEvaluationJob#retrieval_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#retrieval_configuration BedrockEvaluationJob#retrieval_configuration}
   */
   readonly retrievalConfiguration?: BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveAndGenerateConfigRetrievalConfiguration[] | cdktn.IResolvable;
 }
@@ -3985,247 +3304,43 @@ export class BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetr
 }
 export interface BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationVectorSearchConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#number_of_results BedrockEvaluationJob#number_of_results}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#number_of_results BedrockEvaluationJob#number_of_results}
   */
   readonly numberOfResults?: number;
 }
 
 export function bedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationVectorSearchConfigurationToTerraform(struct?: BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationVectorSearchConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    number_of_results: cdktn.numberToTerraform(struct!.numberOfResults),
-  }
+  return bedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveAndGenerateConfigRetrievalConfigurationVectorSearchConfigurationToTerraform(struct);
 }
-
 
 export function bedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationVectorSearchConfigurationToHclTerraform(struct?: BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationVectorSearchConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    number_of_results: {
-      value: cdktn.numberToHclTerraform(struct!.numberOfResults),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationVectorSearchConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationVectorSearchConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._numberOfResults !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numberOfResults = this._numberOfResults;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationVectorSearchConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._numberOfResults = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._numberOfResults = value.numberOfResults;
-    }
-  }
-
-  // number_of_results - computed: false, optional: true, required: false
-  private _numberOfResults?: number; 
-  public get numberOfResults() {
-    return this.getNumberAttribute('number_of_results');
-  }
-  public set numberOfResults(value: number) {
-    this._numberOfResults = value;
-  }
-  public resetNumberOfResults() {
-    this._numberOfResults = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numberOfResultsInput() {
-    return this._numberOfResults;
-  }
-}
-
-export class BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationVectorSearchConfigurationList extends cdktn.ComplexList {
-  public internalValue? : BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationVectorSearchConfiguration[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationVectorSearchConfigurationOutputReference {
-    return new BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationVectorSearchConfigurationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveAndGenerateConfigRetrievalConfigurationVectorSearchConfigurationToHclTerraform(struct);
 }
 export interface BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfiguration {
   /**
   * vector_search_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#vector_search_configuration BedrockEvaluationJob#vector_search_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#vector_search_configuration BedrockEvaluationJob#vector_search_configuration}
   */
   readonly vectorSearchConfiguration?: BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationVectorSearchConfiguration[] | cdktn.IResolvable;
 }
 
 export function bedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationToTerraform(struct?: BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    vector_search_configuration: cdktn.listMapper(bedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationVectorSearchConfigurationToTerraform, true)(struct!.vectorSearchConfiguration),
-  }
+  return bedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveAndGenerateConfigRetrievalConfigurationToTerraform(struct);
 }
-
 
 export function bedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationToHclTerraform(struct?: BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    vector_search_configuration: {
-      value: cdktn.listMapperHcl(bedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationVectorSearchConfigurationToHclTerraform, true)(struct!.vectorSearchConfiguration),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationVectorSearchConfigurationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._vectorSearchConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.vectorSearchConfiguration = this._vectorSearchConfiguration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._vectorSearchConfiguration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._vectorSearchConfiguration.internalValue = value.vectorSearchConfiguration;
-    }
-  }
-
-  // vector_search_configuration - computed: false, optional: true, required: false
-  private _vectorSearchConfiguration = new BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationVectorSearchConfigurationList(this, "vector_search_configuration", false);
-  public get vectorSearchConfiguration() {
-    return this._vectorSearchConfiguration;
-  }
-  public putVectorSearchConfiguration(value: BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationVectorSearchConfiguration[] | cdktn.IResolvable) {
-    this._vectorSearchConfiguration.internalValue = value;
-  }
-  public resetVectorSearchConfiguration() {
-    this._vectorSearchConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get vectorSearchConfigurationInput() {
-    return this._vectorSearchConfiguration.internalValue;
-  }
-}
-
-export class BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationList extends cdktn.ComplexList {
-  public internalValue? : BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfiguration[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationOutputReference {
-    return new BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveAndGenerateConfigRetrievalConfigurationToHclTerraform(struct);
 }
 export interface BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#knowledge_base_id BedrockEvaluationJob#knowledge_base_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#knowledge_base_id BedrockEvaluationJob#knowledge_base_id}
   */
   readonly knowledgeBaseId: string;
   /**
   * knowledge_base_retrieval_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#knowledge_base_retrieval_configuration BedrockEvaluationJob#knowledge_base_retrieval_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#knowledge_base_retrieval_configuration BedrockEvaluationJob#knowledge_base_retrieval_configuration}
   */
   readonly knowledgeBaseRetrievalConfiguration?: BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfiguration[] | cdktn.IResolvable;
 }
@@ -4237,7 +3352,7 @@ export function bedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigR
   }
   return {
     knowledge_base_id: cdktn.stringToTerraform(struct!.knowledgeBaseId),
-    knowledge_base_retrieval_configuration: cdktn.listMapper(bedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationToTerraform, true)(struct!.knowledgeBaseRetrievalConfiguration),
+    knowledge_base_retrieval_configuration: cdktn.listMapper(bedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveAndGenerateConfigRetrievalConfigurationToTerraform, true)(struct!.knowledgeBaseRetrievalConfiguration),
   }
 }
 
@@ -4255,10 +3370,10 @@ export function bedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigR
       storageClassType: "string",
     },
     knowledge_base_retrieval_configuration: {
-      value: cdktn.listMapperHcl(bedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationToHclTerraform, true)(struct!.knowledgeBaseRetrievalConfiguration),
+      value: cdktn.listMapperHcl(bedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveAndGenerateConfigRetrievalConfigurationToHclTerraform, true)(struct!.knowledgeBaseRetrievalConfiguration),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationList",
+      storageClassType: "BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveAndGenerateConfigRetrievalConfigurationList",
     },
   };
 
@@ -4330,7 +3445,7 @@ export class BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetr
   }
 
   // knowledge_base_retrieval_configuration - computed: false, optional: true, required: false
-  private _knowledgeBaseRetrievalConfiguration = new BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfigurationList(this, "knowledge_base_retrieval_configuration", false);
+  private _knowledgeBaseRetrievalConfiguration = new BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveAndGenerateConfigRetrievalConfigurationList(this, "knowledge_base_retrieval_configuration", false);
   public get knowledgeBaseRetrievalConfiguration() {
     return this._knowledgeBaseRetrievalConfiguration;
   }
@@ -4341,7 +3456,7 @@ export class BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetr
     this._knowledgeBaseRetrievalConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get knowledgeBaseRetrievalConfigurationInput() {
+  public get knowledgeBaseRetrievalConfigurationInput(): BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfigKnowledgeBaseRetrievalConfiguration[] | cdktn.IResolvable | undefined {
     return this._knowledgeBaseRetrievalConfiguration.internalValue;
   }
 }
@@ -4369,13 +3484,13 @@ export interface BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfig
   /**
   * retrieve_and_generate_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#retrieve_and_generate_config BedrockEvaluationJob#retrieve_and_generate_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#retrieve_and_generate_config BedrockEvaluationJob#retrieve_and_generate_config}
   */
   readonly retrieveAndGenerateConfig?: BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveAndGenerateConfig[] | cdktn.IResolvable;
   /**
   * retrieve_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#retrieve_config BedrockEvaluationJob#retrieve_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#retrieve_config BedrockEvaluationJob#retrieve_config}
   */
   readonly retrieveConfig?: BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigRetrieveConfig[] | cdktn.IResolvable;
 }
@@ -4520,120 +3635,21 @@ export class BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfigList
 }
 export interface BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveAndGenerateSourceConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#rag_source_identifier BedrockEvaluationJob#rag_source_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#rag_source_identifier BedrockEvaluationJob#rag_source_identifier}
   */
   readonly ragSourceIdentifier: string;
 }
 
 export function bedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveAndGenerateSourceConfigToTerraform(struct?: BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveAndGenerateSourceConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    rag_source_identifier: cdktn.stringToTerraform(struct!.ragSourceIdentifier),
-  }
+  return bedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveSourceConfigToTerraform(struct);
 }
-
 
 export function bedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveAndGenerateSourceConfigToHclTerraform(struct?: BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveAndGenerateSourceConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    rag_source_identifier: {
-      value: cdktn.stringToHclTerraform(struct!.ragSourceIdentifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveAndGenerateSourceConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveAndGenerateSourceConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ragSourceIdentifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ragSourceIdentifier = this._ragSourceIdentifier;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveAndGenerateSourceConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ragSourceIdentifier = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ragSourceIdentifier = value.ragSourceIdentifier;
-    }
-  }
-
-  // rag_source_identifier - computed: false, optional: false, required: true
-  private _ragSourceIdentifier?: string; 
-  public get ragSourceIdentifier() {
-    return this.getStringAttribute('rag_source_identifier');
-  }
-  public set ragSourceIdentifier(value: string) {
-    this._ragSourceIdentifier = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ragSourceIdentifierInput() {
-    return this._ragSourceIdentifier;
-  }
-}
-
-export class BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveAndGenerateSourceConfigList extends cdktn.ComplexList {
-  public internalValue? : BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveAndGenerateSourceConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveAndGenerateSourceConfigOutputReference {
-    return new BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveAndGenerateSourceConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveSourceConfigToHclTerraform(struct);
 }
 export interface BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveSourceConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#rag_source_identifier BedrockEvaluationJob#rag_source_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#rag_source_identifier BedrockEvaluationJob#rag_source_identifier}
   */
   readonly ragSourceIdentifier: string;
 }
@@ -4748,13 +3764,13 @@ export interface BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourc
   /**
   * retrieve_and_generate_source_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#retrieve_and_generate_source_config BedrockEvaluationJob#retrieve_and_generate_source_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#retrieve_and_generate_source_config BedrockEvaluationJob#retrieve_and_generate_source_config}
   */
   readonly retrieveAndGenerateSourceConfig?: BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveAndGenerateSourceConfig[] | cdktn.IResolvable;
   /**
   * retrieve_source_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#retrieve_source_config BedrockEvaluationJob#retrieve_source_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#retrieve_source_config BedrockEvaluationJob#retrieve_source_config}
   */
   readonly retrieveSourceConfig?: BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveSourceConfig[] | cdktn.IResolvable;
 }
@@ -4765,7 +3781,7 @@ export function bedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSource
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    retrieve_and_generate_source_config: cdktn.listMapper(bedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveAndGenerateSourceConfigToTerraform, true)(struct!.retrieveAndGenerateSourceConfig),
+    retrieve_and_generate_source_config: cdktn.listMapper(bedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveSourceConfigToTerraform, true)(struct!.retrieveAndGenerateSourceConfig),
     retrieve_source_config: cdktn.listMapper(bedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveSourceConfigToTerraform, true)(struct!.retrieveSourceConfig),
   }
 }
@@ -4778,10 +3794,10 @@ export function bedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSource
   }
   const attrs = {
     retrieve_and_generate_source_config: {
-      value: cdktn.listMapperHcl(bedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveAndGenerateSourceConfigToHclTerraform, true)(struct!.retrieveAndGenerateSourceConfig),
+      value: cdktn.listMapperHcl(bedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveSourceConfigToHclTerraform, true)(struct!.retrieveAndGenerateSourceConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveAndGenerateSourceConfigList",
+      storageClassType: "BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveSourceConfigList",
     },
     retrieve_source_config: {
       value: cdktn.listMapperHcl(bedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveSourceConfigToHclTerraform, true)(struct!.retrieveSourceConfig),
@@ -4846,7 +3862,7 @@ export class BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceCon
   }
 
   // retrieve_and_generate_source_config - computed: false, optional: true, required: false
-  private _retrieveAndGenerateSourceConfig = new BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveAndGenerateSourceConfigList(this, "retrieve_and_generate_source_config", false);
+  private _retrieveAndGenerateSourceConfig = new BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveSourceConfigList(this, "retrieve_and_generate_source_config", false);
   public get retrieveAndGenerateSourceConfig() {
     return this._retrieveAndGenerateSourceConfig;
   }
@@ -4857,7 +3873,7 @@ export class BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceCon
     this._retrieveAndGenerateSourceConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get retrieveAndGenerateSourceConfigInput() {
+  public get retrieveAndGenerateSourceConfigInput(): BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfigRetrieveAndGenerateSourceConfig[] | cdktn.IResolvable | undefined {
     return this._retrieveAndGenerateSourceConfig.internalValue;
   }
 
@@ -4901,13 +3917,13 @@ export interface BedrockEvaluationJobInferenceConfigRagConfig {
   /**
   * knowledge_base_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#knowledge_base_config BedrockEvaluationJob#knowledge_base_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#knowledge_base_config BedrockEvaluationJob#knowledge_base_config}
   */
   readonly knowledgeBaseConfig?: BedrockEvaluationJobInferenceConfigRagConfigKnowledgeBaseConfig[] | cdktn.IResolvable;
   /**
   * precomputed_rag_source_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#precomputed_rag_source_config BedrockEvaluationJob#precomputed_rag_source_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#precomputed_rag_source_config BedrockEvaluationJob#precomputed_rag_source_config}
   */
   readonly precomputedRagSourceConfig?: BedrockEvaluationJobInferenceConfigRagConfigPrecomputedRagSourceConfig[] | cdktn.IResolvable;
 }
@@ -5054,13 +4070,13 @@ export interface BedrockEvaluationJobInferenceConfig {
   /**
   * model block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#model BedrockEvaluationJob#model}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#model BedrockEvaluationJob#model}
   */
   readonly model?: BedrockEvaluationJobInferenceConfigModel[] | cdktn.IResolvable;
   /**
   * rag_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#rag_config BedrockEvaluationJob#rag_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#rag_config BedrockEvaluationJob#rag_config}
   */
   readonly ragConfig?: BedrockEvaluationJobInferenceConfigRagConfig[] | cdktn.IResolvable;
 }
@@ -5205,7 +4221,7 @@ export class BedrockEvaluationJobInferenceConfigList extends cdktn.ComplexList {
 }
 export interface BedrockEvaluationJobOutputDataConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#s3_uri BedrockEvaluationJob#s3_uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#s3_uri BedrockEvaluationJob#s3_uri}
   */
   readonly s3Uri: string;
 }
@@ -5320,13 +4336,13 @@ export interface BedrockEvaluationJobTimeouts {
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#create BedrockEvaluationJob#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#create BedrockEvaluationJob#create}
   */
   readonly create?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Setting a timeout for a Delete operation is only applicable if changes are saved into state before the destroy operation occurs.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#delete BedrockEvaluationJob#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#delete BedrockEvaluationJob#delete}
   */
   readonly delete?: string;
 }
@@ -5449,7 +4465,7 @@ export class BedrockEvaluationJobTimeoutsOutputReference extends cdktn.ComplexOb
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job aws_bedrock_evaluation_job}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job aws_bedrock_evaluation_job}
 */
 export class BedrockEvaluationJob extends cdktn.TerraformResource {
 
@@ -5465,7 +4481,7 @@ export class BedrockEvaluationJob extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a BedrockEvaluationJob resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the BedrockEvaluationJob to import
-  * @param importFromId The id of the existing BedrockEvaluationJob that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing BedrockEvaluationJob that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the BedrockEvaluationJob to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -5477,7 +4493,7 @@ export class BedrockEvaluationJob extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrock_evaluation_job aws_bedrock_evaluation_job} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrock_evaluation_job aws_bedrock_evaluation_job} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -5488,7 +4504,7 @@ export class BedrockEvaluationJob extends cdktn.TerraformResource {
       terraformResourceType: 'aws_bedrock_evaluation_job',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

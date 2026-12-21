@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,57 +13,57 @@ import * as cdktn from 'cdktn';
 
 export interface PrometheusAnomalyDetectorConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#alias PrometheusAnomalyDetector#alias}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#alias PrometheusAnomalyDetector#alias}
   */
   readonly alias: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#evaluation_interval_in_seconds PrometheusAnomalyDetector#evaluation_interval_in_seconds}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#evaluation_interval_in_seconds PrometheusAnomalyDetector#evaluation_interval_in_seconds}
   */
   readonly evaluationIntervalInSeconds?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#labels PrometheusAnomalyDetector#labels}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#labels PrometheusAnomalyDetector#labels}
   */
   readonly labels?: { [key: string]: string };
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#region PrometheusAnomalyDetector#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#region PrometheusAnomalyDetector#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#tags PrometheusAnomalyDetector#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#tags PrometheusAnomalyDetector#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#workspace_id PrometheusAnomalyDetector#workspace_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#workspace_id PrometheusAnomalyDetector#workspace_id}
   */
   readonly workspaceId: string;
   /**
   * configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#configuration PrometheusAnomalyDetector#configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#configuration PrometheusAnomalyDetector#configuration}
   */
   readonly configuration?: PrometheusAnomalyDetectorConfiguration[] | cdktn.IResolvable;
   /**
   * missing_data_action block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#missing_data_action PrometheusAnomalyDetector#missing_data_action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#missing_data_action PrometheusAnomalyDetector#missing_data_action}
   */
   readonly missingDataAction?: PrometheusAnomalyDetectorMissingDataAction[] | cdktn.IResolvable;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#timeouts PrometheusAnomalyDetector#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#timeouts PrometheusAnomalyDetector#timeouts}
   */
   readonly timeouts?: PrometheusAnomalyDetectorTimeouts;
 }
 export interface PrometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromAbove {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#amount PrometheusAnomalyDetector#amount}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#amount PrometheusAnomalyDetector#amount}
   */
   readonly amount?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#ratio PrometheusAnomalyDetector#ratio}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#ratio PrometheusAnomalyDetector#ratio}
   */
   readonly ratio?: number;
 }
@@ -208,176 +208,45 @@ export class PrometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpe
 }
 export interface PrometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelow {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#amount PrometheusAnomalyDetector#amount}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#amount PrometheusAnomalyDetector#amount}
   */
   readonly amount?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#ratio PrometheusAnomalyDetector#ratio}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#ratio PrometheusAnomalyDetector#ratio}
   */
   readonly ratio?: number;
 }
 
 export function prometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelowToTerraform(struct?: PrometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelow | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    amount: cdktn.numberToTerraform(struct!.amount),
-    ratio: cdktn.numberToTerraform(struct!.ratio),
-  }
+  return prometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromAboveToTerraform(struct);
 }
-
 
 export function prometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelowToHclTerraform(struct?: PrometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelow | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    amount: {
-      value: cdktn.numberToHclTerraform(struct!.amount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    ratio: {
-      value: cdktn.numberToHclTerraform(struct!.ratio),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PrometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelowOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): PrometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelow | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._amount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.amount = this._amount;
-    }
-    if (this._ratio !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ratio = this._ratio;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PrometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelow | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._amount = undefined;
-      this._ratio = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._amount = value.amount;
-      this._ratio = value.ratio;
-    }
-  }
-
-  // amount - computed: false, optional: true, required: false
-  private _amount?: number; 
-  public get amount() {
-    return this.getNumberAttribute('amount');
-  }
-  public set amount(value: number) {
-    this._amount = value;
-  }
-  public resetAmount() {
-    this._amount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get amountInput() {
-    return this._amount;
-  }
-
-  // ratio - computed: false, optional: true, required: false
-  private _ratio?: number; 
-  public get ratio() {
-    return this.getNumberAttribute('ratio');
-  }
-  public set ratio(value: number) {
-    this._ratio = value;
-  }
-  public resetRatio() {
-    this._ratio = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ratioInput() {
-    return this._ratio;
-  }
-}
-
-export class PrometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelowList extends cdktn.ComplexList {
-  public internalValue? : PrometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelow[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): PrometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelowOutputReference {
-    return new PrometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelowOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return prometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromAboveToHclTerraform(struct);
 }
 export interface PrometheusAnomalyDetectorConfigurationRandomCutForest {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#query PrometheusAnomalyDetector#query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#query PrometheusAnomalyDetector#query}
   */
   readonly query: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#sample_size PrometheusAnomalyDetector#sample_size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#sample_size PrometheusAnomalyDetector#sample_size}
   */
   readonly sampleSize?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#shingle_size PrometheusAnomalyDetector#shingle_size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#shingle_size PrometheusAnomalyDetector#shingle_size}
   */
   readonly shingleSize?: number;
   /**
   * ignore_near_expected_from_above block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#ignore_near_expected_from_above PrometheusAnomalyDetector#ignore_near_expected_from_above}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#ignore_near_expected_from_above PrometheusAnomalyDetector#ignore_near_expected_from_above}
   */
   readonly ignoreNearExpectedFromAbove?: PrometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromAbove[] | cdktn.IResolvable;
   /**
   * ignore_near_expected_from_below block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#ignore_near_expected_from_below PrometheusAnomalyDetector#ignore_near_expected_from_below}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#ignore_near_expected_from_below PrometheusAnomalyDetector#ignore_near_expected_from_below}
   */
   readonly ignoreNearExpectedFromBelow?: PrometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelow[] | cdktn.IResolvable;
 }
@@ -392,7 +261,7 @@ export function prometheusAnomalyDetectorConfigurationRandomCutForestToTerraform
     sample_size: cdktn.numberToTerraform(struct!.sampleSize),
     shingle_size: cdktn.numberToTerraform(struct!.shingleSize),
     ignore_near_expected_from_above: cdktn.listMapper(prometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromAboveToTerraform, true)(struct!.ignoreNearExpectedFromAbove),
-    ignore_near_expected_from_below: cdktn.listMapper(prometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelowToTerraform, true)(struct!.ignoreNearExpectedFromBelow),
+    ignore_near_expected_from_below: cdktn.listMapper(prometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromAboveToTerraform, true)(struct!.ignoreNearExpectedFromBelow),
   }
 }
 
@@ -428,10 +297,10 @@ export function prometheusAnomalyDetectorConfigurationRandomCutForestToHclTerraf
       storageClassType: "PrometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromAboveList",
     },
     ignore_near_expected_from_below: {
-      value: cdktn.listMapperHcl(prometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelowToHclTerraform, true)(struct!.ignoreNearExpectedFromBelow),
+      value: cdktn.listMapperHcl(prometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromAboveToHclTerraform, true)(struct!.ignoreNearExpectedFromBelow),
       isBlock: true,
       type: "list",
-      storageClassType: "PrometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelowList",
+      storageClassType: "PrometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromAboveList",
     },
   };
 
@@ -569,7 +438,7 @@ export class PrometheusAnomalyDetectorConfigurationRandomCutForestOutputReferenc
   }
 
   // ignore_near_expected_from_below - computed: false, optional: true, required: false
-  private _ignoreNearExpectedFromBelow = new PrometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelowList(this, "ignore_near_expected_from_below", false);
+  private _ignoreNearExpectedFromBelow = new PrometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromAboveList(this, "ignore_near_expected_from_below", false);
   public get ignoreNearExpectedFromBelow() {
     return this._ignoreNearExpectedFromBelow;
   }
@@ -580,7 +449,7 @@ export class PrometheusAnomalyDetectorConfigurationRandomCutForestOutputReferenc
     this._ignoreNearExpectedFromBelow.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ignoreNearExpectedFromBelowInput() {
+  public get ignoreNearExpectedFromBelowInput(): PrometheusAnomalyDetectorConfigurationRandomCutForestIgnoreNearExpectedFromBelow[] | cdktn.IResolvable | undefined {
     return this._ignoreNearExpectedFromBelow.internalValue;
   }
 }
@@ -608,7 +477,7 @@ export interface PrometheusAnomalyDetectorConfiguration {
   /**
   * random_cut_forest block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#random_cut_forest PrometheusAnomalyDetector#random_cut_forest}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#random_cut_forest PrometheusAnomalyDetector#random_cut_forest}
   */
   readonly randomCutForest?: PrometheusAnomalyDetectorConfigurationRandomCutForest[] | cdktn.IResolvable;
 }
@@ -724,11 +593,11 @@ export class PrometheusAnomalyDetectorConfigurationList extends cdktn.ComplexLis
 }
 export interface PrometheusAnomalyDetectorMissingDataAction {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#mark_as_anomaly PrometheusAnomalyDetector#mark_as_anomaly}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#mark_as_anomaly PrometheusAnomalyDetector#mark_as_anomaly}
   */
   readonly markAsAnomaly?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#skip PrometheusAnomalyDetector#skip}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#skip PrometheusAnomalyDetector#skip}
   */
   readonly skip?: boolean | cdktn.IResolvable;
 }
@@ -875,19 +744,19 @@ export interface PrometheusAnomalyDetectorTimeouts {
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#create PrometheusAnomalyDetector#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#create PrometheusAnomalyDetector#create}
   */
   readonly create?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Setting a timeout for a Delete operation is only applicable if changes are saved into state before the destroy operation occurs.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#delete PrometheusAnomalyDetector#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#delete PrometheusAnomalyDetector#delete}
   */
   readonly delete?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#update PrometheusAnomalyDetector#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#update PrometheusAnomalyDetector#update}
   */
   readonly update?: string;
 }
@@ -1039,7 +908,7 @@ export class PrometheusAnomalyDetectorTimeoutsOutputReference extends cdktn.Comp
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector aws_prometheus_anomaly_detector}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector aws_prometheus_anomaly_detector}
 */
 export class PrometheusAnomalyDetector extends cdktn.TerraformResource {
 
@@ -1055,7 +924,7 @@ export class PrometheusAnomalyDetector extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a PrometheusAnomalyDetector resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the PrometheusAnomalyDetector to import
-  * @param importFromId The id of the existing PrometheusAnomalyDetector that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing PrometheusAnomalyDetector that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the PrometheusAnomalyDetector to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1067,7 +936,7 @@ export class PrometheusAnomalyDetector extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/prometheus_anomaly_detector aws_prometheus_anomaly_detector} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/prometheus_anomaly_detector aws_prometheus_anomaly_detector} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1078,7 +947,7 @@ export class PrometheusAnomalyDetector extends cdktn.TerraformResource {
       terraformResourceType: 'aws_prometheus_anomaly_detector',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

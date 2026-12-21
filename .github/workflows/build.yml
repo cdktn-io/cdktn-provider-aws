@@ -18,7 +18,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
-          ref: ${{ github.event.pull_request.head.ref }}
+          ref: ${{ github.event.pull_request.head.sha }}
           repository: ${{ github.event.pull_request.head.repo.full_name }}
           fetch-depth: 0
       - name: Setup pnpm
@@ -366,6 +366,8 @@ jobs:
       - name: Create go artifact
         id: create_go_artifact
         run: cd .repo && pnpm exec projen package:go
+      - name: Split into per-group Go modules
+        run: node .repo/scripts/split-go-modules.js .repo/dist/go
       - name: Collect go artifact
         id: collect_go_artifact
         run: mv .repo/dist dist

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,80 +13,80 @@ import * as cdktn from 'cdktn';
 
 export interface QuicksightDataSourceConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#aws_account_id QuicksightDataSource#aws_account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#aws_account_id QuicksightDataSource#aws_account_id}
   */
   readonly awsAccountId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#data_source_id QuicksightDataSource#data_source_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#data_source_id QuicksightDataSource#data_source_id}
   */
   readonly dataSourceId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#id QuicksightDataSource#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#id QuicksightDataSource#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#name QuicksightDataSource#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#name QuicksightDataSource#name}
   */
   readonly name: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#region QuicksightDataSource#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#region QuicksightDataSource#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#tags QuicksightDataSource#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#tags QuicksightDataSource#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#tags_all QuicksightDataSource#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#tags_all QuicksightDataSource#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#type QuicksightDataSource#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#type QuicksightDataSource#type}
   */
   readonly type: string;
   /**
   * credentials block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#credentials QuicksightDataSource#credentials}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#credentials QuicksightDataSource#credentials}
   */
   readonly credentials?: QuicksightDataSourceCredentials;
   /**
   * parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#parameters QuicksightDataSource#parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#parameters QuicksightDataSource#parameters}
   */
   readonly parameters: QuicksightDataSourceParameters;
   /**
   * permission block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#permission QuicksightDataSource#permission}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#permission QuicksightDataSource#permission}
   */
   readonly permission?: QuicksightDataSourcePermission[] | cdktn.IResolvable;
   /**
   * ssl_properties block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#ssl_properties QuicksightDataSource#ssl_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#ssl_properties QuicksightDataSource#ssl_properties}
   */
   readonly sslProperties?: QuicksightDataSourceSslProperties;
   /**
   * vpc_connection_properties block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#vpc_connection_properties QuicksightDataSource#vpc_connection_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#vpc_connection_properties QuicksightDataSource#vpc_connection_properties}
   */
   readonly vpcConnectionProperties?: QuicksightDataSourceVpcConnectionProperties;
 }
 export interface QuicksightDataSourceCredentialsCredentialPair {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#password QuicksightDataSource#password}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#password QuicksightDataSource#password}
   */
   readonly password: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#username QuicksightDataSource#username}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#username QuicksightDataSource#username}
   */
   readonly username: string;
 }
@@ -193,17 +193,17 @@ export class QuicksightDataSourceCredentialsCredentialPairOutputReference extend
 }
 export interface QuicksightDataSourceCredentials {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#copy_source_arn QuicksightDataSource#copy_source_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#copy_source_arn QuicksightDataSource#copy_source_arn}
   */
   readonly copySourceArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#secret_arn QuicksightDataSource#secret_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#secret_arn QuicksightDataSource#secret_arn}
   */
   readonly secretArn?: string;
   /**
   * credential_pair block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#credential_pair QuicksightDataSource#credential_pair}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#credential_pair QuicksightDataSource#credential_pair}
   */
   readonly credentialPair?: QuicksightDataSourceCredentialsCredentialPair;
 }
@@ -345,7 +345,7 @@ export class QuicksightDataSourceCredentialsOutputReference extends cdktn.Comple
 }
 export interface QuicksightDataSourceParametersAmazonElasticsearch {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#domain QuicksightDataSource#domain}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#domain QuicksightDataSource#domain}
   */
   readonly domain: string;
 }
@@ -426,11 +426,11 @@ export class QuicksightDataSourceParametersAmazonElasticsearchOutputReference ex
 }
 export interface QuicksightDataSourceParametersAthena {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#role_arn QuicksightDataSource#role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#role_arn QuicksightDataSource#role_arn}
   */
   readonly roleArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#work_group QuicksightDataSource#work_group}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#work_group QuicksightDataSource#work_group}
   */
   readonly workGroup?: string;
 }
@@ -543,289 +543,51 @@ export class QuicksightDataSourceParametersAthenaOutputReference extends cdktn.C
 }
 export interface QuicksightDataSourceParametersAurora {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
   */
   readonly database: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
   */
   readonly host: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
   */
   readonly port: number;
 }
 
-export function quicksightDataSourceParametersAuroraToTerraform(struct?: QuicksightDataSourceParametersAuroraOutputReference | QuicksightDataSourceParametersAurora): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+export function quicksightDataSourceParametersAuroraToTerraform(struct?: QuicksightDataSourceParametersMysqlOutputReference | QuicksightDataSourceParametersAurora): any {
+  return quicksightDataSourceParametersMysqlToTerraform(struct);
 }
 
-
-export function quicksightDataSourceParametersAuroraToHclTerraform(struct?: QuicksightDataSourceParametersAuroraOutputReference | QuicksightDataSourceParametersAurora): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceParametersAuroraOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): QuicksightDataSourceParametersAurora | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceParametersAurora | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: false, optional: false, required: true
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: false, optional: false, required: true
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: false, optional: false, required: true
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+export function quicksightDataSourceParametersAuroraToHclTerraform(struct?: QuicksightDataSourceParametersMysqlOutputReference | QuicksightDataSourceParametersAurora): any {
+  return quicksightDataSourceParametersMysqlToHclTerraform(struct);
 }
 export interface QuicksightDataSourceParametersAuroraPostgresql {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
   */
   readonly database: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
   */
   readonly host: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
   */
   readonly port: number;
 }
 
-export function quicksightDataSourceParametersAuroraPostgresqlToTerraform(struct?: QuicksightDataSourceParametersAuroraPostgresqlOutputReference | QuicksightDataSourceParametersAuroraPostgresql): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+export function quicksightDataSourceParametersAuroraPostgresqlToTerraform(struct?: QuicksightDataSourceParametersMysqlOutputReference | QuicksightDataSourceParametersAuroraPostgresql): any {
+  return quicksightDataSourceParametersMysqlToTerraform(struct);
 }
 
-
-export function quicksightDataSourceParametersAuroraPostgresqlToHclTerraform(struct?: QuicksightDataSourceParametersAuroraPostgresqlOutputReference | QuicksightDataSourceParametersAuroraPostgresql): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceParametersAuroraPostgresqlOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): QuicksightDataSourceParametersAuroraPostgresql | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceParametersAuroraPostgresql | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: false, optional: false, required: true
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: false, optional: false, required: true
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: false, optional: false, required: true
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+export function quicksightDataSourceParametersAuroraPostgresqlToHclTerraform(struct?: QuicksightDataSourceParametersMysqlOutputReference | QuicksightDataSourceParametersAuroraPostgresql): any {
+  return quicksightDataSourceParametersMysqlToHclTerraform(struct);
 }
 export interface QuicksightDataSourceParametersAwsIotAnalytics {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#data_set_name QuicksightDataSource#data_set_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#data_set_name QuicksightDataSource#data_set_name}
   */
   readonly dataSetName: string;
 }
@@ -906,15 +668,15 @@ export class QuicksightDataSourceParametersAwsIotAnalyticsOutputReference extend
 }
 export interface QuicksightDataSourceParametersDatabricks {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
   */
   readonly host: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
   */
   readonly port: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#sql_endpoint_path QuicksightDataSource#sql_endpoint_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#sql_endpoint_path QuicksightDataSource#sql_endpoint_path}
   */
   readonly sqlEndpointPath: string;
 }
@@ -1047,7 +809,7 @@ export class QuicksightDataSourceParametersDatabricksOutputReference extends cdk
 }
 export interface QuicksightDataSourceParametersJira {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#site_base_url QuicksightDataSource#site_base_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#site_base_url QuicksightDataSource#site_base_url}
   */
   readonly siteBaseUrl: string;
 }
@@ -1128,156 +890,37 @@ export class QuicksightDataSourceParametersJiraOutputReference extends cdktn.Com
 }
 export interface QuicksightDataSourceParametersMariaDb {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
   */
   readonly database: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
   */
   readonly host: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
   */
   readonly port: number;
 }
 
-export function quicksightDataSourceParametersMariaDbToTerraform(struct?: QuicksightDataSourceParametersMariaDbOutputReference | QuicksightDataSourceParametersMariaDb): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+export function quicksightDataSourceParametersMariaDbToTerraform(struct?: QuicksightDataSourceParametersMysqlOutputReference | QuicksightDataSourceParametersMariaDb): any {
+  return quicksightDataSourceParametersMysqlToTerraform(struct);
 }
 
-
-export function quicksightDataSourceParametersMariaDbToHclTerraform(struct?: QuicksightDataSourceParametersMariaDbOutputReference | QuicksightDataSourceParametersMariaDb): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceParametersMariaDbOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): QuicksightDataSourceParametersMariaDb | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceParametersMariaDb | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: false, optional: false, required: true
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: false, optional: false, required: true
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: false, optional: false, required: true
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+export function quicksightDataSourceParametersMariaDbToHclTerraform(struct?: QuicksightDataSourceParametersMysqlOutputReference | QuicksightDataSourceParametersMariaDb): any {
+  return quicksightDataSourceParametersMysqlToHclTerraform(struct);
 }
 export interface QuicksightDataSourceParametersMysql {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
   */
   readonly database: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
   */
   readonly host: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
   */
   readonly port: number;
 }
@@ -1410,297 +1053,59 @@ export class QuicksightDataSourceParametersMysqlOutputReference extends cdktn.Co
 }
 export interface QuicksightDataSourceParametersOracle {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
   */
   readonly database: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
   */
   readonly host: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
   */
   readonly port: number;
 }
 
-export function quicksightDataSourceParametersOracleToTerraform(struct?: QuicksightDataSourceParametersOracleOutputReference | QuicksightDataSourceParametersOracle): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+export function quicksightDataSourceParametersOracleToTerraform(struct?: QuicksightDataSourceParametersMysqlOutputReference | QuicksightDataSourceParametersOracle): any {
+  return quicksightDataSourceParametersMysqlToTerraform(struct);
 }
 
-
-export function quicksightDataSourceParametersOracleToHclTerraform(struct?: QuicksightDataSourceParametersOracleOutputReference | QuicksightDataSourceParametersOracle): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceParametersOracleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): QuicksightDataSourceParametersOracle | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceParametersOracle | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: false, optional: false, required: true
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: false, optional: false, required: true
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: false, optional: false, required: true
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+export function quicksightDataSourceParametersOracleToHclTerraform(struct?: QuicksightDataSourceParametersMysqlOutputReference | QuicksightDataSourceParametersOracle): any {
+  return quicksightDataSourceParametersMysqlToHclTerraform(struct);
 }
 export interface QuicksightDataSourceParametersPostgresql {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
   */
   readonly database: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
   */
   readonly host: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
   */
   readonly port: number;
 }
 
-export function quicksightDataSourceParametersPostgresqlToTerraform(struct?: QuicksightDataSourceParametersPostgresqlOutputReference | QuicksightDataSourceParametersPostgresql): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+export function quicksightDataSourceParametersPostgresqlToTerraform(struct?: QuicksightDataSourceParametersMysqlOutputReference | QuicksightDataSourceParametersPostgresql): any {
+  return quicksightDataSourceParametersMysqlToTerraform(struct);
 }
 
-
-export function quicksightDataSourceParametersPostgresqlToHclTerraform(struct?: QuicksightDataSourceParametersPostgresqlOutputReference | QuicksightDataSourceParametersPostgresql): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceParametersPostgresqlOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): QuicksightDataSourceParametersPostgresql | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceParametersPostgresql | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: false, optional: false, required: true
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: false, optional: false, required: true
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: false, optional: false, required: true
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+export function quicksightDataSourceParametersPostgresqlToHclTerraform(struct?: QuicksightDataSourceParametersMysqlOutputReference | QuicksightDataSourceParametersPostgresql): any {
+  return quicksightDataSourceParametersMysqlToHclTerraform(struct);
 }
 export interface QuicksightDataSourceParametersPresto {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#catalog QuicksightDataSource#catalog}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#catalog QuicksightDataSource#catalog}
   */
   readonly catalog: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
   */
   readonly host: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
   */
   readonly port: number;
 }
@@ -1833,11 +1238,11 @@ export class QuicksightDataSourceParametersPrestoOutputReference extends cdktn.C
 }
 export interface QuicksightDataSourceParametersRds {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
   */
   readonly database: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#instance_id QuicksightDataSource#instance_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#instance_id QuicksightDataSource#instance_id}
   */
   readonly instanceId: string;
 }
@@ -1944,19 +1349,19 @@ export class QuicksightDataSourceParametersRdsOutputReference extends cdktn.Comp
 }
 export interface QuicksightDataSourceParametersRedshift {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#cluster_id QuicksightDataSource#cluster_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#cluster_id QuicksightDataSource#cluster_id}
   */
   readonly clusterId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
   */
   readonly database: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
   */
   readonly host?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
   */
   readonly port?: number;
 }
@@ -2124,11 +1529,11 @@ export class QuicksightDataSourceParametersRedshiftOutputReference extends cdktn
 }
 export interface QuicksightDataSourceParametersS3ManifestFileLocation {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#bucket QuicksightDataSource#bucket}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#bucket QuicksightDataSource#bucket}
   */
   readonly bucket: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#key QuicksightDataSource#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#key QuicksightDataSource#key}
   */
   readonly key: string;
 }
@@ -2235,13 +1640,13 @@ export class QuicksightDataSourceParametersS3ManifestFileLocationOutputReference
 }
 export interface QuicksightDataSourceParametersS3 {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#role_arn QuicksightDataSource#role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#role_arn QuicksightDataSource#role_arn}
   */
   readonly roleArn?: string;
   /**
   * manifest_file_location block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#manifest_file_location QuicksightDataSource#manifest_file_location}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#manifest_file_location QuicksightDataSource#manifest_file_location}
   */
   readonly manifestFileLocation: QuicksightDataSourceParametersS3ManifestFileLocation;
 }
@@ -2351,96 +1756,29 @@ export class QuicksightDataSourceParametersS3OutputReference extends cdktn.Compl
 }
 export interface QuicksightDataSourceParametersServiceNow {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#site_base_url QuicksightDataSource#site_base_url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#site_base_url QuicksightDataSource#site_base_url}
   */
   readonly siteBaseUrl: string;
 }
 
-export function quicksightDataSourceParametersServiceNowToTerraform(struct?: QuicksightDataSourceParametersServiceNowOutputReference | QuicksightDataSourceParametersServiceNow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    site_base_url: cdktn.stringToTerraform(struct!.siteBaseUrl),
-  }
+export function quicksightDataSourceParametersServiceNowToTerraform(struct?: QuicksightDataSourceParametersJiraOutputReference | QuicksightDataSourceParametersServiceNow): any {
+  return quicksightDataSourceParametersJiraToTerraform(struct);
 }
 
-
-export function quicksightDataSourceParametersServiceNowToHclTerraform(struct?: QuicksightDataSourceParametersServiceNowOutputReference | QuicksightDataSourceParametersServiceNow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    site_base_url: {
-      value: cdktn.stringToHclTerraform(struct!.siteBaseUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceParametersServiceNowOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): QuicksightDataSourceParametersServiceNow | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._siteBaseUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.siteBaseUrl = this._siteBaseUrl;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceParametersServiceNow | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._siteBaseUrl = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._siteBaseUrl = value.siteBaseUrl;
-    }
-  }
-
-  // site_base_url - computed: false, optional: false, required: true
-  private _siteBaseUrl?: string; 
-  public get siteBaseUrl() {
-    return this.getStringAttribute('site_base_url');
-  }
-  public set siteBaseUrl(value: string) {
-    this._siteBaseUrl = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get siteBaseUrlInput() {
-    return this._siteBaseUrl;
-  }
+export function quicksightDataSourceParametersServiceNowToHclTerraform(struct?: QuicksightDataSourceParametersJiraOutputReference | QuicksightDataSourceParametersServiceNow): any {
+  return quicksightDataSourceParametersJiraToHclTerraform(struct);
 }
 export interface QuicksightDataSourceParametersSnowflake {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
   */
   readonly database: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
   */
   readonly host: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#warehouse QuicksightDataSource#warehouse}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#warehouse QuicksightDataSource#warehouse}
   */
   readonly warehouse: string;
 }
@@ -2573,11 +1911,11 @@ export class QuicksightDataSourceParametersSnowflakeOutputReference extends cdkt
 }
 export interface QuicksightDataSourceParametersSpark {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
   */
   readonly host: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
   */
   readonly port: number;
 }
@@ -2684,293 +2022,55 @@ export class QuicksightDataSourceParametersSparkOutputReference extends cdktn.Co
 }
 export interface QuicksightDataSourceParametersSqlServer {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
   */
   readonly database: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
   */
   readonly host: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
   */
   readonly port: number;
 }
 
-export function quicksightDataSourceParametersSqlServerToTerraform(struct?: QuicksightDataSourceParametersSqlServerOutputReference | QuicksightDataSourceParametersSqlServer): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+export function quicksightDataSourceParametersSqlServerToTerraform(struct?: QuicksightDataSourceParametersMysqlOutputReference | QuicksightDataSourceParametersSqlServer): any {
+  return quicksightDataSourceParametersMysqlToTerraform(struct);
 }
 
-
-export function quicksightDataSourceParametersSqlServerToHclTerraform(struct?: QuicksightDataSourceParametersSqlServerOutputReference | QuicksightDataSourceParametersSqlServer): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceParametersSqlServerOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): QuicksightDataSourceParametersSqlServer | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceParametersSqlServer | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: false, optional: false, required: true
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: false, optional: false, required: true
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: false, optional: false, required: true
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+export function quicksightDataSourceParametersSqlServerToHclTerraform(struct?: QuicksightDataSourceParametersMysqlOutputReference | QuicksightDataSourceParametersSqlServer): any {
+  return quicksightDataSourceParametersMysqlToHclTerraform(struct);
 }
 export interface QuicksightDataSourceParametersTeradata {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#database QuicksightDataSource#database}
   */
   readonly database: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#host QuicksightDataSource#host}
   */
   readonly host: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#port QuicksightDataSource#port}
   */
   readonly port: number;
 }
 
-export function quicksightDataSourceParametersTeradataToTerraform(struct?: QuicksightDataSourceParametersTeradataOutputReference | QuicksightDataSourceParametersTeradata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+export function quicksightDataSourceParametersTeradataToTerraform(struct?: QuicksightDataSourceParametersMysqlOutputReference | QuicksightDataSourceParametersTeradata): any {
+  return quicksightDataSourceParametersMysqlToTerraform(struct);
 }
 
-
-export function quicksightDataSourceParametersTeradataToHclTerraform(struct?: QuicksightDataSourceParametersTeradataOutputReference | QuicksightDataSourceParametersTeradata): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDataSourceParametersTeradataOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): QuicksightDataSourceParametersTeradata | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDataSourceParametersTeradata | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._database = undefined;
-      this._host = undefined;
-      this._port = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._database = value.database;
-      this._host = value.host;
-      this._port = value.port;
-    }
-  }
-
-  // database - computed: false, optional: false, required: true
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // host - computed: false, optional: false, required: true
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: false, optional: false, required: true
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+export function quicksightDataSourceParametersTeradataToHclTerraform(struct?: QuicksightDataSourceParametersMysqlOutputReference | QuicksightDataSourceParametersTeradata): any {
+  return quicksightDataSourceParametersMysqlToHclTerraform(struct);
 }
 export interface QuicksightDataSourceParametersTwitter {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#max_rows QuicksightDataSource#max_rows}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#max_rows QuicksightDataSource#max_rows}
   */
   readonly maxRows: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#query QuicksightDataSource#query}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#query QuicksightDataSource#query}
   */
   readonly query: string;
 }
@@ -3079,127 +2179,127 @@ export interface QuicksightDataSourceParameters {
   /**
   * amazon_elasticsearch block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#amazon_elasticsearch QuicksightDataSource#amazon_elasticsearch}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#amazon_elasticsearch QuicksightDataSource#amazon_elasticsearch}
   */
   readonly amazonElasticsearch?: QuicksightDataSourceParametersAmazonElasticsearch;
   /**
   * athena block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#athena QuicksightDataSource#athena}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#athena QuicksightDataSource#athena}
   */
   readonly athena?: QuicksightDataSourceParametersAthena;
   /**
   * aurora block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#aurora QuicksightDataSource#aurora}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#aurora QuicksightDataSource#aurora}
   */
   readonly aurora?: QuicksightDataSourceParametersAurora;
   /**
   * aurora_postgresql block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#aurora_postgresql QuicksightDataSource#aurora_postgresql}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#aurora_postgresql QuicksightDataSource#aurora_postgresql}
   */
   readonly auroraPostgresql?: QuicksightDataSourceParametersAuroraPostgresql;
   /**
   * aws_iot_analytics block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#aws_iot_analytics QuicksightDataSource#aws_iot_analytics}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#aws_iot_analytics QuicksightDataSource#aws_iot_analytics}
   */
   readonly awsIotAnalytics?: QuicksightDataSourceParametersAwsIotAnalytics;
   /**
   * databricks block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#databricks QuicksightDataSource#databricks}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#databricks QuicksightDataSource#databricks}
   */
   readonly databricks?: QuicksightDataSourceParametersDatabricks;
   /**
   * jira block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#jira QuicksightDataSource#jira}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#jira QuicksightDataSource#jira}
   */
   readonly jira?: QuicksightDataSourceParametersJira;
   /**
   * maria_db block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#maria_db QuicksightDataSource#maria_db}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#maria_db QuicksightDataSource#maria_db}
   */
   readonly mariaDb?: QuicksightDataSourceParametersMariaDb;
   /**
   * mysql block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#mysql QuicksightDataSource#mysql}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#mysql QuicksightDataSource#mysql}
   */
   readonly mysql?: QuicksightDataSourceParametersMysql;
   /**
   * oracle block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#oracle QuicksightDataSource#oracle}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#oracle QuicksightDataSource#oracle}
   */
   readonly oracle?: QuicksightDataSourceParametersOracle;
   /**
   * postgresql block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#postgresql QuicksightDataSource#postgresql}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#postgresql QuicksightDataSource#postgresql}
   */
   readonly postgresql?: QuicksightDataSourceParametersPostgresql;
   /**
   * presto block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#presto QuicksightDataSource#presto}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#presto QuicksightDataSource#presto}
   */
   readonly presto?: QuicksightDataSourceParametersPresto;
   /**
   * rds block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#rds QuicksightDataSource#rds}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#rds QuicksightDataSource#rds}
   */
   readonly rds?: QuicksightDataSourceParametersRds;
   /**
   * redshift block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#redshift QuicksightDataSource#redshift}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#redshift QuicksightDataSource#redshift}
   */
   readonly redshift?: QuicksightDataSourceParametersRedshift;
   /**
   * s3 block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#s3 QuicksightDataSource#s3}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#s3 QuicksightDataSource#s3}
   */
   readonly s3?: QuicksightDataSourceParametersS3;
   /**
   * service_now block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#service_now QuicksightDataSource#service_now}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#service_now QuicksightDataSource#service_now}
   */
   readonly serviceNow?: QuicksightDataSourceParametersServiceNow;
   /**
   * snowflake block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#snowflake QuicksightDataSource#snowflake}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#snowflake QuicksightDataSource#snowflake}
   */
   readonly snowflake?: QuicksightDataSourceParametersSnowflake;
   /**
   * spark block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#spark QuicksightDataSource#spark}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#spark QuicksightDataSource#spark}
   */
   readonly spark?: QuicksightDataSourceParametersSpark;
   /**
   * sql_server block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#sql_server QuicksightDataSource#sql_server}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#sql_server QuicksightDataSource#sql_server}
   */
   readonly sqlServer?: QuicksightDataSourceParametersSqlServer;
   /**
   * teradata block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#teradata QuicksightDataSource#teradata}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#teradata QuicksightDataSource#teradata}
   */
   readonly teradata?: QuicksightDataSourceParametersTeradata;
   /**
   * twitter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#twitter QuicksightDataSource#twitter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#twitter QuicksightDataSource#twitter}
   */
   readonly twitter?: QuicksightDataSourceParametersTwitter;
 }
@@ -3212,24 +2312,24 @@ export function quicksightDataSourceParametersToTerraform(struct?: QuicksightDat
   return {
     amazon_elasticsearch: quicksightDataSourceParametersAmazonElasticsearchToTerraform(struct!.amazonElasticsearch),
     athena: quicksightDataSourceParametersAthenaToTerraform(struct!.athena),
-    aurora: quicksightDataSourceParametersAuroraToTerraform(struct!.aurora),
-    aurora_postgresql: quicksightDataSourceParametersAuroraPostgresqlToTerraform(struct!.auroraPostgresql),
+    aurora: quicksightDataSourceParametersMysqlToTerraform(struct!.aurora),
+    aurora_postgresql: quicksightDataSourceParametersMysqlToTerraform(struct!.auroraPostgresql),
     aws_iot_analytics: quicksightDataSourceParametersAwsIotAnalyticsToTerraform(struct!.awsIotAnalytics),
     databricks: quicksightDataSourceParametersDatabricksToTerraform(struct!.databricks),
     jira: quicksightDataSourceParametersJiraToTerraform(struct!.jira),
-    maria_db: quicksightDataSourceParametersMariaDbToTerraform(struct!.mariaDb),
+    maria_db: quicksightDataSourceParametersMysqlToTerraform(struct!.mariaDb),
     mysql: quicksightDataSourceParametersMysqlToTerraform(struct!.mysql),
-    oracle: quicksightDataSourceParametersOracleToTerraform(struct!.oracle),
-    postgresql: quicksightDataSourceParametersPostgresqlToTerraform(struct!.postgresql),
+    oracle: quicksightDataSourceParametersMysqlToTerraform(struct!.oracle),
+    postgresql: quicksightDataSourceParametersMysqlToTerraform(struct!.postgresql),
     presto: quicksightDataSourceParametersPrestoToTerraform(struct!.presto),
     rds: quicksightDataSourceParametersRdsToTerraform(struct!.rds),
     redshift: quicksightDataSourceParametersRedshiftToTerraform(struct!.redshift),
     s3: quicksightDataSourceParametersS3ToTerraform(struct!.s3),
-    service_now: quicksightDataSourceParametersServiceNowToTerraform(struct!.serviceNow),
+    service_now: quicksightDataSourceParametersJiraToTerraform(struct!.serviceNow),
     snowflake: quicksightDataSourceParametersSnowflakeToTerraform(struct!.snowflake),
     spark: quicksightDataSourceParametersSparkToTerraform(struct!.spark),
-    sql_server: quicksightDataSourceParametersSqlServerToTerraform(struct!.sqlServer),
-    teradata: quicksightDataSourceParametersTeradataToTerraform(struct!.teradata),
+    sql_server: quicksightDataSourceParametersMysqlToTerraform(struct!.sqlServer),
+    teradata: quicksightDataSourceParametersMysqlToTerraform(struct!.teradata),
     twitter: quicksightDataSourceParametersTwitterToTerraform(struct!.twitter),
   }
 }
@@ -3254,16 +2354,16 @@ export function quicksightDataSourceParametersToHclTerraform(struct?: Quicksight
       storageClassType: "QuicksightDataSourceParametersAthenaList",
     },
     aurora: {
-      value: quicksightDataSourceParametersAuroraToHclTerraform(struct!.aurora),
+      value: quicksightDataSourceParametersMysqlToHclTerraform(struct!.aurora),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDataSourceParametersAuroraList",
+      storageClassType: "QuicksightDataSourceParametersMysqlList",
     },
     aurora_postgresql: {
-      value: quicksightDataSourceParametersAuroraPostgresqlToHclTerraform(struct!.auroraPostgresql),
+      value: quicksightDataSourceParametersMysqlToHclTerraform(struct!.auroraPostgresql),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDataSourceParametersAuroraPostgresqlList",
+      storageClassType: "QuicksightDataSourceParametersMysqlList",
     },
     aws_iot_analytics: {
       value: quicksightDataSourceParametersAwsIotAnalyticsToHclTerraform(struct!.awsIotAnalytics),
@@ -3284,10 +2384,10 @@ export function quicksightDataSourceParametersToHclTerraform(struct?: Quicksight
       storageClassType: "QuicksightDataSourceParametersJiraList",
     },
     maria_db: {
-      value: quicksightDataSourceParametersMariaDbToHclTerraform(struct!.mariaDb),
+      value: quicksightDataSourceParametersMysqlToHclTerraform(struct!.mariaDb),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDataSourceParametersMariaDbList",
+      storageClassType: "QuicksightDataSourceParametersMysqlList",
     },
     mysql: {
       value: quicksightDataSourceParametersMysqlToHclTerraform(struct!.mysql),
@@ -3296,16 +2396,16 @@ export function quicksightDataSourceParametersToHclTerraform(struct?: Quicksight
       storageClassType: "QuicksightDataSourceParametersMysqlList",
     },
     oracle: {
-      value: quicksightDataSourceParametersOracleToHclTerraform(struct!.oracle),
+      value: quicksightDataSourceParametersMysqlToHclTerraform(struct!.oracle),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDataSourceParametersOracleList",
+      storageClassType: "QuicksightDataSourceParametersMysqlList",
     },
     postgresql: {
-      value: quicksightDataSourceParametersPostgresqlToHclTerraform(struct!.postgresql),
+      value: quicksightDataSourceParametersMysqlToHclTerraform(struct!.postgresql),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDataSourceParametersPostgresqlList",
+      storageClassType: "QuicksightDataSourceParametersMysqlList",
     },
     presto: {
       value: quicksightDataSourceParametersPrestoToHclTerraform(struct!.presto),
@@ -3332,10 +2432,10 @@ export function quicksightDataSourceParametersToHclTerraform(struct?: Quicksight
       storageClassType: "QuicksightDataSourceParametersS3List",
     },
     service_now: {
-      value: quicksightDataSourceParametersServiceNowToHclTerraform(struct!.serviceNow),
+      value: quicksightDataSourceParametersJiraToHclTerraform(struct!.serviceNow),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDataSourceParametersServiceNowList",
+      storageClassType: "QuicksightDataSourceParametersJiraList",
     },
     snowflake: {
       value: quicksightDataSourceParametersSnowflakeToHclTerraform(struct!.snowflake),
@@ -3350,16 +2450,16 @@ export function quicksightDataSourceParametersToHclTerraform(struct?: Quicksight
       storageClassType: "QuicksightDataSourceParametersSparkList",
     },
     sql_server: {
-      value: quicksightDataSourceParametersSqlServerToHclTerraform(struct!.sqlServer),
+      value: quicksightDataSourceParametersMysqlToHclTerraform(struct!.sqlServer),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDataSourceParametersSqlServerList",
+      storageClassType: "QuicksightDataSourceParametersMysqlList",
     },
     teradata: {
-      value: quicksightDataSourceParametersTeradataToHclTerraform(struct!.teradata),
+      value: quicksightDataSourceParametersMysqlToHclTerraform(struct!.teradata),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDataSourceParametersTeradataList",
+      storageClassType: "QuicksightDataSourceParametersMysqlList",
     },
     twitter: {
       value: quicksightDataSourceParametersTwitterToHclTerraform(struct!.twitter),
@@ -3558,7 +2658,7 @@ export class QuicksightDataSourceParametersOutputReference extends cdktn.Complex
   }
 
   // aurora - computed: false, optional: true, required: false
-  private _aurora = new QuicksightDataSourceParametersAuroraOutputReference(this, "aurora");
+  private _aurora = new QuicksightDataSourceParametersMysqlOutputReference(this, "aurora");
   public get aurora() {
     return this._aurora;
   }
@@ -3569,12 +2669,12 @@ export class QuicksightDataSourceParametersOutputReference extends cdktn.Complex
     this._aurora.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get auroraInput() {
+  public get auroraInput(): QuicksightDataSourceParametersAurora | undefined {
     return this._aurora.internalValue;
   }
 
   // aurora_postgresql - computed: false, optional: true, required: false
-  private _auroraPostgresql = new QuicksightDataSourceParametersAuroraPostgresqlOutputReference(this, "aurora_postgresql");
+  private _auroraPostgresql = new QuicksightDataSourceParametersMysqlOutputReference(this, "aurora_postgresql");
   public get auroraPostgresql() {
     return this._auroraPostgresql;
   }
@@ -3585,7 +2685,7 @@ export class QuicksightDataSourceParametersOutputReference extends cdktn.Complex
     this._auroraPostgresql.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get auroraPostgresqlInput() {
+  public get auroraPostgresqlInput(): QuicksightDataSourceParametersAuroraPostgresql | undefined {
     return this._auroraPostgresql.internalValue;
   }
 
@@ -3638,7 +2738,7 @@ export class QuicksightDataSourceParametersOutputReference extends cdktn.Complex
   }
 
   // maria_db - computed: false, optional: true, required: false
-  private _mariaDb = new QuicksightDataSourceParametersMariaDbOutputReference(this, "maria_db");
+  private _mariaDb = new QuicksightDataSourceParametersMysqlOutputReference(this, "maria_db");
   public get mariaDb() {
     return this._mariaDb;
   }
@@ -3649,7 +2749,7 @@ export class QuicksightDataSourceParametersOutputReference extends cdktn.Complex
     this._mariaDb.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get mariaDbInput() {
+  public get mariaDbInput(): QuicksightDataSourceParametersMariaDb | undefined {
     return this._mariaDb.internalValue;
   }
 
@@ -3670,7 +2770,7 @@ export class QuicksightDataSourceParametersOutputReference extends cdktn.Complex
   }
 
   // oracle - computed: false, optional: true, required: false
-  private _oracle = new QuicksightDataSourceParametersOracleOutputReference(this, "oracle");
+  private _oracle = new QuicksightDataSourceParametersMysqlOutputReference(this, "oracle");
   public get oracle() {
     return this._oracle;
   }
@@ -3681,12 +2781,12 @@ export class QuicksightDataSourceParametersOutputReference extends cdktn.Complex
     this._oracle.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get oracleInput() {
+  public get oracleInput(): QuicksightDataSourceParametersOracle | undefined {
     return this._oracle.internalValue;
   }
 
   // postgresql - computed: false, optional: true, required: false
-  private _postgresql = new QuicksightDataSourceParametersPostgresqlOutputReference(this, "postgresql");
+  private _postgresql = new QuicksightDataSourceParametersMysqlOutputReference(this, "postgresql");
   public get postgresql() {
     return this._postgresql;
   }
@@ -3697,7 +2797,7 @@ export class QuicksightDataSourceParametersOutputReference extends cdktn.Complex
     this._postgresql.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get postgresqlInput() {
+  public get postgresqlInput(): QuicksightDataSourceParametersPostgresql | undefined {
     return this._postgresql.internalValue;
   }
 
@@ -3766,7 +2866,7 @@ export class QuicksightDataSourceParametersOutputReference extends cdktn.Complex
   }
 
   // service_now - computed: false, optional: true, required: false
-  private _serviceNow = new QuicksightDataSourceParametersServiceNowOutputReference(this, "service_now");
+  private _serviceNow = new QuicksightDataSourceParametersJiraOutputReference(this, "service_now");
   public get serviceNow() {
     return this._serviceNow;
   }
@@ -3777,7 +2877,7 @@ export class QuicksightDataSourceParametersOutputReference extends cdktn.Complex
     this._serviceNow.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get serviceNowInput() {
+  public get serviceNowInput(): QuicksightDataSourceParametersServiceNow | undefined {
     return this._serviceNow.internalValue;
   }
 
@@ -3814,7 +2914,7 @@ export class QuicksightDataSourceParametersOutputReference extends cdktn.Complex
   }
 
   // sql_server - computed: false, optional: true, required: false
-  private _sqlServer = new QuicksightDataSourceParametersSqlServerOutputReference(this, "sql_server");
+  private _sqlServer = new QuicksightDataSourceParametersMysqlOutputReference(this, "sql_server");
   public get sqlServer() {
     return this._sqlServer;
   }
@@ -3825,12 +2925,12 @@ export class QuicksightDataSourceParametersOutputReference extends cdktn.Complex
     this._sqlServer.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sqlServerInput() {
+  public get sqlServerInput(): QuicksightDataSourceParametersSqlServer | undefined {
     return this._sqlServer.internalValue;
   }
 
   // teradata - computed: false, optional: true, required: false
-  private _teradata = new QuicksightDataSourceParametersTeradataOutputReference(this, "teradata");
+  private _teradata = new QuicksightDataSourceParametersMysqlOutputReference(this, "teradata");
   public get teradata() {
     return this._teradata;
   }
@@ -3841,7 +2941,7 @@ export class QuicksightDataSourceParametersOutputReference extends cdktn.Complex
     this._teradata.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get teradataInput() {
+  public get teradataInput(): QuicksightDataSourceParametersTeradata | undefined {
     return this._teradata.internalValue;
   }
 
@@ -3863,11 +2963,11 @@ export class QuicksightDataSourceParametersOutputReference extends cdktn.Complex
 }
 export interface QuicksightDataSourcePermission {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#actions QuicksightDataSource#actions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#actions QuicksightDataSource#actions}
   */
   readonly actions: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#principal QuicksightDataSource#principal}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#principal QuicksightDataSource#principal}
   */
   readonly principal: string;
 }
@@ -4006,7 +3106,7 @@ export class QuicksightDataSourcePermissionList extends cdktn.ComplexList {
 }
 export interface QuicksightDataSourceSslProperties {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#disable_ssl QuicksightDataSource#disable_ssl}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#disable_ssl QuicksightDataSource#disable_ssl}
   */
   readonly disableSsl: boolean | cdktn.IResolvable;
 }
@@ -4087,7 +3187,7 @@ export class QuicksightDataSourceSslPropertiesOutputReference extends cdktn.Comp
 }
 export interface QuicksightDataSourceVpcConnectionProperties {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#vpc_connection_arn QuicksightDataSource#vpc_connection_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#vpc_connection_arn QuicksightDataSource#vpc_connection_arn}
   */
   readonly vpcConnectionArn: string;
 }
@@ -4168,7 +3268,7 @@ export class QuicksightDataSourceVpcConnectionPropertiesOutputReference extends 
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source aws_quicksight_data_source}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source aws_quicksight_data_source}
 */
 export class QuicksightDataSource extends cdktn.TerraformResource {
 
@@ -4184,7 +3284,7 @@ export class QuicksightDataSource extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a QuicksightDataSource resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the QuicksightDataSource to import
-  * @param importFromId The id of the existing QuicksightDataSource that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing QuicksightDataSource that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the QuicksightDataSource to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -4196,7 +3296,7 @@ export class QuicksightDataSource extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_data_source aws_quicksight_data_source} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_data_source aws_quicksight_data_source} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -4207,7 +3307,7 @@ export class QuicksightDataSource extends cdktn.TerraformResource {
       terraformResourceType: 'aws_quicksight_data_source',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

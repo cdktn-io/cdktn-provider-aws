@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,252 +13,124 @@ import * as cdktn from 'cdktn';
 
 export interface PipesPipeConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#description PipesPipe#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#description PipesPipe#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#desired_state PipesPipe#desired_state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#desired_state PipesPipe#desired_state}
   */
   readonly desiredState?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#enrichment PipesPipe#enrichment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#enrichment PipesPipe#enrichment}
   */
   readonly enrichment?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#id PipesPipe#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#id PipesPipe#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#kms_key_identifier PipesPipe#kms_key_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#kms_key_identifier PipesPipe#kms_key_identifier}
   */
   readonly kmsKeyIdentifier?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#name PipesPipe#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#name PipesPipe#name}
   */
   readonly name?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#name_prefix PipesPipe#name_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#name_prefix PipesPipe#name_prefix}
   */
   readonly namePrefix?: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#region PipesPipe#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#region PipesPipe#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#role_arn PipesPipe#role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#role_arn PipesPipe#role_arn}
   */
   readonly roleArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#source PipesPipe#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#source PipesPipe#source}
   */
   readonly source: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#tags PipesPipe#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#tags PipesPipe#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#tags_all PipesPipe#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#tags_all PipesPipe#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#target PipesPipe#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#target PipesPipe#target}
   */
   readonly target: string;
   /**
   * enrichment_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#enrichment_parameters PipesPipe#enrichment_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#enrichment_parameters PipesPipe#enrichment_parameters}
   */
   readonly enrichmentParameters?: PipesPipeEnrichmentParameters;
   /**
   * log_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#log_configuration PipesPipe#log_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#log_configuration PipesPipe#log_configuration}
   */
   readonly logConfiguration?: PipesPipeLogConfiguration;
   /**
   * source_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#source_parameters PipesPipe#source_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#source_parameters PipesPipe#source_parameters}
   */
   readonly sourceParameters?: PipesPipeSourceParameters;
   /**
   * target_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#target_parameters PipesPipe#target_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#target_parameters PipesPipe#target_parameters}
   */
   readonly targetParameters?: PipesPipeTargetParameters;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#timeouts PipesPipe#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#timeouts PipesPipe#timeouts}
   */
   readonly timeouts?: PipesPipeTimeouts;
 }
 export interface PipesPipeEnrichmentParametersHttpParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#header_parameters PipesPipe#header_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#header_parameters PipesPipe#header_parameters}
   */
   readonly headerParameters?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#path_parameter_values PipesPipe#path_parameter_values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#path_parameter_values PipesPipe#path_parameter_values}
   */
   readonly pathParameterValues?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#query_string_parameters PipesPipe#query_string_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#query_string_parameters PipesPipe#query_string_parameters}
   */
   readonly queryStringParameters?: { [key: string]: string };
 }
 
-export function pipesPipeEnrichmentParametersHttpParametersToTerraform(struct?: PipesPipeEnrichmentParametersHttpParametersOutputReference | PipesPipeEnrichmentParametersHttpParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    header_parameters: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.headerParameters),
-    path_parameter_values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.pathParameterValues),
-    query_string_parameters: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.queryStringParameters),
-  }
+export function pipesPipeEnrichmentParametersHttpParametersToTerraform(struct?: PipesPipeTargetParametersHttpParametersOutputReference | PipesPipeEnrichmentParametersHttpParameters): any {
+  return pipesPipeTargetParametersHttpParametersToTerraform(struct);
 }
 
-
-export function pipesPipeEnrichmentParametersHttpParametersToHclTerraform(struct?: PipesPipeEnrichmentParametersHttpParametersOutputReference | PipesPipeEnrichmentParametersHttpParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    header_parameters: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.headerParameters),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    path_parameter_values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.pathParameterValues),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    query_string_parameters: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.queryStringParameters),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PipesPipeEnrichmentParametersHttpParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): PipesPipeEnrichmentParametersHttpParameters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._headerParameters !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerParameters = this._headerParameters;
-    }
-    if (this._pathParameterValues !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pathParameterValues = this._pathParameterValues;
-    }
-    if (this._queryStringParameters !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.queryStringParameters = this._queryStringParameters;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PipesPipeEnrichmentParametersHttpParameters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._headerParameters = undefined;
-      this._pathParameterValues = undefined;
-      this._queryStringParameters = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._headerParameters = value.headerParameters;
-      this._pathParameterValues = value.pathParameterValues;
-      this._queryStringParameters = value.queryStringParameters;
-    }
-  }
-
-  // header_parameters - computed: false, optional: true, required: false
-  private _headerParameters?: { [key: string]: string }; 
-  public get headerParameters() {
-    return this.getStringMapAttribute('header_parameters');
-  }
-  public set headerParameters(value: { [key: string]: string }) {
-    this._headerParameters = value;
-  }
-  public resetHeaderParameters() {
-    this._headerParameters = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerParametersInput() {
-    return this._headerParameters;
-  }
-
-  // path_parameter_values - computed: false, optional: true, required: false
-  private _pathParameterValues?: string[]; 
-  public get pathParameterValues() {
-    return this.getListAttribute('path_parameter_values');
-  }
-  public set pathParameterValues(value: string[]) {
-    this._pathParameterValues = value;
-  }
-  public resetPathParameterValues() {
-    this._pathParameterValues = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathParameterValuesInput() {
-    return this._pathParameterValues;
-  }
-
-  // query_string_parameters - computed: false, optional: true, required: false
-  private _queryStringParameters?: { [key: string]: string }; 
-  public get queryStringParameters() {
-    return this.getStringMapAttribute('query_string_parameters');
-  }
-  public set queryStringParameters(value: { [key: string]: string }) {
-    this._queryStringParameters = value;
-  }
-  public resetQueryStringParameters() {
-    this._queryStringParameters = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get queryStringParametersInput() {
-    return this._queryStringParameters;
-  }
+export function pipesPipeEnrichmentParametersHttpParametersToHclTerraform(struct?: PipesPipeTargetParametersHttpParametersOutputReference | PipesPipeEnrichmentParametersHttpParameters): any {
+  return pipesPipeTargetParametersHttpParametersToHclTerraform(struct);
 }
 export interface PipesPipeEnrichmentParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#input_template PipesPipe#input_template}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#input_template PipesPipe#input_template}
   */
   readonly inputTemplate?: string;
   /**
   * http_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#http_parameters PipesPipe#http_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#http_parameters PipesPipe#http_parameters}
   */
   readonly httpParameters?: PipesPipeEnrichmentParametersHttpParameters;
 }
@@ -270,7 +142,7 @@ export function pipesPipeEnrichmentParametersToTerraform(struct?: PipesPipeEnric
   }
   return {
     input_template: cdktn.stringToTerraform(struct!.inputTemplate),
-    http_parameters: pipesPipeEnrichmentParametersHttpParametersToTerraform(struct!.httpParameters),
+    http_parameters: pipesPipeTargetParametersHttpParametersToTerraform(struct!.httpParameters),
   }
 }
 
@@ -288,10 +160,10 @@ export function pipesPipeEnrichmentParametersToHclTerraform(struct?: PipesPipeEn
       storageClassType: "string",
     },
     http_parameters: {
-      value: pipesPipeEnrichmentParametersHttpParametersToHclTerraform(struct!.httpParameters),
+      value: pipesPipeTargetParametersHttpParametersToHclTerraform(struct!.httpParameters),
       isBlock: true,
       type: "list",
-      storageClassType: "PipesPipeEnrichmentParametersHttpParametersList",
+      storageClassType: "PipesPipeTargetParametersHttpParametersList",
     },
   };
 
@@ -354,7 +226,7 @@ export class PipesPipeEnrichmentParametersOutputReference extends cdktn.ComplexO
   }
 
   // http_parameters - computed: false, optional: true, required: false
-  private _httpParameters = new PipesPipeEnrichmentParametersHttpParametersOutputReference(this, "http_parameters");
+  private _httpParameters = new PipesPipeTargetParametersHttpParametersOutputReference(this, "http_parameters");
   public get httpParameters() {
     return this._httpParameters;
   }
@@ -365,13 +237,13 @@ export class PipesPipeEnrichmentParametersOutputReference extends cdktn.ComplexO
     this._httpParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get httpParametersInput() {
+  public get httpParametersInput(): PipesPipeEnrichmentParametersHttpParameters | undefined {
     return this._httpParameters.internalValue;
   }
 }
 export interface PipesPipeLogConfigurationCloudwatchLogsLogDestination {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#log_group_arn PipesPipe#log_group_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#log_group_arn PipesPipe#log_group_arn}
   */
   readonly logGroupArn: string;
 }
@@ -452,7 +324,7 @@ export class PipesPipeLogConfigurationCloudwatchLogsLogDestinationOutputReferenc
 }
 export interface PipesPipeLogConfigurationFirehoseLogDestination {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#delivery_stream_arn PipesPipe#delivery_stream_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#delivery_stream_arn PipesPipe#delivery_stream_arn}
   */
   readonly deliveryStreamArn: string;
 }
@@ -533,19 +405,19 @@ export class PipesPipeLogConfigurationFirehoseLogDestinationOutputReference exte
 }
 export interface PipesPipeLogConfigurationS3LogDestination {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#bucket_name PipesPipe#bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#bucket_name PipesPipe#bucket_name}
   */
   readonly bucketName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#bucket_owner PipesPipe#bucket_owner}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#bucket_owner PipesPipe#bucket_owner}
   */
   readonly bucketOwner: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#output_format PipesPipe#output_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#output_format PipesPipe#output_format}
   */
   readonly outputFormat?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#prefix PipesPipe#prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#prefix PipesPipe#prefix}
   */
   readonly prefix?: string;
 }
@@ -710,29 +582,29 @@ export class PipesPipeLogConfigurationS3LogDestinationOutputReference extends cd
 }
 export interface PipesPipeLogConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#include_execution_data PipesPipe#include_execution_data}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#include_execution_data PipesPipe#include_execution_data}
   */
   readonly includeExecutionData?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#level PipesPipe#level}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#level PipesPipe#level}
   */
   readonly level: string;
   /**
   * cloudwatch_logs_log_destination block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#cloudwatch_logs_log_destination PipesPipe#cloudwatch_logs_log_destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#cloudwatch_logs_log_destination PipesPipe#cloudwatch_logs_log_destination}
   */
   readonly cloudwatchLogsLogDestination?: PipesPipeLogConfigurationCloudwatchLogsLogDestination;
   /**
   * firehose_log_destination block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#firehose_log_destination PipesPipe#firehose_log_destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#firehose_log_destination PipesPipe#firehose_log_destination}
   */
   readonly firehoseLogDestination?: PipesPipeLogConfigurationFirehoseLogDestination;
   /**
   * s3_log_destination block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#s3_log_destination PipesPipe#s3_log_destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#s3_log_destination PipesPipe#s3_log_destination}
   */
   readonly s3LogDestination?: PipesPipeLogConfigurationS3LogDestination;
 }
@@ -929,7 +801,7 @@ export class PipesPipeLogConfigurationOutputReference extends cdktn.ComplexObjec
 }
 export interface PipesPipeSourceParametersActivemqBrokerParametersCredentials {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#basic_auth PipesPipe#basic_auth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#basic_auth PipesPipe#basic_auth}
   */
   readonly basicAuth: string;
 }
@@ -1010,21 +882,21 @@ export class PipesPipeSourceParametersActivemqBrokerParametersCredentialsOutputR
 }
 export interface PipesPipeSourceParametersActivemqBrokerParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}
   */
   readonly batchSize?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}
   */
   readonly maximumBatchingWindowInSeconds?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#queue_name PipesPipe#queue_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#queue_name PipesPipe#queue_name}
   */
   readonly queueName: string;
   /**
   * credentials block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#credentials PipesPipe#credentials}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#credentials PipesPipe#credentials}
   */
   readonly credentials: PipesPipeSourceParametersActivemqBrokerParametersCredentials;
 }
@@ -1189,121 +1061,51 @@ export class PipesPipeSourceParametersActivemqBrokerParametersOutputReference ex
 }
 export interface PipesPipeSourceParametersDynamodbStreamParametersDeadLetterConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#arn PipesPipe#arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#arn PipesPipe#arn}
   */
   readonly arn?: string;
 }
 
-export function pipesPipeSourceParametersDynamodbStreamParametersDeadLetterConfigToTerraform(struct?: PipesPipeSourceParametersDynamodbStreamParametersDeadLetterConfigOutputReference | PipesPipeSourceParametersDynamodbStreamParametersDeadLetterConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    arn: cdktn.stringToTerraform(struct!.arn),
-  }
+export function pipesPipeSourceParametersDynamodbStreamParametersDeadLetterConfigToTerraform(struct?: PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigOutputReference | PipesPipeSourceParametersDynamodbStreamParametersDeadLetterConfig): any {
+  return pipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigToTerraform(struct);
 }
 
-
-export function pipesPipeSourceParametersDynamodbStreamParametersDeadLetterConfigToHclTerraform(struct?: PipesPipeSourceParametersDynamodbStreamParametersDeadLetterConfigOutputReference | PipesPipeSourceParametersDynamodbStreamParametersDeadLetterConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    arn: {
-      value: cdktn.stringToHclTerraform(struct!.arn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PipesPipeSourceParametersDynamodbStreamParametersDeadLetterConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): PipesPipeSourceParametersDynamodbStreamParametersDeadLetterConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._arn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.arn = this._arn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PipesPipeSourceParametersDynamodbStreamParametersDeadLetterConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._arn = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._arn = value.arn;
-    }
-  }
-
-  // arn - computed: false, optional: true, required: false
-  private _arn?: string; 
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
-  public set arn(value: string) {
-    this._arn = value;
-  }
-  public resetArn() {
-    this._arn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get arnInput() {
-    return this._arn;
-  }
+export function pipesPipeSourceParametersDynamodbStreamParametersDeadLetterConfigToHclTerraform(struct?: PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigOutputReference | PipesPipeSourceParametersDynamodbStreamParametersDeadLetterConfig): any {
+  return pipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigToHclTerraform(struct);
 }
 export interface PipesPipeSourceParametersDynamodbStreamParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}
   */
   readonly batchSize?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}
   */
   readonly maximumBatchingWindowInSeconds?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#maximum_record_age_in_seconds PipesPipe#maximum_record_age_in_seconds}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#maximum_record_age_in_seconds PipesPipe#maximum_record_age_in_seconds}
   */
   readonly maximumRecordAgeInSeconds?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#maximum_retry_attempts PipesPipe#maximum_retry_attempts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#maximum_retry_attempts PipesPipe#maximum_retry_attempts}
   */
   readonly maximumRetryAttempts?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#on_partial_batch_item_failure PipesPipe#on_partial_batch_item_failure}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#on_partial_batch_item_failure PipesPipe#on_partial_batch_item_failure}
   */
   readonly onPartialBatchItemFailure?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#parallelization_factor PipesPipe#parallelization_factor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#parallelization_factor PipesPipe#parallelization_factor}
   */
   readonly parallelizationFactor?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#starting_position PipesPipe#starting_position}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#starting_position PipesPipe#starting_position}
   */
   readonly startingPosition: string;
   /**
   * dead_letter_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#dead_letter_config PipesPipe#dead_letter_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#dead_letter_config PipesPipe#dead_letter_config}
   */
   readonly deadLetterConfig?: PipesPipeSourceParametersDynamodbStreamParametersDeadLetterConfig;
 }
@@ -1321,7 +1123,7 @@ export function pipesPipeSourceParametersDynamodbStreamParametersToTerraform(str
     on_partial_batch_item_failure: cdktn.stringToTerraform(struct!.onPartialBatchItemFailure),
     parallelization_factor: cdktn.numberToTerraform(struct!.parallelizationFactor),
     starting_position: cdktn.stringToTerraform(struct!.startingPosition),
-    dead_letter_config: pipesPipeSourceParametersDynamodbStreamParametersDeadLetterConfigToTerraform(struct!.deadLetterConfig),
+    dead_letter_config: pipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigToTerraform(struct!.deadLetterConfig),
   }
 }
 
@@ -1375,10 +1177,10 @@ export function pipesPipeSourceParametersDynamodbStreamParametersToHclTerraform(
       storageClassType: "string",
     },
     dead_letter_config: {
-      value: pipesPipeSourceParametersDynamodbStreamParametersDeadLetterConfigToHclTerraform(struct!.deadLetterConfig),
+      value: pipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigToHclTerraform(struct!.deadLetterConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "PipesPipeSourceParametersDynamodbStreamParametersDeadLetterConfigList",
+      storageClassType: "PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigList",
     },
   };
 
@@ -1570,7 +1372,7 @@ export class PipesPipeSourceParametersDynamodbStreamParametersOutputReference ex
   }
 
   // dead_letter_config - computed: false, optional: true, required: false
-  private _deadLetterConfig = new PipesPipeSourceParametersDynamodbStreamParametersDeadLetterConfigOutputReference(this, "dead_letter_config");
+  private _deadLetterConfig = new PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigOutputReference(this, "dead_letter_config");
   public get deadLetterConfig() {
     return this._deadLetterConfig;
   }
@@ -1581,13 +1383,13 @@ export class PipesPipeSourceParametersDynamodbStreamParametersOutputReference ex
     this._deadLetterConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get deadLetterConfigInput() {
+  public get deadLetterConfigInput(): PipesPipeSourceParametersDynamodbStreamParametersDeadLetterConfig | undefined {
     return this._deadLetterConfig.internalValue;
   }
 }
 export interface PipesPipeSourceParametersFilterCriteriaFilter {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#pattern PipesPipe#pattern}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#pattern PipesPipe#pattern}
   */
   readonly pattern: string;
 }
@@ -1702,7 +1504,7 @@ export interface PipesPipeSourceParametersFilterCriteria {
   /**
   * filter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#filter PipesPipe#filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#filter PipesPipe#filter}
   */
   readonly filter?: PipesPipeSourceParametersFilterCriteriaFilter[] | cdktn.IResolvable;
 }
@@ -1786,7 +1588,7 @@ export class PipesPipeSourceParametersFilterCriteriaOutputReference extends cdkt
 }
 export interface PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#arn PipesPipe#arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#arn PipesPipe#arn}
   */
   readonly arn?: string;
 }
@@ -1870,41 +1672,41 @@ export class PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfigOut
 }
 export interface PipesPipeSourceParametersKinesisStreamParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}
   */
   readonly batchSize?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}
   */
   readonly maximumBatchingWindowInSeconds?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#maximum_record_age_in_seconds PipesPipe#maximum_record_age_in_seconds}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#maximum_record_age_in_seconds PipesPipe#maximum_record_age_in_seconds}
   */
   readonly maximumRecordAgeInSeconds?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#maximum_retry_attempts PipesPipe#maximum_retry_attempts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#maximum_retry_attempts PipesPipe#maximum_retry_attempts}
   */
   readonly maximumRetryAttempts?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#on_partial_batch_item_failure PipesPipe#on_partial_batch_item_failure}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#on_partial_batch_item_failure PipesPipe#on_partial_batch_item_failure}
   */
   readonly onPartialBatchItemFailure?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#parallelization_factor PipesPipe#parallelization_factor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#parallelization_factor PipesPipe#parallelization_factor}
   */
   readonly parallelizationFactor?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#starting_position PipesPipe#starting_position}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#starting_position PipesPipe#starting_position}
   */
   readonly startingPosition: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#starting_position_timestamp PipesPipe#starting_position_timestamp}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#starting_position_timestamp PipesPipe#starting_position_timestamp}
   */
   readonly startingPositionTimestamp?: string;
   /**
   * dead_letter_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#dead_letter_config PipesPipe#dead_letter_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#dead_letter_config PipesPipe#dead_letter_config}
   */
   readonly deadLetterConfig?: PipesPipeSourceParametersKinesisStreamParametersDeadLetterConfig;
 }
@@ -2217,11 +2019,11 @@ export class PipesPipeSourceParametersKinesisStreamParametersOutputReference ext
 }
 export interface PipesPipeSourceParametersManagedStreamingKafkaParametersCredentials {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#client_certificate_tls_auth PipesPipe#client_certificate_tls_auth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#client_certificate_tls_auth PipesPipe#client_certificate_tls_auth}
   */
   readonly clientCertificateTlsAuth?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#sasl_scram_512_auth PipesPipe#sasl_scram_512_auth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#sasl_scram_512_auth PipesPipe#sasl_scram_512_auth}
   */
   readonly saslScram512Auth?: string;
 }
@@ -2334,29 +2136,29 @@ export class PipesPipeSourceParametersManagedStreamingKafkaParametersCredentials
 }
 export interface PipesPipeSourceParametersManagedStreamingKafkaParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}
   */
   readonly batchSize?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#consumer_group_id PipesPipe#consumer_group_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#consumer_group_id PipesPipe#consumer_group_id}
   */
   readonly consumerGroupId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}
   */
   readonly maximumBatchingWindowInSeconds?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#starting_position PipesPipe#starting_position}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#starting_position PipesPipe#starting_position}
   */
   readonly startingPosition?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#topic_name PipesPipe#topic_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#topic_name PipesPipe#topic_name}
   */
   readonly topicName: string;
   /**
   * credentials block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#credentials PipesPipe#credentials}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#credentials PipesPipe#credentials}
   */
   readonly credentials?: PipesPipeSourceParametersManagedStreamingKafkaParametersCredentials;
 }
@@ -2582,106 +2384,39 @@ export class PipesPipeSourceParametersManagedStreamingKafkaParametersOutputRefer
 }
 export interface PipesPipeSourceParametersRabbitmqBrokerParametersCredentials {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#basic_auth PipesPipe#basic_auth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#basic_auth PipesPipe#basic_auth}
   */
   readonly basicAuth: string;
 }
 
-export function pipesPipeSourceParametersRabbitmqBrokerParametersCredentialsToTerraform(struct?: PipesPipeSourceParametersRabbitmqBrokerParametersCredentialsOutputReference | PipesPipeSourceParametersRabbitmqBrokerParametersCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    basic_auth: cdktn.stringToTerraform(struct!.basicAuth),
-  }
+export function pipesPipeSourceParametersRabbitmqBrokerParametersCredentialsToTerraform(struct?: PipesPipeSourceParametersActivemqBrokerParametersCredentialsOutputReference | PipesPipeSourceParametersRabbitmqBrokerParametersCredentials): any {
+  return pipesPipeSourceParametersActivemqBrokerParametersCredentialsToTerraform(struct);
 }
 
-
-export function pipesPipeSourceParametersRabbitmqBrokerParametersCredentialsToHclTerraform(struct?: PipesPipeSourceParametersRabbitmqBrokerParametersCredentialsOutputReference | PipesPipeSourceParametersRabbitmqBrokerParametersCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    basic_auth: {
-      value: cdktn.stringToHclTerraform(struct!.basicAuth),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PipesPipeSourceParametersRabbitmqBrokerParametersCredentialsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): PipesPipeSourceParametersRabbitmqBrokerParametersCredentials | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._basicAuth !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.basicAuth = this._basicAuth;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PipesPipeSourceParametersRabbitmqBrokerParametersCredentials | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._basicAuth = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._basicAuth = value.basicAuth;
-    }
-  }
-
-  // basic_auth - computed: false, optional: false, required: true
-  private _basicAuth?: string; 
-  public get basicAuth() {
-    return this.getStringAttribute('basic_auth');
-  }
-  public set basicAuth(value: string) {
-    this._basicAuth = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get basicAuthInput() {
-    return this._basicAuth;
-  }
+export function pipesPipeSourceParametersRabbitmqBrokerParametersCredentialsToHclTerraform(struct?: PipesPipeSourceParametersActivemqBrokerParametersCredentialsOutputReference | PipesPipeSourceParametersRabbitmqBrokerParametersCredentials): any {
+  return pipesPipeSourceParametersActivemqBrokerParametersCredentialsToHclTerraform(struct);
 }
 export interface PipesPipeSourceParametersRabbitmqBrokerParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}
   */
   readonly batchSize?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}
   */
   readonly maximumBatchingWindowInSeconds?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#queue_name PipesPipe#queue_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#queue_name PipesPipe#queue_name}
   */
   readonly queueName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#virtual_host PipesPipe#virtual_host}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#virtual_host PipesPipe#virtual_host}
   */
   readonly virtualHost?: string;
   /**
   * credentials block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#credentials PipesPipe#credentials}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#credentials PipesPipe#credentials}
   */
   readonly credentials: PipesPipeSourceParametersRabbitmqBrokerParametersCredentials;
 }
@@ -2696,7 +2431,7 @@ export function pipesPipeSourceParametersRabbitmqBrokerParametersToTerraform(str
     maximum_batching_window_in_seconds: cdktn.numberToTerraform(struct!.maximumBatchingWindowInSeconds),
     queue_name: cdktn.stringToTerraform(struct!.queueName),
     virtual_host: cdktn.stringToTerraform(struct!.virtualHost),
-    credentials: pipesPipeSourceParametersRabbitmqBrokerParametersCredentialsToTerraform(struct!.credentials),
+    credentials: pipesPipeSourceParametersActivemqBrokerParametersCredentialsToTerraform(struct!.credentials),
   }
 }
 
@@ -2732,10 +2467,10 @@ export function pipesPipeSourceParametersRabbitmqBrokerParametersToHclTerraform(
       storageClassType: "string",
     },
     credentials: {
-      value: pipesPipeSourceParametersRabbitmqBrokerParametersCredentialsToHclTerraform(struct!.credentials),
+      value: pipesPipeSourceParametersActivemqBrokerParametersCredentialsToHclTerraform(struct!.credentials),
       isBlock: true,
       type: "list",
-      storageClassType: "PipesPipeSourceParametersRabbitmqBrokerParametersCredentialsList",
+      storageClassType: "PipesPipeSourceParametersActivemqBrokerParametersCredentialsList",
     },
   };
 
@@ -2861,7 +2596,7 @@ export class PipesPipeSourceParametersRabbitmqBrokerParametersOutputReference ex
   }
 
   // credentials - computed: false, optional: false, required: true
-  private _credentials = new PipesPipeSourceParametersRabbitmqBrokerParametersCredentialsOutputReference(this, "credentials");
+  private _credentials = new PipesPipeSourceParametersActivemqBrokerParametersCredentialsOutputReference(this, "credentials");
   public get credentials() {
     return this._credentials;
   }
@@ -2869,25 +2604,25 @@ export class PipesPipeSourceParametersRabbitmqBrokerParametersOutputReference ex
     this._credentials.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get credentialsInput() {
+  public get credentialsInput(): PipesPipeSourceParametersRabbitmqBrokerParametersCredentials | undefined {
     return this._credentials.internalValue;
   }
 }
 export interface PipesPipeSourceParametersSelfManagedKafkaParametersCredentials {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#basic_auth PipesPipe#basic_auth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#basic_auth PipesPipe#basic_auth}
   */
   readonly basicAuth?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#client_certificate_tls_auth PipesPipe#client_certificate_tls_auth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#client_certificate_tls_auth PipesPipe#client_certificate_tls_auth}
   */
   readonly clientCertificateTlsAuth?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#sasl_scram_256_auth PipesPipe#sasl_scram_256_auth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#sasl_scram_256_auth PipesPipe#sasl_scram_256_auth}
   */
   readonly saslScram256Auth?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#sasl_scram_512_auth PipesPipe#sasl_scram_512_auth}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#sasl_scram_512_auth PipesPipe#sasl_scram_512_auth}
   */
   readonly saslScram512Auth?: string;
 }
@@ -3058,11 +2793,11 @@ export class PipesPipeSourceParametersSelfManagedKafkaParametersCredentialsOutpu
 }
 export interface PipesPipeSourceParametersSelfManagedKafkaParametersVpc {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#security_groups PipesPipe#security_groups}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#security_groups PipesPipe#security_groups}
   */
   readonly securityGroups?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#subnets PipesPipe#subnets}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#subnets PipesPipe#subnets}
   */
   readonly subnets?: string[];
 }
@@ -3175,43 +2910,43 @@ export class PipesPipeSourceParametersSelfManagedKafkaParametersVpcOutputReferen
 }
 export interface PipesPipeSourceParametersSelfManagedKafkaParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#additional_bootstrap_servers PipesPipe#additional_bootstrap_servers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#additional_bootstrap_servers PipesPipe#additional_bootstrap_servers}
   */
   readonly additionalBootstrapServers?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}
   */
   readonly batchSize?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#consumer_group_id PipesPipe#consumer_group_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#consumer_group_id PipesPipe#consumer_group_id}
   */
   readonly consumerGroupId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}
   */
   readonly maximumBatchingWindowInSeconds?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#server_root_ca_certificate PipesPipe#server_root_ca_certificate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#server_root_ca_certificate PipesPipe#server_root_ca_certificate}
   */
   readonly serverRootCaCertificate?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#starting_position PipesPipe#starting_position}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#starting_position PipesPipe#starting_position}
   */
   readonly startingPosition?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#topic_name PipesPipe#topic_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#topic_name PipesPipe#topic_name}
   */
   readonly topicName: string;
   /**
   * credentials block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#credentials PipesPipe#credentials}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#credentials PipesPipe#credentials}
   */
   readonly credentials?: PipesPipeSourceParametersSelfManagedKafkaParametersCredentials;
   /**
   * vpc block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#vpc PipesPipe#vpc}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#vpc PipesPipe#vpc}
   */
   readonly vpc?: PipesPipeSourceParametersSelfManagedKafkaParametersVpc;
 }
@@ -3524,11 +3259,11 @@ export class PipesPipeSourceParametersSelfManagedKafkaParametersOutputReference 
 }
 export interface PipesPipeSourceParametersSqsQueueParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#batch_size PipesPipe#batch_size}
   */
   readonly batchSize?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#maximum_batching_window_in_seconds PipesPipe#maximum_batching_window_in_seconds}
   */
   readonly maximumBatchingWindowInSeconds?: number;
 }
@@ -3643,49 +3378,49 @@ export interface PipesPipeSourceParameters {
   /**
   * activemq_broker_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#activemq_broker_parameters PipesPipe#activemq_broker_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#activemq_broker_parameters PipesPipe#activemq_broker_parameters}
   */
   readonly activemqBrokerParameters?: PipesPipeSourceParametersActivemqBrokerParameters;
   /**
   * dynamodb_stream_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#dynamodb_stream_parameters PipesPipe#dynamodb_stream_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#dynamodb_stream_parameters PipesPipe#dynamodb_stream_parameters}
   */
   readonly dynamodbStreamParameters?: PipesPipeSourceParametersDynamodbStreamParameters;
   /**
   * filter_criteria block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#filter_criteria PipesPipe#filter_criteria}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#filter_criteria PipesPipe#filter_criteria}
   */
   readonly filterCriteria?: PipesPipeSourceParametersFilterCriteria;
   /**
   * kinesis_stream_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#kinesis_stream_parameters PipesPipe#kinesis_stream_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#kinesis_stream_parameters PipesPipe#kinesis_stream_parameters}
   */
   readonly kinesisStreamParameters?: PipesPipeSourceParametersKinesisStreamParameters;
   /**
   * managed_streaming_kafka_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#managed_streaming_kafka_parameters PipesPipe#managed_streaming_kafka_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#managed_streaming_kafka_parameters PipesPipe#managed_streaming_kafka_parameters}
   */
   readonly managedStreamingKafkaParameters?: PipesPipeSourceParametersManagedStreamingKafkaParameters;
   /**
   * rabbitmq_broker_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#rabbitmq_broker_parameters PipesPipe#rabbitmq_broker_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#rabbitmq_broker_parameters PipesPipe#rabbitmq_broker_parameters}
   */
   readonly rabbitmqBrokerParameters?: PipesPipeSourceParametersRabbitmqBrokerParameters;
   /**
   * self_managed_kafka_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#self_managed_kafka_parameters PipesPipe#self_managed_kafka_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#self_managed_kafka_parameters PipesPipe#self_managed_kafka_parameters}
   */
   readonly selfManagedKafkaParameters?: PipesPipeSourceParametersSelfManagedKafkaParameters;
   /**
   * sqs_queue_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#sqs_queue_parameters PipesPipe#sqs_queue_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#sqs_queue_parameters PipesPipe#sqs_queue_parameters}
   */
   readonly sqsQueueParameters?: PipesPipeSourceParametersSqsQueueParameters;
 }
@@ -3972,7 +3707,7 @@ export class PipesPipeSourceParametersOutputReference extends cdktn.ComplexObjec
 }
 export interface PipesPipeTargetParametersBatchJobParametersArrayProperties {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#size PipesPipe#size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#size PipesPipe#size}
   */
   readonly size?: number;
 }
@@ -4056,11 +3791,11 @@ export class PipesPipeTargetParametersBatchJobParametersArrayPropertiesOutputRef
 }
 export interface PipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironment {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#name PipesPipe#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#name PipesPipe#name}
   */
   readonly name?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#value PipesPipe#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#value PipesPipe#value}
   */
   readonly value?: string;
 }
@@ -4205,11 +3940,11 @@ export class PipesPipeTargetParametersBatchJobParametersContainerOverridesEnviro
 }
 export interface PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirement {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#type PipesPipe#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#type PipesPipe#type}
   */
   readonly type: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#value PipesPipe#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#value PipesPipe#value}
   */
   readonly value: string;
 }
@@ -4348,23 +4083,23 @@ export class PipesPipeTargetParametersBatchJobParametersContainerOverridesResour
 }
 export interface PipesPipeTargetParametersBatchJobParametersContainerOverrides {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#command PipesPipe#command}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#command PipesPipe#command}
   */
   readonly command?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#instance_type PipesPipe#instance_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#instance_type PipesPipe#instance_type}
   */
   readonly instanceType?: string;
   /**
   * environment block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#environment PipesPipe#environment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#environment PipesPipe#environment}
   */
   readonly environment?: PipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironment[] | cdktn.IResolvable;
   /**
   * resource_requirement block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#resource_requirement PipesPipe#resource_requirement}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#resource_requirement PipesPipe#resource_requirement}
   */
   readonly resourceRequirement?: PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirement[] | cdktn.IResolvable;
 }
@@ -4535,11 +4270,11 @@ export class PipesPipeTargetParametersBatchJobParametersContainerOverridesOutput
 }
 export interface PipesPipeTargetParametersBatchJobParametersDependsOn {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#job_id PipesPipe#job_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#job_id PipesPipe#job_id}
   */
   readonly jobId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#type PipesPipe#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#type PipesPipe#type}
   */
   readonly type?: string;
 }
@@ -4684,7 +4419,7 @@ export class PipesPipeTargetParametersBatchJobParametersDependsOnList extends cd
 }
 export interface PipesPipeTargetParametersBatchJobParametersRetryStrategy {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#attempts PipesPipe#attempts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#attempts PipesPipe#attempts}
   */
   readonly attempts?: number;
 }
@@ -4768,39 +4503,39 @@ export class PipesPipeTargetParametersBatchJobParametersRetryStrategyOutputRefer
 }
 export interface PipesPipeTargetParametersBatchJobParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#job_definition PipesPipe#job_definition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#job_definition PipesPipe#job_definition}
   */
   readonly jobDefinition: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#job_name PipesPipe#job_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#job_name PipesPipe#job_name}
   */
   readonly jobName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#parameters PipesPipe#parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#parameters PipesPipe#parameters}
   */
   readonly parameters?: { [key: string]: string };
   /**
   * array_properties block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#array_properties PipesPipe#array_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#array_properties PipesPipe#array_properties}
   */
   readonly arrayProperties?: PipesPipeTargetParametersBatchJobParametersArrayProperties;
   /**
   * container_overrides block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#container_overrides PipesPipe#container_overrides}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#container_overrides PipesPipe#container_overrides}
   */
   readonly containerOverrides?: PipesPipeTargetParametersBatchJobParametersContainerOverrides;
   /**
   * depends_on block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#depends_on PipesPipe#depends_on}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#depends_on PipesPipe#depends_on}
   */
   readonly dependsOn?: PipesPipeTargetParametersBatchJobParametersDependsOn[] | cdktn.IResolvable;
   /**
   * retry_strategy block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#retry_strategy PipesPipe#retry_strategy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#retry_strategy PipesPipe#retry_strategy}
   */
   readonly retryStrategy?: PipesPipeTargetParametersBatchJobParametersRetryStrategy;
 }
@@ -5052,11 +4787,11 @@ export class PipesPipeTargetParametersBatchJobParametersOutputReference extends 
 }
 export interface PipesPipeTargetParametersCloudwatchLogsParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#log_stream_name PipesPipe#log_stream_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#log_stream_name PipesPipe#log_stream_name}
   */
   readonly logStreamName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#timestamp PipesPipe#timestamp}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#timestamp PipesPipe#timestamp}
   */
   readonly timestamp?: string;
 }
@@ -5169,15 +4904,15 @@ export class PipesPipeTargetParametersCloudwatchLogsParametersOutputReference ex
 }
 export interface PipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategy {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#base PipesPipe#base}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#base PipesPipe#base}
   */
   readonly base?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#capacity_provider PipesPipe#capacity_provider}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#capacity_provider PipesPipe#capacity_provider}
   */
   readonly capacityProvider: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#weight PipesPipe#weight}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#weight PipesPipe#weight}
   */
   readonly weight?: number;
 }
@@ -5348,15 +5083,15 @@ export class PipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategyL
 }
 export interface PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsVpcConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#assign_public_ip PipesPipe#assign_public_ip}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#assign_public_ip PipesPipe#assign_public_ip}
   */
   readonly assignPublicIp?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#security_groups PipesPipe#security_groups}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#security_groups PipesPipe#security_groups}
   */
   readonly securityGroups?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#subnets PipesPipe#subnets}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#subnets PipesPipe#subnets}
   */
   readonly subnets?: string[];
 }
@@ -5500,7 +5235,7 @@ export interface PipesPipeTargetParametersEcsTaskParametersNetworkConfiguration 
   /**
   * aws_vpc_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#aws_vpc_configuration PipesPipe#aws_vpc_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#aws_vpc_configuration PipesPipe#aws_vpc_configuration}
   */
   readonly awsVpcConfiguration?: PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationAwsVpcConfiguration;
 }
@@ -5584,476 +5319,95 @@ export class PipesPipeTargetParametersEcsTaskParametersNetworkConfigurationOutpu
 }
 export interface PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironment {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#name PipesPipe#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#name PipesPipe#name}
   */
   readonly name?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#value PipesPipe#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#value PipesPipe#value}
   */
   readonly value?: string;
 }
 
 export function pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentToTerraform(struct?: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironment | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return pipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentToTerraform(struct);
 }
-
 
 export function pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentToHclTerraform(struct?: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironment | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironment | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironment | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentList extends cdktn.ComplexList {
-  public internalValue? : PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironment[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentOutputReference {
-    return new PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return pipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentToHclTerraform(struct);
 }
 export interface PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentFile {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#type PipesPipe#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#type PipesPipe#type}
   */
   readonly type: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#value PipesPipe#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#value PipesPipe#value}
   */
   readonly value: string;
 }
 
 export function pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentFileToTerraform(struct?: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentFile | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return pipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementToTerraform(struct);
 }
-
 
 export function pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentFileToHclTerraform(struct?: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentFile | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentFileOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentFile | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentFile | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-      this._value = value.value;
-    }
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentFileList extends cdktn.ComplexList {
-  public internalValue? : PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentFile[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentFileOutputReference {
-    return new PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentFileOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return pipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementToHclTerraform(struct);
 }
 export interface PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideResourceRequirement {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#type PipesPipe#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#type PipesPipe#type}
   */
   readonly type: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#value PipesPipe#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#value PipesPipe#value}
   */
   readonly value: string;
 }
 
 export function pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideResourceRequirementToTerraform(struct?: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideResourceRequirement | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return pipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementToTerraform(struct);
 }
-
 
 export function pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideResourceRequirementToHclTerraform(struct?: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideResourceRequirement | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideResourceRequirementOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideResourceRequirement | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideResourceRequirement | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._type = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._type = value.type;
-      this._value = value.value;
-    }
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideResourceRequirementList extends cdktn.ComplexList {
-  public internalValue? : PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideResourceRequirement[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideResourceRequirementOutputReference {
-    return new PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideResourceRequirementOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return pipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementToHclTerraform(struct);
 }
 export interface PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverride {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#command PipesPipe#command}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#command PipesPipe#command}
   */
   readonly command?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#cpu PipesPipe#cpu}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#cpu PipesPipe#cpu}
   */
   readonly cpu?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#memory PipesPipe#memory}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#memory PipesPipe#memory}
   */
   readonly memory?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#memory_reservation PipesPipe#memory_reservation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#memory_reservation PipesPipe#memory_reservation}
   */
   readonly memoryReservation?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#name PipesPipe#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#name PipesPipe#name}
   */
   readonly name?: string;
   /**
   * environment block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#environment PipesPipe#environment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#environment PipesPipe#environment}
   */
   readonly environment?: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironment[] | cdktn.IResolvable;
   /**
   * environment_file block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#environment_file PipesPipe#environment_file}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#environment_file PipesPipe#environment_file}
   */
   readonly environmentFile?: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentFile[] | cdktn.IResolvable;
   /**
   * resource_requirement block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#resource_requirement PipesPipe#resource_requirement}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#resource_requirement PipesPipe#resource_requirement}
   */
   readonly resourceRequirement?: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideResourceRequirement[] | cdktn.IResolvable;
 }
@@ -6069,9 +5423,9 @@ export function pipesPipeTargetParametersEcsTaskParametersOverridesContainerOver
     memory: cdktn.numberToTerraform(struct!.memory),
     memory_reservation: cdktn.numberToTerraform(struct!.memoryReservation),
     name: cdktn.stringToTerraform(struct!.name),
-    environment: cdktn.listMapper(pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentToTerraform, true)(struct!.environment),
-    environment_file: cdktn.listMapper(pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentFileToTerraform, true)(struct!.environmentFile),
-    resource_requirement: cdktn.listMapper(pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideResourceRequirementToTerraform, true)(struct!.resourceRequirement),
+    environment: cdktn.listMapper(pipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentToTerraform, true)(struct!.environment),
+    environment_file: cdktn.listMapper(pipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementToTerraform, true)(struct!.environmentFile),
+    resource_requirement: cdktn.listMapper(pipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementToTerraform, true)(struct!.resourceRequirement),
   }
 }
 
@@ -6113,22 +5467,22 @@ export function pipesPipeTargetParametersEcsTaskParametersOverridesContainerOver
       storageClassType: "string",
     },
     environment: {
-      value: cdktn.listMapperHcl(pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentToHclTerraform, true)(struct!.environment),
+      value: cdktn.listMapperHcl(pipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentToHclTerraform, true)(struct!.environment),
       isBlock: true,
       type: "list",
-      storageClassType: "PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentList",
+      storageClassType: "PipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList",
     },
     environment_file: {
-      value: cdktn.listMapperHcl(pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentFileToHclTerraform, true)(struct!.environmentFile),
+      value: cdktn.listMapperHcl(pipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementToHclTerraform, true)(struct!.environmentFile),
       isBlock: true,
       type: "list",
-      storageClassType: "PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentFileList",
+      storageClassType: "PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementList",
     },
     resource_requirement: {
-      value: cdktn.listMapperHcl(pipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideResourceRequirementToHclTerraform, true)(struct!.resourceRequirement),
+      value: cdktn.listMapperHcl(pipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementToHclTerraform, true)(struct!.resourceRequirement),
       isBlock: true,
       type: "list",
-      storageClassType: "PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideResourceRequirementList",
+      storageClassType: "PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementList",
     },
   };
 
@@ -6303,7 +5657,7 @@ export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrid
   }
 
   // environment - computed: false, optional: true, required: false
-  private _environment = new PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentList(this, "environment", false);
+  private _environment = new PipesPipeTargetParametersBatchJobParametersContainerOverridesEnvironmentList(this, "environment", false);
   public get environment() {
     return this._environment;
   }
@@ -6314,12 +5668,12 @@ export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrid
     this._environment.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get environmentInput() {
+  public get environmentInput(): PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironment[] | cdktn.IResolvable | undefined {
     return this._environment.internalValue;
   }
 
   // environment_file - computed: false, optional: true, required: false
-  private _environmentFile = new PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentFileList(this, "environment_file", false);
+  private _environmentFile = new PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementList(this, "environment_file", false);
   public get environmentFile() {
     return this._environmentFile;
   }
@@ -6330,12 +5684,12 @@ export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrid
     this._environmentFile.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get environmentFileInput() {
+  public get environmentFileInput(): PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideEnvironmentFile[] | cdktn.IResolvable | undefined {
     return this._environmentFile.internalValue;
   }
 
   // resource_requirement - computed: false, optional: true, required: false
-  private _resourceRequirement = new PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideResourceRequirementList(this, "resource_requirement", false);
+  private _resourceRequirement = new PipesPipeTargetParametersBatchJobParametersContainerOverridesResourceRequirementList(this, "resource_requirement", false);
   public get resourceRequirement() {
     return this._resourceRequirement;
   }
@@ -6346,7 +5700,7 @@ export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrid
     this._resourceRequirement.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get resourceRequirementInput() {
+  public get resourceRequirementInput(): PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrideResourceRequirement[] | cdktn.IResolvable | undefined {
     return this._resourceRequirement.internalValue;
   }
 }
@@ -6372,7 +5726,7 @@ export class PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverrid
 }
 export interface PipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorage {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#size_in_gib PipesPipe#size_in_gib}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#size_in_gib PipesPipe#size_in_gib}
   */
   readonly sizeInGib: number;
 }
@@ -6453,11 +5807,11 @@ export class PipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorage
 }
 export interface PipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverride {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#device_name PipesPipe#device_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#device_name PipesPipe#device_name}
   */
   readonly deviceName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#device_type PipesPipe#device_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#device_type PipesPipe#device_type}
   */
   readonly deviceType?: string;
 }
@@ -6602,37 +5956,37 @@ export class PipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceler
 }
 export interface PipesPipeTargetParametersEcsTaskParametersOverrides {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#cpu PipesPipe#cpu}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#cpu PipesPipe#cpu}
   */
   readonly cpu?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#execution_role_arn PipesPipe#execution_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#execution_role_arn PipesPipe#execution_role_arn}
   */
   readonly executionRoleArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#memory PipesPipe#memory}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#memory PipesPipe#memory}
   */
   readonly memory?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#task_role_arn PipesPipe#task_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#task_role_arn PipesPipe#task_role_arn}
   */
   readonly taskRoleArn?: string;
   /**
   * container_override block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#container_override PipesPipe#container_override}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#container_override PipesPipe#container_override}
   */
   readonly containerOverride?: PipesPipeTargetParametersEcsTaskParametersOverridesContainerOverride[] | cdktn.IResolvable;
   /**
   * ephemeral_storage block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#ephemeral_storage PipesPipe#ephemeral_storage}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#ephemeral_storage PipesPipe#ephemeral_storage}
   */
   readonly ephemeralStorage?: PipesPipeTargetParametersEcsTaskParametersOverridesEphemeralStorage;
   /**
   * inference_accelerator_override block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#inference_accelerator_override PipesPipe#inference_accelerator_override}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#inference_accelerator_override PipesPipe#inference_accelerator_override}
   */
   readonly inferenceAcceleratorOverride?: PipesPipeTargetParametersEcsTaskParametersOverridesInferenceAcceleratorOverride[] | cdktn.IResolvable;
 }
@@ -6890,11 +6244,11 @@ export class PipesPipeTargetParametersEcsTaskParametersOverridesOutputReference 
 }
 export interface PipesPipeTargetParametersEcsTaskParametersPlacementConstraint {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#expression PipesPipe#expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#expression PipesPipe#expression}
   */
   readonly expression?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#type PipesPipe#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#type PipesPipe#type}
   */
   readonly type?: string;
 }
@@ -7039,11 +6393,11 @@ export class PipesPipeTargetParametersEcsTaskParametersPlacementConstraintList e
 }
 export interface PipesPipeTargetParametersEcsTaskParametersPlacementStrategy {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#field PipesPipe#field}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#field PipesPipe#field}
   */
   readonly field?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#type PipesPipe#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#type PipesPipe#type}
   */
   readonly type?: string;
 }
@@ -7188,73 +6542,73 @@ export class PipesPipeTargetParametersEcsTaskParametersPlacementStrategyList ext
 }
 export interface PipesPipeTargetParametersEcsTaskParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#enable_ecs_managed_tags PipesPipe#enable_ecs_managed_tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#enable_ecs_managed_tags PipesPipe#enable_ecs_managed_tags}
   */
   readonly enableEcsManagedTags?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#enable_execute_command PipesPipe#enable_execute_command}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#enable_execute_command PipesPipe#enable_execute_command}
   */
   readonly enableExecuteCommand?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#group PipesPipe#group}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#group PipesPipe#group}
   */
   readonly group?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#launch_type PipesPipe#launch_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#launch_type PipesPipe#launch_type}
   */
   readonly launchType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#platform_version PipesPipe#platform_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#platform_version PipesPipe#platform_version}
   */
   readonly platformVersion?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#propagate_tags PipesPipe#propagate_tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#propagate_tags PipesPipe#propagate_tags}
   */
   readonly propagateTags?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#reference_id PipesPipe#reference_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#reference_id PipesPipe#reference_id}
   */
   readonly referenceId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#tags PipesPipe#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#tags PipesPipe#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#task_count PipesPipe#task_count}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#task_count PipesPipe#task_count}
   */
   readonly taskCount?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#task_definition_arn PipesPipe#task_definition_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#task_definition_arn PipesPipe#task_definition_arn}
   */
   readonly taskDefinitionArn: string;
   /**
   * capacity_provider_strategy block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#capacity_provider_strategy PipesPipe#capacity_provider_strategy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#capacity_provider_strategy PipesPipe#capacity_provider_strategy}
   */
   readonly capacityProviderStrategy?: PipesPipeTargetParametersEcsTaskParametersCapacityProviderStrategy[] | cdktn.IResolvable;
   /**
   * network_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#network_configuration PipesPipe#network_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#network_configuration PipesPipe#network_configuration}
   */
   readonly networkConfiguration?: PipesPipeTargetParametersEcsTaskParametersNetworkConfiguration;
   /**
   * overrides block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#overrides PipesPipe#overrides}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#overrides PipesPipe#overrides}
   */
   readonly overrides?: PipesPipeTargetParametersEcsTaskParametersOverrides;
   /**
   * placement_constraint block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#placement_constraint PipesPipe#placement_constraint}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#placement_constraint PipesPipe#placement_constraint}
   */
   readonly placementConstraint?: PipesPipeTargetParametersEcsTaskParametersPlacementConstraint[] | cdktn.IResolvable;
   /**
   * placement_strategy block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#placement_strategy PipesPipe#placement_strategy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#placement_strategy PipesPipe#placement_strategy}
   */
   readonly placementStrategy?: PipesPipeTargetParametersEcsTaskParametersPlacementStrategy[] | cdktn.IResolvable;
 }
@@ -7741,23 +7095,23 @@ export class PipesPipeTargetParametersEcsTaskParametersOutputReference extends c
 }
 export interface PipesPipeTargetParametersEventbridgeEventBusParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#detail_type PipesPipe#detail_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#detail_type PipesPipe#detail_type}
   */
   readonly detailType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#endpoint_id PipesPipe#endpoint_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#endpoint_id PipesPipe#endpoint_id}
   */
   readonly endpointId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#resources PipesPipe#resources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#resources PipesPipe#resources}
   */
   readonly resources?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#source PipesPipe#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#source PipesPipe#source}
   */
   readonly source?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#time PipesPipe#time}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#time PipesPipe#time}
   */
   readonly time?: string;
 }
@@ -7957,15 +7311,15 @@ export class PipesPipeTargetParametersEventbridgeEventBusParametersOutputReferen
 }
 export interface PipesPipeTargetParametersHttpParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#header_parameters PipesPipe#header_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#header_parameters PipesPipe#header_parameters}
   */
   readonly headerParameters?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#path_parameter_values PipesPipe#path_parameter_values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#path_parameter_values PipesPipe#path_parameter_values}
   */
   readonly pathParameterValues?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#query_string_parameters PipesPipe#query_string_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#query_string_parameters PipesPipe#query_string_parameters}
   */
   readonly queryStringParameters?: { [key: string]: string };
 }
@@ -8107,7 +7461,7 @@ export class PipesPipeTargetParametersHttpParametersOutputReference extends cdkt
 }
 export interface PipesPipeTargetParametersKinesisStreamParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#partition_key PipesPipe#partition_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#partition_key PipesPipe#partition_key}
   */
   readonly partitionKey: string;
 }
@@ -8188,7 +7542,7 @@ export class PipesPipeTargetParametersKinesisStreamParametersOutputReference ext
 }
 export interface PipesPipeTargetParametersLambdaFunctionParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#invocation_type PipesPipe#invocation_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#invocation_type PipesPipe#invocation_type}
   */
   readonly invocationType: string;
 }
@@ -8269,27 +7623,27 @@ export class PipesPipeTargetParametersLambdaFunctionParametersOutputReference ex
 }
 export interface PipesPipeTargetParametersRedshiftDataParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#database PipesPipe#database}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#database PipesPipe#database}
   */
   readonly database: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#db_user PipesPipe#db_user}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#db_user PipesPipe#db_user}
   */
   readonly dbUser?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#secret_manager_arn PipesPipe#secret_manager_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#secret_manager_arn PipesPipe#secret_manager_arn}
   */
   readonly secretManagerArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#sqls PipesPipe#sqls}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#sqls PipesPipe#sqls}
   */
   readonly sqls: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#statement_name PipesPipe#statement_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#statement_name PipesPipe#statement_name}
   */
   readonly statementName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#with_event PipesPipe#with_event}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#with_event PipesPipe#with_event}
   */
   readonly withEvent?: boolean | cdktn.IResolvable;
 }
@@ -8512,11 +7866,11 @@ export class PipesPipeTargetParametersRedshiftDataParametersOutputReference exte
 }
 export interface PipesPipeTargetParametersSagemakerPipelineParametersPipelineParameter {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#name PipesPipe#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#name PipesPipe#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#value PipesPipe#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#value PipesPipe#value}
   */
   readonly value: string;
 }
@@ -8657,7 +8011,7 @@ export interface PipesPipeTargetParametersSagemakerPipelineParameters {
   /**
   * pipeline_parameter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#pipeline_parameter PipesPipe#pipeline_parameter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#pipeline_parameter PipesPipe#pipeline_parameter}
   */
   readonly pipelineParameter?: PipesPipeTargetParametersSagemakerPipelineParametersPipelineParameter[] | cdktn.IResolvable;
 }
@@ -8741,11 +8095,11 @@ export class PipesPipeTargetParametersSagemakerPipelineParametersOutputReference
 }
 export interface PipesPipeTargetParametersSqsQueueParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#message_deduplication_id PipesPipe#message_deduplication_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#message_deduplication_id PipesPipe#message_deduplication_id}
   */
   readonly messageDeduplicationId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#message_group_id PipesPipe#message_group_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#message_group_id PipesPipe#message_group_id}
   */
   readonly messageGroupId?: string;
 }
@@ -8858,154 +8212,87 @@ export class PipesPipeTargetParametersSqsQueueParametersOutputReference extends 
 }
 export interface PipesPipeTargetParametersStepFunctionStateMachineParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#invocation_type PipesPipe#invocation_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#invocation_type PipesPipe#invocation_type}
   */
   readonly invocationType: string;
 }
 
-export function pipesPipeTargetParametersStepFunctionStateMachineParametersToTerraform(struct?: PipesPipeTargetParametersStepFunctionStateMachineParametersOutputReference | PipesPipeTargetParametersStepFunctionStateMachineParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    invocation_type: cdktn.stringToTerraform(struct!.invocationType),
-  }
+export function pipesPipeTargetParametersStepFunctionStateMachineParametersToTerraform(struct?: PipesPipeTargetParametersLambdaFunctionParametersOutputReference | PipesPipeTargetParametersStepFunctionStateMachineParameters): any {
+  return pipesPipeTargetParametersLambdaFunctionParametersToTerraform(struct);
 }
 
-
-export function pipesPipeTargetParametersStepFunctionStateMachineParametersToHclTerraform(struct?: PipesPipeTargetParametersStepFunctionStateMachineParametersOutputReference | PipesPipeTargetParametersStepFunctionStateMachineParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    invocation_type: {
-      value: cdktn.stringToHclTerraform(struct!.invocationType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class PipesPipeTargetParametersStepFunctionStateMachineParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): PipesPipeTargetParametersStepFunctionStateMachineParameters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._invocationType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.invocationType = this._invocationType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: PipesPipeTargetParametersStepFunctionStateMachineParameters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._invocationType = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._invocationType = value.invocationType;
-    }
-  }
-
-  // invocation_type - computed: false, optional: false, required: true
-  private _invocationType?: string; 
-  public get invocationType() {
-    return this.getStringAttribute('invocation_type');
-  }
-  public set invocationType(value: string) {
-    this._invocationType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get invocationTypeInput() {
-    return this._invocationType;
-  }
+export function pipesPipeTargetParametersStepFunctionStateMachineParametersToHclTerraform(struct?: PipesPipeTargetParametersLambdaFunctionParametersOutputReference | PipesPipeTargetParametersStepFunctionStateMachineParameters): any {
+  return pipesPipeTargetParametersLambdaFunctionParametersToHclTerraform(struct);
 }
 export interface PipesPipeTargetParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#input_template PipesPipe#input_template}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#input_template PipesPipe#input_template}
   */
   readonly inputTemplate?: string;
   /**
   * batch_job_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#batch_job_parameters PipesPipe#batch_job_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#batch_job_parameters PipesPipe#batch_job_parameters}
   */
   readonly batchJobParameters?: PipesPipeTargetParametersBatchJobParameters;
   /**
   * cloudwatch_logs_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#cloudwatch_logs_parameters PipesPipe#cloudwatch_logs_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#cloudwatch_logs_parameters PipesPipe#cloudwatch_logs_parameters}
   */
   readonly cloudwatchLogsParameters?: PipesPipeTargetParametersCloudwatchLogsParameters;
   /**
   * ecs_task_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#ecs_task_parameters PipesPipe#ecs_task_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#ecs_task_parameters PipesPipe#ecs_task_parameters}
   */
   readonly ecsTaskParameters?: PipesPipeTargetParametersEcsTaskParameters;
   /**
   * eventbridge_event_bus_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#eventbridge_event_bus_parameters PipesPipe#eventbridge_event_bus_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#eventbridge_event_bus_parameters PipesPipe#eventbridge_event_bus_parameters}
   */
   readonly eventbridgeEventBusParameters?: PipesPipeTargetParametersEventbridgeEventBusParameters;
   /**
   * http_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#http_parameters PipesPipe#http_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#http_parameters PipesPipe#http_parameters}
   */
   readonly httpParameters?: PipesPipeTargetParametersHttpParameters;
   /**
   * kinesis_stream_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#kinesis_stream_parameters PipesPipe#kinesis_stream_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#kinesis_stream_parameters PipesPipe#kinesis_stream_parameters}
   */
   readonly kinesisStreamParameters?: PipesPipeTargetParametersKinesisStreamParameters;
   /**
   * lambda_function_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#lambda_function_parameters PipesPipe#lambda_function_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#lambda_function_parameters PipesPipe#lambda_function_parameters}
   */
   readonly lambdaFunctionParameters?: PipesPipeTargetParametersLambdaFunctionParameters;
   /**
   * redshift_data_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#redshift_data_parameters PipesPipe#redshift_data_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#redshift_data_parameters PipesPipe#redshift_data_parameters}
   */
   readonly redshiftDataParameters?: PipesPipeTargetParametersRedshiftDataParameters;
   /**
   * sagemaker_pipeline_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#sagemaker_pipeline_parameters PipesPipe#sagemaker_pipeline_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#sagemaker_pipeline_parameters PipesPipe#sagemaker_pipeline_parameters}
   */
   readonly sagemakerPipelineParameters?: PipesPipeTargetParametersSagemakerPipelineParameters;
   /**
   * sqs_queue_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#sqs_queue_parameters PipesPipe#sqs_queue_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#sqs_queue_parameters PipesPipe#sqs_queue_parameters}
   */
   readonly sqsQueueParameters?: PipesPipeTargetParametersSqsQueueParameters;
   /**
   * step_function_state_machine_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#step_function_state_machine_parameters PipesPipe#step_function_state_machine_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#step_function_state_machine_parameters PipesPipe#step_function_state_machine_parameters}
   */
   readonly stepFunctionStateMachineParameters?: PipesPipeTargetParametersStepFunctionStateMachineParameters;
 }
@@ -9027,7 +8314,7 @@ export function pipesPipeTargetParametersToTerraform(struct?: PipesPipeTargetPar
     redshift_data_parameters: pipesPipeTargetParametersRedshiftDataParametersToTerraform(struct!.redshiftDataParameters),
     sagemaker_pipeline_parameters: pipesPipeTargetParametersSagemakerPipelineParametersToTerraform(struct!.sagemakerPipelineParameters),
     sqs_queue_parameters: pipesPipeTargetParametersSqsQueueParametersToTerraform(struct!.sqsQueueParameters),
-    step_function_state_machine_parameters: pipesPipeTargetParametersStepFunctionStateMachineParametersToTerraform(struct!.stepFunctionStateMachineParameters),
+    step_function_state_machine_parameters: pipesPipeTargetParametersLambdaFunctionParametersToTerraform(struct!.stepFunctionStateMachineParameters),
   }
 }
 
@@ -9105,10 +8392,10 @@ export function pipesPipeTargetParametersToHclTerraform(struct?: PipesPipeTarget
       storageClassType: "PipesPipeTargetParametersSqsQueueParametersList",
     },
     step_function_state_machine_parameters: {
-      value: pipesPipeTargetParametersStepFunctionStateMachineParametersToHclTerraform(struct!.stepFunctionStateMachineParameters),
+      value: pipesPipeTargetParametersLambdaFunctionParametersToHclTerraform(struct!.stepFunctionStateMachineParameters),
       isBlock: true,
       type: "list",
-      storageClassType: "PipesPipeTargetParametersStepFunctionStateMachineParametersList",
+      storageClassType: "PipesPipeTargetParametersLambdaFunctionParametersList",
     },
   };
 
@@ -9391,7 +8678,7 @@ export class PipesPipeTargetParametersOutputReference extends cdktn.ComplexObjec
   }
 
   // step_function_state_machine_parameters - computed: false, optional: true, required: false
-  private _stepFunctionStateMachineParameters = new PipesPipeTargetParametersStepFunctionStateMachineParametersOutputReference(this, "step_function_state_machine_parameters");
+  private _stepFunctionStateMachineParameters = new PipesPipeTargetParametersLambdaFunctionParametersOutputReference(this, "step_function_state_machine_parameters");
   public get stepFunctionStateMachineParameters() {
     return this._stepFunctionStateMachineParameters;
   }
@@ -9402,21 +8689,21 @@ export class PipesPipeTargetParametersOutputReference extends cdktn.ComplexObjec
     this._stepFunctionStateMachineParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get stepFunctionStateMachineParametersInput() {
+  public get stepFunctionStateMachineParametersInput(): PipesPipeTargetParametersStepFunctionStateMachineParameters | undefined {
     return this._stepFunctionStateMachineParameters.internalValue;
   }
 }
 export interface PipesPipeTimeouts {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#create PipesPipe#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#create PipesPipe#create}
   */
   readonly create?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#delete PipesPipe#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#delete PipesPipe#delete}
   */
   readonly delete?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#update PipesPipe#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#update PipesPipe#update}
   */
   readonly update?: string;
 }
@@ -9568,7 +8855,7 @@ export class PipesPipeTimeoutsOutputReference extends cdktn.ComplexObject {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe aws_pipes_pipe}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe aws_pipes_pipe}
 */
 export class PipesPipe extends cdktn.TerraformResource {
 
@@ -9584,7 +8871,7 @@ export class PipesPipe extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a PipesPipe resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the PipesPipe to import
-  * @param importFromId The id of the existing PipesPipe that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing PipesPipe that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the PipesPipe to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -9596,7 +8883,7 @@ export class PipesPipe extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/pipes_pipe aws_pipes_pipe} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pipes_pipe aws_pipes_pipe} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -9607,7 +8894,7 @@ export class PipesPipe extends cdktn.TerraformResource {
       terraformResourceType: 'aws_pipes_pipe',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

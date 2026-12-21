@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,75 +13,75 @@ import * as cdktn from 'cdktn';
 
 export interface BedrockdataautomationProjectConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#description BedrockdataautomationProject#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#description BedrockdataautomationProject#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#name BedrockdataautomationProject#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#name BedrockdataautomationProject#name}
   */
   readonly name: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#region BedrockdataautomationProject#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#region BedrockdataautomationProject#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#tags BedrockdataautomationProject#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#tags BedrockdataautomationProject#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#type BedrockdataautomationProject#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#type BedrockdataautomationProject#type}
   */
   readonly type?: string;
   /**
   * custom_output_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#custom_output_configuration BedrockdataautomationProject#custom_output_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#custom_output_configuration BedrockdataautomationProject#custom_output_configuration}
   */
   readonly customOutputConfiguration?: BedrockdataautomationProjectCustomOutputConfiguration[] | cdktn.IResolvable;
   /**
   * data_automation_library_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#data_automation_library_configuration BedrockdataautomationProject#data_automation_library_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#data_automation_library_configuration BedrockdataautomationProject#data_automation_library_configuration}
   */
   readonly dataAutomationLibraryConfiguration?: BedrockdataautomationProjectDataAutomationLibraryConfiguration[] | cdktn.IResolvable;
   /**
   * encryption_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#encryption_configuration BedrockdataautomationProject#encryption_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#encryption_configuration BedrockdataautomationProject#encryption_configuration}
   */
   readonly encryptionConfiguration?: BedrockdataautomationProjectEncryptionConfiguration[] | cdktn.IResolvable;
   /**
   * override_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#override_configuration BedrockdataautomationProject#override_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#override_configuration BedrockdataautomationProject#override_configuration}
   */
   readonly overrideConfiguration?: BedrockdataautomationProjectOverrideConfiguration[] | cdktn.IResolvable;
   /**
   * standard_output_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#standard_output_configuration BedrockdataautomationProject#standard_output_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#standard_output_configuration BedrockdataautomationProject#standard_output_configuration}
   */
   readonly standardOutputConfiguration?: BedrockdataautomationProjectStandardOutputConfiguration[] | cdktn.IResolvable;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#timeouts BedrockdataautomationProject#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#timeouts BedrockdataautomationProject#timeouts}
   */
   readonly timeouts?: BedrockdataautomationProjectTimeouts;
 }
 export interface BedrockdataautomationProjectCustomOutputConfigurationBlueprint {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}
   */
   readonly blueprintArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}
   */
   readonly blueprintStage?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}
   */
   readonly blueprintVersion?: string;
 }
@@ -252,188 +252,31 @@ export class BedrockdataautomationProjectCustomOutputConfigurationBlueprintList 
 }
 export interface BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_arn BedrockdataautomationProject#blueprint_arn}
   */
   readonly blueprintArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_stage BedrockdataautomationProject#blueprint_stage}
   */
   readonly blueprintStage?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint_version BedrockdataautomationProject#blueprint_version}
   */
   readonly blueprintVersion?: string;
 }
 
 export function bedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintToTerraform(struct?: BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    blueprint_arn: cdktn.stringToTerraform(struct!.blueprintArn),
-    blueprint_stage: cdktn.stringToTerraform(struct!.blueprintStage),
-    blueprint_version: cdktn.stringToTerraform(struct!.blueprintVersion),
-  }
+  return bedrockdataautomationProjectCustomOutputConfigurationBlueprintToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintToHclTerraform(struct?: BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    blueprint_arn: {
-      value: cdktn.stringToHclTerraform(struct!.blueprintArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    blueprint_stage: {
-      value: cdktn.stringToHclTerraform(struct!.blueprintStage),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    blueprint_version: {
-      value: cdktn.stringToHclTerraform(struct!.blueprintVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._blueprintArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.blueprintArn = this._blueprintArn;
-    }
-    if (this._blueprintStage !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.blueprintStage = this._blueprintStage;
-    }
-    if (this._blueprintVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.blueprintVersion = this._blueprintVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._blueprintArn = undefined;
-      this._blueprintStage = undefined;
-      this._blueprintVersion = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._blueprintArn = value.blueprintArn;
-      this._blueprintStage = value.blueprintStage;
-      this._blueprintVersion = value.blueprintVersion;
-    }
-  }
-
-  // blueprint_arn - computed: false, optional: false, required: true
-  private _blueprintArn?: string; 
-  public get blueprintArn() {
-    return this.getStringAttribute('blueprint_arn');
-  }
-  public set blueprintArn(value: string) {
-    this._blueprintArn = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get blueprintArnInput() {
-    return this._blueprintArn;
-  }
-
-  // blueprint_stage - computed: false, optional: true, required: false
-  private _blueprintStage?: string; 
-  public get blueprintStage() {
-    return this.getStringAttribute('blueprint_stage');
-  }
-  public set blueprintStage(value: string) {
-    this._blueprintStage = value;
-  }
-  public resetBlueprintStage() {
-    this._blueprintStage = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get blueprintStageInput() {
-    return this._blueprintStage;
-  }
-
-  // blueprint_version - computed: false, optional: true, required: false
-  private _blueprintVersion?: string; 
-  public get blueprintVersion() {
-    return this.getStringAttribute('blueprint_version');
-  }
-  public set blueprintVersion(value: string) {
-    this._blueprintVersion = value;
-  }
-  public resetBlueprintVersion() {
-    this._blueprintVersion = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get blueprintVersionInput() {
-    return this._blueprintVersion;
-  }
-}
-
-export class BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference {
-    return new BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectCustomOutputConfigurationBlueprintToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectCustomOutputConfigurationDocument {
   /**
   * fallback_blueprint block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#fallback_blueprint BedrockdataautomationProject#fallback_blueprint}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#fallback_blueprint BedrockdataautomationProject#fallback_blueprint}
   */
   readonly fallbackBlueprint?: BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint[] | cdktn.IResolvable;
 }
@@ -444,7 +287,7 @@ export function bedrockdataautomationProjectCustomOutputConfigurationDocumentToT
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    fallback_blueprint: cdktn.listMapper(bedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintToTerraform, true)(struct!.fallbackBlueprint),
+    fallback_blueprint: cdktn.listMapper(bedrockdataautomationProjectCustomOutputConfigurationBlueprintToTerraform, true)(struct!.fallbackBlueprint),
   }
 }
 
@@ -456,10 +299,10 @@ export function bedrockdataautomationProjectCustomOutputConfigurationDocumentToH
   }
   const attrs = {
     fallback_blueprint: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintToHclTerraform, true)(struct!.fallbackBlueprint),
+      value: cdktn.listMapperHcl(bedrockdataautomationProjectCustomOutputConfigurationBlueprintToHclTerraform, true)(struct!.fallbackBlueprint),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList",
+      storageClassType: "BedrockdataautomationProjectCustomOutputConfigurationBlueprintList",
     },
   };
 
@@ -512,7 +355,7 @@ export class BedrockdataautomationProjectCustomOutputConfigurationDocumentOutput
   }
 
   // fallback_blueprint - computed: false, optional: true, required: false
-  private _fallbackBlueprint = new BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprintList(this, "fallback_blueprint", false);
+  private _fallbackBlueprint = new BedrockdataautomationProjectCustomOutputConfigurationBlueprintList(this, "fallback_blueprint", false);
   public get fallbackBlueprint() {
     return this._fallbackBlueprint;
   }
@@ -523,7 +366,7 @@ export class BedrockdataautomationProjectCustomOutputConfigurationDocumentOutput
     this._fallbackBlueprint.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fallbackBlueprintInput() {
+  public get fallbackBlueprintInput(): BedrockdataautomationProjectCustomOutputConfigurationDocumentFallbackBlueprint[] | cdktn.IResolvable | undefined {
     return this._fallbackBlueprint.internalValue;
   }
 }
@@ -551,13 +394,13 @@ export interface BedrockdataautomationProjectCustomOutputConfiguration {
   /**
   * blueprint block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#blueprint BedrockdataautomationProject#blueprint}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#blueprint BedrockdataautomationProject#blueprint}
   */
   readonly blueprint?: BedrockdataautomationProjectCustomOutputConfigurationBlueprint[] | cdktn.IResolvable;
   /**
   * document block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
   */
   readonly document?: BedrockdataautomationProjectCustomOutputConfigurationDocument[] | cdktn.IResolvable;
 }
@@ -702,7 +545,7 @@ export class BedrockdataautomationProjectCustomOutputConfigurationList extends c
 }
 export interface BedrockdataautomationProjectDataAutomationLibraryConfigurationLibrary {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#library_arn BedrockdataautomationProject#library_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#library_arn BedrockdataautomationProject#library_arn}
   */
   readonly libraryArn: string;
 }
@@ -817,7 +660,7 @@ export interface BedrockdataautomationProjectDataAutomationLibraryConfiguration 
   /**
   * library block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#library BedrockdataautomationProject#library}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#library BedrockdataautomationProject#library}
   */
   readonly library?: BedrockdataautomationProjectDataAutomationLibraryConfigurationLibrary[] | cdktn.IResolvable;
 }
@@ -933,11 +776,11 @@ export class BedrockdataautomationProjectDataAutomationLibraryConfigurationList 
 }
 export interface BedrockdataautomationProjectEncryptionConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#kms_encryption_context BedrockdataautomationProject#kms_encryption_context}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#kms_encryption_context BedrockdataautomationProject#kms_encryption_context}
   */
   readonly kmsEncryptionContext?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#kms_key_id BedrockdataautomationProject#kms_key_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#kms_key_id BedrockdataautomationProject#kms_key_id}
   */
   readonly kmsKeyId: string;
 }
@@ -1079,15 +922,15 @@ export class BedrockdataautomationProjectEncryptionConfigurationList extends cdk
 }
 export interface BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_output_language BedrockdataautomationProject#generative_output_language}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_output_language BedrockdataautomationProject#generative_output_language}
   */
   readonly generativeOutputLanguage?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#identify_multiple_languages BedrockdataautomationProject#identify_multiple_languages}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#identify_multiple_languages BedrockdataautomationProject#identify_multiple_languages}
   */
   readonly identifyMultipleLanguages?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#input_languages BedrockdataautomationProject#input_languages}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#input_languages BedrockdataautomationProject#input_languages}
   */
   readonly inputLanguages?: string[];
 }
@@ -1261,124 +1104,25 @@ export class BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfi
 }
 export interface BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
 
 export function bedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingToTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingToHclTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: false, optional: false, required: true
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference {
-    return new BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}
   */
   readonly piiEntityTypes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}
   */
   readonly redactionMaskMode?: string;
 }
@@ -1523,17 +1267,17 @@ export class BedrockdataautomationProjectOverrideConfigurationAudioSensitiveData
 }
 export interface BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}
   */
   readonly detectionMode: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}
   */
   readonly detectionScope?: string[];
   /**
   * pii_entities_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
   */
   readonly piiEntitiesConfiguration?: BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfiguration[] | cdktn.IResolvable;
 }
@@ -1706,19 +1450,19 @@ export interface BedrockdataautomationProjectOverrideConfigurationAudio {
   /**
   * language_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#language_configuration BedrockdataautomationProject#language_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#language_configuration BedrockdataautomationProject#language_configuration}
   */
   readonly languageConfiguration?: BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfiguration[] | cdktn.IResolvable;
   /**
   * modality_processing block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
   */
   readonly modalityProcessing?: BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing[] | cdktn.IResolvable;
   /**
   * sensitive_data_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
   */
   readonly sensitiveDataConfiguration?: BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfiguration[] | cdktn.IResolvable;
 }
@@ -1730,7 +1474,7 @@ export function bedrockdataautomationProjectOverrideConfigurationAudioToTerrafor
   }
   return {
     language_configuration: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationAudioLanguageConfigurationToTerraform, true)(struct!.languageConfiguration),
-    modality_processing: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingToTerraform, true)(struct!.modalityProcessing),
+    modality_processing: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToTerraform, true)(struct!.modalityProcessing),
     sensitive_data_configuration: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToTerraform, true)(struct!.sensitiveDataConfiguration),
   }
 }
@@ -1749,10 +1493,10 @@ export function bedrockdataautomationProjectOverrideConfigurationAudioToHclTerra
       storageClassType: "BedrockdataautomationProjectOverrideConfigurationAudioLanguageConfigurationList",
     },
     modality_processing: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingToHclTerraform, true)(struct!.modalityProcessing),
+      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToHclTerraform, true)(struct!.modalityProcessing),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList",
+      storageClassType: "BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList",
     },
     sensitive_data_configuration: {
       value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToHclTerraform, true)(struct!.sensitiveDataConfiguration),
@@ -1839,7 +1583,7 @@ export class BedrockdataautomationProjectOverrideConfigurationAudioOutputReferen
   }
 
   // modality_processing - computed: false, optional: true, required: false
-  private _modalityProcessing = new BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessingList(this, "modality_processing", false);
+  private _modalityProcessing = new BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList(this, "modality_processing", false);
   public get modalityProcessing() {
     return this._modalityProcessing;
   }
@@ -1850,7 +1594,7 @@ export class BedrockdataautomationProjectOverrideConfigurationAudioOutputReferen
     this._modalityProcessing.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get modalityProcessingInput() {
+  public get modalityProcessingInput(): BedrockdataautomationProjectOverrideConfigurationAudioModalityProcessing[] | cdktn.IResolvable | undefined {
     return this._modalityProcessing.internalValue;
   }
 
@@ -1892,450 +1636,63 @@ export class BedrockdataautomationProjectOverrideConfigurationAudioList extends 
 }
 export interface BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
 
 export function bedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingToTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingToHclTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: false, optional: false, required: true
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference {
-    return new BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}
   */
   readonly piiEntityTypes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}
   */
   readonly redactionMaskMode?: string;
 }
 
 export function bedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    pii_entity_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.piiEntityTypes),
-    redaction_mask_mode: cdktn.stringToTerraform(struct!.redactionMaskMode),
-  }
+  return bedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    pii_entity_types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.piiEntityTypes),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    redaction_mask_mode: {
-      value: cdktn.stringToHclTerraform(struct!.redactionMaskMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._piiEntityTypes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.piiEntityTypes = this._piiEntityTypes;
-    }
-    if (this._redactionMaskMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redactionMaskMode = this._redactionMaskMode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._piiEntityTypes = undefined;
-      this._redactionMaskMode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._piiEntityTypes = value.piiEntityTypes;
-      this._redactionMaskMode = value.redactionMaskMode;
-    }
-  }
-
-  // pii_entity_types - computed: false, optional: true, required: false
-  private _piiEntityTypes?: string[]; 
-  public get piiEntityTypes() {
-    return cdktn.Fn.tolist(this.getListAttribute('pii_entity_types'));
-  }
-  public set piiEntityTypes(value: string[]) {
-    this._piiEntityTypes = value;
-  }
-  public resetPiiEntityTypes() {
-    this._piiEntityTypes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get piiEntityTypesInput() {
-    return this._piiEntityTypes;
-  }
-
-  // redaction_mask_mode - computed: false, optional: true, required: false
-  private _redactionMaskMode?: string; 
-  public get redactionMaskMode() {
-    return this.getStringAttribute('redaction_mask_mode');
-  }
-  public set redactionMaskMode(value: string) {
-    this._redactionMaskMode = value;
-  }
-  public resetRedactionMaskMode() {
-    this._redactionMaskMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redactionMaskModeInput() {
-    return this._redactionMaskMode;
-  }
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference {
-    return new BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}
   */
   readonly detectionMode: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}
   */
   readonly detectionScope?: string[];
   /**
   * pii_entities_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
   */
   readonly piiEntitiesConfiguration?: BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration[] | cdktn.IResolvable;
 }
 
 export function bedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationToTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    detection_mode: cdktn.stringToTerraform(struct!.detectionMode),
-    detection_scope: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.detectionScope),
-    pii_entities_configuration: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform, true)(struct!.piiEntitiesConfiguration),
-  }
+  return bedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationToHclTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    detection_mode: {
-      value: cdktn.stringToHclTerraform(struct!.detectionMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    detection_scope: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.detectionScope),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    pii_entities_configuration: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform, true)(struct!.piiEntitiesConfiguration),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._detectionMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.detectionMode = this._detectionMode;
-    }
-    if (this._detectionScope !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.detectionScope = this._detectionScope;
-    }
-    if (this._piiEntitiesConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.piiEntitiesConfiguration = this._piiEntitiesConfiguration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._detectionMode = undefined;
-      this._detectionScope = undefined;
-      this._piiEntitiesConfiguration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._detectionMode = value.detectionMode;
-      this._detectionScope = value.detectionScope;
-      this._piiEntitiesConfiguration.internalValue = value.piiEntitiesConfiguration;
-    }
-  }
-
-  // detection_mode - computed: false, optional: false, required: true
-  private _detectionMode?: string; 
-  public get detectionMode() {
-    return this.getStringAttribute('detection_mode');
-  }
-  public set detectionMode(value: string) {
-    this._detectionMode = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get detectionModeInput() {
-    return this._detectionMode;
-  }
-
-  // detection_scope - computed: false, optional: true, required: false
-  private _detectionScope?: string[]; 
-  public get detectionScope() {
-    return cdktn.Fn.tolist(this.getListAttribute('detection_scope'));
-  }
-  public set detectionScope(value: string[]) {
-    this._detectionScope = value;
-  }
-  public resetDetectionScope() {
-    this._detectionScope = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get detectionScopeInput() {
-    return this._detectionScope;
-  }
-
-  // pii_entities_configuration - computed: false, optional: true, required: false
-  private _piiEntitiesConfiguration = new BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfigurationList(this, "pii_entities_configuration", false);
-  public get piiEntitiesConfiguration() {
-    return this._piiEntitiesConfiguration;
-  }
-  public putPiiEntitiesConfiguration(value: BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationPiiEntitiesConfiguration[] | cdktn.IResolvable) {
-    this._piiEntitiesConfiguration.internalValue = value;
-  }
-  public resetPiiEntitiesConfiguration() {
-    this._piiEntitiesConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get piiEntitiesConfigurationInput() {
-    return this._piiEntitiesConfiguration.internalValue;
-  }
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference {
-    return new BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectOverrideConfigurationDocumentSplitter {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
@@ -2450,19 +1807,19 @@ export interface BedrockdataautomationProjectOverrideConfigurationDocument {
   /**
   * modality_processing block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
   */
   readonly modalityProcessing?: BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing[] | cdktn.IResolvable;
   /**
   * sensitive_data_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
   */
   readonly sensitiveDataConfiguration?: BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration[] | cdktn.IResolvable;
   /**
   * splitter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#splitter BedrockdataautomationProject#splitter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#splitter BedrockdataautomationProject#splitter}
   */
   readonly splitter?: BedrockdataautomationProjectOverrideConfigurationDocumentSplitter[] | cdktn.IResolvable;
 }
@@ -2473,8 +1830,8 @@ export function bedrockdataautomationProjectOverrideConfigurationDocumentToTerra
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    modality_processing: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingToTerraform, true)(struct!.modalityProcessing),
-    sensitive_data_configuration: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationToTerraform, true)(struct!.sensitiveDataConfiguration),
+    modality_processing: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToTerraform, true)(struct!.modalityProcessing),
+    sensitive_data_configuration: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToTerraform, true)(struct!.sensitiveDataConfiguration),
     splitter: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToTerraform, true)(struct!.splitter),
   }
 }
@@ -2487,16 +1844,16 @@ export function bedrockdataautomationProjectOverrideConfigurationDocumentToHclTe
   }
   const attrs = {
     modality_processing: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingToHclTerraform, true)(struct!.modalityProcessing),
+      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToHclTerraform, true)(struct!.modalityProcessing),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList",
+      storageClassType: "BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList",
     },
     sensitive_data_configuration: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationToHclTerraform, true)(struct!.sensitiveDataConfiguration),
+      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToHclTerraform, true)(struct!.sensitiveDataConfiguration),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList",
+      storageClassType: "BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationList",
     },
     splitter: {
       value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToHclTerraform, true)(struct!.splitter),
@@ -2567,7 +1924,7 @@ export class BedrockdataautomationProjectOverrideConfigurationDocumentOutputRefe
   }
 
   // modality_processing - computed: false, optional: true, required: false
-  private _modalityProcessing = new BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessingList(this, "modality_processing", false);
+  private _modalityProcessing = new BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList(this, "modality_processing", false);
   public get modalityProcessing() {
     return this._modalityProcessing;
   }
@@ -2578,12 +1935,12 @@ export class BedrockdataautomationProjectOverrideConfigurationDocumentOutputRefe
     this._modalityProcessing.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get modalityProcessingInput() {
+  public get modalityProcessingInput(): BedrockdataautomationProjectOverrideConfigurationDocumentModalityProcessing[] | cdktn.IResolvable | undefined {
     return this._modalityProcessing.internalValue;
   }
 
   // sensitive_data_configuration - computed: false, optional: true, required: false
-  private _sensitiveDataConfiguration = new BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfigurationList(this, "sensitive_data_configuration", false);
+  private _sensitiveDataConfiguration = new BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationList(this, "sensitive_data_configuration", false);
   public get sensitiveDataConfiguration() {
     return this._sensitiveDataConfiguration;
   }
@@ -2594,7 +1951,7 @@ export class BedrockdataautomationProjectOverrideConfigurationDocumentOutputRefe
     this._sensitiveDataConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sensitiveDataConfigurationInput() {
+  public get sensitiveDataConfigurationInput(): BedrockdataautomationProjectOverrideConfigurationDocumentSensitiveDataConfiguration[] | cdktn.IResolvable | undefined {
     return this._sensitiveDataConfiguration.internalValue;
   }
 
@@ -2636,458 +1993,71 @@ export class BedrockdataautomationProjectOverrideConfigurationDocumentList exten
 }
 export interface BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
 
 export function bedrockdataautomationProjectOverrideConfigurationImageModalityProcessingToTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectOverrideConfigurationImageModalityProcessingToHclTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: false, optional: false, required: true
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference {
-    return new BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}
   */
   readonly piiEntityTypes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}
   */
   readonly redactionMaskMode?: string;
 }
 
 export function bedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    pii_entity_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.piiEntityTypes),
-    redaction_mask_mode: cdktn.stringToTerraform(struct!.redactionMaskMode),
-  }
+  return bedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    pii_entity_types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.piiEntityTypes),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    redaction_mask_mode: {
-      value: cdktn.stringToHclTerraform(struct!.redactionMaskMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._piiEntityTypes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.piiEntityTypes = this._piiEntityTypes;
-    }
-    if (this._redactionMaskMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redactionMaskMode = this._redactionMaskMode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._piiEntityTypes = undefined;
-      this._redactionMaskMode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._piiEntityTypes = value.piiEntityTypes;
-      this._redactionMaskMode = value.redactionMaskMode;
-    }
-  }
-
-  // pii_entity_types - computed: false, optional: true, required: false
-  private _piiEntityTypes?: string[]; 
-  public get piiEntityTypes() {
-    return cdktn.Fn.tolist(this.getListAttribute('pii_entity_types'));
-  }
-  public set piiEntityTypes(value: string[]) {
-    this._piiEntityTypes = value;
-  }
-  public resetPiiEntityTypes() {
-    this._piiEntityTypes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get piiEntityTypesInput() {
-    return this._piiEntityTypes;
-  }
-
-  // redaction_mask_mode - computed: false, optional: true, required: false
-  private _redactionMaskMode?: string; 
-  public get redactionMaskMode() {
-    return this.getStringAttribute('redaction_mask_mode');
-  }
-  public set redactionMaskMode(value: string) {
-    this._redactionMaskMode = value;
-  }
-  public resetRedactionMaskMode() {
-    this._redactionMaskMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redactionMaskModeInput() {
-    return this._redactionMaskMode;
-  }
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference {
-    return new BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}
   */
   readonly detectionMode: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}
   */
   readonly detectionScope?: string[];
   /**
   * pii_entities_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
   */
   readonly piiEntitiesConfiguration?: BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration[] | cdktn.IResolvable;
 }
 
 export function bedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationToTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    detection_mode: cdktn.stringToTerraform(struct!.detectionMode),
-    detection_scope: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.detectionScope),
-    pii_entities_configuration: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform, true)(struct!.piiEntitiesConfiguration),
-  }
+  return bedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationToHclTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    detection_mode: {
-      value: cdktn.stringToHclTerraform(struct!.detectionMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    detection_scope: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.detectionScope),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    pii_entities_configuration: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform, true)(struct!.piiEntitiesConfiguration),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._detectionMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.detectionMode = this._detectionMode;
-    }
-    if (this._detectionScope !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.detectionScope = this._detectionScope;
-    }
-    if (this._piiEntitiesConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.piiEntitiesConfiguration = this._piiEntitiesConfiguration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._detectionMode = undefined;
-      this._detectionScope = undefined;
-      this._piiEntitiesConfiguration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._detectionMode = value.detectionMode;
-      this._detectionScope = value.detectionScope;
-      this._piiEntitiesConfiguration.internalValue = value.piiEntitiesConfiguration;
-    }
-  }
-
-  // detection_mode - computed: false, optional: false, required: true
-  private _detectionMode?: string; 
-  public get detectionMode() {
-    return this.getStringAttribute('detection_mode');
-  }
-  public set detectionMode(value: string) {
-    this._detectionMode = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get detectionModeInput() {
-    return this._detectionMode;
-  }
-
-  // detection_scope - computed: false, optional: true, required: false
-  private _detectionScope?: string[]; 
-  public get detectionScope() {
-    return cdktn.Fn.tolist(this.getListAttribute('detection_scope'));
-  }
-  public set detectionScope(value: string[]) {
-    this._detectionScope = value;
-  }
-  public resetDetectionScope() {
-    this._detectionScope = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get detectionScopeInput() {
-    return this._detectionScope;
-  }
-
-  // pii_entities_configuration - computed: false, optional: true, required: false
-  private _piiEntitiesConfiguration = new BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfigurationList(this, "pii_entities_configuration", false);
-  public get piiEntitiesConfiguration() {
-    return this._piiEntitiesConfiguration;
-  }
-  public putPiiEntitiesConfiguration(value: BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationPiiEntitiesConfiguration[] | cdktn.IResolvable) {
-    this._piiEntitiesConfiguration.internalValue = value;
-  }
-  public resetPiiEntitiesConfiguration() {
-    this._piiEntitiesConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get piiEntitiesConfigurationInput() {
-    return this._piiEntitiesConfiguration.internalValue;
-  }
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference {
-    return new BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectOverrideConfigurationImage {
   /**
   * modality_processing block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
   */
   readonly modalityProcessing?: BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing[] | cdktn.IResolvable;
   /**
   * sensitive_data_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
   */
   readonly sensitiveDataConfiguration?: BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration[] | cdktn.IResolvable;
 }
@@ -3098,8 +2068,8 @@ export function bedrockdataautomationProjectOverrideConfigurationImageToTerrafor
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    modality_processing: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationImageModalityProcessingToTerraform, true)(struct!.modalityProcessing),
-    sensitive_data_configuration: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationToTerraform, true)(struct!.sensitiveDataConfiguration),
+    modality_processing: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToTerraform, true)(struct!.modalityProcessing),
+    sensitive_data_configuration: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToTerraform, true)(struct!.sensitiveDataConfiguration),
   }
 }
 
@@ -3111,16 +2081,16 @@ export function bedrockdataautomationProjectOverrideConfigurationImageToHclTerra
   }
   const attrs = {
     modality_processing: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationImageModalityProcessingToHclTerraform, true)(struct!.modalityProcessing),
+      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToHclTerraform, true)(struct!.modalityProcessing),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList",
+      storageClassType: "BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList",
     },
     sensitive_data_configuration: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationToHclTerraform, true)(struct!.sensitiveDataConfiguration),
+      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToHclTerraform, true)(struct!.sensitiveDataConfiguration),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList",
+      storageClassType: "BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationList",
     },
   };
 
@@ -3179,7 +2149,7 @@ export class BedrockdataautomationProjectOverrideConfigurationImageOutputReferen
   }
 
   // modality_processing - computed: false, optional: true, required: false
-  private _modalityProcessing = new BedrockdataautomationProjectOverrideConfigurationImageModalityProcessingList(this, "modality_processing", false);
+  private _modalityProcessing = new BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList(this, "modality_processing", false);
   public get modalityProcessing() {
     return this._modalityProcessing;
   }
@@ -3190,12 +2160,12 @@ export class BedrockdataautomationProjectOverrideConfigurationImageOutputReferen
     this._modalityProcessing.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get modalityProcessingInput() {
+  public get modalityProcessingInput(): BedrockdataautomationProjectOverrideConfigurationImageModalityProcessing[] | cdktn.IResolvable | undefined {
     return this._modalityProcessing.internalValue;
   }
 
   // sensitive_data_configuration - computed: false, optional: true, required: false
-  private _sensitiveDataConfiguration = new BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfigurationList(this, "sensitive_data_configuration", false);
+  private _sensitiveDataConfiguration = new BedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationList(this, "sensitive_data_configuration", false);
   public get sensitiveDataConfiguration() {
     return this._sensitiveDataConfiguration;
   }
@@ -3206,7 +2176,7 @@ export class BedrockdataautomationProjectOverrideConfigurationImageOutputReferen
     this._sensitiveDataConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sensitiveDataConfigurationInput() {
+  public get sensitiveDataConfigurationInput(): BedrockdataautomationProjectOverrideConfigurationImageSensitiveDataConfiguration[] | cdktn.IResolvable | undefined {
     return this._sensitiveDataConfiguration.internalValue;
   }
 }
@@ -3232,19 +2202,19 @@ export class BedrockdataautomationProjectOverrideConfigurationImageList extends 
 }
 export interface BedrockdataautomationProjectOverrideConfigurationModalityRouting {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#jpeg BedrockdataautomationProject#jpeg}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#jpeg BedrockdataautomationProject#jpeg}
   */
   readonly jpeg?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#mov BedrockdataautomationProject#mov}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#mov BedrockdataautomationProject#mov}
   */
   readonly mov?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#mp4 BedrockdataautomationProject#mp4}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#mp4 BedrockdataautomationProject#mp4}
   */
   readonly mp4?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#png BedrockdataautomationProject#png}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#png BedrockdataautomationProject#png}
   */
   readonly png?: string;
 }
@@ -3447,629 +2417,111 @@ export class BedrockdataautomationProjectOverrideConfigurationModalityRoutingLis
 }
 export interface BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
 
 export function bedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingToTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingToHclTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: false, optional: false, required: true
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference {
-    return new BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entity_types BedrockdataautomationProject#pii_entity_types}
   */
   readonly piiEntityTypes?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#redaction_mask_mode BedrockdataautomationProject#redaction_mask_mode}
   */
   readonly redactionMaskMode?: string;
 }
 
 export function bedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    pii_entity_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.piiEntityTypes),
-    redaction_mask_mode: cdktn.stringToTerraform(struct!.redactionMaskMode),
-  }
+  return bedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    pii_entity_types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.piiEntityTypes),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    redaction_mask_mode: {
-      value: cdktn.stringToHclTerraform(struct!.redactionMaskMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._piiEntityTypes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.piiEntityTypes = this._piiEntityTypes;
-    }
-    if (this._redactionMaskMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.redactionMaskMode = this._redactionMaskMode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._piiEntityTypes = undefined;
-      this._redactionMaskMode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._piiEntityTypes = value.piiEntityTypes;
-      this._redactionMaskMode = value.redactionMaskMode;
-    }
-  }
-
-  // pii_entity_types - computed: false, optional: true, required: false
-  private _piiEntityTypes?: string[]; 
-  public get piiEntityTypes() {
-    return cdktn.Fn.tolist(this.getListAttribute('pii_entity_types'));
-  }
-  public set piiEntityTypes(value: string[]) {
-    this._piiEntityTypes = value;
-  }
-  public resetPiiEntityTypes() {
-    this._piiEntityTypes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get piiEntityTypesInput() {
-    return this._piiEntityTypes;
-  }
-
-  // redaction_mask_mode - computed: false, optional: true, required: false
-  private _redactionMaskMode?: string; 
-  public get redactionMaskMode() {
-    return this.getStringAttribute('redaction_mask_mode');
-  }
-  public set redactionMaskMode(value: string) {
-    this._redactionMaskMode = value;
-  }
-  public resetRedactionMaskMode() {
-    this._redactionMaskMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get redactionMaskModeInput() {
-    return this._redactionMaskMode;
-  }
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference {
-    return new BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_mode BedrockdataautomationProject#detection_mode}
   */
   readonly detectionMode: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#detection_scope BedrockdataautomationProject#detection_scope}
   */
   readonly detectionScope?: string[];
   /**
   * pii_entities_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#pii_entities_configuration BedrockdataautomationProject#pii_entities_configuration}
   */
   readonly piiEntitiesConfiguration?: BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration[] | cdktn.IResolvable;
 }
 
 export function bedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationToTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    detection_mode: cdktn.stringToTerraform(struct!.detectionMode),
-    detection_scope: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.detectionScope),
-    pii_entities_configuration: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationToTerraform, true)(struct!.piiEntitiesConfiguration),
-  }
+  return bedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationToHclTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    detection_mode: {
-      value: cdktn.stringToHclTerraform(struct!.detectionMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    detection_scope: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.detectionScope),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    pii_entities_configuration: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationToHclTerraform, true)(struct!.piiEntitiesConfiguration),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._detectionMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.detectionMode = this._detectionMode;
-    }
-    if (this._detectionScope !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.detectionScope = this._detectionScope;
-    }
-    if (this._piiEntitiesConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.piiEntitiesConfiguration = this._piiEntitiesConfiguration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._detectionMode = undefined;
-      this._detectionScope = undefined;
-      this._piiEntitiesConfiguration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._detectionMode = value.detectionMode;
-      this._detectionScope = value.detectionScope;
-      this._piiEntitiesConfiguration.internalValue = value.piiEntitiesConfiguration;
-    }
-  }
-
-  // detection_mode - computed: false, optional: false, required: true
-  private _detectionMode?: string; 
-  public get detectionMode() {
-    return this.getStringAttribute('detection_mode');
-  }
-  public set detectionMode(value: string) {
-    this._detectionMode = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get detectionModeInput() {
-    return this._detectionMode;
-  }
-
-  // detection_scope - computed: false, optional: true, required: false
-  private _detectionScope?: string[]; 
-  public get detectionScope() {
-    return cdktn.Fn.tolist(this.getListAttribute('detection_scope'));
-  }
-  public set detectionScope(value: string[]) {
-    this._detectionScope = value;
-  }
-  public resetDetectionScope() {
-    this._detectionScope = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get detectionScopeInput() {
-    return this._detectionScope;
-  }
-
-  // pii_entities_configuration - computed: false, optional: true, required: false
-  private _piiEntitiesConfiguration = new BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfigurationList(this, "pii_entities_configuration", false);
-  public get piiEntitiesConfiguration() {
-    return this._piiEntitiesConfiguration;
-  }
-  public putPiiEntitiesConfiguration(value: BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationPiiEntitiesConfiguration[] | cdktn.IResolvable) {
-    this._piiEntitiesConfiguration.internalValue = value;
-  }
-  public resetPiiEntitiesConfiguration() {
-    this._piiEntitiesConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get piiEntitiesConfigurationInput() {
-    return this._piiEntitiesConfiguration.internalValue;
-  }
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference {
-    return new BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectOverrideConfigurationAudioSensitiveDataConfigurationToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectOverrideConfigurationVideo {
   /**
   * modality_processing block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#modality_processing BedrockdataautomationProject#modality_processing}
   */
   readonly modalityProcessing?: BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing[] | cdktn.IResolvable;
   /**
   * sensitive_data_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#sensitive_data_configuration BedrockdataautomationProject#sensitive_data_configuration}
   */
   readonly sensitiveDataConfiguration?: BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration[] | cdktn.IResolvable;
 }
 
 export function bedrockdataautomationProjectOverrideConfigurationVideoToTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationVideo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    modality_processing: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingToTerraform, true)(struct!.modalityProcessing),
-    sensitive_data_configuration: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationToTerraform, true)(struct!.sensitiveDataConfiguration),
-  }
+  return bedrockdataautomationProjectOverrideConfigurationImageToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectOverrideConfigurationVideoToHclTerraform(struct?: BedrockdataautomationProjectOverrideConfigurationVideo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    modality_processing: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingToHclTerraform, true)(struct!.modalityProcessing),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList",
-    },
-    sensitive_data_configuration: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationToHclTerraform, true)(struct!.sensitiveDataConfiguration),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationVideoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectOverrideConfigurationVideo | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._modalityProcessing?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.modalityProcessing = this._modalityProcessing?.internalValue;
-    }
-    if (this._sensitiveDataConfiguration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sensitiveDataConfiguration = this._sensitiveDataConfiguration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectOverrideConfigurationVideo | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._modalityProcessing.internalValue = undefined;
-      this._sensitiveDataConfiguration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._modalityProcessing.internalValue = value.modalityProcessing;
-      this._sensitiveDataConfiguration.internalValue = value.sensitiveDataConfiguration;
-    }
-  }
-
-  // modality_processing - computed: false, optional: true, required: false
-  private _modalityProcessing = new BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessingList(this, "modality_processing", false);
-  public get modalityProcessing() {
-    return this._modalityProcessing;
-  }
-  public putModalityProcessing(value: BedrockdataautomationProjectOverrideConfigurationVideoModalityProcessing[] | cdktn.IResolvable) {
-    this._modalityProcessing.internalValue = value;
-  }
-  public resetModalityProcessing() {
-    this._modalityProcessing.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modalityProcessingInput() {
-    return this._modalityProcessing.internalValue;
-  }
-
-  // sensitive_data_configuration - computed: false, optional: true, required: false
-  private _sensitiveDataConfiguration = new BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfigurationList(this, "sensitive_data_configuration", false);
-  public get sensitiveDataConfiguration() {
-    return this._sensitiveDataConfiguration;
-  }
-  public putSensitiveDataConfiguration(value: BedrockdataautomationProjectOverrideConfigurationVideoSensitiveDataConfiguration[] | cdktn.IResolvable) {
-    this._sensitiveDataConfiguration.internalValue = value;
-  }
-  public resetSensitiveDataConfiguration() {
-    this._sensitiveDataConfiguration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sensitiveDataConfigurationInput() {
-    return this._sensitiveDataConfiguration.internalValue;
-  }
-}
-
-export class BedrockdataautomationProjectOverrideConfigurationVideoList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectOverrideConfigurationVideo[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectOverrideConfigurationVideoOutputReference {
-    return new BedrockdataautomationProjectOverrideConfigurationVideoOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectOverrideConfigurationImageToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectOverrideConfiguration {
   /**
   * audio block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#audio BedrockdataautomationProject#audio}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#audio BedrockdataautomationProject#audio}
   */
   readonly audio?: BedrockdataautomationProjectOverrideConfigurationAudio[] | cdktn.IResolvable;
   /**
   * document block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
   */
   readonly document?: BedrockdataautomationProjectOverrideConfigurationDocument[] | cdktn.IResolvable;
   /**
   * image block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#image BedrockdataautomationProject#image}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#image BedrockdataautomationProject#image}
   */
   readonly image?: BedrockdataautomationProjectOverrideConfigurationImage[] | cdktn.IResolvable;
   /**
   * modality_routing block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#modality_routing BedrockdataautomationProject#modality_routing}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#modality_routing BedrockdataautomationProject#modality_routing}
   */
   readonly modalityRouting?: BedrockdataautomationProjectOverrideConfigurationModalityRouting[] | cdktn.IResolvable;
   /**
   * video block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#video BedrockdataautomationProject#video}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#video BedrockdataautomationProject#video}
   */
   readonly video?: BedrockdataautomationProjectOverrideConfigurationVideo[] | cdktn.IResolvable;
 }
@@ -4084,7 +2536,7 @@ export function bedrockdataautomationProjectOverrideConfigurationToTerraform(str
     document: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationDocumentToTerraform, true)(struct!.document),
     image: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationImageToTerraform, true)(struct!.image),
     modality_routing: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationModalityRoutingToTerraform, true)(struct!.modalityRouting),
-    video: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationVideoToTerraform, true)(struct!.video),
+    video: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationImageToTerraform, true)(struct!.video),
   }
 }
 
@@ -4120,10 +2572,10 @@ export function bedrockdataautomationProjectOverrideConfigurationToHclTerraform(
       storageClassType: "BedrockdataautomationProjectOverrideConfigurationModalityRoutingList",
     },
     video: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationVideoToHclTerraform, true)(struct!.video),
+      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationImageToHclTerraform, true)(struct!.video),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockdataautomationProjectOverrideConfigurationVideoList",
+      storageClassType: "BedrockdataautomationProjectOverrideConfigurationImageList",
     },
   };
 
@@ -4264,7 +2716,7 @@ export class BedrockdataautomationProjectOverrideConfigurationOutputReference ex
   }
 
   // video - computed: false, optional: true, required: false
-  private _video = new BedrockdataautomationProjectOverrideConfigurationVideoList(this, "video", false);
+  private _video = new BedrockdataautomationProjectOverrideConfigurationImageList(this, "video", false);
   public get video() {
     return this._video;
   }
@@ -4275,7 +2727,7 @@ export class BedrockdataautomationProjectOverrideConfigurationOutputReference ex
     this._video.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get videoInput() {
+  public get videoInput(): BedrockdataautomationProjectOverrideConfigurationVideo[] | cdktn.IResolvable | undefined {
     return this._video.internalValue;
   }
 }
@@ -4301,241 +2753,43 @@ export class BedrockdataautomationProjectOverrideConfigurationList extends cdktn
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
 
 export function bedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingToTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingToHclTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: false, optional: false, required: true
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference {
-    return new BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
 
 export function bedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingToTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingToHclTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: false, optional: false, required: true
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference {
-    return new BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscript {
   /**
   * channel_labeling block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#channel_labeling BedrockdataautomationProject#channel_labeling}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#channel_labeling BedrockdataautomationProject#channel_labeling}
   */
   readonly channelLabeling?: BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling[] | cdktn.IResolvable;
   /**
   * speaker_labeling block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#speaker_labeling BedrockdataautomationProject#speaker_labeling}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#speaker_labeling BedrockdataautomationProject#speaker_labeling}
   */
   readonly speakerLabeling?: BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling[] | cdktn.IResolvable;
 }
@@ -4546,8 +2800,8 @@ export function bedrockdataautomationProjectStandardOutputConfigurationAudioExtr
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    channel_labeling: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingToTerraform, true)(struct!.channelLabeling),
-    speaker_labeling: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingToTerraform, true)(struct!.speakerLabeling),
+    channel_labeling: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToTerraform, true)(struct!.channelLabeling),
+    speaker_labeling: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToTerraform, true)(struct!.speakerLabeling),
   }
 }
 
@@ -4559,16 +2813,16 @@ export function bedrockdataautomationProjectStandardOutputConfigurationAudioExtr
   }
   const attrs = {
     channel_labeling: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingToHclTerraform, true)(struct!.channelLabeling),
+      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToHclTerraform, true)(struct!.channelLabeling),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList",
+      storageClassType: "BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList",
     },
     speaker_labeling: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingToHclTerraform, true)(struct!.speakerLabeling),
+      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToHclTerraform, true)(struct!.speakerLabeling),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList",
+      storageClassType: "BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList",
     },
   };
 
@@ -4627,7 +2881,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationAudioExtract
   }
 
   // channel_labeling - computed: false, optional: true, required: false
-  private _channelLabeling = new BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabelingList(this, "channel_labeling", false);
+  private _channelLabeling = new BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList(this, "channel_labeling", false);
   public get channelLabeling() {
     return this._channelLabeling;
   }
@@ -4638,12 +2892,12 @@ export class BedrockdataautomationProjectStandardOutputConfigurationAudioExtract
     this._channelLabeling.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get channelLabelingInput() {
+  public get channelLabelingInput(): BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptChannelLabeling[] | cdktn.IResolvable | undefined {
     return this._channelLabeling.internalValue;
   }
 
   // speaker_labeling - computed: false, optional: true, required: false
-  private _speakerLabeling = new BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabelingList(this, "speaker_labeling", false);
+  private _speakerLabeling = new BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList(this, "speaker_labeling", false);
   public get speakerLabeling() {
     return this._speakerLabeling;
   }
@@ -4654,7 +2908,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationAudioExtract
     this._speakerLabeling.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get speakerLabelingInput() {
+  public get speakerLabelingInput(): BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscriptSpeakerLabeling[] | cdktn.IResolvable | undefined {
     return this._speakerLabeling.internalValue;
   }
 }
@@ -4682,7 +2936,7 @@ export interface BedrockdataautomationProjectStandardOutputConfigurationAudioExt
   /**
   * transcript block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#transcript BedrockdataautomationProject#transcript}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#transcript BedrockdataautomationProject#transcript}
   */
   readonly transcript?: BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfigurationTranscript[] | cdktn.IResolvable;
 }
@@ -4798,17 +3052,17 @@ export class BedrockdataautomationProjectStandardOutputConfigurationAudioExtract
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
   */
   readonly types?: string[];
   /**
   * type_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#type_configuration BedrockdataautomationProject#type_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#type_configuration BedrockdataautomationProject#type_configuration}
   */
   readonly typeConfiguration?: BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategoryTypeConfiguration[] | cdktn.IResolvable;
 }
@@ -4981,7 +3235,7 @@ export interface BedrockdataautomationProjectStandardOutputConfigurationAudioExt
   /**
   * category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
   */
   readonly category?: BedrockdataautomationProjectStandardOutputConfigurationAudioExtractionCategory[] | cdktn.IResolvable;
 }
@@ -5097,11 +3351,11 @@ export class BedrockdataautomationProjectStandardOutputConfigurationAudioExtract
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeField {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
   */
   readonly types?: string[];
 }
@@ -5245,13 +3499,13 @@ export interface BedrockdataautomationProjectStandardOutputConfigurationAudio {
   /**
   * extraction block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
   */
   readonly extraction?: BedrockdataautomationProjectStandardOutputConfigurationAudioExtraction[] | cdktn.IResolvable;
   /**
   * generative_field block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
   */
   readonly generativeField?: BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeField[] | cdktn.IResolvable;
 }
@@ -5396,120 +3650,21 @@ export class BedrockdataautomationProjectStandardOutputConfigurationAudioList ex
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
 
 export function bedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxToTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxToHclTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: false, optional: false, required: true
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference {
-    return new BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularity {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
   */
   readonly types?: string[];
 }
@@ -5627,13 +3782,13 @@ export interface BedrockdataautomationProjectStandardOutputConfigurationDocument
   /**
   * bounding_box block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
   */
   readonly boundingBox?: BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox[] | cdktn.IResolvable;
   /**
   * granularity block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#granularity BedrockdataautomationProject#granularity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#granularity BedrockdataautomationProject#granularity}
   */
   readonly granularity?: BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularity[] | cdktn.IResolvable;
 }
@@ -5644,7 +3799,7 @@ export function bedrockdataautomationProjectStandardOutputConfigurationDocumentE
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    bounding_box: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxToTerraform, true)(struct!.boundingBox),
+    bounding_box: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToTerraform, true)(struct!.boundingBox),
     granularity: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularityToTerraform, true)(struct!.granularity),
   }
 }
@@ -5657,10 +3812,10 @@ export function bedrockdataautomationProjectStandardOutputConfigurationDocumentE
   }
   const attrs = {
     bounding_box: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxToHclTerraform, true)(struct!.boundingBox),
+      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToHclTerraform, true)(struct!.boundingBox),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList",
+      storageClassType: "BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList",
     },
     granularity: {
       value: cdktn.listMapperHcl(bedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularityToHclTerraform, true)(struct!.granularity),
@@ -5725,7 +3880,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationDocumentExtr
   }
 
   // bounding_box - computed: false, optional: true, required: false
-  private _boundingBox = new BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBoxList(this, "bounding_box", false);
+  private _boundingBox = new BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList(this, "bounding_box", false);
   public get boundingBox() {
     return this._boundingBox;
   }
@@ -5736,7 +3891,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationDocumentExtr
     this._boundingBox.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get boundingBoxInput() {
+  public get boundingBoxInput(): BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionBoundingBox[] | cdktn.IResolvable | undefined {
     return this._boundingBox.internalValue;
   }
 
@@ -5778,357 +3933,57 @@ export class BedrockdataautomationProjectStandardOutputConfigurationDocumentExtr
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
 
 export function bedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldToTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldToHclTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: false, optional: false, required: true
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference {
-    return new BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
 
 export function bedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatToTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatToHclTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: false, optional: false, required: true
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference {
-    return new BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
   */
   readonly types?: string[];
 }
 
 export function bedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatToTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.types),
-  }
+  return bedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularityToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatToHclTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.types),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._types !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.types = this._types;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._types = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._types = value.types;
-    }
-  }
-
-  // types - computed: false, optional: true, required: false
-  private _types?: string[]; 
-  public get types() {
-    return cdktn.Fn.tolist(this.getListAttribute('types'));
-  }
-  public set types(value: string[]) {
-    this._types = value;
-  }
-  public resetTypes() {
-    this._types = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typesInput() {
-    return this._types;
-  }
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference {
-    return new BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularityToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormat {
   /**
   * additional_file_format block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#additional_file_format BedrockdataautomationProject#additional_file_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#additional_file_format BedrockdataautomationProject#additional_file_format}
   */
   readonly additionalFileFormat?: BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat[] | cdktn.IResolvable;
   /**
   * text_format block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#text_format BedrockdataautomationProject#text_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#text_format BedrockdataautomationProject#text_format}
   */
   readonly textFormat?: BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat[] | cdktn.IResolvable;
 }
@@ -6139,8 +3994,8 @@ export function bedrockdataautomationProjectStandardOutputConfigurationDocumentO
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    additional_file_format: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatToTerraform, true)(struct!.additionalFileFormat),
-    text_format: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatToTerraform, true)(struct!.textFormat),
+    additional_file_format: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToTerraform, true)(struct!.additionalFileFormat),
+    text_format: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularityToTerraform, true)(struct!.textFormat),
   }
 }
 
@@ -6152,16 +4007,16 @@ export function bedrockdataautomationProjectStandardOutputConfigurationDocumentO
   }
   const attrs = {
     additional_file_format: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatToHclTerraform, true)(struct!.additionalFileFormat),
+      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToHclTerraform, true)(struct!.additionalFileFormat),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList",
+      storageClassType: "BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList",
     },
     text_format: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatToHclTerraform, true)(struct!.textFormat),
+      value: cdktn.listMapperHcl(bedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularityToHclTerraform, true)(struct!.textFormat),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList",
+      storageClassType: "BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularityList",
     },
   };
 
@@ -6220,7 +4075,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationDocumentOutp
   }
 
   // additional_file_format - computed: false, optional: true, required: false
-  private _additionalFileFormat = new BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormatList(this, "additional_file_format", false);
+  private _additionalFileFormat = new BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList(this, "additional_file_format", false);
   public get additionalFileFormat() {
     return this._additionalFileFormat;
   }
@@ -6231,12 +4086,12 @@ export class BedrockdataautomationProjectStandardOutputConfigurationDocumentOutp
     this._additionalFileFormat.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get additionalFileFormatInput() {
+  public get additionalFileFormatInput(): BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatAdditionalFileFormat[] | cdktn.IResolvable | undefined {
     return this._additionalFileFormat.internalValue;
   }
 
   // text_format - computed: false, optional: true, required: false
-  private _textFormat = new BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormatList(this, "text_format", false);
+  private _textFormat = new BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionGranularityList(this, "text_format", false);
   public get textFormat() {
     return this._textFormat;
   }
@@ -6247,7 +4102,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationDocumentOutp
     this._textFormat.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get textFormatInput() {
+  public get textFormatInput(): BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatTextFormat[] | cdktn.IResolvable | undefined {
     return this._textFormat.internalValue;
   }
 }
@@ -6275,19 +4130,19 @@ export interface BedrockdataautomationProjectStandardOutputConfigurationDocument
   /**
   * extraction block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
   */
   readonly extraction?: BedrockdataautomationProjectStandardOutputConfigurationDocumentExtraction[] | cdktn.IResolvable;
   /**
   * generative_field block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
   */
   readonly generativeField?: BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField[] | cdktn.IResolvable;
   /**
   * output_format block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#output_format BedrockdataautomationProject#output_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#output_format BedrockdataautomationProject#output_format}
   */
   readonly outputFormat?: BedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormat[] | cdktn.IResolvable;
 }
@@ -6299,7 +4154,7 @@ export function bedrockdataautomationProjectStandardOutputConfigurationDocumentT
   }
   return {
     extraction: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionToTerraform, true)(struct!.extraction),
-    generative_field: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldToTerraform, true)(struct!.generativeField),
+    generative_field: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToTerraform, true)(struct!.generativeField),
     output_format: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatToTerraform, true)(struct!.outputFormat),
   }
 }
@@ -6318,10 +4173,10 @@ export function bedrockdataautomationProjectStandardOutputConfigurationDocumentT
       storageClassType: "BedrockdataautomationProjectStandardOutputConfigurationDocumentExtractionList",
     },
     generative_field: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldToHclTerraform, true)(struct!.generativeField),
+      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToHclTerraform, true)(struct!.generativeField),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList",
+      storageClassType: "BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList",
     },
     output_format: {
       value: cdktn.listMapperHcl(bedrockdataautomationProjectStandardOutputConfigurationDocumentOutputFormatToHclTerraform, true)(struct!.outputFormat),
@@ -6408,7 +4263,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationDocumentOutp
   }
 
   // generative_field - computed: false, optional: true, required: false
-  private _generativeField = new BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeFieldList(this, "generative_field", false);
+  private _generativeField = new BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList(this, "generative_field", false);
   public get generativeField() {
     return this._generativeField;
   }
@@ -6419,7 +4274,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationDocumentOutp
     this._generativeField.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get generativeFieldInput() {
+  public get generativeFieldInput(): BedrockdataautomationProjectStandardOutputConfigurationDocumentGenerativeField[] | cdktn.IResolvable | undefined {
     return this._generativeField.internalValue;
   }
 
@@ -6461,274 +4316,47 @@ export class BedrockdataautomationProjectStandardOutputConfigurationDocumentList
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
 
 export function bedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxToTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxToHclTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: false, optional: false, required: true
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference {
-    return new BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
   */
   readonly types?: string[];
 }
 
 export function bedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryToTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-    types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.types),
-  }
+  return bedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryToHclTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.types),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    if (this._types !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.types = this._types;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-      this._types = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-      this._types = value.types;
-    }
-  }
-
-  // state - computed: false, optional: false, required: true
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-
-  // types - computed: false, optional: true, required: false
-  private _types?: string[]; 
-  public get types() {
-    return cdktn.Fn.tolist(this.getListAttribute('types'));
-  }
-  public set types(value: string[]) {
-    this._types = value;
-  }
-  public resetTypes() {
-    this._types = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typesInput() {
-    return this._types;
-  }
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference {
-    return new BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationImageExtraction {
   /**
   * bounding_box block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
   */
   readonly boundingBox?: BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox[] | cdktn.IResolvable;
   /**
   * category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
   */
   readonly category?: BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory[] | cdktn.IResolvable;
 }
@@ -6739,8 +4367,8 @@ export function bedrockdataautomationProjectStandardOutputConfigurationImageExtr
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    bounding_box: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxToTerraform, true)(struct!.boundingBox),
-    category: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryToTerraform, true)(struct!.category),
+    bounding_box: cdktn.listMapper(bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToTerraform, true)(struct!.boundingBox),
+    category: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldToTerraform, true)(struct!.category),
   }
 }
 
@@ -6752,16 +4380,16 @@ export function bedrockdataautomationProjectStandardOutputConfigurationImageExtr
   }
   const attrs = {
     bounding_box: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxToHclTerraform, true)(struct!.boundingBox),
+      value: cdktn.listMapperHcl(bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToHclTerraform, true)(struct!.boundingBox),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList",
+      storageClassType: "BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList",
     },
     category: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryToHclTerraform, true)(struct!.category),
+      value: cdktn.listMapperHcl(bedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldToHclTerraform, true)(struct!.category),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList",
+      storageClassType: "BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldList",
     },
   };
 
@@ -6820,7 +4448,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationImageExtract
   }
 
   // bounding_box - computed: false, optional: true, required: false
-  private _boundingBox = new BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBoxList(this, "bounding_box", false);
+  private _boundingBox = new BedrockdataautomationProjectOverrideConfigurationDocumentSplitterList(this, "bounding_box", false);
   public get boundingBox() {
     return this._boundingBox;
   }
@@ -6831,12 +4459,12 @@ export class BedrockdataautomationProjectStandardOutputConfigurationImageExtract
     this._boundingBox.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get boundingBoxInput() {
+  public get boundingBoxInput(): BedrockdataautomationProjectStandardOutputConfigurationImageExtractionBoundingBox[] | cdktn.IResolvable | undefined {
     return this._boundingBox.internalValue;
   }
 
   // category - computed: false, optional: true, required: false
-  private _category = new BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategoryList(this, "category", false);
+  private _category = new BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldList(this, "category", false);
   public get category() {
     return this._category;
   }
@@ -6847,7 +4475,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationImageExtract
     this._category.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get categoryInput() {
+  public get categoryInput(): BedrockdataautomationProjectStandardOutputConfigurationImageExtractionCategory[] | cdktn.IResolvable | undefined {
     return this._category.internalValue;
   }
 }
@@ -6873,161 +4501,33 @@ export class BedrockdataautomationProjectStandardOutputConfigurationImageExtract
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
   */
   readonly types?: string[];
 }
 
 export function bedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldToTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-    types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.types),
-  }
+  return bedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldToHclTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.types),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    if (this._types !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.types = this._types;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-      this._types = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-      this._types = value.types;
-    }
-  }
-
-  // state - computed: false, optional: false, required: true
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-
-  // types - computed: false, optional: true, required: false
-  private _types?: string[]; 
-  public get types() {
-    return cdktn.Fn.tolist(this.getListAttribute('types'));
-  }
-  public set types(value: string[]) {
-    this._types = value;
-  }
-  public resetTypes() {
-    this._types = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typesInput() {
-    return this._types;
-  }
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference {
-    return new BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationImage {
   /**
   * extraction block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
   */
   readonly extraction?: BedrockdataautomationProjectStandardOutputConfigurationImageExtraction[] | cdktn.IResolvable;
   /**
   * generative_field block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
   */
   readonly generativeField?: BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField[] | cdktn.IResolvable;
 }
@@ -7039,7 +4539,7 @@ export function bedrockdataautomationProjectStandardOutputConfigurationImageToTe
   }
   return {
     extraction: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationImageExtractionToTerraform, true)(struct!.extraction),
-    generative_field: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldToTerraform, true)(struct!.generativeField),
+    generative_field: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldToTerraform, true)(struct!.generativeField),
   }
 }
 
@@ -7057,10 +4557,10 @@ export function bedrockdataautomationProjectStandardOutputConfigurationImageToHc
       storageClassType: "BedrockdataautomationProjectStandardOutputConfigurationImageExtractionList",
     },
     generative_field: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldToHclTerraform, true)(struct!.generativeField),
+      value: cdktn.listMapperHcl(bedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldToHclTerraform, true)(struct!.generativeField),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList",
+      storageClassType: "BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldList",
     },
   };
 
@@ -7135,7 +4635,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationImageOutputR
   }
 
   // generative_field - computed: false, optional: true, required: false
-  private _generativeField = new BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeFieldList(this, "generative_field", false);
+  private _generativeField = new BedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldList(this, "generative_field", false);
   public get generativeField() {
     return this._generativeField;
   }
@@ -7146,7 +4646,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationImageOutputR
     this._generativeField.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get generativeFieldInput() {
+  public get generativeFieldInput(): BedrockdataautomationProjectStandardOutputConfigurationImageGenerativeField[] | cdktn.IResolvable | undefined {
     return this._generativeField.internalValue;
   }
 }
@@ -7172,738 +4672,121 @@ export class BedrockdataautomationProjectStandardOutputConfigurationImageList ex
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
 }
 
 export function bedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxToTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxToHclTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-    }
-  }
-
-  // state - computed: false, optional: false, required: true
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference {
-    return new BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectOverrideConfigurationDocumentSplitterToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
   */
   readonly types?: string[];
 }
 
 export function bedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryToTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-    types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.types),
-  }
+  return bedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryToHclTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.types),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    if (this._types !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.types = this._types;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-      this._types = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-      this._types = value.types;
-    }
-  }
-
-  // state - computed: false, optional: false, required: true
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-
-  // types - computed: false, optional: true, required: false
-  private _types?: string[]; 
-  public get types() {
-    return cdktn.Fn.tolist(this.getListAttribute('types'));
-  }
-  public set types(value: string[]) {
-    this._types = value;
-  }
-  public resetTypes() {
-    this._types = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typesInput() {
-    return this._types;
-  }
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference {
-    return new BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction {
   /**
   * bounding_box block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#bounding_box BedrockdataautomationProject#bounding_box}
   */
   readonly boundingBox?: BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox[] | cdktn.IResolvable;
   /**
   * category block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#category BedrockdataautomationProject#category}
   */
   readonly category?: BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory[] | cdktn.IResolvable;
 }
 
 export function bedrockdataautomationProjectStandardOutputConfigurationVideoExtractionToTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bounding_box: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxToTerraform, true)(struct!.boundingBox),
-    category: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryToTerraform, true)(struct!.category),
-  }
+  return bedrockdataautomationProjectStandardOutputConfigurationImageExtractionToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectStandardOutputConfigurationVideoExtractionToHclTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bounding_box: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxToHclTerraform, true)(struct!.boundingBox),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList",
-    },
-    category: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryToHclTerraform, true)(struct!.category),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._boundingBox?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.boundingBox = this._boundingBox?.internalValue;
-    }
-    if (this._category?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.category = this._category?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._boundingBox.internalValue = undefined;
-      this._category.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._boundingBox.internalValue = value.boundingBox;
-      this._category.internalValue = value.category;
-    }
-  }
-
-  // bounding_box - computed: false, optional: true, required: false
-  private _boundingBox = new BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBoxList(this, "bounding_box", false);
-  public get boundingBox() {
-    return this._boundingBox;
-  }
-  public putBoundingBox(value: BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionBoundingBox[] | cdktn.IResolvable) {
-    this._boundingBox.internalValue = value;
-  }
-  public resetBoundingBox() {
-    this._boundingBox.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get boundingBoxInput() {
-    return this._boundingBox.internalValue;
-  }
-
-  // category - computed: false, optional: true, required: false
-  private _category = new BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategoryList(this, "category", false);
-  public get category() {
-    return this._category;
-  }
-  public putCategory(value: BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionCategory[] | cdktn.IResolvable) {
-    this._category.internalValue = value;
-  }
-  public resetCategory() {
-    this._category.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get categoryInput() {
-    return this._category.internalValue;
-  }
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference {
-    return new BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectStandardOutputConfigurationImageExtractionToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#state BedrockdataautomationProject#state}
   */
   readonly state: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#types BedrockdataautomationProject#types}
   */
   readonly types?: string[];
 }
 
 export function bedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldToTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    state: cdktn.stringToTerraform(struct!.state),
-    types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.types),
-  }
+  return bedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldToHclTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.types),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    if (this._types !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.types = this._types;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._state = undefined;
-      this._types = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._state = value.state;
-      this._types = value.types;
-    }
-  }
-
-  // state - computed: false, optional: false, required: true
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-
-  // types - computed: false, optional: true, required: false
-  private _types?: string[]; 
-  public get types() {
-    return cdktn.Fn.tolist(this.getListAttribute('types'));
-  }
-  public set types(value: string[]) {
-    this._types = value;
-  }
-  public resetTypes() {
-    this._types = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typesInput() {
-    return this._types;
-  }
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference {
-    return new BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectStandardOutputConfigurationAudioGenerativeFieldToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectStandardOutputConfigurationVideo {
   /**
   * extraction block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#extraction BedrockdataautomationProject#extraction}
   */
   readonly extraction?: BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction[] | cdktn.IResolvable;
   /**
   * generative_field block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#generative_field BedrockdataautomationProject#generative_field}
   */
   readonly generativeField?: BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField[] | cdktn.IResolvable;
 }
 
 export function bedrockdataautomationProjectStandardOutputConfigurationVideoToTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationVideo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    extraction: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationVideoExtractionToTerraform, true)(struct!.extraction),
-    generative_field: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldToTerraform, true)(struct!.generativeField),
-  }
+  return bedrockdataautomationProjectStandardOutputConfigurationImageToTerraform(struct);
 }
-
 
 export function bedrockdataautomationProjectStandardOutputConfigurationVideoToHclTerraform(struct?: BedrockdataautomationProjectStandardOutputConfigurationVideo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    extraction: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectStandardOutputConfigurationVideoExtractionToHclTerraform, true)(struct!.extraction),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList",
-    },
-    generative_field: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldToHclTerraform, true)(struct!.generativeField),
-      isBlock: true,
-      type: "list",
-      storageClassType: "BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): BedrockdataautomationProjectStandardOutputConfigurationVideo | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._extraction?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.extraction = this._extraction?.internalValue;
-    }
-    if (this._generativeField?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.generativeField = this._generativeField?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: BedrockdataautomationProjectStandardOutputConfigurationVideo | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._extraction.internalValue = undefined;
-      this._generativeField.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._extraction.internalValue = value.extraction;
-      this._generativeField.internalValue = value.generativeField;
-    }
-  }
-
-  // extraction - computed: false, optional: true, required: false
-  private _extraction = new BedrockdataautomationProjectStandardOutputConfigurationVideoExtractionList(this, "extraction", false);
-  public get extraction() {
-    return this._extraction;
-  }
-  public putExtraction(value: BedrockdataautomationProjectStandardOutputConfigurationVideoExtraction[] | cdktn.IResolvable) {
-    this._extraction.internalValue = value;
-  }
-  public resetExtraction() {
-    this._extraction.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get extractionInput() {
-    return this._extraction.internalValue;
-  }
-
-  // generative_field - computed: false, optional: true, required: false
-  private _generativeField = new BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeFieldList(this, "generative_field", false);
-  public get generativeField() {
-    return this._generativeField;
-  }
-  public putGenerativeField(value: BedrockdataautomationProjectStandardOutputConfigurationVideoGenerativeField[] | cdktn.IResolvable) {
-    this._generativeField.internalValue = value;
-  }
-  public resetGenerativeField() {
-    this._generativeField.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get generativeFieldInput() {
-    return this._generativeField.internalValue;
-  }
-}
-
-export class BedrockdataautomationProjectStandardOutputConfigurationVideoList extends cdktn.ComplexList {
-  public internalValue? : BedrockdataautomationProjectStandardOutputConfigurationVideo[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference {
-    return new BedrockdataautomationProjectStandardOutputConfigurationVideoOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return bedrockdataautomationProjectStandardOutputConfigurationImageToHclTerraform(struct);
 }
 export interface BedrockdataautomationProjectStandardOutputConfiguration {
   /**
   * audio block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#audio BedrockdataautomationProject#audio}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#audio BedrockdataautomationProject#audio}
   */
   readonly audio?: BedrockdataautomationProjectStandardOutputConfigurationAudio[] | cdktn.IResolvable;
   /**
   * document block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#document BedrockdataautomationProject#document}
   */
   readonly document?: BedrockdataautomationProjectStandardOutputConfigurationDocument[] | cdktn.IResolvable;
   /**
   * image block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#image BedrockdataautomationProject#image}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#image BedrockdataautomationProject#image}
   */
   readonly image?: BedrockdataautomationProjectStandardOutputConfigurationImage[] | cdktn.IResolvable;
   /**
   * video block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#video BedrockdataautomationProject#video}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#video BedrockdataautomationProject#video}
   */
   readonly video?: BedrockdataautomationProjectStandardOutputConfigurationVideo[] | cdktn.IResolvable;
 }
@@ -7917,7 +4800,7 @@ export function bedrockdataautomationProjectStandardOutputConfigurationToTerrafo
     audio: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationAudioToTerraform, true)(struct!.audio),
     document: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationDocumentToTerraform, true)(struct!.document),
     image: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationImageToTerraform, true)(struct!.image),
-    video: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationVideoToTerraform, true)(struct!.video),
+    video: cdktn.listMapper(bedrockdataautomationProjectStandardOutputConfigurationImageToTerraform, true)(struct!.video),
   }
 }
 
@@ -7947,10 +4830,10 @@ export function bedrockdataautomationProjectStandardOutputConfigurationToHclTerr
       storageClassType: "BedrockdataautomationProjectStandardOutputConfigurationImageList",
     },
     video: {
-      value: cdktn.listMapperHcl(bedrockdataautomationProjectStandardOutputConfigurationVideoToHclTerraform, true)(struct!.video),
+      value: cdktn.listMapperHcl(bedrockdataautomationProjectStandardOutputConfigurationImageToHclTerraform, true)(struct!.video),
       isBlock: true,
       type: "list",
-      storageClassType: "BedrockdataautomationProjectStandardOutputConfigurationVideoList",
+      storageClassType: "BedrockdataautomationProjectStandardOutputConfigurationImageList",
     },
   };
 
@@ -8069,7 +4952,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationOutputRefere
   }
 
   // video - computed: false, optional: true, required: false
-  private _video = new BedrockdataautomationProjectStandardOutputConfigurationVideoList(this, "video", false);
+  private _video = new BedrockdataautomationProjectStandardOutputConfigurationImageList(this, "video", false);
   public get video() {
     return this._video;
   }
@@ -8080,7 +4963,7 @@ export class BedrockdataautomationProjectStandardOutputConfigurationOutputRefere
     this._video.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get videoInput() {
+  public get videoInput(): BedrockdataautomationProjectStandardOutputConfigurationVideo[] | cdktn.IResolvable | undefined {
     return this._video.internalValue;
   }
 }
@@ -8108,19 +4991,19 @@ export interface BedrockdataautomationProjectTimeouts {
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#create BedrockdataautomationProject#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#create BedrockdataautomationProject#create}
   */
   readonly create?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Setting a timeout for a Delete operation is only applicable if changes are saved into state before the destroy operation occurs.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#delete BedrockdataautomationProject#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#delete BedrockdataautomationProject#delete}
   */
   readonly delete?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#update BedrockdataautomationProject#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#update BedrockdataautomationProject#update}
   */
   readonly update?: string;
 }
@@ -8272,7 +5155,7 @@ export class BedrockdataautomationProjectTimeoutsOutputReference extends cdktn.C
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project aws_bedrockdataautomation_project}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project aws_bedrockdataautomation_project}
 */
 export class BedrockdataautomationProject extends cdktn.TerraformResource {
 
@@ -8288,7 +5171,7 @@ export class BedrockdataautomationProject extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a BedrockdataautomationProject resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the BedrockdataautomationProject to import
-  * @param importFromId The id of the existing BedrockdataautomationProject that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing BedrockdataautomationProject that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the BedrockdataautomationProject to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -8300,7 +5183,7 @@ export class BedrockdataautomationProject extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/bedrockdataautomation_project aws_bedrockdataautomation_project} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/bedrockdataautomation_project aws_bedrockdataautomation_project} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -8311,7 +5194,7 @@ export class BedrockdataautomationProject extends cdktn.TerraformResource {
       terraformResourceType: 'aws_bedrockdataautomation_project',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

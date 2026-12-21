@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,93 +13,97 @@ import * as cdktn from 'cdktn';
 
 export interface ArcregionswitchPlanConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#description ArcregionswitchPlan#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#description ArcregionswitchPlan#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#execution_role ArcregionswitchPlan#execution_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#execution_role ArcregionswitchPlan#execution_role}
   */
   readonly executionRole: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#name ArcregionswitchPlan#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#name ArcregionswitchPlan#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#primary_region ArcregionswitchPlan#primary_region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#primary_region ArcregionswitchPlan#primary_region}
   */
   readonly primaryRegion?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#recovery_approach ArcregionswitchPlan#recovery_approach}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#recovery_approach ArcregionswitchPlan#recovery_approach}
   */
   readonly recoveryApproach: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#recovery_time_objective_minutes ArcregionswitchPlan#recovery_time_objective_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#recovery_time_objective_minutes ArcregionswitchPlan#recovery_time_objective_minutes}
   */
   readonly recoveryTimeObjectiveMinutes?: number;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#region ArcregionswitchPlan#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#region ArcregionswitchPlan#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#regions ArcregionswitchPlan#regions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#regions ArcregionswitchPlan#regions}
   */
   readonly regions: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#tags ArcregionswitchPlan#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#service_quota_checks_enabled ArcregionswitchPlan#service_quota_checks_enabled}
+  */
+  readonly serviceQuotaChecksEnabled?: boolean | cdktn.IResolvable;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#tags ArcregionswitchPlan#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * associated_alarms block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#associated_alarms ArcregionswitchPlan#associated_alarms}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#associated_alarms ArcregionswitchPlan#associated_alarms}
   */
   readonly associatedAlarms?: ArcregionswitchPlanAssociatedAlarms[] | cdktn.IResolvable;
   /**
   * report_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#report_configuration ArcregionswitchPlan#report_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#report_configuration ArcregionswitchPlan#report_configuration}
   */
   readonly reportConfiguration?: ArcregionswitchPlanReportConfiguration[] | cdktn.IResolvable;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeouts ArcregionswitchPlan#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeouts ArcregionswitchPlan#timeouts}
   */
   readonly timeouts?: ArcregionswitchPlanTimeouts;
   /**
   * triggers block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#triggers ArcregionswitchPlan#triggers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#triggers ArcregionswitchPlan#triggers}
   */
   readonly triggers?: ArcregionswitchPlanTriggers[] | cdktn.IResolvable;
   /**
   * workflow block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#workflow ArcregionswitchPlan#workflow}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#workflow ArcregionswitchPlan#workflow}
   */
   readonly workflow?: ArcregionswitchPlanWorkflow[] | cdktn.IResolvable;
 }
 export interface ArcregionswitchPlanAssociatedAlarms {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#alarm_type ArcregionswitchPlan#alarm_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#alarm_type ArcregionswitchPlan#alarm_type}
   */
   readonly alarmType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#map_block_key ArcregionswitchPlan#map_block_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#map_block_key ArcregionswitchPlan#map_block_key}
   */
   readonly mapBlockKey: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#resource_identifier ArcregionswitchPlan#resource_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#resource_identifier ArcregionswitchPlan#resource_identifier}
   */
   readonly resourceIdentifier: string;
 }
@@ -322,11 +326,11 @@ export class ArcregionswitchPlanAssociatedAlarmsList extends cdktn.ComplexList {
 }
 export interface ArcregionswitchPlanReportConfigurationReportOutputS3Configuration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#bucket_owner ArcregionswitchPlan#bucket_owner}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#bucket_owner ArcregionswitchPlan#bucket_owner}
   */
   readonly bucketOwner: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#bucket_path ArcregionswitchPlan#bucket_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#bucket_path ArcregionswitchPlan#bucket_path}
   */
   readonly bucketPath: string;
 }
@@ -467,7 +471,7 @@ export interface ArcregionswitchPlanReportConfigurationReportOutput {
   /**
   * s3_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#s3_configuration ArcregionswitchPlan#s3_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#s3_configuration ArcregionswitchPlan#s3_configuration}
   */
   readonly s3Configuration?: ArcregionswitchPlanReportConfigurationReportOutputS3Configuration[] | cdktn.IResolvable;
 }
@@ -585,7 +589,7 @@ export interface ArcregionswitchPlanReportConfiguration {
   /**
   * report_output block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#report_output ArcregionswitchPlan#report_output}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#report_output ArcregionswitchPlan#report_output}
   */
   readonly reportOutput?: ArcregionswitchPlanReportConfigurationReportOutput[] | cdktn.IResolvable;
 }
@@ -703,19 +707,19 @@ export interface ArcregionswitchPlanTimeouts {
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#create ArcregionswitchPlan#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#create ArcregionswitchPlan#create}
   */
   readonly create?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Setting a timeout for a Delete operation is only applicable if changes are saved into state before the destroy operation occurs.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#delete ArcregionswitchPlan#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#delete ArcregionswitchPlan#delete}
   */
   readonly delete?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#update ArcregionswitchPlan#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#update ArcregionswitchPlan#update}
   */
   readonly update?: string;
 }
@@ -867,11 +871,11 @@ export class ArcregionswitchPlanTimeoutsOutputReference extends cdktn.ComplexObj
 }
 export interface ArcregionswitchPlanTriggersConditions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#associated_alarm_name ArcregionswitchPlan#associated_alarm_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#associated_alarm_name ArcregionswitchPlan#associated_alarm_name}
   */
   readonly associatedAlarmName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#condition ArcregionswitchPlan#condition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#condition ArcregionswitchPlan#condition}
   */
   readonly condition: string;
 }
@@ -1010,25 +1014,25 @@ export class ArcregionswitchPlanTriggersConditionsList extends cdktn.ComplexList
 }
 export interface ArcregionswitchPlanTriggers {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#action ArcregionswitchPlan#action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#action ArcregionswitchPlan#action}
   */
   readonly action: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#description ArcregionswitchPlan#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#description ArcregionswitchPlan#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#min_delay_minutes_between_executions ArcregionswitchPlan#min_delay_minutes_between_executions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#min_delay_minutes_between_executions ArcregionswitchPlan#min_delay_minutes_between_executions}
   */
   readonly minDelayMinutesBetweenExecutions: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#target_region ArcregionswitchPlan#target_region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#target_region ArcregionswitchPlan#target_region}
   */
   readonly targetRegion: string;
   /**
   * conditions block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#conditions ArcregionswitchPlan#conditions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#conditions ArcregionswitchPlan#conditions}
   */
   readonly conditions?: ArcregionswitchPlanTriggersConditions[] | cdktn.IResolvable;
 }
@@ -1251,11 +1255,11 @@ export class ArcregionswitchPlanTriggersList extends cdktn.ComplexList {
 }
 export interface ArcregionswitchPlanWorkflowStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControl {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#routing_control_arn ArcregionswitchPlan#routing_control_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#routing_control_arn ArcregionswitchPlan#routing_control_arn}
   */
   readonly routingControlArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#state ArcregionswitchPlan#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#state ArcregionswitchPlan#state}
   */
   readonly state: string;
 }
@@ -1394,13 +1398,13 @@ export class ArcregionswitchPlanWorkflowStepArcRoutingControlConfigRegionAndRout
 }
 export interface ArcregionswitchPlanWorkflowStepArcRoutingControlConfigRegionAndRoutingControls {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#region ArcregionswitchPlan#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#region ArcregionswitchPlan#region}
   */
   readonly region: string;
   /**
   * routing_control block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#routing_control ArcregionswitchPlan#routing_control}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#routing_control ArcregionswitchPlan#routing_control}
   */
   readonly routingControl?: ArcregionswitchPlanWorkflowStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControl[] | cdktn.IResolvable;
 }
@@ -1542,21 +1546,21 @@ export class ArcregionswitchPlanWorkflowStepArcRoutingControlConfigRegionAndRout
 }
 export interface ArcregionswitchPlanWorkflowStepArcRoutingControlConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
   * region_and_routing_controls block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#region_and_routing_controls ArcregionswitchPlan#region_and_routing_controls}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#region_and_routing_controls ArcregionswitchPlan#region_and_routing_controls}
   */
   readonly regionAndRoutingControls?: ArcregionswitchPlanWorkflowStepArcRoutingControlConfigRegionAndRoutingControls[] | cdktn.IResolvable;
 }
@@ -1759,27 +1763,27 @@ export class ArcregionswitchPlanWorkflowStepArcRoutingControlConfigList extends 
 }
 export interface ArcregionswitchPlanWorkflowStepAuroraProvisionedScalingConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#global_cluster_identifier ArcregionswitchPlan#global_cluster_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#global_cluster_identifier ArcregionswitchPlan#global_cluster_identifier}
   */
   readonly globalClusterIdentifier: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#instance_arns ArcregionswitchPlan#instance_arns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#instance_arns ArcregionswitchPlan#instance_arns}
   */
   readonly instanceArns: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#region_database_cluster_arns ArcregionswitchPlan#region_database_cluster_arns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#region_database_cluster_arns ArcregionswitchPlan#region_database_cluster_arns}
   */
   readonly regionDatabaseClusterArns: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
 }
@@ -2031,27 +2035,27 @@ export class ArcregionswitchPlanWorkflowStepAuroraProvisionedScalingConfigList e
 }
 export interface ArcregionswitchPlanWorkflowStepAuroraServerlessScalingConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#global_cluster_identifier ArcregionswitchPlan#global_cluster_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#global_cluster_identifier ArcregionswitchPlan#global_cluster_identifier}
   */
   readonly globalClusterIdentifier: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#region_database_cluster_arns ArcregionswitchPlan#region_database_cluster_arns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#region_database_cluster_arns ArcregionswitchPlan#region_database_cluster_arns}
   */
   readonly regionDatabaseClusterArns: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#target_percent ArcregionswitchPlan#target_percent}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#target_percent ArcregionswitchPlan#target_percent}
   */
   readonly targetPercent?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
 }
@@ -2306,17 +2310,21 @@ export class ArcregionswitchPlanWorkflowStepAuroraServerlessScalingConfigList ex
 }
 export interface ArcregionswitchPlanWorkflowStepCustomActionLambdaConfigLambda {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#arn ArcregionswitchPlan#arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#arn ArcregionswitchPlan#arn}
   */
   readonly arn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#payload ArcregionswitchPlan#payload}
+  */
+  readonly payload?: string;
 }
 
 export function arcregionswitchPlanWorkflowStepCustomActionLambdaConfigLambdaToTerraform(struct?: ArcregionswitchPlanWorkflowStepCustomActionLambdaConfigLambda | cdktn.IResolvable): any {
@@ -2328,6 +2336,7 @@ export function arcregionswitchPlanWorkflowStepCustomActionLambdaConfigLambdaToT
     arn: cdktn.stringToTerraform(struct!.arn),
     cross_account_role: cdktn.stringToTerraform(struct!.crossAccountRole),
     external_id: cdktn.stringToTerraform(struct!.externalId),
+    payload: cdktn.stringToTerraform(struct!.payload),
   }
 }
 
@@ -2352,6 +2361,12 @@ export function arcregionswitchPlanWorkflowStepCustomActionLambdaConfigLambdaToH
     },
     external_id: {
       value: cdktn.stringToHclTerraform(struct!.externalId),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
+    payload: {
+      value: cdktn.stringToHclTerraform(struct!.payload),
       isBlock: false,
       type: "simple",
       storageClassType: "string",
@@ -2394,6 +2409,10 @@ export class ArcregionswitchPlanWorkflowStepCustomActionLambdaConfigLambdaOutput
       hasAnyValues = true;
       internalValueResult.externalId = this._externalId;
     }
+    if (this._payload !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.payload = this._payload;
+    }
     return hasAnyValues ? internalValueResult : undefined;
   }
 
@@ -2404,6 +2423,7 @@ export class ArcregionswitchPlanWorkflowStepCustomActionLambdaConfigLambdaOutput
       this._arn = undefined;
       this._crossAccountRole = undefined;
       this._externalId = undefined;
+      this._payload = undefined;
     }
     else if (cdktn.Tokenization.isResolvable(value)) {
       this.isEmptyObject = false;
@@ -2415,6 +2435,7 @@ export class ArcregionswitchPlanWorkflowStepCustomActionLambdaConfigLambdaOutput
       this._arn = value.arn;
       this._crossAccountRole = value.crossAccountRole;
       this._externalId = value.externalId;
+      this._payload = value.payload;
     }
   }
 
@@ -2462,6 +2483,22 @@ export class ArcregionswitchPlanWorkflowStepCustomActionLambdaConfigLambdaOutput
   public get externalIdInput() {
     return this._externalId;
   }
+
+  // payload - computed: false, optional: true, required: false
+  private _payload?: string; 
+  public get payload() {
+    return this.getStringAttribute('payload');
+  }
+  public set payload(value: string) {
+    this._payload = value;
+  }
+  public resetPayload() {
+    this._payload = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get payloadInput() {
+    return this._payload;
+  }
 }
 
 export class ArcregionswitchPlanWorkflowStepCustomActionLambdaConfigLambdaList extends cdktn.ComplexList {
@@ -2485,7 +2522,7 @@ export class ArcregionswitchPlanWorkflowStepCustomActionLambdaConfigLambdaList e
 }
 export interface ArcregionswitchPlanWorkflowStepCustomActionLambdaConfigUngraceful {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#behavior ArcregionswitchPlan#behavior}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#behavior ArcregionswitchPlan#behavior}
   */
   readonly behavior: string;
 }
@@ -2598,27 +2635,27 @@ export class ArcregionswitchPlanWorkflowStepCustomActionLambdaConfigUngracefulLi
 }
 export interface ArcregionswitchPlanWorkflowStepCustomActionLambdaConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#region_to_run ArcregionswitchPlan#region_to_run}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#region_to_run ArcregionswitchPlan#region_to_run}
   */
   readonly regionToRun: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#retry_interval_minutes ArcregionswitchPlan#retry_interval_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#retry_interval_minutes ArcregionswitchPlan#retry_interval_minutes}
   */
   readonly retryIntervalMinutes: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
   * lambda block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#lambda ArcregionswitchPlan#lambda}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#lambda ArcregionswitchPlan#lambda}
   */
   readonly lambda?: ArcregionswitchPlanWorkflowStepCustomActionLambdaConfigLambda[] | cdktn.IResolvable;
   /**
   * ungraceful block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful?: ArcregionswitchPlanWorkflowStepCustomActionLambdaConfigUngraceful[] | cdktn.IResolvable;
 }
@@ -2844,7 +2881,7 @@ export class ArcregionswitchPlanWorkflowStepCustomActionLambdaConfigList extends
 }
 export interface ArcregionswitchPlanWorkflowStepDocumentDbConfigUngraceful {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful: string;
 }
@@ -2957,33 +2994,33 @@ export class ArcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulList exten
 }
 export interface ArcregionswitchPlanWorkflowStepDocumentDbConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#behavior ArcregionswitchPlan#behavior}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#behavior ArcregionswitchPlan#behavior}
   */
   readonly behavior: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#database_cluster_arns ArcregionswitchPlan#database_cluster_arns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#database_cluster_arns ArcregionswitchPlan#database_cluster_arns}
   */
   readonly databaseClusterArns: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#global_cluster_identifier ArcregionswitchPlan#global_cluster_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#global_cluster_identifier ArcregionswitchPlan#global_cluster_identifier}
   */
   readonly globalClusterIdentifier: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
   * ungraceful block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful?: ArcregionswitchPlanWorkflowStepDocumentDbConfigUngraceful[] | cdktn.IResolvable;
 }
@@ -3264,319 +3301,67 @@ export class ArcregionswitchPlanWorkflowStepDocumentDbConfigList extends cdktn.C
 }
 export interface ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigAsg {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#arn ArcregionswitchPlan#arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#arn ArcregionswitchPlan#arn}
   */
   readonly arn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
 }
 
 export function arcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigAsgToTerraform(struct?: ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigAsg | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    arn: cdktn.stringToTerraform(struct!.arn),
-    cross_account_role: cdktn.stringToTerraform(struct!.crossAccountRole),
-    external_id: cdktn.stringToTerraform(struct!.externalId),
-  }
+  return arcregionswitchPlanWorkflowStepRegionSwitchPlanConfigToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigAsgToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigAsg | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    arn: {
-      value: cdktn.stringToHclTerraform(struct!.arn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    cross_account_role: {
-      value: cdktn.stringToHclTerraform(struct!.crossAccountRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    external_id: {
-      value: cdktn.stringToHclTerraform(struct!.externalId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigAsgOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigAsg | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._arn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.arn = this._arn;
-    }
-    if (this._crossAccountRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.crossAccountRole = this._crossAccountRole;
-    }
-    if (this._externalId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalId = this._externalId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigAsg | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._arn = undefined;
-      this._crossAccountRole = undefined;
-      this._externalId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._arn = value.arn;
-      this._crossAccountRole = value.crossAccountRole;
-      this._externalId = value.externalId;
-    }
-  }
-
-  // arn - computed: false, optional: false, required: true
-  private _arn?: string; 
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
-  public set arn(value: string) {
-    this._arn = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get arnInput() {
-    return this._arn;
-  }
-
-  // cross_account_role - computed: false, optional: true, required: false
-  private _crossAccountRole?: string; 
-  public get crossAccountRole() {
-    return this.getStringAttribute('cross_account_role');
-  }
-  public set crossAccountRole(value: string) {
-    this._crossAccountRole = value;
-  }
-  public resetCrossAccountRole() {
-    this._crossAccountRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get crossAccountRoleInput() {
-    return this._crossAccountRole;
-  }
-
-  // external_id - computed: false, optional: true, required: false
-  private _externalId?: string; 
-  public get externalId() {
-    return this.getStringAttribute('external_id');
-  }
-  public set externalId(value: string) {
-    this._externalId = value;
-  }
-  public resetExternalId() {
-    this._externalId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIdInput() {
-    return this._externalId;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigAsgList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigAsg[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigAsgOutputReference {
-    return new ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigAsgOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepRegionSwitchPlanConfigToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigUngraceful {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#minimum_success_percentage ArcregionswitchPlan#minimum_success_percentage}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#minimum_success_percentage ArcregionswitchPlan#minimum_success_percentage}
   */
   readonly minimumSuccessPercentage: number;
 }
 
 export function arcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigUngracefulToTerraform(struct?: ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    minimum_success_percentage: cdktn.numberToTerraform(struct!.minimumSuccessPercentage),
-  }
+  return arcregionswitchPlanWorkflowStepEksResourceScalingConfigUngracefulToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigUngracefulToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    minimum_success_percentage: {
-      value: cdktn.numberToHclTerraform(struct!.minimumSuccessPercentage),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigUngracefulOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigUngraceful | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._minimumSuccessPercentage !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minimumSuccessPercentage = this._minimumSuccessPercentage;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigUngraceful | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._minimumSuccessPercentage = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._minimumSuccessPercentage = value.minimumSuccessPercentage;
-    }
-  }
-
-  // minimum_success_percentage - computed: false, optional: false, required: true
-  private _minimumSuccessPercentage?: number; 
-  public get minimumSuccessPercentage() {
-    return this.getNumberAttribute('minimum_success_percentage');
-  }
-  public set minimumSuccessPercentage(value: number) {
-    this._minimumSuccessPercentage = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minimumSuccessPercentageInput() {
-    return this._minimumSuccessPercentage;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigUngracefulList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigUngraceful[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigUngracefulOutputReference {
-    return new ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigUngracefulOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepEksResourceScalingConfigUngracefulToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#capacity_monitoring_approach ArcregionswitchPlan#capacity_monitoring_approach}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#capacity_monitoring_approach ArcregionswitchPlan#capacity_monitoring_approach}
   */
   readonly capacityMonitoringApproach: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#target_percent ArcregionswitchPlan#target_percent}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#target_percent ArcregionswitchPlan#target_percent}
   */
   readonly targetPercent?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#wait_elb_target_group_healthy ArcregionswitchPlan#wait_elb_target_group_healthy}
+  */
+  readonly waitElbTargetGroupHealthy?: string;
+  /**
   * asg block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#asg ArcregionswitchPlan#asg}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#asg ArcregionswitchPlan#asg}
   */
   readonly asg?: ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigAsg[] | cdktn.IResolvable;
   /**
   * ungraceful block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful?: ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigUngraceful[] | cdktn.IResolvable;
 }
@@ -3590,8 +3375,9 @@ export function arcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigToTer
     capacity_monitoring_approach: cdktn.stringToTerraform(struct!.capacityMonitoringApproach),
     target_percent: cdktn.numberToTerraform(struct!.targetPercent),
     timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
-    asg: cdktn.listMapper(arcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigAsgToTerraform, true)(struct!.asg),
-    ungraceful: cdktn.listMapper(arcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigUngracefulToTerraform, true)(struct!.ungraceful),
+    wait_elb_target_group_healthy: cdktn.stringToTerraform(struct!.waitElbTargetGroupHealthy),
+    asg: cdktn.listMapper(arcregionswitchPlanWorkflowStepRegionSwitchPlanConfigToTerraform, true)(struct!.asg),
+    ungraceful: cdktn.listMapper(arcregionswitchPlanWorkflowStepEksResourceScalingConfigUngracefulToTerraform, true)(struct!.ungraceful),
   }
 }
 
@@ -3620,17 +3406,23 @@ export function arcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigToHcl
       type: "simple",
       storageClassType: "number",
     },
+    wait_elb_target_group_healthy: {
+      value: cdktn.stringToHclTerraform(struct!.waitElbTargetGroupHealthy),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
     asg: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigAsgToHclTerraform, true)(struct!.asg),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepRegionSwitchPlanConfigToHclTerraform, true)(struct!.asg),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigAsgList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepRegionSwitchPlanConfigList",
     },
     ungraceful: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigUngracefulToHclTerraform, true)(struct!.ungraceful),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepEksResourceScalingConfigUngracefulToHclTerraform, true)(struct!.ungraceful),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigUngracefulList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepEksResourceScalingConfigUngracefulList",
     },
   };
 
@@ -3670,6 +3462,10 @@ export class ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigOutputRe
       hasAnyValues = true;
       internalValueResult.timeoutMinutes = this._timeoutMinutes;
     }
+    if (this._waitElbTargetGroupHealthy !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.waitElbTargetGroupHealthy = this._waitElbTargetGroupHealthy;
+    }
     if (this._asg?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.asg = this._asg?.internalValue;
@@ -3688,6 +3484,7 @@ export class ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigOutputRe
       this._capacityMonitoringApproach = undefined;
       this._targetPercent = undefined;
       this._timeoutMinutes = undefined;
+      this._waitElbTargetGroupHealthy = undefined;
       this._asg.internalValue = undefined;
       this._ungraceful.internalValue = undefined;
     }
@@ -3701,6 +3498,7 @@ export class ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigOutputRe
       this._capacityMonitoringApproach = value.capacityMonitoringApproach;
       this._targetPercent = value.targetPercent;
       this._timeoutMinutes = value.timeoutMinutes;
+      this._waitElbTargetGroupHealthy = value.waitElbTargetGroupHealthy;
       this._asg.internalValue = value.asg;
       this._ungraceful.internalValue = value.ungraceful;
     }
@@ -3751,8 +3549,24 @@ export class ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigOutputRe
     return this._timeoutMinutes;
   }
 
+  // wait_elb_target_group_healthy - computed: false, optional: true, required: false
+  private _waitElbTargetGroupHealthy?: string; 
+  public get waitElbTargetGroupHealthy() {
+    return this.getStringAttribute('wait_elb_target_group_healthy');
+  }
+  public set waitElbTargetGroupHealthy(value: string) {
+    this._waitElbTargetGroupHealthy = value;
+  }
+  public resetWaitElbTargetGroupHealthy() {
+    this._waitElbTargetGroupHealthy = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get waitElbTargetGroupHealthyInput() {
+    return this._waitElbTargetGroupHealthy;
+  }
+
   // asg - computed: false, optional: true, required: false
-  private _asg = new ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigAsgList(this, "asg", false);
+  private _asg = new ArcregionswitchPlanWorkflowStepRegionSwitchPlanConfigList(this, "asg", false);
   public get asg() {
     return this._asg;
   }
@@ -3763,12 +3577,12 @@ export class ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigOutputRe
     this._asg.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get asgInput() {
+  public get asgInput(): ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigAsg[] | cdktn.IResolvable | undefined {
     return this._asg.internalValue;
   }
 
   // ungraceful - computed: false, optional: true, required: false
-  private _ungraceful = new ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigUngracefulList(this, "ungraceful", false);
+  private _ungraceful = new ArcregionswitchPlanWorkflowStepEksResourceScalingConfigUngracefulList(this, "ungraceful", false);
   public get ungraceful() {
     return this._ungraceful;
   }
@@ -3779,7 +3593,7 @@ export class ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigOutputRe
     this._ungraceful.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
+  public get ungracefulInput(): ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigUngraceful[] | cdktn.IResolvable | undefined {
     return this._ungraceful.internalValue;
   }
 }
@@ -3805,19 +3619,19 @@ export class ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigList ext
 }
 export interface ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigService {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cluster_arn ArcregionswitchPlan#cluster_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cluster_arn ArcregionswitchPlan#cluster_arn}
   */
   readonly clusterArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#service_arn ArcregionswitchPlan#service_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#service_arn ArcregionswitchPlan#service_arn}
   */
   readonly serviceArn: string;
 }
@@ -4014,140 +3828,45 @@ export class ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigServiceList
 }
 export interface ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigUngraceful {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#minimum_success_percentage ArcregionswitchPlan#minimum_success_percentage}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#minimum_success_percentage ArcregionswitchPlan#minimum_success_percentage}
   */
   readonly minimumSuccessPercentage: number;
 }
 
 export function arcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigUngracefulToTerraform(struct?: ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    minimum_success_percentage: cdktn.numberToTerraform(struct!.minimumSuccessPercentage),
-  }
+  return arcregionswitchPlanWorkflowStepEksResourceScalingConfigUngracefulToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigUngracefulToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    minimum_success_percentage: {
-      value: cdktn.numberToHclTerraform(struct!.minimumSuccessPercentage),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigUngracefulOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigUngraceful | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._minimumSuccessPercentage !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minimumSuccessPercentage = this._minimumSuccessPercentage;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigUngraceful | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._minimumSuccessPercentage = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._minimumSuccessPercentage = value.minimumSuccessPercentage;
-    }
-  }
-
-  // minimum_success_percentage - computed: false, optional: false, required: true
-  private _minimumSuccessPercentage?: number; 
-  public get minimumSuccessPercentage() {
-    return this.getNumberAttribute('minimum_success_percentage');
-  }
-  public set minimumSuccessPercentage(value: number) {
-    this._minimumSuccessPercentage = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minimumSuccessPercentageInput() {
-    return this._minimumSuccessPercentage;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigUngracefulList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigUngraceful[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigUngracefulOutputReference {
-    return new ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigUngracefulOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepEksResourceScalingConfigUngracefulToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#capacity_monitoring_approach ArcregionswitchPlan#capacity_monitoring_approach}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#capacity_monitoring_approach ArcregionswitchPlan#capacity_monitoring_approach}
   */
   readonly capacityMonitoringApproach: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#target_percent ArcregionswitchPlan#target_percent}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#target_percent ArcregionswitchPlan#target_percent}
   */
   readonly targetPercent?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#wait_elb_target_group_healthy ArcregionswitchPlan#wait_elb_target_group_healthy}
+  */
+  readonly waitElbTargetGroupHealthy?: string;
+  /**
   * service block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#service ArcregionswitchPlan#service}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#service ArcregionswitchPlan#service}
   */
   readonly service?: ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigService[] | cdktn.IResolvable;
   /**
   * ungraceful block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful?: ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigUngraceful[] | cdktn.IResolvable;
 }
@@ -4161,8 +3880,9 @@ export function arcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigToTerraf
     capacity_monitoring_approach: cdktn.stringToTerraform(struct!.capacityMonitoringApproach),
     target_percent: cdktn.numberToTerraform(struct!.targetPercent),
     timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
+    wait_elb_target_group_healthy: cdktn.stringToTerraform(struct!.waitElbTargetGroupHealthy),
     service: cdktn.listMapper(arcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigServiceToTerraform, true)(struct!.service),
-    ungraceful: cdktn.listMapper(arcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigUngracefulToTerraform, true)(struct!.ungraceful),
+    ungraceful: cdktn.listMapper(arcregionswitchPlanWorkflowStepEksResourceScalingConfigUngracefulToTerraform, true)(struct!.ungraceful),
   }
 }
 
@@ -4191,6 +3911,12 @@ export function arcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigToHclTer
       type: "simple",
       storageClassType: "number",
     },
+    wait_elb_target_group_healthy: {
+      value: cdktn.stringToHclTerraform(struct!.waitElbTargetGroupHealthy),
+      isBlock: false,
+      type: "simple",
+      storageClassType: "string",
+    },
     service: {
       value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigServiceToHclTerraform, true)(struct!.service),
       isBlock: true,
@@ -4198,10 +3924,10 @@ export function arcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigToHclTer
       storageClassType: "ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigServiceList",
     },
     ungraceful: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigUngracefulToHclTerraform, true)(struct!.ungraceful),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepEksResourceScalingConfigUngracefulToHclTerraform, true)(struct!.ungraceful),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigUngracefulList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepEksResourceScalingConfigUngracefulList",
     },
   };
 
@@ -4241,6 +3967,10 @@ export class ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigOutputRefer
       hasAnyValues = true;
       internalValueResult.timeoutMinutes = this._timeoutMinutes;
     }
+    if (this._waitElbTargetGroupHealthy !== undefined) {
+      hasAnyValues = true;
+      internalValueResult.waitElbTargetGroupHealthy = this._waitElbTargetGroupHealthy;
+    }
     if (this._service?.internalValue !== undefined) {
       hasAnyValues = true;
       internalValueResult.service = this._service?.internalValue;
@@ -4259,6 +3989,7 @@ export class ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigOutputRefer
       this._capacityMonitoringApproach = undefined;
       this._targetPercent = undefined;
       this._timeoutMinutes = undefined;
+      this._waitElbTargetGroupHealthy = undefined;
       this._service.internalValue = undefined;
       this._ungraceful.internalValue = undefined;
     }
@@ -4272,6 +4003,7 @@ export class ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigOutputRefer
       this._capacityMonitoringApproach = value.capacityMonitoringApproach;
       this._targetPercent = value.targetPercent;
       this._timeoutMinutes = value.timeoutMinutes;
+      this._waitElbTargetGroupHealthy = value.waitElbTargetGroupHealthy;
       this._service.internalValue = value.service;
       this._ungraceful.internalValue = value.ungraceful;
     }
@@ -4322,6 +4054,22 @@ export class ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigOutputRefer
     return this._timeoutMinutes;
   }
 
+  // wait_elb_target_group_healthy - computed: false, optional: true, required: false
+  private _waitElbTargetGroupHealthy?: string; 
+  public get waitElbTargetGroupHealthy() {
+    return this.getStringAttribute('wait_elb_target_group_healthy');
+  }
+  public set waitElbTargetGroupHealthy(value: string) {
+    this._waitElbTargetGroupHealthy = value;
+  }
+  public resetWaitElbTargetGroupHealthy() {
+    this._waitElbTargetGroupHealthy = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get waitElbTargetGroupHealthyInput() {
+    return this._waitElbTargetGroupHealthy;
+  }
+
   // service - computed: false, optional: true, required: false
   private _service = new ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigServiceList(this, "service", false);
   public get service() {
@@ -4339,7 +4087,7 @@ export class ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigOutputRefer
   }
 
   // ungraceful - computed: false, optional: true, required: false
-  private _ungraceful = new ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigUngracefulList(this, "ungraceful", false);
+  private _ungraceful = new ArcregionswitchPlanWorkflowStepEksResourceScalingConfigUngracefulList(this, "ungraceful", false);
   public get ungraceful() {
     return this._ungraceful;
   }
@@ -4350,7 +4098,7 @@ export class ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigOutputRefer
     this._ungraceful.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
+  public get ungracefulInput(): ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigUngraceful[] | cdktn.IResolvable | undefined {
     return this._ungraceful.internalValue;
   }
 }
@@ -4376,15 +4124,15 @@ export class ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigList extend
 }
 export interface ArcregionswitchPlanWorkflowStepEksResourceScalingConfigEksClusters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cluster_arn ArcregionswitchPlan#cluster_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cluster_arn ArcregionswitchPlan#cluster_arn}
   */
   readonly clusterArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
 }
@@ -4555,11 +4303,11 @@ export class ArcregionswitchPlanWorkflowStepEksResourceScalingConfigEksClustersL
 }
 export interface ArcregionswitchPlanWorkflowStepEksResourceScalingConfigKubernetesResourceType {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#api_version ArcregionswitchPlan#api_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#api_version ArcregionswitchPlan#api_version}
   */
   readonly apiVersion: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#kind ArcregionswitchPlan#kind}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#kind ArcregionswitchPlan#kind}
   */
   readonly kind: string;
 }
@@ -4698,19 +4446,19 @@ export class ArcregionswitchPlanWorkflowStepEksResourceScalingConfigKubernetesRe
 }
 export interface ArcregionswitchPlanWorkflowStepEksResourceScalingConfigScalingResourcesResources {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#hpa_name ArcregionswitchPlan#hpa_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#hpa_name ArcregionswitchPlan#hpa_name}
   */
   readonly hpaName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#name ArcregionswitchPlan#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#name ArcregionswitchPlan#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#namespace ArcregionswitchPlan#namespace}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#namespace ArcregionswitchPlan#namespace}
   */
   readonly namespace: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#resource_name ArcregionswitchPlan#resource_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#resource_name ArcregionswitchPlan#resource_name}
   */
   readonly resourceName: string;
 }
@@ -4904,13 +4652,13 @@ export class ArcregionswitchPlanWorkflowStepEksResourceScalingConfigScalingResou
 }
 export interface ArcregionswitchPlanWorkflowStepEksResourceScalingConfigScalingResources {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#namespace ArcregionswitchPlan#namespace}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#namespace ArcregionswitchPlan#namespace}
   */
   readonly namespace: string;
   /**
   * resources block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#resources ArcregionswitchPlan#resources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#resources ArcregionswitchPlan#resources}
   */
   readonly resources?: ArcregionswitchPlanWorkflowStepEksResourceScalingConfigScalingResourcesResources[] | cdktn.IResolvable;
 }
@@ -5052,7 +4800,7 @@ export class ArcregionswitchPlanWorkflowStepEksResourceScalingConfigScalingResou
 }
 export interface ArcregionswitchPlanWorkflowStepEksResourceScalingConfigUngraceful {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#minimum_success_percentage ArcregionswitchPlan#minimum_success_percentage}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#minimum_success_percentage ArcregionswitchPlan#minimum_success_percentage}
   */
   readonly minimumSuccessPercentage: number;
 }
@@ -5165,39 +4913,39 @@ export class ArcregionswitchPlanWorkflowStepEksResourceScalingConfigUngracefulLi
 }
 export interface ArcregionswitchPlanWorkflowStepEksResourceScalingConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#capacity_monitoring_approach ArcregionswitchPlan#capacity_monitoring_approach}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#capacity_monitoring_approach ArcregionswitchPlan#capacity_monitoring_approach}
   */
   readonly capacityMonitoringApproach: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#target_percent ArcregionswitchPlan#target_percent}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#target_percent ArcregionswitchPlan#target_percent}
   */
   readonly targetPercent: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
   * eks_clusters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#eks_clusters ArcregionswitchPlan#eks_clusters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#eks_clusters ArcregionswitchPlan#eks_clusters}
   */
   readonly eksClusters?: ArcregionswitchPlanWorkflowStepEksResourceScalingConfigEksClusters[] | cdktn.IResolvable;
   /**
   * kubernetes_resource_type block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#kubernetes_resource_type ArcregionswitchPlan#kubernetes_resource_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#kubernetes_resource_type ArcregionswitchPlan#kubernetes_resource_type}
   */
   readonly kubernetesResourceType?: ArcregionswitchPlanWorkflowStepEksResourceScalingConfigKubernetesResourceType[] | cdktn.IResolvable;
   /**
   * scaling_resources block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#scaling_resources ArcregionswitchPlan#scaling_resources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#scaling_resources ArcregionswitchPlan#scaling_resources}
   */
   readonly scalingResources?: ArcregionswitchPlanWorkflowStepEksResourceScalingConfigScalingResources[] | cdktn.IResolvable;
   /**
   * ungraceful block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful?: ArcregionswitchPlanWorkflowStepEksResourceScalingConfigUngraceful[] | cdktn.IResolvable;
 }
@@ -5481,11 +5229,11 @@ export class ArcregionswitchPlanWorkflowStepEksResourceScalingConfigList extends
 }
 export interface ArcregionswitchPlanWorkflowStepExecutionApprovalConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#approval_role ArcregionswitchPlan#approval_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#approval_role ArcregionswitchPlan#approval_role}
   */
   readonly approvalRole: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
 }
@@ -5627,439 +5375,73 @@ export class ArcregionswitchPlanWorkflowStepExecutionApprovalConfigList extends 
 }
 export interface ArcregionswitchPlanWorkflowStepGlobalAuroraConfigUngraceful {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful: string;
 }
 
 export function arcregionswitchPlanWorkflowStepGlobalAuroraConfigUngracefulToTerraform(struct?: ArcregionswitchPlanWorkflowStepGlobalAuroraConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ungraceful: cdktn.stringToTerraform(struct!.ungraceful),
-  }
+  return arcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepGlobalAuroraConfigUngracefulToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepGlobalAuroraConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ungraceful: {
-      value: cdktn.stringToHclTerraform(struct!.ungraceful),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepGlobalAuroraConfigUngracefulOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepGlobalAuroraConfigUngraceful | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ungraceful !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ungraceful = this._ungraceful;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepGlobalAuroraConfigUngraceful | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ungraceful = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ungraceful = value.ungraceful;
-    }
-  }
-
-  // ungraceful - computed: false, optional: false, required: true
-  private _ungraceful?: string; 
-  public get ungraceful() {
-    return this.getStringAttribute('ungraceful');
-  }
-  public set ungraceful(value: string) {
-    this._ungraceful = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
-    return this._ungraceful;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepGlobalAuroraConfigUngracefulList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepGlobalAuroraConfigUngraceful[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepGlobalAuroraConfigUngracefulOutputReference {
-    return new ArcregionswitchPlanWorkflowStepGlobalAuroraConfigUngracefulOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepGlobalAuroraConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#behavior ArcregionswitchPlan#behavior}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#behavior ArcregionswitchPlan#behavior}
   */
   readonly behavior: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#database_cluster_arns ArcregionswitchPlan#database_cluster_arns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#database_cluster_arns ArcregionswitchPlan#database_cluster_arns}
   */
   readonly databaseClusterArns: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#global_cluster_identifier ArcregionswitchPlan#global_cluster_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#global_cluster_identifier ArcregionswitchPlan#global_cluster_identifier}
   */
   readonly globalClusterIdentifier: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
   * ungraceful block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful?: ArcregionswitchPlanWorkflowStepGlobalAuroraConfigUngraceful[] | cdktn.IResolvable;
 }
 
 export function arcregionswitchPlanWorkflowStepGlobalAuroraConfigToTerraform(struct?: ArcregionswitchPlanWorkflowStepGlobalAuroraConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    behavior: cdktn.stringToTerraform(struct!.behavior),
-    cross_account_role: cdktn.stringToTerraform(struct!.crossAccountRole),
-    database_cluster_arns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.databaseClusterArns),
-    external_id: cdktn.stringToTerraform(struct!.externalId),
-    global_cluster_identifier: cdktn.stringToTerraform(struct!.globalClusterIdentifier),
-    timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
-    ungraceful: cdktn.listMapper(arcregionswitchPlanWorkflowStepGlobalAuroraConfigUngracefulToTerraform, true)(struct!.ungraceful),
-  }
+  return arcregionswitchPlanWorkflowStepDocumentDbConfigToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepGlobalAuroraConfigToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepGlobalAuroraConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    behavior: {
-      value: cdktn.stringToHclTerraform(struct!.behavior),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    cross_account_role: {
-      value: cdktn.stringToHclTerraform(struct!.crossAccountRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    database_cluster_arns: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.databaseClusterArns),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    external_id: {
-      value: cdktn.stringToHclTerraform(struct!.externalId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    global_cluster_identifier: {
-      value: cdktn.stringToHclTerraform(struct!.globalClusterIdentifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    timeout_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    ungraceful: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepGlobalAuroraConfigUngracefulToHclTerraform, true)(struct!.ungraceful),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepGlobalAuroraConfigUngracefulList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepGlobalAuroraConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepGlobalAuroraConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._behavior !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.behavior = this._behavior;
-    }
-    if (this._crossAccountRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.crossAccountRole = this._crossAccountRole;
-    }
-    if (this._databaseClusterArns !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.databaseClusterArns = this._databaseClusterArns;
-    }
-    if (this._externalId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalId = this._externalId;
-    }
-    if (this._globalClusterIdentifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.globalClusterIdentifier = this._globalClusterIdentifier;
-    }
-    if (this._timeoutMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutMinutes = this._timeoutMinutes;
-    }
-    if (this._ungraceful?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ungraceful = this._ungraceful?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepGlobalAuroraConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._behavior = undefined;
-      this._crossAccountRole = undefined;
-      this._databaseClusterArns = undefined;
-      this._externalId = undefined;
-      this._globalClusterIdentifier = undefined;
-      this._timeoutMinutes = undefined;
-      this._ungraceful.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._behavior = value.behavior;
-      this._crossAccountRole = value.crossAccountRole;
-      this._databaseClusterArns = value.databaseClusterArns;
-      this._externalId = value.externalId;
-      this._globalClusterIdentifier = value.globalClusterIdentifier;
-      this._timeoutMinutes = value.timeoutMinutes;
-      this._ungraceful.internalValue = value.ungraceful;
-    }
-  }
-
-  // behavior - computed: false, optional: false, required: true
-  private _behavior?: string; 
-  public get behavior() {
-    return this.getStringAttribute('behavior');
-  }
-  public set behavior(value: string) {
-    this._behavior = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get behaviorInput() {
-    return this._behavior;
-  }
-
-  // cross_account_role - computed: false, optional: true, required: false
-  private _crossAccountRole?: string; 
-  public get crossAccountRole() {
-    return this.getStringAttribute('cross_account_role');
-  }
-  public set crossAccountRole(value: string) {
-    this._crossAccountRole = value;
-  }
-  public resetCrossAccountRole() {
-    this._crossAccountRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get crossAccountRoleInput() {
-    return this._crossAccountRole;
-  }
-
-  // database_cluster_arns - computed: false, optional: false, required: true
-  private _databaseClusterArns?: string[]; 
-  public get databaseClusterArns() {
-    return this.getListAttribute('database_cluster_arns');
-  }
-  public set databaseClusterArns(value: string[]) {
-    this._databaseClusterArns = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseClusterArnsInput() {
-    return this._databaseClusterArns;
-  }
-
-  // external_id - computed: false, optional: true, required: false
-  private _externalId?: string; 
-  public get externalId() {
-    return this.getStringAttribute('external_id');
-  }
-  public set externalId(value: string) {
-    this._externalId = value;
-  }
-  public resetExternalId() {
-    this._externalId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIdInput() {
-    return this._externalId;
-  }
-
-  // global_cluster_identifier - computed: false, optional: false, required: true
-  private _globalClusterIdentifier?: string; 
-  public get globalClusterIdentifier() {
-    return this.getStringAttribute('global_cluster_identifier');
-  }
-  public set globalClusterIdentifier(value: string) {
-    this._globalClusterIdentifier = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get globalClusterIdentifierInput() {
-    return this._globalClusterIdentifier;
-  }
-
-  // timeout_minutes - computed: false, optional: true, required: false
-  private _timeoutMinutes?: number; 
-  public get timeoutMinutes() {
-    return this.getNumberAttribute('timeout_minutes');
-  }
-  public set timeoutMinutes(value: number) {
-    this._timeoutMinutes = value;
-  }
-  public resetTimeoutMinutes() {
-    this._timeoutMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutMinutesInput() {
-    return this._timeoutMinutes;
-  }
-
-  // ungraceful - computed: false, optional: true, required: false
-  private _ungraceful = new ArcregionswitchPlanWorkflowStepGlobalAuroraConfigUngracefulList(this, "ungraceful", false);
-  public get ungraceful() {
-    return this._ungraceful;
-  }
-  public putUngraceful(value: ArcregionswitchPlanWorkflowStepGlobalAuroraConfigUngraceful[] | cdktn.IResolvable) {
-    this._ungraceful.internalValue = value;
-  }
-  public resetUngraceful() {
-    this._ungraceful.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
-    return this._ungraceful.internalValue;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepGlobalAuroraConfigList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepGlobalAuroraConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepGlobalAuroraConfigOutputReference {
-    return new ArcregionswitchPlanWorkflowStepGlobalAuroraConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepDocumentDbConfigToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigRegionEventSourceMapping {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#arn ArcregionswitchPlan#arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#arn ArcregionswitchPlan#arn}
   */
   readonly arn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#region ArcregionswitchPlan#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#region ArcregionswitchPlan#region}
   */
   readonly region: string;
 }
@@ -6256,136 +5638,37 @@ export class ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigRegion
 }
 export interface ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigUngraceful {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#behavior ArcregionswitchPlan#behavior}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#behavior ArcregionswitchPlan#behavior}
   */
   readonly behavior: string;
 }
 
 export function arcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigUngracefulToTerraform(struct?: ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    behavior: cdktn.stringToTerraform(struct!.behavior),
-  }
+  return arcregionswitchPlanWorkflowStepCustomActionLambdaConfigUngracefulToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigUngracefulToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    behavior: {
-      value: cdktn.stringToHclTerraform(struct!.behavior),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigUngracefulOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigUngraceful | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._behavior !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.behavior = this._behavior;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigUngraceful | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._behavior = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._behavior = value.behavior;
-    }
-  }
-
-  // behavior - computed: false, optional: false, required: true
-  private _behavior?: string; 
-  public get behavior() {
-    return this.getStringAttribute('behavior');
-  }
-  public set behavior(value: string) {
-    this._behavior = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get behaviorInput() {
-    return this._behavior;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigUngracefulList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigUngraceful[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigUngracefulOutputReference {
-    return new ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigUngracefulOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepCustomActionLambdaConfigUngracefulToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#action ArcregionswitchPlan#action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#action ArcregionswitchPlan#action}
   */
   readonly action: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
   * region_event_source_mapping block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#region_event_source_mapping ArcregionswitchPlan#region_event_source_mapping}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#region_event_source_mapping ArcregionswitchPlan#region_event_source_mapping}
   */
   readonly regionEventSourceMapping?: ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigRegionEventSourceMapping[] | cdktn.IResolvable;
   /**
   * ungraceful block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful?: ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigUngraceful[] | cdktn.IResolvable;
 }
@@ -6399,7 +5682,7 @@ export function arcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigToT
     action: cdktn.stringToTerraform(struct!.action),
     timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
     region_event_source_mapping: cdktn.listMapper(arcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigRegionEventSourceMappingToTerraform, true)(struct!.regionEventSourceMapping),
-    ungraceful: cdktn.listMapper(arcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigUngracefulToTerraform, true)(struct!.ungraceful),
+    ungraceful: cdktn.listMapper(arcregionswitchPlanWorkflowStepCustomActionLambdaConfigUngracefulToTerraform, true)(struct!.ungraceful),
   }
 }
 
@@ -6429,10 +5712,10 @@ export function arcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigToH
       storageClassType: "ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigRegionEventSourceMappingList",
     },
     ungraceful: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigUngracefulToHclTerraform, true)(struct!.ungraceful),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepCustomActionLambdaConfigUngracefulToHclTerraform, true)(struct!.ungraceful),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigUngracefulList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepCustomActionLambdaConfigUngracefulList",
     },
   };
 
@@ -6548,7 +5831,7 @@ export class ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigOutput
   }
 
   // ungraceful - computed: false, optional: true, required: false
-  private _ungraceful = new ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigUngracefulList(this, "ungraceful", false);
+  private _ungraceful = new ArcregionswitchPlanWorkflowStepCustomActionLambdaConfigUngracefulList(this, "ungraceful", false);
   public get ungraceful() {
     return this._ungraceful;
   }
@@ -6559,7 +5842,7 @@ export class ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigOutput
     this._ungraceful.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
+  public get ungracefulInput(): ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigUngraceful[] | cdktn.IResolvable | undefined {
     return this._ungraceful.internalValue;
   }
 }
@@ -6585,146 +5868,47 @@ export class ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigList e
 }
 export interface ArcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigUngraceful {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful: string;
 }
 
 export function arcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigUngracefulToTerraform(struct?: ArcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ungraceful: cdktn.stringToTerraform(struct!.ungraceful),
-  }
+  return arcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigUngracefulToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ungraceful: {
-      value: cdktn.stringToHclTerraform(struct!.ungraceful),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigUngracefulOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigUngraceful | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ungraceful !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ungraceful = this._ungraceful;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigUngraceful | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ungraceful = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ungraceful = value.ungraceful;
-    }
-  }
-
-  // ungraceful - computed: false, optional: false, required: true
-  private _ungraceful?: string; 
-  public get ungraceful() {
-    return this.getStringAttribute('ungraceful');
-  }
-  public set ungraceful(value: string) {
-    this._ungraceful = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
-    return this._ungraceful;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigUngracefulList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigUngraceful[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigUngracefulOutputReference {
-    return new ArcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigUngracefulOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#behavior ArcregionswitchPlan#behavior}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#behavior ArcregionswitchPlan#behavior}
   */
   readonly behavior: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#global_cluster_identifier ArcregionswitchPlan#global_cluster_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#global_cluster_identifier ArcregionswitchPlan#global_cluster_identifier}
   */
   readonly globalClusterIdentifier: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#region_database_cluster_arns ArcregionswitchPlan#region_database_cluster_arns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#region_database_cluster_arns ArcregionswitchPlan#region_database_cluster_arns}
   */
   readonly regionDatabaseClusterArns: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
   * ungraceful block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful?: ArcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigUngraceful[] | cdktn.IResolvable;
 }
@@ -6741,7 +5925,7 @@ export function arcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigToTerr
     global_cluster_identifier: cdktn.stringToTerraform(struct!.globalClusterIdentifier),
     region_database_cluster_arns: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.regionDatabaseClusterArns),
     timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
-    ungraceful: cdktn.listMapper(arcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigUngracefulToTerraform, true)(struct!.ungraceful),
+    ungraceful: cdktn.listMapper(arcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulToTerraform, true)(struct!.ungraceful),
   }
 }
 
@@ -6789,10 +5973,10 @@ export function arcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigToHclT
       storageClassType: "number",
     },
     ungraceful: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigUngracefulToHclTerraform, true)(struct!.ungraceful),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulToHclTerraform, true)(struct!.ungraceful),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigUngracefulList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulList",
     },
   };
 
@@ -6968,7 +6152,7 @@ export class ArcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigOutputRef
   }
 
   // ungraceful - computed: false, optional: true, required: false
-  private _ungraceful = new ArcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigUngracefulList(this, "ungraceful", false);
+  private _ungraceful = new ArcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulList(this, "ungraceful", false);
   public get ungraceful() {
     return this._ungraceful;
   }
@@ -6979,7 +6163,7 @@ export class ArcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigOutputRef
     this._ungraceful.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
+  public get ungracefulInput(): ArcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigUngraceful[] | cdktn.IResolvable | undefined {
     return this._ungraceful.internalValue;
   }
 }
@@ -7005,7254 +6189,1047 @@ export class ArcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigList exte
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControl {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#routing_control_arn ArcregionswitchPlan#routing_control_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#routing_control_arn ArcregionswitchPlan#routing_control_arn}
   */
   readonly routingControlArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#state ArcregionswitchPlan#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#state ArcregionswitchPlan#state}
   */
   readonly state: string;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControlToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControl | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    routing_control_arn: cdktn.stringToTerraform(struct!.routingControlArn),
-    state: cdktn.stringToTerraform(struct!.state),
-  }
+  return arcregionswitchPlanWorkflowStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControlToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControlToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControl | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    routing_control_arn: {
-      value: cdktn.stringToHclTerraform(struct!.routingControlArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControlOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControl | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._routingControlArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.routingControlArn = this._routingControlArn;
-    }
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControl | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._routingControlArn = undefined;
-      this._state = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._routingControlArn = value.routingControlArn;
-      this._state = value.state;
-    }
-  }
-
-  // routing_control_arn - computed: false, optional: false, required: true
-  private _routingControlArn?: string; 
-  public get routingControlArn() {
-    return this.getStringAttribute('routing_control_arn');
-  }
-  public set routingControlArn(value: string) {
-    this._routingControlArn = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get routingControlArnInput() {
-    return this._routingControlArn;
-  }
-
-  // state - computed: false, optional: false, required: true
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControlList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControl[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControlOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControlOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControlToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControls {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#region ArcregionswitchPlan#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#region ArcregionswitchPlan#region}
   */
   readonly region: string;
   /**
   * routing_control block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#routing_control ArcregionswitchPlan#routing_control}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#routing_control ArcregionswitchPlan#routing_control}
   */
   readonly routingControl?: ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControl[] | cdktn.IResolvable;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControls | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    region: cdktn.stringToTerraform(struct!.region),
-    routing_control: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControlToTerraform, true)(struct!.routingControl),
-  }
+  return arcregionswitchPlanWorkflowStepArcRoutingControlConfigRegionAndRoutingControlsToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControls | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    region: {
-      value: cdktn.stringToHclTerraform(struct!.region),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    routing_control: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControlToHclTerraform, true)(struct!.routingControl),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControlList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControls | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._region !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.region = this._region;
-    }
-    if (this._routingControl?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.routingControl = this._routingControl?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControls | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._region = undefined;
-      this._routingControl.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._region = value.region;
-      this._routingControl.internalValue = value.routingControl;
-    }
-  }
-
-  // region - computed: false, optional: false, required: true
-  private _region?: string; 
-  public get region() {
-    return this.getStringAttribute('region');
-  }
-  public set region(value: string) {
-    this._region = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionInput() {
-    return this._region;
-  }
-
-  // routing_control - computed: false, optional: true, required: false
-  private _routingControl = new ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControlList(this, "routing_control", false);
-  public get routingControl() {
-    return this._routingControl;
-  }
-  public putRoutingControl(value: ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsRoutingControl[] | cdktn.IResolvable) {
-    this._routingControl.internalValue = value;
-  }
-  public resetRoutingControl() {
-    this._routingControl.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get routingControlInput() {
-    return this._routingControl.internalValue;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControls[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepArcRoutingControlConfigRegionAndRoutingControlsToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
   * region_and_routing_controls block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#region_and_routing_controls ArcregionswitchPlan#region_and_routing_controls}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#region_and_routing_controls ArcregionswitchPlan#region_and_routing_controls}
   */
   readonly regionAndRoutingControls?: ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControls[] | cdktn.IResolvable;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cross_account_role: cdktn.stringToTerraform(struct!.crossAccountRole),
-    external_id: cdktn.stringToTerraform(struct!.externalId),
-    timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
-    region_and_routing_controls: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsToTerraform, true)(struct!.regionAndRoutingControls),
-  }
+  return arcregionswitchPlanWorkflowStepArcRoutingControlConfigToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cross_account_role: {
-      value: cdktn.stringToHclTerraform(struct!.crossAccountRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    external_id: {
-      value: cdktn.stringToHclTerraform(struct!.externalId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    timeout_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    region_and_routing_controls: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsToHclTerraform, true)(struct!.regionAndRoutingControls),
-      isBlock: true,
-      type: "set",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._crossAccountRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.crossAccountRole = this._crossAccountRole;
-    }
-    if (this._externalId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalId = this._externalId;
-    }
-    if (this._timeoutMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutMinutes = this._timeoutMinutes;
-    }
-    if (this._regionAndRoutingControls?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.regionAndRoutingControls = this._regionAndRoutingControls?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._crossAccountRole = undefined;
-      this._externalId = undefined;
-      this._timeoutMinutes = undefined;
-      this._regionAndRoutingControls.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._crossAccountRole = value.crossAccountRole;
-      this._externalId = value.externalId;
-      this._timeoutMinutes = value.timeoutMinutes;
-      this._regionAndRoutingControls.internalValue = value.regionAndRoutingControls;
-    }
-  }
-
-  // cross_account_role - computed: false, optional: true, required: false
-  private _crossAccountRole?: string; 
-  public get crossAccountRole() {
-    return this.getStringAttribute('cross_account_role');
-  }
-  public set crossAccountRole(value: string) {
-    this._crossAccountRole = value;
-  }
-  public resetCrossAccountRole() {
-    this._crossAccountRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get crossAccountRoleInput() {
-    return this._crossAccountRole;
-  }
-
-  // external_id - computed: false, optional: true, required: false
-  private _externalId?: string; 
-  public get externalId() {
-    return this.getStringAttribute('external_id');
-  }
-  public set externalId(value: string) {
-    this._externalId = value;
-  }
-  public resetExternalId() {
-    this._externalId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIdInput() {
-    return this._externalId;
-  }
-
-  // timeout_minutes - computed: false, optional: true, required: false
-  private _timeoutMinutes?: number; 
-  public get timeoutMinutes() {
-    return this.getNumberAttribute('timeout_minutes');
-  }
-  public set timeoutMinutes(value: number) {
-    this._timeoutMinutes = value;
-  }
-  public resetTimeoutMinutes() {
-    this._timeoutMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutMinutesInput() {
-    return this._timeoutMinutes;
-  }
-
-  // region_and_routing_controls - computed: false, optional: true, required: false
-  private _regionAndRoutingControls = new ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControlsList(this, "region_and_routing_controls", true);
-  public get regionAndRoutingControls() {
-    return this._regionAndRoutingControls;
-  }
-  public putRegionAndRoutingControls(value: ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigRegionAndRoutingControls[] | cdktn.IResolvable) {
-    this._regionAndRoutingControls.internalValue = value;
-  }
-  public resetRegionAndRoutingControls() {
-    this._regionAndRoutingControls.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionAndRoutingControlsInput() {
-    return this._regionAndRoutingControls.internalValue;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepArcRoutingControlConfigToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraProvisionedScalingConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#global_cluster_identifier ArcregionswitchPlan#global_cluster_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#global_cluster_identifier ArcregionswitchPlan#global_cluster_identifier}
   */
   readonly globalClusterIdentifier: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#instance_arns ArcregionswitchPlan#instance_arns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#instance_arns ArcregionswitchPlan#instance_arns}
   */
   readonly instanceArns: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#region_database_cluster_arns ArcregionswitchPlan#region_database_cluster_arns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#region_database_cluster_arns ArcregionswitchPlan#region_database_cluster_arns}
   */
   readonly regionDatabaseClusterArns: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepAuroraProvisionedScalingConfigToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraProvisionedScalingConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cross_account_role: cdktn.stringToTerraform(struct!.crossAccountRole),
-    external_id: cdktn.stringToTerraform(struct!.externalId),
-    global_cluster_identifier: cdktn.stringToTerraform(struct!.globalClusterIdentifier),
-    instance_arns: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.instanceArns),
-    region_database_cluster_arns: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.regionDatabaseClusterArns),
-    timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
-  }
+  return arcregionswitchPlanWorkflowStepAuroraProvisionedScalingConfigToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepAuroraProvisionedScalingConfigToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraProvisionedScalingConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cross_account_role: {
-      value: cdktn.stringToHclTerraform(struct!.crossAccountRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    external_id: {
-      value: cdktn.stringToHclTerraform(struct!.externalId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    global_cluster_identifier: {
-      value: cdktn.stringToHclTerraform(struct!.globalClusterIdentifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    instance_arns: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.instanceArns),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    region_database_cluster_arns: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.regionDatabaseClusterArns),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    timeout_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraProvisionedScalingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraProvisionedScalingConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._crossAccountRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.crossAccountRole = this._crossAccountRole;
-    }
-    if (this._externalId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalId = this._externalId;
-    }
-    if (this._globalClusterIdentifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.globalClusterIdentifier = this._globalClusterIdentifier;
-    }
-    if (this._instanceArns !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceArns = this._instanceArns;
-    }
-    if (this._regionDatabaseClusterArns !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.regionDatabaseClusterArns = this._regionDatabaseClusterArns;
-    }
-    if (this._timeoutMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutMinutes = this._timeoutMinutes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraProvisionedScalingConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._crossAccountRole = undefined;
-      this._externalId = undefined;
-      this._globalClusterIdentifier = undefined;
-      this._instanceArns = undefined;
-      this._regionDatabaseClusterArns = undefined;
-      this._timeoutMinutes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._crossAccountRole = value.crossAccountRole;
-      this._externalId = value.externalId;
-      this._globalClusterIdentifier = value.globalClusterIdentifier;
-      this._instanceArns = value.instanceArns;
-      this._regionDatabaseClusterArns = value.regionDatabaseClusterArns;
-      this._timeoutMinutes = value.timeoutMinutes;
-    }
-  }
-
-  // cross_account_role - computed: false, optional: true, required: false
-  private _crossAccountRole?: string; 
-  public get crossAccountRole() {
-    return this.getStringAttribute('cross_account_role');
-  }
-  public set crossAccountRole(value: string) {
-    this._crossAccountRole = value;
-  }
-  public resetCrossAccountRole() {
-    this._crossAccountRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get crossAccountRoleInput() {
-    return this._crossAccountRole;
-  }
-
-  // external_id - computed: false, optional: true, required: false
-  private _externalId?: string; 
-  public get externalId() {
-    return this.getStringAttribute('external_id');
-  }
-  public set externalId(value: string) {
-    this._externalId = value;
-  }
-  public resetExternalId() {
-    this._externalId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIdInput() {
-    return this._externalId;
-  }
-
-  // global_cluster_identifier - computed: false, optional: false, required: true
-  private _globalClusterIdentifier?: string; 
-  public get globalClusterIdentifier() {
-    return this.getStringAttribute('global_cluster_identifier');
-  }
-  public set globalClusterIdentifier(value: string) {
-    this._globalClusterIdentifier = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get globalClusterIdentifierInput() {
-    return this._globalClusterIdentifier;
-  }
-
-  // instance_arns - computed: false, optional: false, required: true
-  private _instanceArns?: { [key: string]: string }; 
-  public get instanceArns() {
-    return this.getStringMapAttribute('instance_arns');
-  }
-  public set instanceArns(value: { [key: string]: string }) {
-    this._instanceArns = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceArnsInput() {
-    return this._instanceArns;
-  }
-
-  // region_database_cluster_arns - computed: false, optional: false, required: true
-  private _regionDatabaseClusterArns?: { [key: string]: string }; 
-  public get regionDatabaseClusterArns() {
-    return this.getStringMapAttribute('region_database_cluster_arns');
-  }
-  public set regionDatabaseClusterArns(value: { [key: string]: string }) {
-    this._regionDatabaseClusterArns = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionDatabaseClusterArnsInput() {
-    return this._regionDatabaseClusterArns;
-  }
-
-  // timeout_minutes - computed: false, optional: true, required: false
-  private _timeoutMinutes?: number; 
-  public get timeoutMinutes() {
-    return this.getNumberAttribute('timeout_minutes');
-  }
-  public set timeoutMinutes(value: number) {
-    this._timeoutMinutes = value;
-  }
-  public resetTimeoutMinutes() {
-    this._timeoutMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutMinutesInput() {
-    return this._timeoutMinutes;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraProvisionedScalingConfigList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraProvisionedScalingConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraProvisionedScalingConfigOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraProvisionedScalingConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepAuroraProvisionedScalingConfigToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraServerlessScalingConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#global_cluster_identifier ArcregionswitchPlan#global_cluster_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#global_cluster_identifier ArcregionswitchPlan#global_cluster_identifier}
   */
   readonly globalClusterIdentifier: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#region_database_cluster_arns ArcregionswitchPlan#region_database_cluster_arns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#region_database_cluster_arns ArcregionswitchPlan#region_database_cluster_arns}
   */
   readonly regionDatabaseClusterArns: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#target_percent ArcregionswitchPlan#target_percent}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#target_percent ArcregionswitchPlan#target_percent}
   */
   readonly targetPercent?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepAuroraServerlessScalingConfigToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraServerlessScalingConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cross_account_role: cdktn.stringToTerraform(struct!.crossAccountRole),
-    external_id: cdktn.stringToTerraform(struct!.externalId),
-    global_cluster_identifier: cdktn.stringToTerraform(struct!.globalClusterIdentifier),
-    region_database_cluster_arns: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.regionDatabaseClusterArns),
-    target_percent: cdktn.numberToTerraform(struct!.targetPercent),
-    timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
-  }
+  return arcregionswitchPlanWorkflowStepAuroraServerlessScalingConfigToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepAuroraServerlessScalingConfigToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraServerlessScalingConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cross_account_role: {
-      value: cdktn.stringToHclTerraform(struct!.crossAccountRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    external_id: {
-      value: cdktn.stringToHclTerraform(struct!.externalId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    global_cluster_identifier: {
-      value: cdktn.stringToHclTerraform(struct!.globalClusterIdentifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    region_database_cluster_arns: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.regionDatabaseClusterArns),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    target_percent: {
-      value: cdktn.numberToHclTerraform(struct!.targetPercent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    timeout_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraServerlessScalingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraServerlessScalingConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._crossAccountRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.crossAccountRole = this._crossAccountRole;
-    }
-    if (this._externalId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalId = this._externalId;
-    }
-    if (this._globalClusterIdentifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.globalClusterIdentifier = this._globalClusterIdentifier;
-    }
-    if (this._regionDatabaseClusterArns !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.regionDatabaseClusterArns = this._regionDatabaseClusterArns;
-    }
-    if (this._targetPercent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetPercent = this._targetPercent;
-    }
-    if (this._timeoutMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutMinutes = this._timeoutMinutes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraServerlessScalingConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._crossAccountRole = undefined;
-      this._externalId = undefined;
-      this._globalClusterIdentifier = undefined;
-      this._regionDatabaseClusterArns = undefined;
-      this._targetPercent = undefined;
-      this._timeoutMinutes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._crossAccountRole = value.crossAccountRole;
-      this._externalId = value.externalId;
-      this._globalClusterIdentifier = value.globalClusterIdentifier;
-      this._regionDatabaseClusterArns = value.regionDatabaseClusterArns;
-      this._targetPercent = value.targetPercent;
-      this._timeoutMinutes = value.timeoutMinutes;
-    }
-  }
-
-  // cross_account_role - computed: false, optional: true, required: false
-  private _crossAccountRole?: string; 
-  public get crossAccountRole() {
-    return this.getStringAttribute('cross_account_role');
-  }
-  public set crossAccountRole(value: string) {
-    this._crossAccountRole = value;
-  }
-  public resetCrossAccountRole() {
-    this._crossAccountRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get crossAccountRoleInput() {
-    return this._crossAccountRole;
-  }
-
-  // external_id - computed: false, optional: true, required: false
-  private _externalId?: string; 
-  public get externalId() {
-    return this.getStringAttribute('external_id');
-  }
-  public set externalId(value: string) {
-    this._externalId = value;
-  }
-  public resetExternalId() {
-    this._externalId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIdInput() {
-    return this._externalId;
-  }
-
-  // global_cluster_identifier - computed: false, optional: false, required: true
-  private _globalClusterIdentifier?: string; 
-  public get globalClusterIdentifier() {
-    return this.getStringAttribute('global_cluster_identifier');
-  }
-  public set globalClusterIdentifier(value: string) {
-    this._globalClusterIdentifier = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get globalClusterIdentifierInput() {
-    return this._globalClusterIdentifier;
-  }
-
-  // region_database_cluster_arns - computed: false, optional: false, required: true
-  private _regionDatabaseClusterArns?: { [key: string]: string }; 
-  public get regionDatabaseClusterArns() {
-    return this.getStringMapAttribute('region_database_cluster_arns');
-  }
-  public set regionDatabaseClusterArns(value: { [key: string]: string }) {
-    this._regionDatabaseClusterArns = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionDatabaseClusterArnsInput() {
-    return this._regionDatabaseClusterArns;
-  }
-
-  // target_percent - computed: false, optional: true, required: false
-  private _targetPercent?: number; 
-  public get targetPercent() {
-    return this.getNumberAttribute('target_percent');
-  }
-  public set targetPercent(value: number) {
-    this._targetPercent = value;
-  }
-  public resetTargetPercent() {
-    this._targetPercent = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetPercentInput() {
-    return this._targetPercent;
-  }
-
-  // timeout_minutes - computed: false, optional: true, required: false
-  private _timeoutMinutes?: number; 
-  public get timeoutMinutes() {
-    return this.getNumberAttribute('timeout_minutes');
-  }
-  public set timeoutMinutes(value: number) {
-    this._timeoutMinutes = value;
-  }
-  public resetTimeoutMinutes() {
-    this._timeoutMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutMinutesInput() {
-    return this._timeoutMinutes;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraServerlessScalingConfigList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraServerlessScalingConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraServerlessScalingConfigOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraServerlessScalingConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepAuroraServerlessScalingConfigToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigLambda {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#arn ArcregionswitchPlan#arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#arn ArcregionswitchPlan#arn}
   */
   readonly arn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
+  /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#payload ArcregionswitchPlan#payload}
+  */
+  readonly payload?: string;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigLambdaToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigLambda | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    arn: cdktn.stringToTerraform(struct!.arn),
-    cross_account_role: cdktn.stringToTerraform(struct!.crossAccountRole),
-    external_id: cdktn.stringToTerraform(struct!.externalId),
-  }
+  return arcregionswitchPlanWorkflowStepCustomActionLambdaConfigLambdaToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigLambdaToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigLambda | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    arn: {
-      value: cdktn.stringToHclTerraform(struct!.arn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    cross_account_role: {
-      value: cdktn.stringToHclTerraform(struct!.crossAccountRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    external_id: {
-      value: cdktn.stringToHclTerraform(struct!.externalId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigLambdaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigLambda | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._arn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.arn = this._arn;
-    }
-    if (this._crossAccountRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.crossAccountRole = this._crossAccountRole;
-    }
-    if (this._externalId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalId = this._externalId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigLambda | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._arn = undefined;
-      this._crossAccountRole = undefined;
-      this._externalId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._arn = value.arn;
-      this._crossAccountRole = value.crossAccountRole;
-      this._externalId = value.externalId;
-    }
-  }
-
-  // arn - computed: false, optional: false, required: true
-  private _arn?: string; 
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
-  public set arn(value: string) {
-    this._arn = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get arnInput() {
-    return this._arn;
-  }
-
-  // cross_account_role - computed: false, optional: true, required: false
-  private _crossAccountRole?: string; 
-  public get crossAccountRole() {
-    return this.getStringAttribute('cross_account_role');
-  }
-  public set crossAccountRole(value: string) {
-    this._crossAccountRole = value;
-  }
-  public resetCrossAccountRole() {
-    this._crossAccountRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get crossAccountRoleInput() {
-    return this._crossAccountRole;
-  }
-
-  // external_id - computed: false, optional: true, required: false
-  private _externalId?: string; 
-  public get externalId() {
-    return this.getStringAttribute('external_id');
-  }
-  public set externalId(value: string) {
-    this._externalId = value;
-  }
-  public resetExternalId() {
-    this._externalId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIdInput() {
-    return this._externalId;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigLambdaList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigLambda[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigLambdaOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigLambdaOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepCustomActionLambdaConfigLambdaToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigUngraceful {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#behavior ArcregionswitchPlan#behavior}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#behavior ArcregionswitchPlan#behavior}
   */
   readonly behavior: string;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigUngracefulToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    behavior: cdktn.stringToTerraform(struct!.behavior),
-  }
+  return arcregionswitchPlanWorkflowStepCustomActionLambdaConfigUngracefulToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigUngracefulToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    behavior: {
-      value: cdktn.stringToHclTerraform(struct!.behavior),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigUngracefulOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigUngraceful | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._behavior !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.behavior = this._behavior;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigUngraceful | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._behavior = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._behavior = value.behavior;
-    }
-  }
-
-  // behavior - computed: false, optional: false, required: true
-  private _behavior?: string; 
-  public get behavior() {
-    return this.getStringAttribute('behavior');
-  }
-  public set behavior(value: string) {
-    this._behavior = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get behaviorInput() {
-    return this._behavior;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigUngracefulList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigUngraceful[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigUngracefulOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigUngracefulOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepCustomActionLambdaConfigUngracefulToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#region_to_run ArcregionswitchPlan#region_to_run}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#region_to_run ArcregionswitchPlan#region_to_run}
   */
   readonly regionToRun: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#retry_interval_minutes ArcregionswitchPlan#retry_interval_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#retry_interval_minutes ArcregionswitchPlan#retry_interval_minutes}
   */
   readonly retryIntervalMinutes: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
   * lambda block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#lambda ArcregionswitchPlan#lambda}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#lambda ArcregionswitchPlan#lambda}
   */
   readonly lambda?: ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigLambda[] | cdktn.IResolvable;
   /**
   * ungraceful block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful?: ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigUngraceful[] | cdktn.IResolvable;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    region_to_run: cdktn.stringToTerraform(struct!.regionToRun),
-    retry_interval_minutes: cdktn.numberToTerraform(struct!.retryIntervalMinutes),
-    timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
-    lambda: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigLambdaToTerraform, true)(struct!.lambda),
-    ungraceful: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigUngracefulToTerraform, true)(struct!.ungraceful),
-  }
+  return arcregionswitchPlanWorkflowStepCustomActionLambdaConfigToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    region_to_run: {
-      value: cdktn.stringToHclTerraform(struct!.regionToRun),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    retry_interval_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.retryIntervalMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    timeout_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    lambda: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigLambdaToHclTerraform, true)(struct!.lambda),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigLambdaList",
-    },
-    ungraceful: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigUngracefulToHclTerraform, true)(struct!.ungraceful),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigUngracefulList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._regionToRun !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.regionToRun = this._regionToRun;
-    }
-    if (this._retryIntervalMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.retryIntervalMinutes = this._retryIntervalMinutes;
-    }
-    if (this._timeoutMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutMinutes = this._timeoutMinutes;
-    }
-    if (this._lambda?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lambda = this._lambda?.internalValue;
-    }
-    if (this._ungraceful?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ungraceful = this._ungraceful?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._regionToRun = undefined;
-      this._retryIntervalMinutes = undefined;
-      this._timeoutMinutes = undefined;
-      this._lambda.internalValue = undefined;
-      this._ungraceful.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._regionToRun = value.regionToRun;
-      this._retryIntervalMinutes = value.retryIntervalMinutes;
-      this._timeoutMinutes = value.timeoutMinutes;
-      this._lambda.internalValue = value.lambda;
-      this._ungraceful.internalValue = value.ungraceful;
-    }
-  }
-
-  // region_to_run - computed: false, optional: false, required: true
-  private _regionToRun?: string; 
-  public get regionToRun() {
-    return this.getStringAttribute('region_to_run');
-  }
-  public set regionToRun(value: string) {
-    this._regionToRun = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionToRunInput() {
-    return this._regionToRun;
-  }
-
-  // retry_interval_minutes - computed: false, optional: false, required: true
-  private _retryIntervalMinutes?: number; 
-  public get retryIntervalMinutes() {
-    return this.getNumberAttribute('retry_interval_minutes');
-  }
-  public set retryIntervalMinutes(value: number) {
-    this._retryIntervalMinutes = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get retryIntervalMinutesInput() {
-    return this._retryIntervalMinutes;
-  }
-
-  // timeout_minutes - computed: false, optional: true, required: false
-  private _timeoutMinutes?: number; 
-  public get timeoutMinutes() {
-    return this.getNumberAttribute('timeout_minutes');
-  }
-  public set timeoutMinutes(value: number) {
-    this._timeoutMinutes = value;
-  }
-  public resetTimeoutMinutes() {
-    this._timeoutMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutMinutesInput() {
-    return this._timeoutMinutes;
-  }
-
-  // lambda - computed: false, optional: true, required: false
-  private _lambda = new ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigLambdaList(this, "lambda", false);
-  public get lambda() {
-    return this._lambda;
-  }
-  public putLambda(value: ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigLambda[] | cdktn.IResolvable) {
-    this._lambda.internalValue = value;
-  }
-  public resetLambda() {
-    this._lambda.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lambdaInput() {
-    return this._lambda.internalValue;
-  }
-
-  // ungraceful - computed: false, optional: true, required: false
-  private _ungraceful = new ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigUngracefulList(this, "ungraceful", false);
-  public get ungraceful() {
-    return this._ungraceful;
-  }
-  public putUngraceful(value: ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigUngraceful[] | cdktn.IResolvable) {
-    this._ungraceful.internalValue = value;
-  }
-  public resetUngraceful() {
-    this._ungraceful.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
-    return this._ungraceful.internalValue;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepCustomActionLambdaConfigToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigUngraceful {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful: string;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigUngracefulToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ungraceful: cdktn.stringToTerraform(struct!.ungraceful),
-  }
+  return arcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigUngracefulToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ungraceful: {
-      value: cdktn.stringToHclTerraform(struct!.ungraceful),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigUngracefulOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigUngraceful | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ungraceful !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ungraceful = this._ungraceful;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigUngraceful | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ungraceful = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ungraceful = value.ungraceful;
-    }
-  }
-
-  // ungraceful - computed: false, optional: false, required: true
-  private _ungraceful?: string; 
-  public get ungraceful() {
-    return this.getStringAttribute('ungraceful');
-  }
-  public set ungraceful(value: string) {
-    this._ungraceful = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
-    return this._ungraceful;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigUngracefulList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigUngraceful[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigUngracefulOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigUngracefulOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#behavior ArcregionswitchPlan#behavior}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#behavior ArcregionswitchPlan#behavior}
   */
   readonly behavior: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#database_cluster_arns ArcregionswitchPlan#database_cluster_arns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#database_cluster_arns ArcregionswitchPlan#database_cluster_arns}
   */
   readonly databaseClusterArns: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#global_cluster_identifier ArcregionswitchPlan#global_cluster_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#global_cluster_identifier ArcregionswitchPlan#global_cluster_identifier}
   */
   readonly globalClusterIdentifier: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
   * ungraceful block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful?: ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigUngraceful[] | cdktn.IResolvable;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    behavior: cdktn.stringToTerraform(struct!.behavior),
-    cross_account_role: cdktn.stringToTerraform(struct!.crossAccountRole),
-    database_cluster_arns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.databaseClusterArns),
-    external_id: cdktn.stringToTerraform(struct!.externalId),
-    global_cluster_identifier: cdktn.stringToTerraform(struct!.globalClusterIdentifier),
-    timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
-    ungraceful: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigUngracefulToTerraform, true)(struct!.ungraceful),
-  }
+  return arcregionswitchPlanWorkflowStepDocumentDbConfigToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    behavior: {
-      value: cdktn.stringToHclTerraform(struct!.behavior),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    cross_account_role: {
-      value: cdktn.stringToHclTerraform(struct!.crossAccountRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    database_cluster_arns: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.databaseClusterArns),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    external_id: {
-      value: cdktn.stringToHclTerraform(struct!.externalId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    global_cluster_identifier: {
-      value: cdktn.stringToHclTerraform(struct!.globalClusterIdentifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    timeout_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    ungraceful: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigUngracefulToHclTerraform, true)(struct!.ungraceful),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigUngracefulList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._behavior !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.behavior = this._behavior;
-    }
-    if (this._crossAccountRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.crossAccountRole = this._crossAccountRole;
-    }
-    if (this._databaseClusterArns !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.databaseClusterArns = this._databaseClusterArns;
-    }
-    if (this._externalId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalId = this._externalId;
-    }
-    if (this._globalClusterIdentifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.globalClusterIdentifier = this._globalClusterIdentifier;
-    }
-    if (this._timeoutMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutMinutes = this._timeoutMinutes;
-    }
-    if (this._ungraceful?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ungraceful = this._ungraceful?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._behavior = undefined;
-      this._crossAccountRole = undefined;
-      this._databaseClusterArns = undefined;
-      this._externalId = undefined;
-      this._globalClusterIdentifier = undefined;
-      this._timeoutMinutes = undefined;
-      this._ungraceful.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._behavior = value.behavior;
-      this._crossAccountRole = value.crossAccountRole;
-      this._databaseClusterArns = value.databaseClusterArns;
-      this._externalId = value.externalId;
-      this._globalClusterIdentifier = value.globalClusterIdentifier;
-      this._timeoutMinutes = value.timeoutMinutes;
-      this._ungraceful.internalValue = value.ungraceful;
-    }
-  }
-
-  // behavior - computed: false, optional: false, required: true
-  private _behavior?: string; 
-  public get behavior() {
-    return this.getStringAttribute('behavior');
-  }
-  public set behavior(value: string) {
-    this._behavior = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get behaviorInput() {
-    return this._behavior;
-  }
-
-  // cross_account_role - computed: false, optional: true, required: false
-  private _crossAccountRole?: string; 
-  public get crossAccountRole() {
-    return this.getStringAttribute('cross_account_role');
-  }
-  public set crossAccountRole(value: string) {
-    this._crossAccountRole = value;
-  }
-  public resetCrossAccountRole() {
-    this._crossAccountRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get crossAccountRoleInput() {
-    return this._crossAccountRole;
-  }
-
-  // database_cluster_arns - computed: false, optional: false, required: true
-  private _databaseClusterArns?: string[]; 
-  public get databaseClusterArns() {
-    return this.getListAttribute('database_cluster_arns');
-  }
-  public set databaseClusterArns(value: string[]) {
-    this._databaseClusterArns = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseClusterArnsInput() {
-    return this._databaseClusterArns;
-  }
-
-  // external_id - computed: false, optional: true, required: false
-  private _externalId?: string; 
-  public get externalId() {
-    return this.getStringAttribute('external_id');
-  }
-  public set externalId(value: string) {
-    this._externalId = value;
-  }
-  public resetExternalId() {
-    this._externalId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIdInput() {
-    return this._externalId;
-  }
-
-  // global_cluster_identifier - computed: false, optional: false, required: true
-  private _globalClusterIdentifier?: string; 
-  public get globalClusterIdentifier() {
-    return this.getStringAttribute('global_cluster_identifier');
-  }
-  public set globalClusterIdentifier(value: string) {
-    this._globalClusterIdentifier = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get globalClusterIdentifierInput() {
-    return this._globalClusterIdentifier;
-  }
-
-  // timeout_minutes - computed: false, optional: true, required: false
-  private _timeoutMinutes?: number; 
-  public get timeoutMinutes() {
-    return this.getNumberAttribute('timeout_minutes');
-  }
-  public set timeoutMinutes(value: number) {
-    this._timeoutMinutes = value;
-  }
-  public resetTimeoutMinutes() {
-    this._timeoutMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutMinutesInput() {
-    return this._timeoutMinutes;
-  }
-
-  // ungraceful - computed: false, optional: true, required: false
-  private _ungraceful = new ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigUngracefulList(this, "ungraceful", false);
-  public get ungraceful() {
-    return this._ungraceful;
-  }
-  public putUngraceful(value: ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigUngraceful[] | cdktn.IResolvable) {
-    this._ungraceful.internalValue = value;
-  }
-  public resetUngraceful() {
-    this._ungraceful.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
-    return this._ungraceful.internalValue;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepDocumentDbConfigToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigAsg {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#arn ArcregionswitchPlan#arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#arn ArcregionswitchPlan#arn}
   */
   readonly arn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigAsgToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigAsg | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    arn: cdktn.stringToTerraform(struct!.arn),
-    cross_account_role: cdktn.stringToTerraform(struct!.crossAccountRole),
-    external_id: cdktn.stringToTerraform(struct!.externalId),
-  }
+  return arcregionswitchPlanWorkflowStepRegionSwitchPlanConfigToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigAsgToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigAsg | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    arn: {
-      value: cdktn.stringToHclTerraform(struct!.arn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    cross_account_role: {
-      value: cdktn.stringToHclTerraform(struct!.crossAccountRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    external_id: {
-      value: cdktn.stringToHclTerraform(struct!.externalId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigAsgOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigAsg | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._arn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.arn = this._arn;
-    }
-    if (this._crossAccountRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.crossAccountRole = this._crossAccountRole;
-    }
-    if (this._externalId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalId = this._externalId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigAsg | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._arn = undefined;
-      this._crossAccountRole = undefined;
-      this._externalId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._arn = value.arn;
-      this._crossAccountRole = value.crossAccountRole;
-      this._externalId = value.externalId;
-    }
-  }
-
-  // arn - computed: false, optional: false, required: true
-  private _arn?: string; 
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
-  public set arn(value: string) {
-    this._arn = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get arnInput() {
-    return this._arn;
-  }
-
-  // cross_account_role - computed: false, optional: true, required: false
-  private _crossAccountRole?: string; 
-  public get crossAccountRole() {
-    return this.getStringAttribute('cross_account_role');
-  }
-  public set crossAccountRole(value: string) {
-    this._crossAccountRole = value;
-  }
-  public resetCrossAccountRole() {
-    this._crossAccountRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get crossAccountRoleInput() {
-    return this._crossAccountRole;
-  }
-
-  // external_id - computed: false, optional: true, required: false
-  private _externalId?: string; 
-  public get externalId() {
-    return this.getStringAttribute('external_id');
-  }
-  public set externalId(value: string) {
-    this._externalId = value;
-  }
-  public resetExternalId() {
-    this._externalId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIdInput() {
-    return this._externalId;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigAsgList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigAsg[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigAsgOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigAsgOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepRegionSwitchPlanConfigToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigUngraceful {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#minimum_success_percentage ArcregionswitchPlan#minimum_success_percentage}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#minimum_success_percentage ArcregionswitchPlan#minimum_success_percentage}
   */
   readonly minimumSuccessPercentage: number;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigUngracefulToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    minimum_success_percentage: cdktn.numberToTerraform(struct!.minimumSuccessPercentage),
-  }
+  return arcregionswitchPlanWorkflowStepEksResourceScalingConfigUngracefulToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigUngracefulToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    minimum_success_percentage: {
-      value: cdktn.numberToHclTerraform(struct!.minimumSuccessPercentage),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigUngracefulOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigUngraceful | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._minimumSuccessPercentage !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minimumSuccessPercentage = this._minimumSuccessPercentage;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigUngraceful | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._minimumSuccessPercentage = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._minimumSuccessPercentage = value.minimumSuccessPercentage;
-    }
-  }
-
-  // minimum_success_percentage - computed: false, optional: false, required: true
-  private _minimumSuccessPercentage?: number; 
-  public get minimumSuccessPercentage() {
-    return this.getNumberAttribute('minimum_success_percentage');
-  }
-  public set minimumSuccessPercentage(value: number) {
-    this._minimumSuccessPercentage = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minimumSuccessPercentageInput() {
-    return this._minimumSuccessPercentage;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigUngracefulList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigUngraceful[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigUngracefulOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigUngracefulOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepEksResourceScalingConfigUngracefulToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#capacity_monitoring_approach ArcregionswitchPlan#capacity_monitoring_approach}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#capacity_monitoring_approach ArcregionswitchPlan#capacity_monitoring_approach}
   */
   readonly capacityMonitoringApproach: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#target_percent ArcregionswitchPlan#target_percent}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#target_percent ArcregionswitchPlan#target_percent}
   */
   readonly targetPercent?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#wait_elb_target_group_healthy ArcregionswitchPlan#wait_elb_target_group_healthy}
+  */
+  readonly waitElbTargetGroupHealthy?: string;
+  /**
   * asg block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#asg ArcregionswitchPlan#asg}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#asg ArcregionswitchPlan#asg}
   */
   readonly asg?: ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigAsg[] | cdktn.IResolvable;
   /**
   * ungraceful block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful?: ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigUngraceful[] | cdktn.IResolvable;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    capacity_monitoring_approach: cdktn.stringToTerraform(struct!.capacityMonitoringApproach),
-    target_percent: cdktn.numberToTerraform(struct!.targetPercent),
-    timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
-    asg: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigAsgToTerraform, true)(struct!.asg),
-    ungraceful: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigUngracefulToTerraform, true)(struct!.ungraceful),
-  }
+  return arcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    capacity_monitoring_approach: {
-      value: cdktn.stringToHclTerraform(struct!.capacityMonitoringApproach),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target_percent: {
-      value: cdktn.numberToHclTerraform(struct!.targetPercent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    timeout_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    asg: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigAsgToHclTerraform, true)(struct!.asg),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigAsgList",
-    },
-    ungraceful: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigUngracefulToHclTerraform, true)(struct!.ungraceful),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigUngracefulList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._capacityMonitoringApproach !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.capacityMonitoringApproach = this._capacityMonitoringApproach;
-    }
-    if (this._targetPercent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetPercent = this._targetPercent;
-    }
-    if (this._timeoutMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutMinutes = this._timeoutMinutes;
-    }
-    if (this._asg?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.asg = this._asg?.internalValue;
-    }
-    if (this._ungraceful?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ungraceful = this._ungraceful?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._capacityMonitoringApproach = undefined;
-      this._targetPercent = undefined;
-      this._timeoutMinutes = undefined;
-      this._asg.internalValue = undefined;
-      this._ungraceful.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._capacityMonitoringApproach = value.capacityMonitoringApproach;
-      this._targetPercent = value.targetPercent;
-      this._timeoutMinutes = value.timeoutMinutes;
-      this._asg.internalValue = value.asg;
-      this._ungraceful.internalValue = value.ungraceful;
-    }
-  }
-
-  // capacity_monitoring_approach - computed: false, optional: false, required: true
-  private _capacityMonitoringApproach?: string; 
-  public get capacityMonitoringApproach() {
-    return this.getStringAttribute('capacity_monitoring_approach');
-  }
-  public set capacityMonitoringApproach(value: string) {
-    this._capacityMonitoringApproach = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get capacityMonitoringApproachInput() {
-    return this._capacityMonitoringApproach;
-  }
-
-  // target_percent - computed: false, optional: true, required: false
-  private _targetPercent?: number; 
-  public get targetPercent() {
-    return this.getNumberAttribute('target_percent');
-  }
-  public set targetPercent(value: number) {
-    this._targetPercent = value;
-  }
-  public resetTargetPercent() {
-    this._targetPercent = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetPercentInput() {
-    return this._targetPercent;
-  }
-
-  // timeout_minutes - computed: false, optional: true, required: false
-  private _timeoutMinutes?: number; 
-  public get timeoutMinutes() {
-    return this.getNumberAttribute('timeout_minutes');
-  }
-  public set timeoutMinutes(value: number) {
-    this._timeoutMinutes = value;
-  }
-  public resetTimeoutMinutes() {
-    this._timeoutMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutMinutesInput() {
-    return this._timeoutMinutes;
-  }
-
-  // asg - computed: false, optional: true, required: false
-  private _asg = new ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigAsgList(this, "asg", false);
-  public get asg() {
-    return this._asg;
-  }
-  public putAsg(value: ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigAsg[] | cdktn.IResolvable) {
-    this._asg.internalValue = value;
-  }
-  public resetAsg() {
-    this._asg.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get asgInput() {
-    return this._asg.internalValue;
-  }
-
-  // ungraceful - computed: false, optional: true, required: false
-  private _ungraceful = new ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigUngracefulList(this, "ungraceful", false);
-  public get ungraceful() {
-    return this._ungraceful;
-  }
-  public putUngraceful(value: ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigUngraceful[] | cdktn.IResolvable) {
-    this._ungraceful.internalValue = value;
-  }
-  public resetUngraceful() {
-    this._ungraceful.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
-    return this._ungraceful.internalValue;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigService {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cluster_arn ArcregionswitchPlan#cluster_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cluster_arn ArcregionswitchPlan#cluster_arn}
   */
   readonly clusterArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#service_arn ArcregionswitchPlan#service_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#service_arn ArcregionswitchPlan#service_arn}
   */
   readonly serviceArn: string;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigServiceToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigService | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cluster_arn: cdktn.stringToTerraform(struct!.clusterArn),
-    cross_account_role: cdktn.stringToTerraform(struct!.crossAccountRole),
-    external_id: cdktn.stringToTerraform(struct!.externalId),
-    service_arn: cdktn.stringToTerraform(struct!.serviceArn),
-  }
+  return arcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigServiceToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigServiceToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigService | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cluster_arn: {
-      value: cdktn.stringToHclTerraform(struct!.clusterArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    cross_account_role: {
-      value: cdktn.stringToHclTerraform(struct!.crossAccountRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    external_id: {
-      value: cdktn.stringToHclTerraform(struct!.externalId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    service_arn: {
-      value: cdktn.stringToHclTerraform(struct!.serviceArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigServiceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigService | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._clusterArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clusterArn = this._clusterArn;
-    }
-    if (this._crossAccountRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.crossAccountRole = this._crossAccountRole;
-    }
-    if (this._externalId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalId = this._externalId;
-    }
-    if (this._serviceArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.serviceArn = this._serviceArn;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigService | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._clusterArn = undefined;
-      this._crossAccountRole = undefined;
-      this._externalId = undefined;
-      this._serviceArn = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._clusterArn = value.clusterArn;
-      this._crossAccountRole = value.crossAccountRole;
-      this._externalId = value.externalId;
-      this._serviceArn = value.serviceArn;
-    }
-  }
-
-  // cluster_arn - computed: false, optional: false, required: true
-  private _clusterArn?: string; 
-  public get clusterArn() {
-    return this.getStringAttribute('cluster_arn');
-  }
-  public set clusterArn(value: string) {
-    this._clusterArn = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clusterArnInput() {
-    return this._clusterArn;
-  }
-
-  // cross_account_role - computed: false, optional: true, required: false
-  private _crossAccountRole?: string; 
-  public get crossAccountRole() {
-    return this.getStringAttribute('cross_account_role');
-  }
-  public set crossAccountRole(value: string) {
-    this._crossAccountRole = value;
-  }
-  public resetCrossAccountRole() {
-    this._crossAccountRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get crossAccountRoleInput() {
-    return this._crossAccountRole;
-  }
-
-  // external_id - computed: false, optional: true, required: false
-  private _externalId?: string; 
-  public get externalId() {
-    return this.getStringAttribute('external_id');
-  }
-  public set externalId(value: string) {
-    this._externalId = value;
-  }
-  public resetExternalId() {
-    this._externalId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIdInput() {
-    return this._externalId;
-  }
-
-  // service_arn - computed: false, optional: false, required: true
-  private _serviceArn?: string; 
-  public get serviceArn() {
-    return this.getStringAttribute('service_arn');
-  }
-  public set serviceArn(value: string) {
-    this._serviceArn = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceArnInput() {
-    return this._serviceArn;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigServiceList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigService[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigServiceOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigServiceOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigServiceToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigUngraceful {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#minimum_success_percentage ArcregionswitchPlan#minimum_success_percentage}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#minimum_success_percentage ArcregionswitchPlan#minimum_success_percentage}
   */
   readonly minimumSuccessPercentage: number;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigUngracefulToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    minimum_success_percentage: cdktn.numberToTerraform(struct!.minimumSuccessPercentage),
-  }
+  return arcregionswitchPlanWorkflowStepEksResourceScalingConfigUngracefulToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigUngracefulToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    minimum_success_percentage: {
-      value: cdktn.numberToHclTerraform(struct!.minimumSuccessPercentage),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigUngracefulOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigUngraceful | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._minimumSuccessPercentage !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minimumSuccessPercentage = this._minimumSuccessPercentage;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigUngraceful | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._minimumSuccessPercentage = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._minimumSuccessPercentage = value.minimumSuccessPercentage;
-    }
-  }
-
-  // minimum_success_percentage - computed: false, optional: false, required: true
-  private _minimumSuccessPercentage?: number; 
-  public get minimumSuccessPercentage() {
-    return this.getNumberAttribute('minimum_success_percentage');
-  }
-  public set minimumSuccessPercentage(value: number) {
-    this._minimumSuccessPercentage = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minimumSuccessPercentageInput() {
-    return this._minimumSuccessPercentage;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigUngracefulList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigUngraceful[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigUngracefulOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigUngracefulOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepEksResourceScalingConfigUngracefulToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#capacity_monitoring_approach ArcregionswitchPlan#capacity_monitoring_approach}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#capacity_monitoring_approach ArcregionswitchPlan#capacity_monitoring_approach}
   */
   readonly capacityMonitoringApproach: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#target_percent ArcregionswitchPlan#target_percent}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#target_percent ArcregionswitchPlan#target_percent}
   */
   readonly targetPercent?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#wait_elb_target_group_healthy ArcregionswitchPlan#wait_elb_target_group_healthy}
+  */
+  readonly waitElbTargetGroupHealthy?: string;
+  /**
   * service block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#service ArcregionswitchPlan#service}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#service ArcregionswitchPlan#service}
   */
   readonly service?: ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigService[] | cdktn.IResolvable;
   /**
   * ungraceful block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful?: ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigUngraceful[] | cdktn.IResolvable;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    capacity_monitoring_approach: cdktn.stringToTerraform(struct!.capacityMonitoringApproach),
-    target_percent: cdktn.numberToTerraform(struct!.targetPercent),
-    timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
-    service: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigServiceToTerraform, true)(struct!.service),
-    ungraceful: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigUngracefulToTerraform, true)(struct!.ungraceful),
-  }
+  return arcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    capacity_monitoring_approach: {
-      value: cdktn.stringToHclTerraform(struct!.capacityMonitoringApproach),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target_percent: {
-      value: cdktn.numberToHclTerraform(struct!.targetPercent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    timeout_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    service: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigServiceToHclTerraform, true)(struct!.service),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigServiceList",
-    },
-    ungraceful: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigUngracefulToHclTerraform, true)(struct!.ungraceful),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigUngracefulList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._capacityMonitoringApproach !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.capacityMonitoringApproach = this._capacityMonitoringApproach;
-    }
-    if (this._targetPercent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetPercent = this._targetPercent;
-    }
-    if (this._timeoutMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutMinutes = this._timeoutMinutes;
-    }
-    if (this._service?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.service = this._service?.internalValue;
-    }
-    if (this._ungraceful?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ungraceful = this._ungraceful?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._capacityMonitoringApproach = undefined;
-      this._targetPercent = undefined;
-      this._timeoutMinutes = undefined;
-      this._service.internalValue = undefined;
-      this._ungraceful.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._capacityMonitoringApproach = value.capacityMonitoringApproach;
-      this._targetPercent = value.targetPercent;
-      this._timeoutMinutes = value.timeoutMinutes;
-      this._service.internalValue = value.service;
-      this._ungraceful.internalValue = value.ungraceful;
-    }
-  }
-
-  // capacity_monitoring_approach - computed: false, optional: false, required: true
-  private _capacityMonitoringApproach?: string; 
-  public get capacityMonitoringApproach() {
-    return this.getStringAttribute('capacity_monitoring_approach');
-  }
-  public set capacityMonitoringApproach(value: string) {
-    this._capacityMonitoringApproach = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get capacityMonitoringApproachInput() {
-    return this._capacityMonitoringApproach;
-  }
-
-  // target_percent - computed: false, optional: true, required: false
-  private _targetPercent?: number; 
-  public get targetPercent() {
-    return this.getNumberAttribute('target_percent');
-  }
-  public set targetPercent(value: number) {
-    this._targetPercent = value;
-  }
-  public resetTargetPercent() {
-    this._targetPercent = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetPercentInput() {
-    return this._targetPercent;
-  }
-
-  // timeout_minutes - computed: false, optional: true, required: false
-  private _timeoutMinutes?: number; 
-  public get timeoutMinutes() {
-    return this.getNumberAttribute('timeout_minutes');
-  }
-  public set timeoutMinutes(value: number) {
-    this._timeoutMinutes = value;
-  }
-  public resetTimeoutMinutes() {
-    this._timeoutMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutMinutesInput() {
-    return this._timeoutMinutes;
-  }
-
-  // service - computed: false, optional: true, required: false
-  private _service = new ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigServiceList(this, "service", false);
-  public get service() {
-    return this._service;
-  }
-  public putService(value: ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigService[] | cdktn.IResolvable) {
-    this._service.internalValue = value;
-  }
-  public resetService() {
-    this._service.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceInput() {
-    return this._service.internalValue;
-  }
-
-  // ungraceful - computed: false, optional: true, required: false
-  private _ungraceful = new ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigUngracefulList(this, "ungraceful", false);
-  public get ungraceful() {
-    return this._ungraceful;
-  }
-  public putUngraceful(value: ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigUngraceful[] | cdktn.IResolvable) {
-    this._ungraceful.internalValue = value;
-  }
-  public resetUngraceful() {
-    this._ungraceful.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
-    return this._ungraceful.internalValue;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigEksClusters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cluster_arn ArcregionswitchPlan#cluster_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cluster_arn ArcregionswitchPlan#cluster_arn}
   */
   readonly clusterArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigEksClustersToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigEksClusters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cluster_arn: cdktn.stringToTerraform(struct!.clusterArn),
-    cross_account_role: cdktn.stringToTerraform(struct!.crossAccountRole),
-    external_id: cdktn.stringToTerraform(struct!.externalId),
-  }
+  return arcregionswitchPlanWorkflowStepEksResourceScalingConfigEksClustersToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigEksClustersToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigEksClusters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cluster_arn: {
-      value: cdktn.stringToHclTerraform(struct!.clusterArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    cross_account_role: {
-      value: cdktn.stringToHclTerraform(struct!.crossAccountRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    external_id: {
-      value: cdktn.stringToHclTerraform(struct!.externalId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigEksClustersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigEksClusters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._clusterArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clusterArn = this._clusterArn;
-    }
-    if (this._crossAccountRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.crossAccountRole = this._crossAccountRole;
-    }
-    if (this._externalId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalId = this._externalId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigEksClusters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._clusterArn = undefined;
-      this._crossAccountRole = undefined;
-      this._externalId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._clusterArn = value.clusterArn;
-      this._crossAccountRole = value.crossAccountRole;
-      this._externalId = value.externalId;
-    }
-  }
-
-  // cluster_arn - computed: false, optional: false, required: true
-  private _clusterArn?: string; 
-  public get clusterArn() {
-    return this.getStringAttribute('cluster_arn');
-  }
-  public set clusterArn(value: string) {
-    this._clusterArn = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clusterArnInput() {
-    return this._clusterArn;
-  }
-
-  // cross_account_role - computed: false, optional: true, required: false
-  private _crossAccountRole?: string; 
-  public get crossAccountRole() {
-    return this.getStringAttribute('cross_account_role');
-  }
-  public set crossAccountRole(value: string) {
-    this._crossAccountRole = value;
-  }
-  public resetCrossAccountRole() {
-    this._crossAccountRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get crossAccountRoleInput() {
-    return this._crossAccountRole;
-  }
-
-  // external_id - computed: false, optional: true, required: false
-  private _externalId?: string; 
-  public get externalId() {
-    return this.getStringAttribute('external_id');
-  }
-  public set externalId(value: string) {
-    this._externalId = value;
-  }
-  public resetExternalId() {
-    this._externalId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIdInput() {
-    return this._externalId;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigEksClustersList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigEksClusters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigEksClustersOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigEksClustersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepEksResourceScalingConfigEksClustersToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigKubernetesResourceType {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#api_version ArcregionswitchPlan#api_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#api_version ArcregionswitchPlan#api_version}
   */
   readonly apiVersion: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#kind ArcregionswitchPlan#kind}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#kind ArcregionswitchPlan#kind}
   */
   readonly kind: string;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigKubernetesResourceTypeToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigKubernetesResourceType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_version: cdktn.stringToTerraform(struct!.apiVersion),
-    kind: cdktn.stringToTerraform(struct!.kind),
-  }
+  return arcregionswitchPlanWorkflowStepEksResourceScalingConfigKubernetesResourceTypeToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigKubernetesResourceTypeToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigKubernetesResourceType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_version: {
-      value: cdktn.stringToHclTerraform(struct!.apiVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    kind: {
-      value: cdktn.stringToHclTerraform(struct!.kind),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigKubernetesResourceTypeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigKubernetesResourceType | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiVersion = this._apiVersion;
-    }
-    if (this._kind !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kind = this._kind;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigKubernetesResourceType | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._apiVersion = undefined;
-      this._kind = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._apiVersion = value.apiVersion;
-      this._kind = value.kind;
-    }
-  }
-
-  // api_version - computed: false, optional: false, required: true
-  private _apiVersion?: string; 
-  public get apiVersion() {
-    return this.getStringAttribute('api_version');
-  }
-  public set apiVersion(value: string) {
-    this._apiVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiVersionInput() {
-    return this._apiVersion;
-  }
-
-  // kind - computed: false, optional: false, required: true
-  private _kind?: string; 
-  public get kind() {
-    return this.getStringAttribute('kind');
-  }
-  public set kind(value: string) {
-    this._kind = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kindInput() {
-    return this._kind;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigKubernetesResourceTypeList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigKubernetesResourceType[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigKubernetesResourceTypeOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigKubernetesResourceTypeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepEksResourceScalingConfigKubernetesResourceTypeToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesResources {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#hpa_name ArcregionswitchPlan#hpa_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#hpa_name ArcregionswitchPlan#hpa_name}
   */
   readonly hpaName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#name ArcregionswitchPlan#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#name ArcregionswitchPlan#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#namespace ArcregionswitchPlan#namespace}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#namespace ArcregionswitchPlan#namespace}
   */
   readonly namespace: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#resource_name ArcregionswitchPlan#resource_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#resource_name ArcregionswitchPlan#resource_name}
   */
   readonly resourceName: string;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesResourcesToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesResources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hpa_name: cdktn.stringToTerraform(struct!.hpaName),
-    name: cdktn.stringToTerraform(struct!.name),
-    namespace: cdktn.stringToTerraform(struct!.namespace),
-    resource_name: cdktn.stringToTerraform(struct!.resourceName),
-  }
+  return arcregionswitchPlanWorkflowStepEksResourceScalingConfigScalingResourcesResourcesToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesResourcesToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesResources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hpa_name: {
-      value: cdktn.stringToHclTerraform(struct!.hpaName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    namespace: {
-      value: cdktn.stringToHclTerraform(struct!.namespace),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    resource_name: {
-      value: cdktn.stringToHclTerraform(struct!.resourceName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesResourcesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesResources | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hpaName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hpaName = this._hpaName;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._namespace !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.namespace = this._namespace;
-    }
-    if (this._resourceName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resourceName = this._resourceName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesResources | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._hpaName = undefined;
-      this._name = undefined;
-      this._namespace = undefined;
-      this._resourceName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._hpaName = value.hpaName;
-      this._name = value.name;
-      this._namespace = value.namespace;
-      this._resourceName = value.resourceName;
-    }
-  }
-
-  // hpa_name - computed: false, optional: true, required: false
-  private _hpaName?: string; 
-  public get hpaName() {
-    return this.getStringAttribute('hpa_name');
-  }
-  public set hpaName(value: string) {
-    this._hpaName = value;
-  }
-  public resetHpaName() {
-    this._hpaName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hpaNameInput() {
-    return this._hpaName;
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // namespace - computed: false, optional: false, required: true
-  private _namespace?: string; 
-  public get namespace() {
-    return this.getStringAttribute('namespace');
-  }
-  public set namespace(value: string) {
-    this._namespace = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get namespaceInput() {
-    return this._namespace;
-  }
-
-  // resource_name - computed: false, optional: false, required: true
-  private _resourceName?: string; 
-  public get resourceName() {
-    return this.getStringAttribute('resource_name');
-  }
-  public set resourceName(value: string) {
-    this._resourceName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourceNameInput() {
-    return this._resourceName;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesResourcesList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesResources[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesResourcesOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesResourcesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepEksResourceScalingConfigScalingResourcesResourcesToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResources {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#namespace ArcregionswitchPlan#namespace}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#namespace ArcregionswitchPlan#namespace}
   */
   readonly namespace: string;
   /**
   * resources block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#resources ArcregionswitchPlan#resources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#resources ArcregionswitchPlan#resources}
   */
   readonly resources?: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesResources[] | cdktn.IResolvable;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    namespace: cdktn.stringToTerraform(struct!.namespace),
-    resources: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesResourcesToTerraform, true)(struct!.resources),
-  }
+  return arcregionswitchPlanWorkflowStepEksResourceScalingConfigScalingResourcesToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    namespace: {
-      value: cdktn.stringToHclTerraform(struct!.namespace),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    resources: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesResourcesToHclTerraform, true)(struct!.resources),
-      isBlock: true,
-      type: "set",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesResourcesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResources | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._namespace !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.namespace = this._namespace;
-    }
-    if (this._resources?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resources = this._resources?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResources | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._namespace = undefined;
-      this._resources.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._namespace = value.namespace;
-      this._resources.internalValue = value.resources;
-    }
-  }
-
-  // namespace - computed: false, optional: false, required: true
-  private _namespace?: string; 
-  public get namespace() {
-    return this.getStringAttribute('namespace');
-  }
-  public set namespace(value: string) {
-    this._namespace = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get namespaceInput() {
-    return this._namespace;
-  }
-
-  // resources - computed: false, optional: true, required: false
-  private _resources = new ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesResourcesList(this, "resources", true);
-  public get resources() {
-    return this._resources;
-  }
-  public putResources(value: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesResources[] | cdktn.IResolvable) {
-    this._resources.internalValue = value;
-  }
-  public resetResources() {
-    this._resources.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourcesInput() {
-    return this._resources.internalValue;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResources[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepEksResourceScalingConfigScalingResourcesToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigUngraceful {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#minimum_success_percentage ArcregionswitchPlan#minimum_success_percentage}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#minimum_success_percentage ArcregionswitchPlan#minimum_success_percentage}
   */
   readonly minimumSuccessPercentage: number;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigUngracefulToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    minimum_success_percentage: cdktn.numberToTerraform(struct!.minimumSuccessPercentage),
-  }
+  return arcregionswitchPlanWorkflowStepEksResourceScalingConfigUngracefulToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigUngracefulToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    minimum_success_percentage: {
-      value: cdktn.numberToHclTerraform(struct!.minimumSuccessPercentage),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigUngracefulOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigUngraceful | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._minimumSuccessPercentage !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minimumSuccessPercentage = this._minimumSuccessPercentage;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigUngraceful | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._minimumSuccessPercentage = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._minimumSuccessPercentage = value.minimumSuccessPercentage;
-    }
-  }
-
-  // minimum_success_percentage - computed: false, optional: false, required: true
-  private _minimumSuccessPercentage?: number; 
-  public get minimumSuccessPercentage() {
-    return this.getNumberAttribute('minimum_success_percentage');
-  }
-  public set minimumSuccessPercentage(value: number) {
-    this._minimumSuccessPercentage = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minimumSuccessPercentageInput() {
-    return this._minimumSuccessPercentage;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigUngracefulList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigUngraceful[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigUngracefulOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigUngracefulOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepEksResourceScalingConfigUngracefulToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#capacity_monitoring_approach ArcregionswitchPlan#capacity_monitoring_approach}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#capacity_monitoring_approach ArcregionswitchPlan#capacity_monitoring_approach}
   */
   readonly capacityMonitoringApproach: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#target_percent ArcregionswitchPlan#target_percent}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#target_percent ArcregionswitchPlan#target_percent}
   */
   readonly targetPercent: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
   * eks_clusters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#eks_clusters ArcregionswitchPlan#eks_clusters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#eks_clusters ArcregionswitchPlan#eks_clusters}
   */
   readonly eksClusters?: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigEksClusters[] | cdktn.IResolvable;
   /**
   * kubernetes_resource_type block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#kubernetes_resource_type ArcregionswitchPlan#kubernetes_resource_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#kubernetes_resource_type ArcregionswitchPlan#kubernetes_resource_type}
   */
   readonly kubernetesResourceType?: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigKubernetesResourceType[] | cdktn.IResolvable;
   /**
   * scaling_resources block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#scaling_resources ArcregionswitchPlan#scaling_resources}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#scaling_resources ArcregionswitchPlan#scaling_resources}
   */
   readonly scalingResources?: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResources[] | cdktn.IResolvable;
   /**
   * ungraceful block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful?: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigUngraceful[] | cdktn.IResolvable;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    capacity_monitoring_approach: cdktn.stringToTerraform(struct!.capacityMonitoringApproach),
-    target_percent: cdktn.numberToTerraform(struct!.targetPercent),
-    timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
-    eks_clusters: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigEksClustersToTerraform, true)(struct!.eksClusters),
-    kubernetes_resource_type: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigKubernetesResourceTypeToTerraform, true)(struct!.kubernetesResourceType),
-    scaling_resources: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesToTerraform, true)(struct!.scalingResources),
-    ungraceful: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigUngracefulToTerraform, true)(struct!.ungraceful),
-  }
+  return arcregionswitchPlanWorkflowStepEksResourceScalingConfigToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    capacity_monitoring_approach: {
-      value: cdktn.stringToHclTerraform(struct!.capacityMonitoringApproach),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target_percent: {
-      value: cdktn.numberToHclTerraform(struct!.targetPercent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    timeout_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    eks_clusters: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigEksClustersToHclTerraform, true)(struct!.eksClusters),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigEksClustersList",
-    },
-    kubernetes_resource_type: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigKubernetesResourceTypeToHclTerraform, true)(struct!.kubernetesResourceType),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigKubernetesResourceTypeList",
-    },
-    scaling_resources: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesToHclTerraform, true)(struct!.scalingResources),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesList",
-    },
-    ungraceful: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigUngracefulToHclTerraform, true)(struct!.ungraceful),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigUngracefulList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._capacityMonitoringApproach !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.capacityMonitoringApproach = this._capacityMonitoringApproach;
-    }
-    if (this._targetPercent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetPercent = this._targetPercent;
-    }
-    if (this._timeoutMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutMinutes = this._timeoutMinutes;
-    }
-    if (this._eksClusters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.eksClusters = this._eksClusters?.internalValue;
-    }
-    if (this._kubernetesResourceType?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kubernetesResourceType = this._kubernetesResourceType?.internalValue;
-    }
-    if (this._scalingResources?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scalingResources = this._scalingResources?.internalValue;
-    }
-    if (this._ungraceful?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ungraceful = this._ungraceful?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._capacityMonitoringApproach = undefined;
-      this._targetPercent = undefined;
-      this._timeoutMinutes = undefined;
-      this._eksClusters.internalValue = undefined;
-      this._kubernetesResourceType.internalValue = undefined;
-      this._scalingResources.internalValue = undefined;
-      this._ungraceful.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._capacityMonitoringApproach = value.capacityMonitoringApproach;
-      this._targetPercent = value.targetPercent;
-      this._timeoutMinutes = value.timeoutMinutes;
-      this._eksClusters.internalValue = value.eksClusters;
-      this._kubernetesResourceType.internalValue = value.kubernetesResourceType;
-      this._scalingResources.internalValue = value.scalingResources;
-      this._ungraceful.internalValue = value.ungraceful;
-    }
-  }
-
-  // capacity_monitoring_approach - computed: false, optional: false, required: true
-  private _capacityMonitoringApproach?: string; 
-  public get capacityMonitoringApproach() {
-    return this.getStringAttribute('capacity_monitoring_approach');
-  }
-  public set capacityMonitoringApproach(value: string) {
-    this._capacityMonitoringApproach = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get capacityMonitoringApproachInput() {
-    return this._capacityMonitoringApproach;
-  }
-
-  // target_percent - computed: false, optional: false, required: true
-  private _targetPercent?: number; 
-  public get targetPercent() {
-    return this.getNumberAttribute('target_percent');
-  }
-  public set targetPercent(value: number) {
-    this._targetPercent = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetPercentInput() {
-    return this._targetPercent;
-  }
-
-  // timeout_minutes - computed: false, optional: true, required: false
-  private _timeoutMinutes?: number; 
-  public get timeoutMinutes() {
-    return this.getNumberAttribute('timeout_minutes');
-  }
-  public set timeoutMinutes(value: number) {
-    this._timeoutMinutes = value;
-  }
-  public resetTimeoutMinutes() {
-    this._timeoutMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutMinutesInput() {
-    return this._timeoutMinutes;
-  }
-
-  // eks_clusters - computed: false, optional: true, required: false
-  private _eksClusters = new ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigEksClustersList(this, "eks_clusters", false);
-  public get eksClusters() {
-    return this._eksClusters;
-  }
-  public putEksClusters(value: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigEksClusters[] | cdktn.IResolvable) {
-    this._eksClusters.internalValue = value;
-  }
-  public resetEksClusters() {
-    this._eksClusters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get eksClustersInput() {
-    return this._eksClusters.internalValue;
-  }
-
-  // kubernetes_resource_type - computed: false, optional: true, required: false
-  private _kubernetesResourceType = new ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigKubernetesResourceTypeList(this, "kubernetes_resource_type", false);
-  public get kubernetesResourceType() {
-    return this._kubernetesResourceType;
-  }
-  public putKubernetesResourceType(value: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigKubernetesResourceType[] | cdktn.IResolvable) {
-    this._kubernetesResourceType.internalValue = value;
-  }
-  public resetKubernetesResourceType() {
-    this._kubernetesResourceType.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kubernetesResourceTypeInput() {
-    return this._kubernetesResourceType.internalValue;
-  }
-
-  // scaling_resources - computed: false, optional: true, required: false
-  private _scalingResources = new ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResourcesList(this, "scaling_resources", false);
-  public get scalingResources() {
-    return this._scalingResources;
-  }
-  public putScalingResources(value: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigScalingResources[] | cdktn.IResolvable) {
-    this._scalingResources.internalValue = value;
-  }
-  public resetScalingResources() {
-    this._scalingResources.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scalingResourcesInput() {
-    return this._scalingResources.internalValue;
-  }
-
-  // ungraceful - computed: false, optional: true, required: false
-  private _ungraceful = new ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigUngracefulList(this, "ungraceful", false);
-  public get ungraceful() {
-    return this._ungraceful;
-  }
-  public putUngraceful(value: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigUngraceful[] | cdktn.IResolvable) {
-    this._ungraceful.internalValue = value;
-  }
-  public resetUngraceful() {
-    this._ungraceful.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
-    return this._ungraceful.internalValue;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepEksResourceScalingConfigToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepExecutionApprovalConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#approval_role ArcregionswitchPlan#approval_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#approval_role ArcregionswitchPlan#approval_role}
   */
   readonly approvalRole: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepExecutionApprovalConfigToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepExecutionApprovalConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    approval_role: cdktn.stringToTerraform(struct!.approvalRole),
-    timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
-  }
+  return arcregionswitchPlanWorkflowStepExecutionApprovalConfigToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepExecutionApprovalConfigToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepExecutionApprovalConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    approval_role: {
-      value: cdktn.stringToHclTerraform(struct!.approvalRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    timeout_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepExecutionApprovalConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepExecutionApprovalConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._approvalRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.approvalRole = this._approvalRole;
-    }
-    if (this._timeoutMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutMinutes = this._timeoutMinutes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepExecutionApprovalConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._approvalRole = undefined;
-      this._timeoutMinutes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._approvalRole = value.approvalRole;
-      this._timeoutMinutes = value.timeoutMinutes;
-    }
-  }
-
-  // approval_role - computed: false, optional: false, required: true
-  private _approvalRole?: string; 
-  public get approvalRole() {
-    return this.getStringAttribute('approval_role');
-  }
-  public set approvalRole(value: string) {
-    this._approvalRole = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get approvalRoleInput() {
-    return this._approvalRole;
-  }
-
-  // timeout_minutes - computed: false, optional: true, required: false
-  private _timeoutMinutes?: number; 
-  public get timeoutMinutes() {
-    return this.getNumberAttribute('timeout_minutes');
-  }
-  public set timeoutMinutes(value: number) {
-    this._timeoutMinutes = value;
-  }
-  public resetTimeoutMinutes() {
-    this._timeoutMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutMinutesInput() {
-    return this._timeoutMinutes;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepExecutionApprovalConfigList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepExecutionApprovalConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepExecutionApprovalConfigOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepExecutionApprovalConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepExecutionApprovalConfigToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigUngraceful {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful: string;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigUngracefulToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ungraceful: cdktn.stringToTerraform(struct!.ungraceful),
-  }
+  return arcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigUngracefulToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ungraceful: {
-      value: cdktn.stringToHclTerraform(struct!.ungraceful),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigUngracefulOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigUngraceful | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ungraceful !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ungraceful = this._ungraceful;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigUngraceful | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ungraceful = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ungraceful = value.ungraceful;
-    }
-  }
-
-  // ungraceful - computed: false, optional: false, required: true
-  private _ungraceful?: string; 
-  public get ungraceful() {
-    return this.getStringAttribute('ungraceful');
-  }
-  public set ungraceful(value: string) {
-    this._ungraceful = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
-    return this._ungraceful;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigUngracefulList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigUngraceful[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigUngracefulOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigUngracefulOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#behavior ArcregionswitchPlan#behavior}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#behavior ArcregionswitchPlan#behavior}
   */
   readonly behavior: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#database_cluster_arns ArcregionswitchPlan#database_cluster_arns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#database_cluster_arns ArcregionswitchPlan#database_cluster_arns}
   */
   readonly databaseClusterArns: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#global_cluster_identifier ArcregionswitchPlan#global_cluster_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#global_cluster_identifier ArcregionswitchPlan#global_cluster_identifier}
   */
   readonly globalClusterIdentifier: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
   * ungraceful block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful?: ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigUngraceful[] | cdktn.IResolvable;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    behavior: cdktn.stringToTerraform(struct!.behavior),
-    cross_account_role: cdktn.stringToTerraform(struct!.crossAccountRole),
-    database_cluster_arns: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.databaseClusterArns),
-    external_id: cdktn.stringToTerraform(struct!.externalId),
-    global_cluster_identifier: cdktn.stringToTerraform(struct!.globalClusterIdentifier),
-    timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
-    ungraceful: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigUngracefulToTerraform, true)(struct!.ungraceful),
-  }
+  return arcregionswitchPlanWorkflowStepDocumentDbConfigToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    behavior: {
-      value: cdktn.stringToHclTerraform(struct!.behavior),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    cross_account_role: {
-      value: cdktn.stringToHclTerraform(struct!.crossAccountRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    database_cluster_arns: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.databaseClusterArns),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    external_id: {
-      value: cdktn.stringToHclTerraform(struct!.externalId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    global_cluster_identifier: {
-      value: cdktn.stringToHclTerraform(struct!.globalClusterIdentifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    timeout_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    ungraceful: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigUngracefulToHclTerraform, true)(struct!.ungraceful),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigUngracefulList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._behavior !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.behavior = this._behavior;
-    }
-    if (this._crossAccountRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.crossAccountRole = this._crossAccountRole;
-    }
-    if (this._databaseClusterArns !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.databaseClusterArns = this._databaseClusterArns;
-    }
-    if (this._externalId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalId = this._externalId;
-    }
-    if (this._globalClusterIdentifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.globalClusterIdentifier = this._globalClusterIdentifier;
-    }
-    if (this._timeoutMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutMinutes = this._timeoutMinutes;
-    }
-    if (this._ungraceful?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ungraceful = this._ungraceful?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._behavior = undefined;
-      this._crossAccountRole = undefined;
-      this._databaseClusterArns = undefined;
-      this._externalId = undefined;
-      this._globalClusterIdentifier = undefined;
-      this._timeoutMinutes = undefined;
-      this._ungraceful.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._behavior = value.behavior;
-      this._crossAccountRole = value.crossAccountRole;
-      this._databaseClusterArns = value.databaseClusterArns;
-      this._externalId = value.externalId;
-      this._globalClusterIdentifier = value.globalClusterIdentifier;
-      this._timeoutMinutes = value.timeoutMinutes;
-      this._ungraceful.internalValue = value.ungraceful;
-    }
-  }
-
-  // behavior - computed: false, optional: false, required: true
-  private _behavior?: string; 
-  public get behavior() {
-    return this.getStringAttribute('behavior');
-  }
-  public set behavior(value: string) {
-    this._behavior = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get behaviorInput() {
-    return this._behavior;
-  }
-
-  // cross_account_role - computed: false, optional: true, required: false
-  private _crossAccountRole?: string; 
-  public get crossAccountRole() {
-    return this.getStringAttribute('cross_account_role');
-  }
-  public set crossAccountRole(value: string) {
-    this._crossAccountRole = value;
-  }
-  public resetCrossAccountRole() {
-    this._crossAccountRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get crossAccountRoleInput() {
-    return this._crossAccountRole;
-  }
-
-  // database_cluster_arns - computed: false, optional: false, required: true
-  private _databaseClusterArns?: string[]; 
-  public get databaseClusterArns() {
-    return this.getListAttribute('database_cluster_arns');
-  }
-  public set databaseClusterArns(value: string[]) {
-    this._databaseClusterArns = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseClusterArnsInput() {
-    return this._databaseClusterArns;
-  }
-
-  // external_id - computed: false, optional: true, required: false
-  private _externalId?: string; 
-  public get externalId() {
-    return this.getStringAttribute('external_id');
-  }
-  public set externalId(value: string) {
-    this._externalId = value;
-  }
-  public resetExternalId() {
-    this._externalId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIdInput() {
-    return this._externalId;
-  }
-
-  // global_cluster_identifier - computed: false, optional: false, required: true
-  private _globalClusterIdentifier?: string; 
-  public get globalClusterIdentifier() {
-    return this.getStringAttribute('global_cluster_identifier');
-  }
-  public set globalClusterIdentifier(value: string) {
-    this._globalClusterIdentifier = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get globalClusterIdentifierInput() {
-    return this._globalClusterIdentifier;
-  }
-
-  // timeout_minutes - computed: false, optional: true, required: false
-  private _timeoutMinutes?: number; 
-  public get timeoutMinutes() {
-    return this.getNumberAttribute('timeout_minutes');
-  }
-  public set timeoutMinutes(value: number) {
-    this._timeoutMinutes = value;
-  }
-  public resetTimeoutMinutes() {
-    this._timeoutMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutMinutesInput() {
-    return this._timeoutMinutes;
-  }
-
-  // ungraceful - computed: false, optional: true, required: false
-  private _ungraceful = new ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigUngracefulList(this, "ungraceful", false);
-  public get ungraceful() {
-    return this._ungraceful;
-  }
-  public putUngraceful(value: ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigUngraceful[] | cdktn.IResolvable) {
-    this._ungraceful.internalValue = value;
-  }
-  public resetUngraceful() {
-    this._ungraceful.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
-    return this._ungraceful.internalValue;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepDocumentDbConfigToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigRegionEventSourceMapping {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#arn ArcregionswitchPlan#arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#arn ArcregionswitchPlan#arn}
   */
   readonly arn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#region ArcregionswitchPlan#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#region ArcregionswitchPlan#region}
   */
   readonly region: string;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigRegionEventSourceMappingToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigRegionEventSourceMapping | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    arn: cdktn.stringToTerraform(struct!.arn),
-    cross_account_role: cdktn.stringToTerraform(struct!.crossAccountRole),
-    external_id: cdktn.stringToTerraform(struct!.externalId),
-    region: cdktn.stringToTerraform(struct!.region),
-  }
+  return arcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigRegionEventSourceMappingToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigRegionEventSourceMappingToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigRegionEventSourceMapping | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    arn: {
-      value: cdktn.stringToHclTerraform(struct!.arn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    cross_account_role: {
-      value: cdktn.stringToHclTerraform(struct!.crossAccountRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    external_id: {
-      value: cdktn.stringToHclTerraform(struct!.externalId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    region: {
-      value: cdktn.stringToHclTerraform(struct!.region),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigRegionEventSourceMappingOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigRegionEventSourceMapping | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._arn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.arn = this._arn;
-    }
-    if (this._crossAccountRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.crossAccountRole = this._crossAccountRole;
-    }
-    if (this._externalId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalId = this._externalId;
-    }
-    if (this._region !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.region = this._region;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigRegionEventSourceMapping | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._arn = undefined;
-      this._crossAccountRole = undefined;
-      this._externalId = undefined;
-      this._region = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._arn = value.arn;
-      this._crossAccountRole = value.crossAccountRole;
-      this._externalId = value.externalId;
-      this._region = value.region;
-    }
-  }
-
-  // arn - computed: false, optional: false, required: true
-  private _arn?: string; 
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
-  public set arn(value: string) {
-    this._arn = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get arnInput() {
-    return this._arn;
-  }
-
-  // cross_account_role - computed: false, optional: true, required: false
-  private _crossAccountRole?: string; 
-  public get crossAccountRole() {
-    return this.getStringAttribute('cross_account_role');
-  }
-  public set crossAccountRole(value: string) {
-    this._crossAccountRole = value;
-  }
-  public resetCrossAccountRole() {
-    this._crossAccountRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get crossAccountRoleInput() {
-    return this._crossAccountRole;
-  }
-
-  // external_id - computed: false, optional: true, required: false
-  private _externalId?: string; 
-  public get externalId() {
-    return this.getStringAttribute('external_id');
-  }
-  public set externalId(value: string) {
-    this._externalId = value;
-  }
-  public resetExternalId() {
-    this._externalId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIdInput() {
-    return this._externalId;
-  }
-
-  // region - computed: false, optional: false, required: true
-  private _region?: string; 
-  public get region() {
-    return this.getStringAttribute('region');
-  }
-  public set region(value: string) {
-    this._region = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionInput() {
-    return this._region;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigRegionEventSourceMappingList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigRegionEventSourceMapping[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigRegionEventSourceMappingOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigRegionEventSourceMappingOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigRegionEventSourceMappingToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigUngraceful {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#behavior ArcregionswitchPlan#behavior}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#behavior ArcregionswitchPlan#behavior}
   */
   readonly behavior: string;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigUngracefulToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    behavior: cdktn.stringToTerraform(struct!.behavior),
-  }
+  return arcregionswitchPlanWorkflowStepCustomActionLambdaConfigUngracefulToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigUngracefulToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    behavior: {
-      value: cdktn.stringToHclTerraform(struct!.behavior),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigUngracefulOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigUngraceful | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._behavior !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.behavior = this._behavior;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigUngraceful | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._behavior = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._behavior = value.behavior;
-    }
-  }
-
-  // behavior - computed: false, optional: false, required: true
-  private _behavior?: string; 
-  public get behavior() {
-    return this.getStringAttribute('behavior');
-  }
-  public set behavior(value: string) {
-    this._behavior = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get behaviorInput() {
-    return this._behavior;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigUngracefulList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigUngraceful[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigUngracefulOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigUngracefulOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepCustomActionLambdaConfigUngracefulToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#action ArcregionswitchPlan#action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#action ArcregionswitchPlan#action}
   */
   readonly action: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
   * region_event_source_mapping block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#region_event_source_mapping ArcregionswitchPlan#region_event_source_mapping}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#region_event_source_mapping ArcregionswitchPlan#region_event_source_mapping}
   */
   readonly regionEventSourceMapping?: ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigRegionEventSourceMapping[] | cdktn.IResolvable;
   /**
   * ungraceful block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful?: ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigUngraceful[] | cdktn.IResolvable;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    action: cdktn.stringToTerraform(struct!.action),
-    timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
-    region_event_source_mapping: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigRegionEventSourceMappingToTerraform, true)(struct!.regionEventSourceMapping),
-    ungraceful: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigUngracefulToTerraform, true)(struct!.ungraceful),
-  }
+  return arcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    action: {
-      value: cdktn.stringToHclTerraform(struct!.action),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    timeout_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    region_event_source_mapping: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigRegionEventSourceMappingToHclTerraform, true)(struct!.regionEventSourceMapping),
-      isBlock: true,
-      type: "set",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigRegionEventSourceMappingList",
-    },
-    ungraceful: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigUngracefulToHclTerraform, true)(struct!.ungraceful),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigUngracefulList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._action !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.action = this._action;
-    }
-    if (this._timeoutMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutMinutes = this._timeoutMinutes;
-    }
-    if (this._regionEventSourceMapping?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.regionEventSourceMapping = this._regionEventSourceMapping?.internalValue;
-    }
-    if (this._ungraceful?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ungraceful = this._ungraceful?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._action = undefined;
-      this._timeoutMinutes = undefined;
-      this._regionEventSourceMapping.internalValue = undefined;
-      this._ungraceful.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._action = value.action;
-      this._timeoutMinutes = value.timeoutMinutes;
-      this._regionEventSourceMapping.internalValue = value.regionEventSourceMapping;
-      this._ungraceful.internalValue = value.ungraceful;
-    }
-  }
-
-  // action - computed: false, optional: false, required: true
-  private _action?: string; 
-  public get action() {
-    return this.getStringAttribute('action');
-  }
-  public set action(value: string) {
-    this._action = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get actionInput() {
-    return this._action;
-  }
-
-  // timeout_minutes - computed: false, optional: true, required: false
-  private _timeoutMinutes?: number; 
-  public get timeoutMinutes() {
-    return this.getNumberAttribute('timeout_minutes');
-  }
-  public set timeoutMinutes(value: number) {
-    this._timeoutMinutes = value;
-  }
-  public resetTimeoutMinutes() {
-    this._timeoutMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutMinutesInput() {
-    return this._timeoutMinutes;
-  }
-
-  // region_event_source_mapping - computed: false, optional: true, required: false
-  private _regionEventSourceMapping = new ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigRegionEventSourceMappingList(this, "region_event_source_mapping", true);
-  public get regionEventSourceMapping() {
-    return this._regionEventSourceMapping;
-  }
-  public putRegionEventSourceMapping(value: ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigRegionEventSourceMapping[] | cdktn.IResolvable) {
-    this._regionEventSourceMapping.internalValue = value;
-  }
-  public resetRegionEventSourceMapping() {
-    this._regionEventSourceMapping.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionEventSourceMappingInput() {
-    return this._regionEventSourceMapping.internalValue;
-  }
-
-  // ungraceful - computed: false, optional: true, required: false
-  private _ungraceful = new ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigUngracefulList(this, "ungraceful", false);
-  public get ungraceful() {
-    return this._ungraceful;
-  }
-  public putUngraceful(value: ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigUngraceful[] | cdktn.IResolvable) {
-    this._ungraceful.internalValue = value;
-  }
-  public resetUngraceful() {
-    this._ungraceful.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
-    return this._ungraceful.internalValue;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigUngraceful {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful: string;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigUngracefulToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ungraceful: cdktn.stringToTerraform(struct!.ungraceful),
-  }
+  return arcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigUngracefulToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ungraceful: {
-      value: cdktn.stringToHclTerraform(struct!.ungraceful),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigUngracefulOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigUngraceful | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ungraceful !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ungraceful = this._ungraceful;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigUngraceful | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ungraceful = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ungraceful = value.ungraceful;
-    }
-  }
-
-  // ungraceful - computed: false, optional: false, required: true
-  private _ungraceful?: string; 
-  public get ungraceful() {
-    return this.getStringAttribute('ungraceful');
-  }
-  public set ungraceful(value: string) {
-    this._ungraceful = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
-    return this._ungraceful;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigUngracefulList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigUngraceful[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigUngracefulOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigUngracefulOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#behavior ArcregionswitchPlan#behavior}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#behavior ArcregionswitchPlan#behavior}
   */
   readonly behavior: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#global_cluster_identifier ArcregionswitchPlan#global_cluster_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#global_cluster_identifier ArcregionswitchPlan#global_cluster_identifier}
   */
   readonly globalClusterIdentifier: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#region_database_cluster_arns ArcregionswitchPlan#region_database_cluster_arns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#region_database_cluster_arns ArcregionswitchPlan#region_database_cluster_arns}
   */
   readonly regionDatabaseClusterArns: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
   * ungraceful block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful?: ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigUngraceful[] | cdktn.IResolvable;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    behavior: cdktn.stringToTerraform(struct!.behavior),
-    cross_account_role: cdktn.stringToTerraform(struct!.crossAccountRole),
-    external_id: cdktn.stringToTerraform(struct!.externalId),
-    global_cluster_identifier: cdktn.stringToTerraform(struct!.globalClusterIdentifier),
-    region_database_cluster_arns: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.regionDatabaseClusterArns),
-    timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
-    ungraceful: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigUngracefulToTerraform, true)(struct!.ungraceful),
-  }
+  return arcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    behavior: {
-      value: cdktn.stringToHclTerraform(struct!.behavior),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    cross_account_role: {
-      value: cdktn.stringToHclTerraform(struct!.crossAccountRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    external_id: {
-      value: cdktn.stringToHclTerraform(struct!.externalId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    global_cluster_identifier: {
-      value: cdktn.stringToHclTerraform(struct!.globalClusterIdentifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    region_database_cluster_arns: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.regionDatabaseClusterArns),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    timeout_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    ungraceful: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigUngracefulToHclTerraform, true)(struct!.ungraceful),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigUngracefulList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._behavior !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.behavior = this._behavior;
-    }
-    if (this._crossAccountRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.crossAccountRole = this._crossAccountRole;
-    }
-    if (this._externalId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalId = this._externalId;
-    }
-    if (this._globalClusterIdentifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.globalClusterIdentifier = this._globalClusterIdentifier;
-    }
-    if (this._regionDatabaseClusterArns !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.regionDatabaseClusterArns = this._regionDatabaseClusterArns;
-    }
-    if (this._timeoutMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutMinutes = this._timeoutMinutes;
-    }
-    if (this._ungraceful?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ungraceful = this._ungraceful?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._behavior = undefined;
-      this._crossAccountRole = undefined;
-      this._externalId = undefined;
-      this._globalClusterIdentifier = undefined;
-      this._regionDatabaseClusterArns = undefined;
-      this._timeoutMinutes = undefined;
-      this._ungraceful.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._behavior = value.behavior;
-      this._crossAccountRole = value.crossAccountRole;
-      this._externalId = value.externalId;
-      this._globalClusterIdentifier = value.globalClusterIdentifier;
-      this._regionDatabaseClusterArns = value.regionDatabaseClusterArns;
-      this._timeoutMinutes = value.timeoutMinutes;
-      this._ungraceful.internalValue = value.ungraceful;
-    }
-  }
-
-  // behavior - computed: false, optional: false, required: true
-  private _behavior?: string; 
-  public get behavior() {
-    return this.getStringAttribute('behavior');
-  }
-  public set behavior(value: string) {
-    this._behavior = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get behaviorInput() {
-    return this._behavior;
-  }
-
-  // cross_account_role - computed: false, optional: true, required: false
-  private _crossAccountRole?: string; 
-  public get crossAccountRole() {
-    return this.getStringAttribute('cross_account_role');
-  }
-  public set crossAccountRole(value: string) {
-    this._crossAccountRole = value;
-  }
-  public resetCrossAccountRole() {
-    this._crossAccountRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get crossAccountRoleInput() {
-    return this._crossAccountRole;
-  }
-
-  // external_id - computed: false, optional: true, required: false
-  private _externalId?: string; 
-  public get externalId() {
-    return this.getStringAttribute('external_id');
-  }
-  public set externalId(value: string) {
-    this._externalId = value;
-  }
-  public resetExternalId() {
-    this._externalId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIdInput() {
-    return this._externalId;
-  }
-
-  // global_cluster_identifier - computed: false, optional: false, required: true
-  private _globalClusterIdentifier?: string; 
-  public get globalClusterIdentifier() {
-    return this.getStringAttribute('global_cluster_identifier');
-  }
-  public set globalClusterIdentifier(value: string) {
-    this._globalClusterIdentifier = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get globalClusterIdentifierInput() {
-    return this._globalClusterIdentifier;
-  }
-
-  // region_database_cluster_arns - computed: false, optional: false, required: true
-  private _regionDatabaseClusterArns?: { [key: string]: string }; 
-  public get regionDatabaseClusterArns() {
-    return this.getStringMapAttribute('region_database_cluster_arns');
-  }
-  public set regionDatabaseClusterArns(value: { [key: string]: string }) {
-    this._regionDatabaseClusterArns = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionDatabaseClusterArnsInput() {
-    return this._regionDatabaseClusterArns;
-  }
-
-  // timeout_minutes - computed: false, optional: true, required: false
-  private _timeoutMinutes?: number; 
-  public get timeoutMinutes() {
-    return this.getNumberAttribute('timeout_minutes');
-  }
-  public set timeoutMinutes(value: number) {
-    this._timeoutMinutes = value;
-  }
-  public resetTimeoutMinutes() {
-    this._timeoutMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutMinutesInput() {
-    return this._timeoutMinutes;
-  }
-
-  // ungraceful - computed: false, optional: true, required: false
-  private _ungraceful = new ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigUngracefulList(this, "ungraceful", false);
-  public get ungraceful() {
-    return this._ungraceful;
-  }
-  public putUngraceful(value: ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigUngraceful[] | cdktn.IResolvable) {
-    this._ungraceful.internalValue = value;
-  }
-  public resetUngraceful() {
-    this._ungraceful.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
-    return this._ungraceful.internalValue;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepRdsCreateCrossRegionReadReplicaConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#db_instance_arn_map ArcregionswitchPlan#db_instance_arn_map}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#db_instance_arn_map ArcregionswitchPlan#db_instance_arn_map}
   */
   readonly dbInstanceArnMap: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepRdsCreateCrossRegionReadReplicaConfigToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepRdsCreateCrossRegionReadReplicaConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cross_account_role: cdktn.stringToTerraform(struct!.crossAccountRole),
-    db_instance_arn_map: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.dbInstanceArnMap),
-    external_id: cdktn.stringToTerraform(struct!.externalId),
-    timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
-  }
+  return arcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfigToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepRdsCreateCrossRegionReadReplicaConfigToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepRdsCreateCrossRegionReadReplicaConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cross_account_role: {
-      value: cdktn.stringToHclTerraform(struct!.crossAccountRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    db_instance_arn_map: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.dbInstanceArnMap),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    external_id: {
-      value: cdktn.stringToHclTerraform(struct!.externalId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    timeout_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepRdsCreateCrossRegionReadReplicaConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepRdsCreateCrossRegionReadReplicaConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._crossAccountRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.crossAccountRole = this._crossAccountRole;
-    }
-    if (this._dbInstanceArnMap !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dbInstanceArnMap = this._dbInstanceArnMap;
-    }
-    if (this._externalId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalId = this._externalId;
-    }
-    if (this._timeoutMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutMinutes = this._timeoutMinutes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepRdsCreateCrossRegionReadReplicaConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._crossAccountRole = undefined;
-      this._dbInstanceArnMap = undefined;
-      this._externalId = undefined;
-      this._timeoutMinutes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._crossAccountRole = value.crossAccountRole;
-      this._dbInstanceArnMap = value.dbInstanceArnMap;
-      this._externalId = value.externalId;
-      this._timeoutMinutes = value.timeoutMinutes;
-    }
-  }
-
-  // cross_account_role - computed: false, optional: true, required: false
-  private _crossAccountRole?: string; 
-  public get crossAccountRole() {
-    return this.getStringAttribute('cross_account_role');
-  }
-  public set crossAccountRole(value: string) {
-    this._crossAccountRole = value;
-  }
-  public resetCrossAccountRole() {
-    this._crossAccountRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get crossAccountRoleInput() {
-    return this._crossAccountRole;
-  }
-
-  // db_instance_arn_map - computed: false, optional: false, required: true
-  private _dbInstanceArnMap?: { [key: string]: string }; 
-  public get dbInstanceArnMap() {
-    return this.getStringMapAttribute('db_instance_arn_map');
-  }
-  public set dbInstanceArnMap(value: { [key: string]: string }) {
-    this._dbInstanceArnMap = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dbInstanceArnMapInput() {
-    return this._dbInstanceArnMap;
-  }
-
-  // external_id - computed: false, optional: true, required: false
-  private _externalId?: string; 
-  public get externalId() {
-    return this.getStringAttribute('external_id');
-  }
-  public set externalId(value: string) {
-    this._externalId = value;
-  }
-  public resetExternalId() {
-    this._externalId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIdInput() {
-    return this._externalId;
-  }
-
-  // timeout_minutes - computed: false, optional: true, required: false
-  private _timeoutMinutes?: number; 
-  public get timeoutMinutes() {
-    return this.getNumberAttribute('timeout_minutes');
-  }
-  public set timeoutMinutes(value: number) {
-    this._timeoutMinutes = value;
-  }
-  public resetTimeoutMinutes() {
-    this._timeoutMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutMinutesInput() {
-    return this._timeoutMinutes;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepRdsCreateCrossRegionReadReplicaConfigList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepRdsCreateCrossRegionReadReplicaConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepRdsCreateCrossRegionReadReplicaConfigOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepRdsCreateCrossRegionReadReplicaConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfigToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepRdsPromoteReadReplicaConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#db_instance_arn_map ArcregionswitchPlan#db_instance_arn_map}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#db_instance_arn_map ArcregionswitchPlan#db_instance_arn_map}
   */
   readonly dbInstanceArnMap: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepRdsPromoteReadReplicaConfigToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepRdsPromoteReadReplicaConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cross_account_role: cdktn.stringToTerraform(struct!.crossAccountRole),
-    db_instance_arn_map: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.dbInstanceArnMap),
-    external_id: cdktn.stringToTerraform(struct!.externalId),
-    timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
-  }
+  return arcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfigToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepRdsPromoteReadReplicaConfigToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepRdsPromoteReadReplicaConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cross_account_role: {
-      value: cdktn.stringToHclTerraform(struct!.crossAccountRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    db_instance_arn_map: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.dbInstanceArnMap),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    external_id: {
-      value: cdktn.stringToHclTerraform(struct!.externalId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    timeout_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepRdsPromoteReadReplicaConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepRdsPromoteReadReplicaConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._crossAccountRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.crossAccountRole = this._crossAccountRole;
-    }
-    if (this._dbInstanceArnMap !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dbInstanceArnMap = this._dbInstanceArnMap;
-    }
-    if (this._externalId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalId = this._externalId;
-    }
-    if (this._timeoutMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutMinutes = this._timeoutMinutes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepRdsPromoteReadReplicaConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._crossAccountRole = undefined;
-      this._dbInstanceArnMap = undefined;
-      this._externalId = undefined;
-      this._timeoutMinutes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._crossAccountRole = value.crossAccountRole;
-      this._dbInstanceArnMap = value.dbInstanceArnMap;
-      this._externalId = value.externalId;
-      this._timeoutMinutes = value.timeoutMinutes;
-    }
-  }
-
-  // cross_account_role - computed: false, optional: true, required: false
-  private _crossAccountRole?: string; 
-  public get crossAccountRole() {
-    return this.getStringAttribute('cross_account_role');
-  }
-  public set crossAccountRole(value: string) {
-    this._crossAccountRole = value;
-  }
-  public resetCrossAccountRole() {
-    this._crossAccountRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get crossAccountRoleInput() {
-    return this._crossAccountRole;
-  }
-
-  // db_instance_arn_map - computed: false, optional: false, required: true
-  private _dbInstanceArnMap?: { [key: string]: string }; 
-  public get dbInstanceArnMap() {
-    return this.getStringMapAttribute('db_instance_arn_map');
-  }
-  public set dbInstanceArnMap(value: { [key: string]: string }) {
-    this._dbInstanceArnMap = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dbInstanceArnMapInput() {
-    return this._dbInstanceArnMap;
-  }
-
-  // external_id - computed: false, optional: true, required: false
-  private _externalId?: string; 
-  public get externalId() {
-    return this.getStringAttribute('external_id');
-  }
-  public set externalId(value: string) {
-    this._externalId = value;
-  }
-  public resetExternalId() {
-    this._externalId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIdInput() {
-    return this._externalId;
-  }
-
-  // timeout_minutes - computed: false, optional: true, required: false
-  private _timeoutMinutes?: number; 
-  public get timeoutMinutes() {
-    return this.getNumberAttribute('timeout_minutes');
-  }
-  public set timeoutMinutes(value: number) {
-    this._timeoutMinutes = value;
-  }
-  public resetTimeoutMinutes() {
-    this._timeoutMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutMinutesInput() {
-    return this._timeoutMinutes;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepRdsPromoteReadReplicaConfigList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepRdsPromoteReadReplicaConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepRdsPromoteReadReplicaConfigOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepRdsPromoteReadReplicaConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfigToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigUngraceful {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful: string;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigUngracefulToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ungraceful: cdktn.stringToTerraform(struct!.ungraceful),
-  }
+  return arcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigUngracefulToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ungraceful: {
-      value: cdktn.stringToHclTerraform(struct!.ungraceful),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigUngracefulOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigUngraceful | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ungraceful !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ungraceful = this._ungraceful;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigUngraceful | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ungraceful = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ungraceful = value.ungraceful;
-    }
-  }
-
-  // ungraceful - computed: false, optional: false, required: true
-  private _ungraceful?: string; 
-  public get ungraceful() {
-    return this.getStringAttribute('ungraceful');
-  }
-  public set ungraceful(value: string) {
-    this._ungraceful = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
-    return this._ungraceful;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigUngracefulList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigUngraceful[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigUngracefulOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigUngracefulOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#db_instance_arn_map ArcregionswitchPlan#db_instance_arn_map}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#db_instance_arn_map ArcregionswitchPlan#db_instance_arn_map}
   */
   readonly dbInstanceArnMap: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
   * ungraceful block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful?: ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigUngraceful[] | cdktn.IResolvable;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cross_account_role: cdktn.stringToTerraform(struct!.crossAccountRole),
-    db_instance_arn_map: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.dbInstanceArnMap),
-    external_id: cdktn.stringToTerraform(struct!.externalId),
-    timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
-    ungraceful: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigUngracefulToTerraform, true)(struct!.ungraceful),
-  }
+  return arcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cross_account_role: {
-      value: cdktn.stringToHclTerraform(struct!.crossAccountRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    db_instance_arn_map: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.dbInstanceArnMap),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    external_id: {
-      value: cdktn.stringToHclTerraform(struct!.externalId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    timeout_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    ungraceful: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigUngracefulToHclTerraform, true)(struct!.ungraceful),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigUngracefulList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._crossAccountRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.crossAccountRole = this._crossAccountRole;
-    }
-    if (this._dbInstanceArnMap !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dbInstanceArnMap = this._dbInstanceArnMap;
-    }
-    if (this._externalId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalId = this._externalId;
-    }
-    if (this._timeoutMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutMinutes = this._timeoutMinutes;
-    }
-    if (this._ungraceful?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ungraceful = this._ungraceful?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._crossAccountRole = undefined;
-      this._dbInstanceArnMap = undefined;
-      this._externalId = undefined;
-      this._timeoutMinutes = undefined;
-      this._ungraceful.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._crossAccountRole = value.crossAccountRole;
-      this._dbInstanceArnMap = value.dbInstanceArnMap;
-      this._externalId = value.externalId;
-      this._timeoutMinutes = value.timeoutMinutes;
-      this._ungraceful.internalValue = value.ungraceful;
-    }
-  }
-
-  // cross_account_role - computed: false, optional: true, required: false
-  private _crossAccountRole?: string; 
-  public get crossAccountRole() {
-    return this.getStringAttribute('cross_account_role');
-  }
-  public set crossAccountRole(value: string) {
-    this._crossAccountRole = value;
-  }
-  public resetCrossAccountRole() {
-    this._crossAccountRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get crossAccountRoleInput() {
-    return this._crossAccountRole;
-  }
-
-  // db_instance_arn_map - computed: false, optional: false, required: true
-  private _dbInstanceArnMap?: { [key: string]: string }; 
-  public get dbInstanceArnMap() {
-    return this.getStringMapAttribute('db_instance_arn_map');
-  }
-  public set dbInstanceArnMap(value: { [key: string]: string }) {
-    this._dbInstanceArnMap = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dbInstanceArnMapInput() {
-    return this._dbInstanceArnMap;
-  }
-
-  // external_id - computed: false, optional: true, required: false
-  private _externalId?: string; 
-  public get externalId() {
-    return this.getStringAttribute('external_id');
-  }
-  public set externalId(value: string) {
-    this._externalId = value;
-  }
-  public resetExternalId() {
-    this._externalId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIdInput() {
-    return this._externalId;
-  }
-
-  // timeout_minutes - computed: false, optional: true, required: false
-  private _timeoutMinutes?: number; 
-  public get timeoutMinutes() {
-    return this.getNumberAttribute('timeout_minutes');
-  }
-  public set timeoutMinutes(value: number) {
-    this._timeoutMinutes = value;
-  }
-  public resetTimeoutMinutes() {
-    this._timeoutMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutMinutesInput() {
-    return this._timeoutMinutes;
-  }
-
-  // ungraceful - computed: false, optional: true, required: false
-  private _ungraceful = new ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigUngracefulList(this, "ungraceful", false);
-  public get ungraceful() {
-    return this._ungraceful;
-  }
-  public putUngraceful(value: ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigUngraceful[] | cdktn.IResolvable) {
-    this._ungraceful.internalValue = value;
-  }
-  public resetUngraceful() {
-    this._ungraceful.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
-    return this._ungraceful.internalValue;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepRegionSwitchPlanConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#arn ArcregionswitchPlan#arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#arn ArcregionswitchPlan#arn}
   */
   readonly arn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepRegionSwitchPlanConfigToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepRegionSwitchPlanConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    arn: cdktn.stringToTerraform(struct!.arn),
-    cross_account_role: cdktn.stringToTerraform(struct!.crossAccountRole),
-    external_id: cdktn.stringToTerraform(struct!.externalId),
-  }
+  return arcregionswitchPlanWorkflowStepRegionSwitchPlanConfigToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepRegionSwitchPlanConfigToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepRegionSwitchPlanConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    arn: {
-      value: cdktn.stringToHclTerraform(struct!.arn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    cross_account_role: {
-      value: cdktn.stringToHclTerraform(struct!.crossAccountRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    external_id: {
-      value: cdktn.stringToHclTerraform(struct!.externalId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepRegionSwitchPlanConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepRegionSwitchPlanConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._arn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.arn = this._arn;
-    }
-    if (this._crossAccountRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.crossAccountRole = this._crossAccountRole;
-    }
-    if (this._externalId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalId = this._externalId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepRegionSwitchPlanConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._arn = undefined;
-      this._crossAccountRole = undefined;
-      this._externalId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._arn = value.arn;
-      this._crossAccountRole = value.crossAccountRole;
-      this._externalId = value.externalId;
-    }
-  }
-
-  // arn - computed: false, optional: false, required: true
-  private _arn?: string; 
-  public get arn() {
-    return this.getStringAttribute('arn');
-  }
-  public set arn(value: string) {
-    this._arn = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get arnInput() {
-    return this._arn;
-  }
-
-  // cross_account_role - computed: false, optional: true, required: false
-  private _crossAccountRole?: string; 
-  public get crossAccountRole() {
-    return this.getStringAttribute('cross_account_role');
-  }
-  public set crossAccountRole(value: string) {
-    this._crossAccountRole = value;
-  }
-  public resetCrossAccountRole() {
-    this._crossAccountRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get crossAccountRoleInput() {
-    return this._crossAccountRole;
-  }
-
-  // external_id - computed: false, optional: true, required: false
-  private _externalId?: string; 
-  public get externalId() {
-    return this.getStringAttribute('external_id');
-  }
-  public set externalId(value: string) {
-    this._externalId = value;
-  }
-  public resetExternalId() {
-    this._externalId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIdInput() {
-    return this._externalId;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepRegionSwitchPlanConfigList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepRegionSwitchPlanConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepRegionSwitchPlanConfigOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepRegionSwitchPlanConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepRegionSwitchPlanConfigToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigRecordSet {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#record_set_identifier ArcregionswitchPlan#record_set_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#record_set_identifier ArcregionswitchPlan#record_set_identifier}
   */
   readonly recordSetIdentifier: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#region ArcregionswitchPlan#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#region ArcregionswitchPlan#region}
   */
   readonly region: string;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigRecordSetToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigRecordSet | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    record_set_identifier: cdktn.stringToTerraform(struct!.recordSetIdentifier),
-    region: cdktn.stringToTerraform(struct!.region),
-  }
+  return arcregionswitchPlanWorkflowStepRoute53HealthCheckConfigRecordSetToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigRecordSetToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigRecordSet | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    record_set_identifier: {
-      value: cdktn.stringToHclTerraform(struct!.recordSetIdentifier),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    region: {
-      value: cdktn.stringToHclTerraform(struct!.region),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigRecordSetOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigRecordSet | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._recordSetIdentifier !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.recordSetIdentifier = this._recordSetIdentifier;
-    }
-    if (this._region !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.region = this._region;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigRecordSet | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._recordSetIdentifier = undefined;
-      this._region = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._recordSetIdentifier = value.recordSetIdentifier;
-      this._region = value.region;
-    }
-  }
-
-  // record_set_identifier - computed: false, optional: false, required: true
-  private _recordSetIdentifier?: string; 
-  public get recordSetIdentifier() {
-    return this.getStringAttribute('record_set_identifier');
-  }
-  public set recordSetIdentifier(value: string) {
-    this._recordSetIdentifier = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get recordSetIdentifierInput() {
-    return this._recordSetIdentifier;
-  }
-
-  // region - computed: false, optional: false, required: true
-  private _region?: string; 
-  public get region() {
-    return this.getStringAttribute('region');
-  }
-  public set region(value: string) {
-    this._region = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionInput() {
-    return this._region;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigRecordSetList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigRecordSet[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigRecordSetOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigRecordSetOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepRoute53HealthCheckConfigRecordSetToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#hosted_zone_id ArcregionswitchPlan#hosted_zone_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#hosted_zone_id ArcregionswitchPlan#hosted_zone_id}
   */
   readonly hostedZoneId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#record_name ArcregionswitchPlan#record_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#record_name ArcregionswitchPlan#record_name}
   */
   readonly recordName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
   * record_set block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#record_set ArcregionswitchPlan#record_set}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#record_set ArcregionswitchPlan#record_set}
   */
   readonly recordSet?: ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigRecordSet[] | cdktn.IResolvable;
 }
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigToTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cross_account_role: cdktn.stringToTerraform(struct!.crossAccountRole),
-    external_id: cdktn.stringToTerraform(struct!.externalId),
-    hosted_zone_id: cdktn.stringToTerraform(struct!.hostedZoneId),
-    record_name: cdktn.stringToTerraform(struct!.recordName),
-    timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
-    record_set: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigRecordSetToTerraform, true)(struct!.recordSet),
-  }
+  return arcregionswitchPlanWorkflowStepRoute53HealthCheckConfigToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cross_account_role: {
-      value: cdktn.stringToHclTerraform(struct!.crossAccountRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    external_id: {
-      value: cdktn.stringToHclTerraform(struct!.externalId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    hosted_zone_id: {
-      value: cdktn.stringToHclTerraform(struct!.hostedZoneId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    record_name: {
-      value: cdktn.stringToHclTerraform(struct!.recordName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    timeout_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    record_set: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigRecordSetToHclTerraform, true)(struct!.recordSet),
-      isBlock: true,
-      type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigRecordSetList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._crossAccountRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.crossAccountRole = this._crossAccountRole;
-    }
-    if (this._externalId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalId = this._externalId;
-    }
-    if (this._hostedZoneId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hostedZoneId = this._hostedZoneId;
-    }
-    if (this._recordName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.recordName = this._recordName;
-    }
-    if (this._timeoutMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutMinutes = this._timeoutMinutes;
-    }
-    if (this._recordSet?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.recordSet = this._recordSet?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._crossAccountRole = undefined;
-      this._externalId = undefined;
-      this._hostedZoneId = undefined;
-      this._recordName = undefined;
-      this._timeoutMinutes = undefined;
-      this._recordSet.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._crossAccountRole = value.crossAccountRole;
-      this._externalId = value.externalId;
-      this._hostedZoneId = value.hostedZoneId;
-      this._recordName = value.recordName;
-      this._timeoutMinutes = value.timeoutMinutes;
-      this._recordSet.internalValue = value.recordSet;
-    }
-  }
-
-  // cross_account_role - computed: false, optional: true, required: false
-  private _crossAccountRole?: string; 
-  public get crossAccountRole() {
-    return this.getStringAttribute('cross_account_role');
-  }
-  public set crossAccountRole(value: string) {
-    this._crossAccountRole = value;
-  }
-  public resetCrossAccountRole() {
-    this._crossAccountRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get crossAccountRoleInput() {
-    return this._crossAccountRole;
-  }
-
-  // external_id - computed: false, optional: true, required: false
-  private _externalId?: string; 
-  public get externalId() {
-    return this.getStringAttribute('external_id');
-  }
-  public set externalId(value: string) {
-    this._externalId = value;
-  }
-  public resetExternalId() {
-    this._externalId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIdInput() {
-    return this._externalId;
-  }
-
-  // hosted_zone_id - computed: false, optional: false, required: true
-  private _hostedZoneId?: string; 
-  public get hostedZoneId() {
-    return this.getStringAttribute('hosted_zone_id');
-  }
-  public set hostedZoneId(value: string) {
-    this._hostedZoneId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostedZoneIdInput() {
-    return this._hostedZoneId;
-  }
-
-  // record_name - computed: false, optional: false, required: true
-  private _recordName?: string; 
-  public get recordName() {
-    return this.getStringAttribute('record_name');
-  }
-  public set recordName(value: string) {
-    this._recordName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get recordNameInput() {
-    return this._recordName;
-  }
-
-  // timeout_minutes - computed: false, optional: true, required: false
-  private _timeoutMinutes?: number; 
-  public get timeoutMinutes() {
-    return this.getNumberAttribute('timeout_minutes');
-  }
-  public set timeoutMinutes(value: number) {
-    this._timeoutMinutes = value;
-  }
-  public resetTimeoutMinutes() {
-    this._timeoutMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutMinutesInput() {
-    return this._timeoutMinutes;
-  }
-
-  // record_set - computed: false, optional: true, required: false
-  private _recordSet = new ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigRecordSetList(this, "record_set", false);
-  public get recordSet() {
-    return this._recordSet;
-  }
-  public putRecordSet(value: ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigRecordSet[] | cdktn.IResolvable) {
-    this._recordSet.internalValue = value;
-  }
-  public resetRecordSet() {
-    this._recordSet.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get recordSetInput() {
-    return this._recordSet.internalValue;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigOutputReference {
-    return new ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepRoute53HealthCheckConfigToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepParallelConfigStep {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#description ArcregionswitchPlan#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#description ArcregionswitchPlan#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#execution_block_type ArcregionswitchPlan#execution_block_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#execution_block_type ArcregionswitchPlan#execution_block_type}
   */
   readonly executionBlockType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#name ArcregionswitchPlan#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#name ArcregionswitchPlan#name}
   */
   readonly name: string;
   /**
   * arc_routing_control_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#arc_routing_control_config ArcregionswitchPlan#arc_routing_control_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#arc_routing_control_config ArcregionswitchPlan#arc_routing_control_config}
   */
   readonly arcRoutingControlConfig?: ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfig[] | cdktn.IResolvable;
   /**
   * aurora_provisioned_scaling_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#aurora_provisioned_scaling_config ArcregionswitchPlan#aurora_provisioned_scaling_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#aurora_provisioned_scaling_config ArcregionswitchPlan#aurora_provisioned_scaling_config}
   */
   readonly auroraProvisionedScalingConfig?: ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraProvisionedScalingConfig[] | cdktn.IResolvable;
   /**
   * aurora_serverless_scaling_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#aurora_serverless_scaling_config ArcregionswitchPlan#aurora_serverless_scaling_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#aurora_serverless_scaling_config ArcregionswitchPlan#aurora_serverless_scaling_config}
   */
   readonly auroraServerlessScalingConfig?: ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraServerlessScalingConfig[] | cdktn.IResolvable;
   /**
   * custom_action_lambda_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#custom_action_lambda_config ArcregionswitchPlan#custom_action_lambda_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#custom_action_lambda_config ArcregionswitchPlan#custom_action_lambda_config}
   */
   readonly customActionLambdaConfig?: ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfig[] | cdktn.IResolvable;
   /**
   * document_db_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#document_db_config ArcregionswitchPlan#document_db_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#document_db_config ArcregionswitchPlan#document_db_config}
   */
   readonly documentDbConfig?: ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfig[] | cdktn.IResolvable;
   /**
   * ec2_asg_capacity_increase_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ec2_asg_capacity_increase_config ArcregionswitchPlan#ec2_asg_capacity_increase_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ec2_asg_capacity_increase_config ArcregionswitchPlan#ec2_asg_capacity_increase_config}
   */
   readonly ec2AsgCapacityIncreaseConfig?: ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfig[] | cdktn.IResolvable;
   /**
   * ecs_capacity_increase_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ecs_capacity_increase_config ArcregionswitchPlan#ecs_capacity_increase_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ecs_capacity_increase_config ArcregionswitchPlan#ecs_capacity_increase_config}
   */
   readonly ecsCapacityIncreaseConfig?: ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfig[] | cdktn.IResolvable;
   /**
   * eks_resource_scaling_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#eks_resource_scaling_config ArcregionswitchPlan#eks_resource_scaling_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#eks_resource_scaling_config ArcregionswitchPlan#eks_resource_scaling_config}
   */
   readonly eksResourceScalingConfig?: ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfig[] | cdktn.IResolvable;
   /**
   * execution_approval_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#execution_approval_config ArcregionswitchPlan#execution_approval_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#execution_approval_config ArcregionswitchPlan#execution_approval_config}
   */
   readonly executionApprovalConfig?: ArcregionswitchPlanWorkflowStepParallelConfigStepExecutionApprovalConfig[] | cdktn.IResolvable;
   /**
   * global_aurora_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#global_aurora_config ArcregionswitchPlan#global_aurora_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#global_aurora_config ArcregionswitchPlan#global_aurora_config}
   */
   readonly globalAuroraConfig?: ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfig[] | cdktn.IResolvable;
   /**
   * lambda_event_source_mapping_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#lambda_event_source_mapping_config ArcregionswitchPlan#lambda_event_source_mapping_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#lambda_event_source_mapping_config ArcregionswitchPlan#lambda_event_source_mapping_config}
   */
   readonly lambdaEventSourceMappingConfig?: ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfig[] | cdktn.IResolvable;
   /**
   * neptune_global_database_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#neptune_global_database_config ArcregionswitchPlan#neptune_global_database_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#neptune_global_database_config ArcregionswitchPlan#neptune_global_database_config}
   */
   readonly neptuneGlobalDatabaseConfig?: ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfig[] | cdktn.IResolvable;
   /**
   * rds_create_cross_region_read_replica_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#rds_create_cross_region_read_replica_config ArcregionswitchPlan#rds_create_cross_region_read_replica_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#rds_create_cross_region_read_replica_config ArcregionswitchPlan#rds_create_cross_region_read_replica_config}
   */
   readonly rdsCreateCrossRegionReadReplicaConfig?: ArcregionswitchPlanWorkflowStepParallelConfigStepRdsCreateCrossRegionReadReplicaConfig[] | cdktn.IResolvable;
   /**
   * rds_promote_read_replica_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#rds_promote_read_replica_config ArcregionswitchPlan#rds_promote_read_replica_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#rds_promote_read_replica_config ArcregionswitchPlan#rds_promote_read_replica_config}
   */
   readonly rdsPromoteReadReplicaConfig?: ArcregionswitchPlanWorkflowStepParallelConfigStepRdsPromoteReadReplicaConfig[] | cdktn.IResolvable;
   /**
   * rds_switchover_read_replica_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#rds_switchover_read_replica_config ArcregionswitchPlan#rds_switchover_read_replica_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#rds_switchover_read_replica_config ArcregionswitchPlan#rds_switchover_read_replica_config}
   */
   readonly rdsSwitchoverReadReplicaConfig?: ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfig[] | cdktn.IResolvable;
   /**
   * region_switch_plan_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#region_switch_plan_config ArcregionswitchPlan#region_switch_plan_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#region_switch_plan_config ArcregionswitchPlan#region_switch_plan_config}
   */
   readonly regionSwitchPlanConfig?: ArcregionswitchPlanWorkflowStepParallelConfigStepRegionSwitchPlanConfig[] | cdktn.IResolvable;
   /**
   * route53_health_check_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#route53_health_check_config ArcregionswitchPlan#route53_health_check_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#route53_health_check_config ArcregionswitchPlan#route53_health_check_config}
   */
   readonly route53HealthCheckConfig?: ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfig[] | cdktn.IResolvable;
 }
@@ -14266,23 +7243,23 @@ export function arcregionswitchPlanWorkflowStepParallelConfigStepToTerraform(str
     description: cdktn.stringToTerraform(struct!.description),
     execution_block_type: cdktn.stringToTerraform(struct!.executionBlockType),
     name: cdktn.stringToTerraform(struct!.name),
-    arc_routing_control_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigToTerraform, true)(struct!.arcRoutingControlConfig),
-    aurora_provisioned_scaling_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepAuroraProvisionedScalingConfigToTerraform, true)(struct!.auroraProvisionedScalingConfig),
-    aurora_serverless_scaling_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepAuroraServerlessScalingConfigToTerraform, true)(struct!.auroraServerlessScalingConfig),
-    custom_action_lambda_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigToTerraform, true)(struct!.customActionLambdaConfig),
-    document_db_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigToTerraform, true)(struct!.documentDbConfig),
-    ec2_asg_capacity_increase_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigToTerraform, true)(struct!.ec2AsgCapacityIncreaseConfig),
-    ecs_capacity_increase_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigToTerraform, true)(struct!.ecsCapacityIncreaseConfig),
-    eks_resource_scaling_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigToTerraform, true)(struct!.eksResourceScalingConfig),
-    execution_approval_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepExecutionApprovalConfigToTerraform, true)(struct!.executionApprovalConfig),
-    global_aurora_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigToTerraform, true)(struct!.globalAuroraConfig),
-    lambda_event_source_mapping_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigToTerraform, true)(struct!.lambdaEventSourceMappingConfig),
-    neptune_global_database_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigToTerraform, true)(struct!.neptuneGlobalDatabaseConfig),
-    rds_create_cross_region_read_replica_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepRdsCreateCrossRegionReadReplicaConfigToTerraform, true)(struct!.rdsCreateCrossRegionReadReplicaConfig),
-    rds_promote_read_replica_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepRdsPromoteReadReplicaConfigToTerraform, true)(struct!.rdsPromoteReadReplicaConfig),
-    rds_switchover_read_replica_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigToTerraform, true)(struct!.rdsSwitchoverReadReplicaConfig),
-    region_switch_plan_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepRegionSwitchPlanConfigToTerraform, true)(struct!.regionSwitchPlanConfig),
-    route53_health_check_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigToTerraform, true)(struct!.route53HealthCheckConfig),
+    arc_routing_control_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepArcRoutingControlConfigToTerraform, true)(struct!.arcRoutingControlConfig),
+    aurora_provisioned_scaling_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepAuroraProvisionedScalingConfigToTerraform, true)(struct!.auroraProvisionedScalingConfig),
+    aurora_serverless_scaling_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepAuroraServerlessScalingConfigToTerraform, true)(struct!.auroraServerlessScalingConfig),
+    custom_action_lambda_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepCustomActionLambdaConfigToTerraform, true)(struct!.customActionLambdaConfig),
+    document_db_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepDocumentDbConfigToTerraform, true)(struct!.documentDbConfig),
+    ec2_asg_capacity_increase_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigToTerraform, true)(struct!.ec2AsgCapacityIncreaseConfig),
+    ecs_capacity_increase_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigToTerraform, true)(struct!.ecsCapacityIncreaseConfig),
+    eks_resource_scaling_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepEksResourceScalingConfigToTerraform, true)(struct!.eksResourceScalingConfig),
+    execution_approval_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepExecutionApprovalConfigToTerraform, true)(struct!.executionApprovalConfig),
+    global_aurora_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepDocumentDbConfigToTerraform, true)(struct!.globalAuroraConfig),
+    lambda_event_source_mapping_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigToTerraform, true)(struct!.lambdaEventSourceMappingConfig),
+    neptune_global_database_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigToTerraform, true)(struct!.neptuneGlobalDatabaseConfig),
+    rds_create_cross_region_read_replica_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfigToTerraform, true)(struct!.rdsCreateCrossRegionReadReplicaConfig),
+    rds_promote_read_replica_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfigToTerraform, true)(struct!.rdsPromoteReadReplicaConfig),
+    rds_switchover_read_replica_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigToTerraform, true)(struct!.rdsSwitchoverReadReplicaConfig),
+    region_switch_plan_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepRegionSwitchPlanConfigToTerraform, true)(struct!.regionSwitchPlanConfig),
+    route53_health_check_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepRoute53HealthCheckConfigToTerraform, true)(struct!.route53HealthCheckConfig),
   }
 }
 
@@ -14312,106 +7289,106 @@ export function arcregionswitchPlanWorkflowStepParallelConfigStepToHclTerraform(
       storageClassType: "string",
     },
     arc_routing_control_config: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigToHclTerraform, true)(struct!.arcRoutingControlConfig),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepArcRoutingControlConfigToHclTerraform, true)(struct!.arcRoutingControlConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepArcRoutingControlConfigList",
     },
     aurora_provisioned_scaling_config: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepAuroraProvisionedScalingConfigToHclTerraform, true)(struct!.auroraProvisionedScalingConfig),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepAuroraProvisionedScalingConfigToHclTerraform, true)(struct!.auroraProvisionedScalingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraProvisionedScalingConfigList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepAuroraProvisionedScalingConfigList",
     },
     aurora_serverless_scaling_config: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepAuroraServerlessScalingConfigToHclTerraform, true)(struct!.auroraServerlessScalingConfig),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepAuroraServerlessScalingConfigToHclTerraform, true)(struct!.auroraServerlessScalingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraServerlessScalingConfigList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepAuroraServerlessScalingConfigList",
     },
     custom_action_lambda_config: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigToHclTerraform, true)(struct!.customActionLambdaConfig),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepCustomActionLambdaConfigToHclTerraform, true)(struct!.customActionLambdaConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepCustomActionLambdaConfigList",
     },
     document_db_config: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigToHclTerraform, true)(struct!.documentDbConfig),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepDocumentDbConfigToHclTerraform, true)(struct!.documentDbConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepDocumentDbConfigList",
     },
     ec2_asg_capacity_increase_config: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigToHclTerraform, true)(struct!.ec2AsgCapacityIncreaseConfig),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigToHclTerraform, true)(struct!.ec2AsgCapacityIncreaseConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigList",
     },
     ecs_capacity_increase_config: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigToHclTerraform, true)(struct!.ecsCapacityIncreaseConfig),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigToHclTerraform, true)(struct!.ecsCapacityIncreaseConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigList",
     },
     eks_resource_scaling_config: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigToHclTerraform, true)(struct!.eksResourceScalingConfig),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepEksResourceScalingConfigToHclTerraform, true)(struct!.eksResourceScalingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepEksResourceScalingConfigList",
     },
     execution_approval_config: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepExecutionApprovalConfigToHclTerraform, true)(struct!.executionApprovalConfig),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepExecutionApprovalConfigToHclTerraform, true)(struct!.executionApprovalConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepExecutionApprovalConfigList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepExecutionApprovalConfigList",
     },
     global_aurora_config: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigToHclTerraform, true)(struct!.globalAuroraConfig),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepDocumentDbConfigToHclTerraform, true)(struct!.globalAuroraConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepDocumentDbConfigList",
     },
     lambda_event_source_mapping_config: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigToHclTerraform, true)(struct!.lambdaEventSourceMappingConfig),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigToHclTerraform, true)(struct!.lambdaEventSourceMappingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigList",
     },
     neptune_global_database_config: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigToHclTerraform, true)(struct!.neptuneGlobalDatabaseConfig),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigToHclTerraform, true)(struct!.neptuneGlobalDatabaseConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigList",
     },
     rds_create_cross_region_read_replica_config: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepRdsCreateCrossRegionReadReplicaConfigToHclTerraform, true)(struct!.rdsCreateCrossRegionReadReplicaConfig),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfigToHclTerraform, true)(struct!.rdsCreateCrossRegionReadReplicaConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepRdsCreateCrossRegionReadReplicaConfigList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfigList",
     },
     rds_promote_read_replica_config: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepRdsPromoteReadReplicaConfigToHclTerraform, true)(struct!.rdsPromoteReadReplicaConfig),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfigToHclTerraform, true)(struct!.rdsPromoteReadReplicaConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepRdsPromoteReadReplicaConfigList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfigList",
     },
     rds_switchover_read_replica_config: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigToHclTerraform, true)(struct!.rdsSwitchoverReadReplicaConfig),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigToHclTerraform, true)(struct!.rdsSwitchoverReadReplicaConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigList",
     },
     region_switch_plan_config: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepRegionSwitchPlanConfigToHclTerraform, true)(struct!.regionSwitchPlanConfig),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepRegionSwitchPlanConfigToHclTerraform, true)(struct!.regionSwitchPlanConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepRegionSwitchPlanConfigList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepRegionSwitchPlanConfigList",
     },
     route53_health_check_config: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigToHclTerraform, true)(struct!.route53HealthCheckConfig),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepRoute53HealthCheckConfigToHclTerraform, true)(struct!.route53HealthCheckConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepRoute53HealthCheckConfigList",
     },
   };
 
@@ -14620,7 +7597,7 @@ export class ArcregionswitchPlanWorkflowStepParallelConfigStepOutputReference ex
   }
 
   // arc_routing_control_config - computed: false, optional: true, required: false
-  private _arcRoutingControlConfig = new ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfigList(this, "arc_routing_control_config", false);
+  private _arcRoutingControlConfig = new ArcregionswitchPlanWorkflowStepArcRoutingControlConfigList(this, "arc_routing_control_config", false);
   public get arcRoutingControlConfig() {
     return this._arcRoutingControlConfig;
   }
@@ -14631,12 +7608,12 @@ export class ArcregionswitchPlanWorkflowStepParallelConfigStepOutputReference ex
     this._arcRoutingControlConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get arcRoutingControlConfigInput() {
+  public get arcRoutingControlConfigInput(): ArcregionswitchPlanWorkflowStepParallelConfigStepArcRoutingControlConfig[] | cdktn.IResolvable | undefined {
     return this._arcRoutingControlConfig.internalValue;
   }
 
   // aurora_provisioned_scaling_config - computed: false, optional: true, required: false
-  private _auroraProvisionedScalingConfig = new ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraProvisionedScalingConfigList(this, "aurora_provisioned_scaling_config", false);
+  private _auroraProvisionedScalingConfig = new ArcregionswitchPlanWorkflowStepAuroraProvisionedScalingConfigList(this, "aurora_provisioned_scaling_config", false);
   public get auroraProvisionedScalingConfig() {
     return this._auroraProvisionedScalingConfig;
   }
@@ -14647,12 +7624,12 @@ export class ArcregionswitchPlanWorkflowStepParallelConfigStepOutputReference ex
     this._auroraProvisionedScalingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get auroraProvisionedScalingConfigInput() {
+  public get auroraProvisionedScalingConfigInput(): ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraProvisionedScalingConfig[] | cdktn.IResolvable | undefined {
     return this._auroraProvisionedScalingConfig.internalValue;
   }
 
   // aurora_serverless_scaling_config - computed: false, optional: true, required: false
-  private _auroraServerlessScalingConfig = new ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraServerlessScalingConfigList(this, "aurora_serverless_scaling_config", false);
+  private _auroraServerlessScalingConfig = new ArcregionswitchPlanWorkflowStepAuroraServerlessScalingConfigList(this, "aurora_serverless_scaling_config", false);
   public get auroraServerlessScalingConfig() {
     return this._auroraServerlessScalingConfig;
   }
@@ -14663,12 +7640,12 @@ export class ArcregionswitchPlanWorkflowStepParallelConfigStepOutputReference ex
     this._auroraServerlessScalingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get auroraServerlessScalingConfigInput() {
+  public get auroraServerlessScalingConfigInput(): ArcregionswitchPlanWorkflowStepParallelConfigStepAuroraServerlessScalingConfig[] | cdktn.IResolvable | undefined {
     return this._auroraServerlessScalingConfig.internalValue;
   }
 
   // custom_action_lambda_config - computed: false, optional: true, required: false
-  private _customActionLambdaConfig = new ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfigList(this, "custom_action_lambda_config", false);
+  private _customActionLambdaConfig = new ArcregionswitchPlanWorkflowStepCustomActionLambdaConfigList(this, "custom_action_lambda_config", false);
   public get customActionLambdaConfig() {
     return this._customActionLambdaConfig;
   }
@@ -14679,12 +7656,12 @@ export class ArcregionswitchPlanWorkflowStepParallelConfigStepOutputReference ex
     this._customActionLambdaConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get customActionLambdaConfigInput() {
+  public get customActionLambdaConfigInput(): ArcregionswitchPlanWorkflowStepParallelConfigStepCustomActionLambdaConfig[] | cdktn.IResolvable | undefined {
     return this._customActionLambdaConfig.internalValue;
   }
 
   // document_db_config - computed: false, optional: true, required: false
-  private _documentDbConfig = new ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfigList(this, "document_db_config", false);
+  private _documentDbConfig = new ArcregionswitchPlanWorkflowStepDocumentDbConfigList(this, "document_db_config", false);
   public get documentDbConfig() {
     return this._documentDbConfig;
   }
@@ -14695,12 +7672,12 @@ export class ArcregionswitchPlanWorkflowStepParallelConfigStepOutputReference ex
     this._documentDbConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get documentDbConfigInput() {
+  public get documentDbConfigInput(): ArcregionswitchPlanWorkflowStepParallelConfigStepDocumentDbConfig[] | cdktn.IResolvable | undefined {
     return this._documentDbConfig.internalValue;
   }
 
   // ec2_asg_capacity_increase_config - computed: false, optional: true, required: false
-  private _ec2AsgCapacityIncreaseConfig = new ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfigList(this, "ec2_asg_capacity_increase_config", false);
+  private _ec2AsgCapacityIncreaseConfig = new ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfigList(this, "ec2_asg_capacity_increase_config", false);
   public get ec2AsgCapacityIncreaseConfig() {
     return this._ec2AsgCapacityIncreaseConfig;
   }
@@ -14711,12 +7688,12 @@ export class ArcregionswitchPlanWorkflowStepParallelConfigStepOutputReference ex
     this._ec2AsgCapacityIncreaseConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ec2AsgCapacityIncreaseConfigInput() {
+  public get ec2AsgCapacityIncreaseConfigInput(): ArcregionswitchPlanWorkflowStepParallelConfigStepEc2AsgCapacityIncreaseConfig[] | cdktn.IResolvable | undefined {
     return this._ec2AsgCapacityIncreaseConfig.internalValue;
   }
 
   // ecs_capacity_increase_config - computed: false, optional: true, required: false
-  private _ecsCapacityIncreaseConfig = new ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfigList(this, "ecs_capacity_increase_config", false);
+  private _ecsCapacityIncreaseConfig = new ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigList(this, "ecs_capacity_increase_config", false);
   public get ecsCapacityIncreaseConfig() {
     return this._ecsCapacityIncreaseConfig;
   }
@@ -14727,12 +7704,12 @@ export class ArcregionswitchPlanWorkflowStepParallelConfigStepOutputReference ex
     this._ecsCapacityIncreaseConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ecsCapacityIncreaseConfigInput() {
+  public get ecsCapacityIncreaseConfigInput(): ArcregionswitchPlanWorkflowStepParallelConfigStepEcsCapacityIncreaseConfig[] | cdktn.IResolvable | undefined {
     return this._ecsCapacityIncreaseConfig.internalValue;
   }
 
   // eks_resource_scaling_config - computed: false, optional: true, required: false
-  private _eksResourceScalingConfig = new ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfigList(this, "eks_resource_scaling_config", false);
+  private _eksResourceScalingConfig = new ArcregionswitchPlanWorkflowStepEksResourceScalingConfigList(this, "eks_resource_scaling_config", false);
   public get eksResourceScalingConfig() {
     return this._eksResourceScalingConfig;
   }
@@ -14743,12 +7720,12 @@ export class ArcregionswitchPlanWorkflowStepParallelConfigStepOutputReference ex
     this._eksResourceScalingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get eksResourceScalingConfigInput() {
+  public get eksResourceScalingConfigInput(): ArcregionswitchPlanWorkflowStepParallelConfigStepEksResourceScalingConfig[] | cdktn.IResolvable | undefined {
     return this._eksResourceScalingConfig.internalValue;
   }
 
   // execution_approval_config - computed: false, optional: true, required: false
-  private _executionApprovalConfig = new ArcregionswitchPlanWorkflowStepParallelConfigStepExecutionApprovalConfigList(this, "execution_approval_config", false);
+  private _executionApprovalConfig = new ArcregionswitchPlanWorkflowStepExecutionApprovalConfigList(this, "execution_approval_config", false);
   public get executionApprovalConfig() {
     return this._executionApprovalConfig;
   }
@@ -14759,12 +7736,12 @@ export class ArcregionswitchPlanWorkflowStepParallelConfigStepOutputReference ex
     this._executionApprovalConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get executionApprovalConfigInput() {
+  public get executionApprovalConfigInput(): ArcregionswitchPlanWorkflowStepParallelConfigStepExecutionApprovalConfig[] | cdktn.IResolvable | undefined {
     return this._executionApprovalConfig.internalValue;
   }
 
   // global_aurora_config - computed: false, optional: true, required: false
-  private _globalAuroraConfig = new ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfigList(this, "global_aurora_config", false);
+  private _globalAuroraConfig = new ArcregionswitchPlanWorkflowStepDocumentDbConfigList(this, "global_aurora_config", false);
   public get globalAuroraConfig() {
     return this._globalAuroraConfig;
   }
@@ -14775,12 +7752,12 @@ export class ArcregionswitchPlanWorkflowStepParallelConfigStepOutputReference ex
     this._globalAuroraConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get globalAuroraConfigInput() {
+  public get globalAuroraConfigInput(): ArcregionswitchPlanWorkflowStepParallelConfigStepGlobalAuroraConfig[] | cdktn.IResolvable | undefined {
     return this._globalAuroraConfig.internalValue;
   }
 
   // lambda_event_source_mapping_config - computed: false, optional: true, required: false
-  private _lambdaEventSourceMappingConfig = new ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfigList(this, "lambda_event_source_mapping_config", false);
+  private _lambdaEventSourceMappingConfig = new ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigList(this, "lambda_event_source_mapping_config", false);
   public get lambdaEventSourceMappingConfig() {
     return this._lambdaEventSourceMappingConfig;
   }
@@ -14791,12 +7768,12 @@ export class ArcregionswitchPlanWorkflowStepParallelConfigStepOutputReference ex
     this._lambdaEventSourceMappingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get lambdaEventSourceMappingConfigInput() {
+  public get lambdaEventSourceMappingConfigInput(): ArcregionswitchPlanWorkflowStepParallelConfigStepLambdaEventSourceMappingConfig[] | cdktn.IResolvable | undefined {
     return this._lambdaEventSourceMappingConfig.internalValue;
   }
 
   // neptune_global_database_config - computed: false, optional: true, required: false
-  private _neptuneGlobalDatabaseConfig = new ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfigList(this, "neptune_global_database_config", false);
+  private _neptuneGlobalDatabaseConfig = new ArcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigList(this, "neptune_global_database_config", false);
   public get neptuneGlobalDatabaseConfig() {
     return this._neptuneGlobalDatabaseConfig;
   }
@@ -14807,12 +7784,12 @@ export class ArcregionswitchPlanWorkflowStepParallelConfigStepOutputReference ex
     this._neptuneGlobalDatabaseConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get neptuneGlobalDatabaseConfigInput() {
+  public get neptuneGlobalDatabaseConfigInput(): ArcregionswitchPlanWorkflowStepParallelConfigStepNeptuneGlobalDatabaseConfig[] | cdktn.IResolvable | undefined {
     return this._neptuneGlobalDatabaseConfig.internalValue;
   }
 
   // rds_create_cross_region_read_replica_config - computed: false, optional: true, required: false
-  private _rdsCreateCrossRegionReadReplicaConfig = new ArcregionswitchPlanWorkflowStepParallelConfigStepRdsCreateCrossRegionReadReplicaConfigList(this, "rds_create_cross_region_read_replica_config", false);
+  private _rdsCreateCrossRegionReadReplicaConfig = new ArcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfigList(this, "rds_create_cross_region_read_replica_config", false);
   public get rdsCreateCrossRegionReadReplicaConfig() {
     return this._rdsCreateCrossRegionReadReplicaConfig;
   }
@@ -14823,12 +7800,12 @@ export class ArcregionswitchPlanWorkflowStepParallelConfigStepOutputReference ex
     this._rdsCreateCrossRegionReadReplicaConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rdsCreateCrossRegionReadReplicaConfigInput() {
+  public get rdsCreateCrossRegionReadReplicaConfigInput(): ArcregionswitchPlanWorkflowStepParallelConfigStepRdsCreateCrossRegionReadReplicaConfig[] | cdktn.IResolvable | undefined {
     return this._rdsCreateCrossRegionReadReplicaConfig.internalValue;
   }
 
   // rds_promote_read_replica_config - computed: false, optional: true, required: false
-  private _rdsPromoteReadReplicaConfig = new ArcregionswitchPlanWorkflowStepParallelConfigStepRdsPromoteReadReplicaConfigList(this, "rds_promote_read_replica_config", false);
+  private _rdsPromoteReadReplicaConfig = new ArcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfigList(this, "rds_promote_read_replica_config", false);
   public get rdsPromoteReadReplicaConfig() {
     return this._rdsPromoteReadReplicaConfig;
   }
@@ -14839,12 +7816,12 @@ export class ArcregionswitchPlanWorkflowStepParallelConfigStepOutputReference ex
     this._rdsPromoteReadReplicaConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rdsPromoteReadReplicaConfigInput() {
+  public get rdsPromoteReadReplicaConfigInput(): ArcregionswitchPlanWorkflowStepParallelConfigStepRdsPromoteReadReplicaConfig[] | cdktn.IResolvable | undefined {
     return this._rdsPromoteReadReplicaConfig.internalValue;
   }
 
   // rds_switchover_read_replica_config - computed: false, optional: true, required: false
-  private _rdsSwitchoverReadReplicaConfig = new ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfigList(this, "rds_switchover_read_replica_config", false);
+  private _rdsSwitchoverReadReplicaConfig = new ArcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigList(this, "rds_switchover_read_replica_config", false);
   public get rdsSwitchoverReadReplicaConfig() {
     return this._rdsSwitchoverReadReplicaConfig;
   }
@@ -14855,12 +7832,12 @@ export class ArcregionswitchPlanWorkflowStepParallelConfigStepOutputReference ex
     this._rdsSwitchoverReadReplicaConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rdsSwitchoverReadReplicaConfigInput() {
+  public get rdsSwitchoverReadReplicaConfigInput(): ArcregionswitchPlanWorkflowStepParallelConfigStepRdsSwitchoverReadReplicaConfig[] | cdktn.IResolvable | undefined {
     return this._rdsSwitchoverReadReplicaConfig.internalValue;
   }
 
   // region_switch_plan_config - computed: false, optional: true, required: false
-  private _regionSwitchPlanConfig = new ArcregionswitchPlanWorkflowStepParallelConfigStepRegionSwitchPlanConfigList(this, "region_switch_plan_config", false);
+  private _regionSwitchPlanConfig = new ArcregionswitchPlanWorkflowStepRegionSwitchPlanConfigList(this, "region_switch_plan_config", false);
   public get regionSwitchPlanConfig() {
     return this._regionSwitchPlanConfig;
   }
@@ -14871,12 +7848,12 @@ export class ArcregionswitchPlanWorkflowStepParallelConfigStepOutputReference ex
     this._regionSwitchPlanConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get regionSwitchPlanConfigInput() {
+  public get regionSwitchPlanConfigInput(): ArcregionswitchPlanWorkflowStepParallelConfigStepRegionSwitchPlanConfig[] | cdktn.IResolvable | undefined {
     return this._regionSwitchPlanConfig.internalValue;
   }
 
   // route53_health_check_config - computed: false, optional: true, required: false
-  private _route53HealthCheckConfig = new ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfigList(this, "route53_health_check_config", false);
+  private _route53HealthCheckConfig = new ArcregionswitchPlanWorkflowStepRoute53HealthCheckConfigList(this, "route53_health_check_config", false);
   public get route53HealthCheckConfig() {
     return this._route53HealthCheckConfig;
   }
@@ -14887,7 +7864,7 @@ export class ArcregionswitchPlanWorkflowStepParallelConfigStepOutputReference ex
     this._route53HealthCheckConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get route53HealthCheckConfigInput() {
+  public get route53HealthCheckConfigInput(): ArcregionswitchPlanWorkflowStepParallelConfigStepRoute53HealthCheckConfig[] | cdktn.IResolvable | undefined {
     return this._route53HealthCheckConfig.internalValue;
   }
 }
@@ -14915,7 +7892,7 @@ export interface ArcregionswitchPlanWorkflowStepParallelConfig {
   /**
   * step block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#step ArcregionswitchPlan#step}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#step ArcregionswitchPlan#step}
   */
   readonly step?: ArcregionswitchPlanWorkflowStepParallelConfigStep[] | cdktn.IResolvable;
 }
@@ -15031,231 +8008,45 @@ export class ArcregionswitchPlanWorkflowStepParallelConfigList extends cdktn.Com
 }
 export interface ArcregionswitchPlanWorkflowStepRdsCreateCrossRegionReadReplicaConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#db_instance_arn_map ArcregionswitchPlan#db_instance_arn_map}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#db_instance_arn_map ArcregionswitchPlan#db_instance_arn_map}
   */
   readonly dbInstanceArnMap: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
 }
 
 export function arcregionswitchPlanWorkflowStepRdsCreateCrossRegionReadReplicaConfigToTerraform(struct?: ArcregionswitchPlanWorkflowStepRdsCreateCrossRegionReadReplicaConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cross_account_role: cdktn.stringToTerraform(struct!.crossAccountRole),
-    db_instance_arn_map: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.dbInstanceArnMap),
-    external_id: cdktn.stringToTerraform(struct!.externalId),
-    timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
-  }
+  return arcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfigToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepRdsCreateCrossRegionReadReplicaConfigToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepRdsCreateCrossRegionReadReplicaConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cross_account_role: {
-      value: cdktn.stringToHclTerraform(struct!.crossAccountRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    db_instance_arn_map: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.dbInstanceArnMap),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    external_id: {
-      value: cdktn.stringToHclTerraform(struct!.externalId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    timeout_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepRdsCreateCrossRegionReadReplicaConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepRdsCreateCrossRegionReadReplicaConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._crossAccountRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.crossAccountRole = this._crossAccountRole;
-    }
-    if (this._dbInstanceArnMap !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dbInstanceArnMap = this._dbInstanceArnMap;
-    }
-    if (this._externalId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalId = this._externalId;
-    }
-    if (this._timeoutMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutMinutes = this._timeoutMinutes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepRdsCreateCrossRegionReadReplicaConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._crossAccountRole = undefined;
-      this._dbInstanceArnMap = undefined;
-      this._externalId = undefined;
-      this._timeoutMinutes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._crossAccountRole = value.crossAccountRole;
-      this._dbInstanceArnMap = value.dbInstanceArnMap;
-      this._externalId = value.externalId;
-      this._timeoutMinutes = value.timeoutMinutes;
-    }
-  }
-
-  // cross_account_role - computed: false, optional: true, required: false
-  private _crossAccountRole?: string; 
-  public get crossAccountRole() {
-    return this.getStringAttribute('cross_account_role');
-  }
-  public set crossAccountRole(value: string) {
-    this._crossAccountRole = value;
-  }
-  public resetCrossAccountRole() {
-    this._crossAccountRole = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get crossAccountRoleInput() {
-    return this._crossAccountRole;
-  }
-
-  // db_instance_arn_map - computed: false, optional: false, required: true
-  private _dbInstanceArnMap?: { [key: string]: string }; 
-  public get dbInstanceArnMap() {
-    return this.getStringMapAttribute('db_instance_arn_map');
-  }
-  public set dbInstanceArnMap(value: { [key: string]: string }) {
-    this._dbInstanceArnMap = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dbInstanceArnMapInput() {
-    return this._dbInstanceArnMap;
-  }
-
-  // external_id - computed: false, optional: true, required: false
-  private _externalId?: string; 
-  public get externalId() {
-    return this.getStringAttribute('external_id');
-  }
-  public set externalId(value: string) {
-    this._externalId = value;
-  }
-  public resetExternalId() {
-    this._externalId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalIdInput() {
-    return this._externalId;
-  }
-
-  // timeout_minutes - computed: false, optional: true, required: false
-  private _timeoutMinutes?: number; 
-  public get timeoutMinutes() {
-    return this.getNumberAttribute('timeout_minutes');
-  }
-  public set timeoutMinutes(value: number) {
-    this._timeoutMinutes = value;
-  }
-  public resetTimeoutMinutes() {
-    this._timeoutMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutMinutesInput() {
-    return this._timeoutMinutes;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepRdsCreateCrossRegionReadReplicaConfigList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepRdsCreateCrossRegionReadReplicaConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepRdsCreateCrossRegionReadReplicaConfigOutputReference {
-    return new ArcregionswitchPlanWorkflowStepRdsCreateCrossRegionReadReplicaConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfigToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#db_instance_arn_map ArcregionswitchPlan#db_instance_arn_map}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#db_instance_arn_map ArcregionswitchPlan#db_instance_arn_map}
   */
   readonly dbInstanceArnMap: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
 }
@@ -15455,138 +8246,39 @@ export class ArcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfigList exte
 }
 export interface ArcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigUngraceful {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful: string;
 }
 
 export function arcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigUngracefulToTerraform(struct?: ArcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ungraceful: cdktn.stringToTerraform(struct!.ungraceful),
-  }
+  return arcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulToTerraform(struct);
 }
-
 
 export function arcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigUngracefulToHclTerraform(struct?: ArcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigUngraceful | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ungraceful: {
-      value: cdktn.stringToHclTerraform(struct!.ungraceful),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class ArcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigUngracefulOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): ArcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigUngraceful | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ungraceful !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ungraceful = this._ungraceful;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: ArcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigUngraceful | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ungraceful = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ungraceful = value.ungraceful;
-    }
-  }
-
-  // ungraceful - computed: false, optional: false, required: true
-  private _ungraceful?: string; 
-  public get ungraceful() {
-    return this.getStringAttribute('ungraceful');
-  }
-  public set ungraceful(value: string) {
-    this._ungraceful = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
-    return this._ungraceful;
-  }
-}
-
-export class ArcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigUngracefulList extends cdktn.ComplexList {
-  public internalValue? : ArcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigUngraceful[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): ArcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigUngracefulOutputReference {
-    return new ArcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigUngracefulOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return arcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulToHclTerraform(struct);
 }
 export interface ArcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#db_instance_arn_map ArcregionswitchPlan#db_instance_arn_map}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#db_instance_arn_map ArcregionswitchPlan#db_instance_arn_map}
   */
   readonly dbInstanceArnMap: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
   * ungraceful block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ungraceful ArcregionswitchPlan#ungraceful}
   */
   readonly ungraceful?: ArcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigUngraceful[] | cdktn.IResolvable;
 }
@@ -15601,7 +8293,7 @@ export function arcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigToT
     db_instance_arn_map: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.dbInstanceArnMap),
     external_id: cdktn.stringToTerraform(struct!.externalId),
     timeout_minutes: cdktn.numberToTerraform(struct!.timeoutMinutes),
-    ungraceful: cdktn.listMapper(arcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigUngracefulToTerraform, true)(struct!.ungraceful),
+    ungraceful: cdktn.listMapper(arcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulToTerraform, true)(struct!.ungraceful),
   }
 }
 
@@ -15637,10 +8329,10 @@ export function arcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigToH
       storageClassType: "number",
     },
     ungraceful: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigUngracefulToHclTerraform, true)(struct!.ungraceful),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulToHclTerraform, true)(struct!.ungraceful),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigUngracefulList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulList",
     },
   };
 
@@ -15778,7 +8470,7 @@ export class ArcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigOutput
   }
 
   // ungraceful - computed: false, optional: true, required: false
-  private _ungraceful = new ArcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigUngracefulList(this, "ungraceful", false);
+  private _ungraceful = new ArcregionswitchPlanWorkflowStepDocumentDbConfigUngracefulList(this, "ungraceful", false);
   public get ungraceful() {
     return this._ungraceful;
   }
@@ -15789,7 +8481,7 @@ export class ArcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigOutput
     this._ungraceful.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ungracefulInput() {
+  public get ungracefulInput(): ArcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigUngraceful[] | cdktn.IResolvable | undefined {
     return this._ungraceful.internalValue;
   }
 }
@@ -15815,15 +8507,15 @@ export class ArcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigList e
 }
 export interface ArcregionswitchPlanWorkflowStepRegionSwitchPlanConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#arn ArcregionswitchPlan#arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#arn ArcregionswitchPlan#arn}
   */
   readonly arn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
 }
@@ -15994,11 +8686,11 @@ export class ArcregionswitchPlanWorkflowStepRegionSwitchPlanConfigList extends c
 }
 export interface ArcregionswitchPlanWorkflowStepRoute53HealthCheckConfigRecordSet {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#record_set_identifier ArcregionswitchPlan#record_set_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#record_set_identifier ArcregionswitchPlan#record_set_identifier}
   */
   readonly recordSetIdentifier: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#region ArcregionswitchPlan#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#region ArcregionswitchPlan#region}
   */
   readonly region: string;
 }
@@ -16137,29 +8829,29 @@ export class ArcregionswitchPlanWorkflowStepRoute53HealthCheckConfigRecordSetLis
 }
 export interface ArcregionswitchPlanWorkflowStepRoute53HealthCheckConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#cross_account_role ArcregionswitchPlan#cross_account_role}
   */
   readonly crossAccountRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#external_id ArcregionswitchPlan#external_id}
   */
   readonly externalId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#hosted_zone_id ArcregionswitchPlan#hosted_zone_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#hosted_zone_id ArcregionswitchPlan#hosted_zone_id}
   */
   readonly hostedZoneId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#record_name ArcregionswitchPlan#record_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#record_name ArcregionswitchPlan#record_name}
   */
   readonly recordName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#timeout_minutes ArcregionswitchPlan#timeout_minutes}
   */
   readonly timeoutMinutes?: number;
   /**
   * record_set block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#record_set ArcregionswitchPlan#record_set}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#record_set ArcregionswitchPlan#record_set}
   */
   readonly recordSet?: ArcregionswitchPlanWorkflowStepRoute53HealthCheckConfigRecordSet[] | cdktn.IResolvable;
 }
@@ -16414,123 +9106,123 @@ export class ArcregionswitchPlanWorkflowStepRoute53HealthCheckConfigList extends
 }
 export interface ArcregionswitchPlanWorkflowStep {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#description ArcregionswitchPlan#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#description ArcregionswitchPlan#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#execution_block_type ArcregionswitchPlan#execution_block_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#execution_block_type ArcregionswitchPlan#execution_block_type}
   */
   readonly executionBlockType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#name ArcregionswitchPlan#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#name ArcregionswitchPlan#name}
   */
   readonly name: string;
   /**
   * arc_routing_control_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#arc_routing_control_config ArcregionswitchPlan#arc_routing_control_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#arc_routing_control_config ArcregionswitchPlan#arc_routing_control_config}
   */
   readonly arcRoutingControlConfig?: ArcregionswitchPlanWorkflowStepArcRoutingControlConfig[] | cdktn.IResolvable;
   /**
   * aurora_provisioned_scaling_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#aurora_provisioned_scaling_config ArcregionswitchPlan#aurora_provisioned_scaling_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#aurora_provisioned_scaling_config ArcregionswitchPlan#aurora_provisioned_scaling_config}
   */
   readonly auroraProvisionedScalingConfig?: ArcregionswitchPlanWorkflowStepAuroraProvisionedScalingConfig[] | cdktn.IResolvable;
   /**
   * aurora_serverless_scaling_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#aurora_serverless_scaling_config ArcregionswitchPlan#aurora_serverless_scaling_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#aurora_serverless_scaling_config ArcregionswitchPlan#aurora_serverless_scaling_config}
   */
   readonly auroraServerlessScalingConfig?: ArcregionswitchPlanWorkflowStepAuroraServerlessScalingConfig[] | cdktn.IResolvable;
   /**
   * custom_action_lambda_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#custom_action_lambda_config ArcregionswitchPlan#custom_action_lambda_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#custom_action_lambda_config ArcregionswitchPlan#custom_action_lambda_config}
   */
   readonly customActionLambdaConfig?: ArcregionswitchPlanWorkflowStepCustomActionLambdaConfig[] | cdktn.IResolvable;
   /**
   * document_db_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#document_db_config ArcregionswitchPlan#document_db_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#document_db_config ArcregionswitchPlan#document_db_config}
   */
   readonly documentDbConfig?: ArcregionswitchPlanWorkflowStepDocumentDbConfig[] | cdktn.IResolvable;
   /**
   * ec2_asg_capacity_increase_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ec2_asg_capacity_increase_config ArcregionswitchPlan#ec2_asg_capacity_increase_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ec2_asg_capacity_increase_config ArcregionswitchPlan#ec2_asg_capacity_increase_config}
   */
   readonly ec2AsgCapacityIncreaseConfig?: ArcregionswitchPlanWorkflowStepEc2AsgCapacityIncreaseConfig[] | cdktn.IResolvable;
   /**
   * ecs_capacity_increase_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#ecs_capacity_increase_config ArcregionswitchPlan#ecs_capacity_increase_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#ecs_capacity_increase_config ArcregionswitchPlan#ecs_capacity_increase_config}
   */
   readonly ecsCapacityIncreaseConfig?: ArcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfig[] | cdktn.IResolvable;
   /**
   * eks_resource_scaling_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#eks_resource_scaling_config ArcregionswitchPlan#eks_resource_scaling_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#eks_resource_scaling_config ArcregionswitchPlan#eks_resource_scaling_config}
   */
   readonly eksResourceScalingConfig?: ArcregionswitchPlanWorkflowStepEksResourceScalingConfig[] | cdktn.IResolvable;
   /**
   * execution_approval_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#execution_approval_config ArcregionswitchPlan#execution_approval_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#execution_approval_config ArcregionswitchPlan#execution_approval_config}
   */
   readonly executionApprovalConfig?: ArcregionswitchPlanWorkflowStepExecutionApprovalConfig[] | cdktn.IResolvable;
   /**
   * global_aurora_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#global_aurora_config ArcregionswitchPlan#global_aurora_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#global_aurora_config ArcregionswitchPlan#global_aurora_config}
   */
   readonly globalAuroraConfig?: ArcregionswitchPlanWorkflowStepGlobalAuroraConfig[] | cdktn.IResolvable;
   /**
   * lambda_event_source_mapping_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#lambda_event_source_mapping_config ArcregionswitchPlan#lambda_event_source_mapping_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#lambda_event_source_mapping_config ArcregionswitchPlan#lambda_event_source_mapping_config}
   */
   readonly lambdaEventSourceMappingConfig?: ArcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfig[] | cdktn.IResolvable;
   /**
   * neptune_global_database_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#neptune_global_database_config ArcregionswitchPlan#neptune_global_database_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#neptune_global_database_config ArcregionswitchPlan#neptune_global_database_config}
   */
   readonly neptuneGlobalDatabaseConfig?: ArcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfig[] | cdktn.IResolvable;
   /**
   * parallel_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#parallel_config ArcregionswitchPlan#parallel_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#parallel_config ArcregionswitchPlan#parallel_config}
   */
   readonly parallelConfig?: ArcregionswitchPlanWorkflowStepParallelConfig[] | cdktn.IResolvable;
   /**
   * rds_create_cross_region_read_replica_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#rds_create_cross_region_read_replica_config ArcregionswitchPlan#rds_create_cross_region_read_replica_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#rds_create_cross_region_read_replica_config ArcregionswitchPlan#rds_create_cross_region_read_replica_config}
   */
   readonly rdsCreateCrossRegionReadReplicaConfig?: ArcregionswitchPlanWorkflowStepRdsCreateCrossRegionReadReplicaConfig[] | cdktn.IResolvable;
   /**
   * rds_promote_read_replica_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#rds_promote_read_replica_config ArcregionswitchPlan#rds_promote_read_replica_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#rds_promote_read_replica_config ArcregionswitchPlan#rds_promote_read_replica_config}
   */
   readonly rdsPromoteReadReplicaConfig?: ArcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfig[] | cdktn.IResolvable;
   /**
   * rds_switchover_read_replica_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#rds_switchover_read_replica_config ArcregionswitchPlan#rds_switchover_read_replica_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#rds_switchover_read_replica_config ArcregionswitchPlan#rds_switchover_read_replica_config}
   */
   readonly rdsSwitchoverReadReplicaConfig?: ArcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfig[] | cdktn.IResolvable;
   /**
   * region_switch_plan_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#region_switch_plan_config ArcregionswitchPlan#region_switch_plan_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#region_switch_plan_config ArcregionswitchPlan#region_switch_plan_config}
   */
   readonly regionSwitchPlanConfig?: ArcregionswitchPlanWorkflowStepRegionSwitchPlanConfig[] | cdktn.IResolvable;
   /**
   * route53_health_check_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#route53_health_check_config ArcregionswitchPlan#route53_health_check_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#route53_health_check_config ArcregionswitchPlan#route53_health_check_config}
   */
   readonly route53HealthCheckConfig?: ArcregionswitchPlanWorkflowStepRoute53HealthCheckConfig[] | cdktn.IResolvable;
 }
@@ -16553,11 +9245,11 @@ export function arcregionswitchPlanWorkflowStepToTerraform(struct?: Arcregionswi
     ecs_capacity_increase_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepEcsCapacityIncreaseConfigToTerraform, true)(struct!.ecsCapacityIncreaseConfig),
     eks_resource_scaling_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepEksResourceScalingConfigToTerraform, true)(struct!.eksResourceScalingConfig),
     execution_approval_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepExecutionApprovalConfigToTerraform, true)(struct!.executionApprovalConfig),
-    global_aurora_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepGlobalAuroraConfigToTerraform, true)(struct!.globalAuroraConfig),
+    global_aurora_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepDocumentDbConfigToTerraform, true)(struct!.globalAuroraConfig),
     lambda_event_source_mapping_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigToTerraform, true)(struct!.lambdaEventSourceMappingConfig),
     neptune_global_database_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepNeptuneGlobalDatabaseConfigToTerraform, true)(struct!.neptuneGlobalDatabaseConfig),
     parallel_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepParallelConfigToTerraform, true)(struct!.parallelConfig),
-    rds_create_cross_region_read_replica_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepRdsCreateCrossRegionReadReplicaConfigToTerraform, true)(struct!.rdsCreateCrossRegionReadReplicaConfig),
+    rds_create_cross_region_read_replica_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfigToTerraform, true)(struct!.rdsCreateCrossRegionReadReplicaConfig),
     rds_promote_read_replica_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfigToTerraform, true)(struct!.rdsPromoteReadReplicaConfig),
     rds_switchover_read_replica_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepRdsSwitchoverReadReplicaConfigToTerraform, true)(struct!.rdsSwitchoverReadReplicaConfig),
     region_switch_plan_config: cdktn.listMapper(arcregionswitchPlanWorkflowStepRegionSwitchPlanConfigToTerraform, true)(struct!.regionSwitchPlanConfig),
@@ -16645,10 +9337,10 @@ export function arcregionswitchPlanWorkflowStepToHclTerraform(struct?: Arcregion
       storageClassType: "ArcregionswitchPlanWorkflowStepExecutionApprovalConfigList",
     },
     global_aurora_config: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepGlobalAuroraConfigToHclTerraform, true)(struct!.globalAuroraConfig),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepDocumentDbConfigToHclTerraform, true)(struct!.globalAuroraConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepGlobalAuroraConfigList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepDocumentDbConfigList",
     },
     lambda_event_source_mapping_config: {
       value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepLambdaEventSourceMappingConfigToHclTerraform, true)(struct!.lambdaEventSourceMappingConfig),
@@ -16669,10 +9361,10 @@ export function arcregionswitchPlanWorkflowStepToHclTerraform(struct?: Arcregion
       storageClassType: "ArcregionswitchPlanWorkflowStepParallelConfigList",
     },
     rds_create_cross_region_read_replica_config: {
-      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepRdsCreateCrossRegionReadReplicaConfigToHclTerraform, true)(struct!.rdsCreateCrossRegionReadReplicaConfig),
+      value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfigToHclTerraform, true)(struct!.rdsCreateCrossRegionReadReplicaConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "ArcregionswitchPlanWorkflowStepRdsCreateCrossRegionReadReplicaConfigList",
+      storageClassType: "ArcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfigList",
     },
     rds_promote_read_replica_config: {
       value: cdktn.listMapperHcl(arcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfigToHclTerraform, true)(struct!.rdsPromoteReadReplicaConfig),
@@ -17055,7 +9747,7 @@ export class ArcregionswitchPlanWorkflowStepOutputReference extends cdktn.Comple
   }
 
   // global_aurora_config - computed: false, optional: true, required: false
-  private _globalAuroraConfig = new ArcregionswitchPlanWorkflowStepGlobalAuroraConfigList(this, "global_aurora_config", false);
+  private _globalAuroraConfig = new ArcregionswitchPlanWorkflowStepDocumentDbConfigList(this, "global_aurora_config", false);
   public get globalAuroraConfig() {
     return this._globalAuroraConfig;
   }
@@ -17066,7 +9758,7 @@ export class ArcregionswitchPlanWorkflowStepOutputReference extends cdktn.Comple
     this._globalAuroraConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get globalAuroraConfigInput() {
+  public get globalAuroraConfigInput(): ArcregionswitchPlanWorkflowStepGlobalAuroraConfig[] | cdktn.IResolvable | undefined {
     return this._globalAuroraConfig.internalValue;
   }
 
@@ -17119,7 +9811,7 @@ export class ArcregionswitchPlanWorkflowStepOutputReference extends cdktn.Comple
   }
 
   // rds_create_cross_region_read_replica_config - computed: false, optional: true, required: false
-  private _rdsCreateCrossRegionReadReplicaConfig = new ArcregionswitchPlanWorkflowStepRdsCreateCrossRegionReadReplicaConfigList(this, "rds_create_cross_region_read_replica_config", false);
+  private _rdsCreateCrossRegionReadReplicaConfig = new ArcregionswitchPlanWorkflowStepRdsPromoteReadReplicaConfigList(this, "rds_create_cross_region_read_replica_config", false);
   public get rdsCreateCrossRegionReadReplicaConfig() {
     return this._rdsCreateCrossRegionReadReplicaConfig;
   }
@@ -17130,7 +9822,7 @@ export class ArcregionswitchPlanWorkflowStepOutputReference extends cdktn.Comple
     this._rdsCreateCrossRegionReadReplicaConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rdsCreateCrossRegionReadReplicaConfigInput() {
+  public get rdsCreateCrossRegionReadReplicaConfigInput(): ArcregionswitchPlanWorkflowStepRdsCreateCrossRegionReadReplicaConfig[] | cdktn.IResolvable | undefined {
     return this._rdsCreateCrossRegionReadReplicaConfig.internalValue;
   }
 
@@ -17220,21 +9912,21 @@ export class ArcregionswitchPlanWorkflowStepList extends cdktn.ComplexList {
 }
 export interface ArcregionswitchPlanWorkflow {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#workflow_description ArcregionswitchPlan#workflow_description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#workflow_description ArcregionswitchPlan#workflow_description}
   */
   readonly workflowDescription?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#workflow_target_action ArcregionswitchPlan#workflow_target_action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#workflow_target_action ArcregionswitchPlan#workflow_target_action}
   */
   readonly workflowTargetAction: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#workflow_target_region ArcregionswitchPlan#workflow_target_region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#workflow_target_region ArcregionswitchPlan#workflow_target_region}
   */
   readonly workflowTargetRegion?: string;
   /**
   * step block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#step ArcregionswitchPlan#step}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#step ArcregionswitchPlan#step}
   */
   readonly step?: ArcregionswitchPlanWorkflowStep[] | cdktn.IResolvable;
 }
@@ -17434,7 +10126,7 @@ export class ArcregionswitchPlanWorkflowList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan aws_arcregionswitch_plan}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan aws_arcregionswitch_plan}
 */
 export class ArcregionswitchPlan extends cdktn.TerraformResource {
 
@@ -17450,7 +10142,7 @@ export class ArcregionswitchPlan extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a ArcregionswitchPlan resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the ArcregionswitchPlan to import
-  * @param importFromId The id of the existing ArcregionswitchPlan that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing ArcregionswitchPlan that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the ArcregionswitchPlan to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -17462,7 +10154,7 @@ export class ArcregionswitchPlan extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/arcregionswitch_plan aws_arcregionswitch_plan} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/arcregionswitch_plan aws_arcregionswitch_plan} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -17473,7 +10165,7 @@ export class ArcregionswitchPlan extends cdktn.TerraformResource {
       terraformResourceType: 'aws_arcregionswitch_plan',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -17492,6 +10184,7 @@ export class ArcregionswitchPlan extends cdktn.TerraformResource {
     this._recoveryTimeObjectiveMinutes = config.recoveryTimeObjectiveMinutes;
     this._region = config.region;
     this._regions = config.regions;
+    this._serviceQuotaChecksEnabled = config.serviceQuotaChecksEnabled;
     this._tags = config.tags;
     this._associatedAlarms.internalValue = config.associatedAlarms;
     this._reportConfiguration.internalValue = config.reportConfiguration;
@@ -17625,6 +10318,22 @@ export class ArcregionswitchPlan extends cdktn.TerraformResource {
     return this._regions;
   }
 
+  // service_quota_checks_enabled - computed: true, optional: true, required: false
+  private _serviceQuotaChecksEnabled?: boolean | cdktn.IResolvable; 
+  public get serviceQuotaChecksEnabled() {
+    return this.getBooleanAttribute('service_quota_checks_enabled');
+  }
+  public set serviceQuotaChecksEnabled(value: boolean | cdktn.IResolvable) {
+    this._serviceQuotaChecksEnabled = value;
+  }
+  public resetServiceQuotaChecksEnabled() {
+    this._serviceQuotaChecksEnabled = undefined;
+  }
+  // Temporarily expose input value. Use with caution.
+  public get serviceQuotaChecksEnabledInput() {
+    return this._serviceQuotaChecksEnabled;
+  }
+
   // tags - computed: false, optional: true, required: false
   private _tags?: { [key: string]: string }; 
   public get tags() {
@@ -17741,6 +10450,7 @@ export class ArcregionswitchPlan extends cdktn.TerraformResource {
       recovery_time_objective_minutes: cdktn.numberToTerraform(this._recoveryTimeObjectiveMinutes),
       region: cdktn.stringToTerraform(this._region),
       regions: cdktn.listMapper(cdktn.stringToTerraform, false)(this._regions),
+      service_quota_checks_enabled: cdktn.booleanToTerraform(this._serviceQuotaChecksEnabled),
       tags: cdktn.hashMapper(cdktn.stringToTerraform)(this._tags),
       associated_alarms: cdktn.listMapper(arcregionswitchPlanAssociatedAlarmsToTerraform, true)(this._associatedAlarms.internalValue),
       report_configuration: cdktn.listMapper(arcregionswitchPlanReportConfigurationToTerraform, true)(this._reportConfiguration.internalValue),
@@ -17799,6 +10509,12 @@ export class ArcregionswitchPlan extends cdktn.TerraformResource {
         isBlock: false,
         type: "list",
         storageClassType: "stringList",
+      },
+      service_quota_checks_enabled: {
+        value: cdktn.booleanToHclTerraform(this._serviceQuotaChecksEnabled),
+        isBlock: false,
+        type: "simple",
+        storageClassType: "boolean",
       },
       tags: {
         value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(this._tags),

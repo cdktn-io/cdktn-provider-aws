@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,45 +13,45 @@ import * as cdktn from 'cdktn';
 
 export interface SsmcontactsRotationConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#contact_ids SsmcontactsRotation#contact_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#contact_ids SsmcontactsRotation#contact_ids}
   */
   readonly contactIds: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#name SsmcontactsRotation#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#name SsmcontactsRotation#name}
   */
   readonly name: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#region SsmcontactsRotation#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#region SsmcontactsRotation#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#start_time SsmcontactsRotation#start_time}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#start_time SsmcontactsRotation#start_time}
   */
   readonly startTime?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#tags SsmcontactsRotation#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#tags SsmcontactsRotation#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#time_zone_id SsmcontactsRotation#time_zone_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#time_zone_id SsmcontactsRotation#time_zone_id}
   */
   readonly timeZoneId: string;
   /**
   * recurrence block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#recurrence SsmcontactsRotation#recurrence}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#recurrence SsmcontactsRotation#recurrence}
   */
   readonly recurrence?: SsmcontactsRotationRecurrence[] | cdktn.IResolvable;
 }
 export interface SsmcontactsRotationRecurrenceDailySettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#hour_of_day SsmcontactsRotation#hour_of_day}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#hour_of_day SsmcontactsRotation#hour_of_day}
   */
   readonly hourOfDay: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#minute_of_hour SsmcontactsRotation#minute_of_hour}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#minute_of_hour SsmcontactsRotation#minute_of_hour}
   */
   readonly minuteOfHour: number;
 }
@@ -190,156 +190,31 @@ export class SsmcontactsRotationRecurrenceDailySettingsList extends cdktn.Comple
 }
 export interface SsmcontactsRotationRecurrenceMonthlySettingsHandOffTime {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#hour_of_day SsmcontactsRotation#hour_of_day}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#hour_of_day SsmcontactsRotation#hour_of_day}
   */
   readonly hourOfDay: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#minute_of_hour SsmcontactsRotation#minute_of_hour}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#minute_of_hour SsmcontactsRotation#minute_of_hour}
   */
   readonly minuteOfHour: number;
 }
 
 export function ssmcontactsRotationRecurrenceMonthlySettingsHandOffTimeToTerraform(struct?: SsmcontactsRotationRecurrenceMonthlySettingsHandOffTime | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hour_of_day: cdktn.numberToTerraform(struct!.hourOfDay),
-    minute_of_hour: cdktn.numberToTerraform(struct!.minuteOfHour),
-  }
+  return ssmcontactsRotationRecurrenceDailySettingsToTerraform(struct);
 }
-
 
 export function ssmcontactsRotationRecurrenceMonthlySettingsHandOffTimeToHclTerraform(struct?: SsmcontactsRotationRecurrenceMonthlySettingsHandOffTime | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hour_of_day: {
-      value: cdktn.numberToHclTerraform(struct!.hourOfDay),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    minute_of_hour: {
-      value: cdktn.numberToHclTerraform(struct!.minuteOfHour),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SsmcontactsRotationRecurrenceMonthlySettingsHandOffTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SsmcontactsRotationRecurrenceMonthlySettingsHandOffTime | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hourOfDay !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hourOfDay = this._hourOfDay;
-    }
-    if (this._minuteOfHour !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minuteOfHour = this._minuteOfHour;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SsmcontactsRotationRecurrenceMonthlySettingsHandOffTime | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._hourOfDay = undefined;
-      this._minuteOfHour = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._hourOfDay = value.hourOfDay;
-      this._minuteOfHour = value.minuteOfHour;
-    }
-  }
-
-  // hour_of_day - computed: false, optional: false, required: true
-  private _hourOfDay?: number; 
-  public get hourOfDay() {
-    return this.getNumberAttribute('hour_of_day');
-  }
-  public set hourOfDay(value: number) {
-    this._hourOfDay = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hourOfDayInput() {
-    return this._hourOfDay;
-  }
-
-  // minute_of_hour - computed: false, optional: false, required: true
-  private _minuteOfHour?: number; 
-  public get minuteOfHour() {
-    return this.getNumberAttribute('minute_of_hour');
-  }
-  public set minuteOfHour(value: number) {
-    this._minuteOfHour = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minuteOfHourInput() {
-    return this._minuteOfHour;
-  }
-}
-
-export class SsmcontactsRotationRecurrenceMonthlySettingsHandOffTimeList extends cdktn.ComplexList {
-  public internalValue? : SsmcontactsRotationRecurrenceMonthlySettingsHandOffTime[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SsmcontactsRotationRecurrenceMonthlySettingsHandOffTimeOutputReference {
-    return new SsmcontactsRotationRecurrenceMonthlySettingsHandOffTimeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ssmcontactsRotationRecurrenceDailySettingsToHclTerraform(struct);
 }
 export interface SsmcontactsRotationRecurrenceMonthlySettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#day_of_month SsmcontactsRotation#day_of_month}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#day_of_month SsmcontactsRotation#day_of_month}
   */
   readonly dayOfMonth: number;
   /**
   * hand_off_time block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#hand_off_time SsmcontactsRotation#hand_off_time}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#hand_off_time SsmcontactsRotation#hand_off_time}
   */
   readonly handOffTime?: SsmcontactsRotationRecurrenceMonthlySettingsHandOffTime[] | cdktn.IResolvable;
 }
@@ -351,7 +226,7 @@ export function ssmcontactsRotationRecurrenceMonthlySettingsToTerraform(struct?:
   }
   return {
     day_of_month: cdktn.numberToTerraform(struct!.dayOfMonth),
-    hand_off_time: cdktn.listMapper(ssmcontactsRotationRecurrenceMonthlySettingsHandOffTimeToTerraform, true)(struct!.handOffTime),
+    hand_off_time: cdktn.listMapper(ssmcontactsRotationRecurrenceDailySettingsToTerraform, true)(struct!.handOffTime),
   }
 }
 
@@ -369,10 +244,10 @@ export function ssmcontactsRotationRecurrenceMonthlySettingsToHclTerraform(struc
       storageClassType: "number",
     },
     hand_off_time: {
-      value: cdktn.listMapperHcl(ssmcontactsRotationRecurrenceMonthlySettingsHandOffTimeToHclTerraform, true)(struct!.handOffTime),
+      value: cdktn.listMapperHcl(ssmcontactsRotationRecurrenceDailySettingsToHclTerraform, true)(struct!.handOffTime),
       isBlock: true,
       type: "list",
-      storageClassType: "SsmcontactsRotationRecurrenceMonthlySettingsHandOffTimeList",
+      storageClassType: "SsmcontactsRotationRecurrenceDailySettingsList",
     },
   };
 
@@ -444,7 +319,7 @@ export class SsmcontactsRotationRecurrenceMonthlySettingsOutputReference extends
   }
 
   // hand_off_time - computed: false, optional: true, required: false
-  private _handOffTime = new SsmcontactsRotationRecurrenceMonthlySettingsHandOffTimeList(this, "hand_off_time", false);
+  private _handOffTime = new SsmcontactsRotationRecurrenceDailySettingsList(this, "hand_off_time", false);
   public get handOffTime() {
     return this._handOffTime;
   }
@@ -455,7 +330,7 @@ export class SsmcontactsRotationRecurrenceMonthlySettingsOutputReference extends
     this._handOffTime.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get handOffTimeInput() {
+  public get handOffTimeInput(): SsmcontactsRotationRecurrenceMonthlySettingsHandOffTime[] | cdktn.IResolvable | undefined {
     return this._handOffTime.internalValue;
   }
 }
@@ -481,301 +356,51 @@ export class SsmcontactsRotationRecurrenceMonthlySettingsList extends cdktn.Comp
 }
 export interface SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesEnd {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#hour_of_day SsmcontactsRotation#hour_of_day}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#hour_of_day SsmcontactsRotation#hour_of_day}
   */
   readonly hourOfDay: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#minute_of_hour SsmcontactsRotation#minute_of_hour}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#minute_of_hour SsmcontactsRotation#minute_of_hour}
   */
   readonly minuteOfHour: number;
 }
 
 export function ssmcontactsRotationRecurrenceShiftCoveragesCoverageTimesEndToTerraform(struct?: SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesEnd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hour_of_day: cdktn.numberToTerraform(struct!.hourOfDay),
-    minute_of_hour: cdktn.numberToTerraform(struct!.minuteOfHour),
-  }
+  return ssmcontactsRotationRecurrenceDailySettingsToTerraform(struct);
 }
-
 
 export function ssmcontactsRotationRecurrenceShiftCoveragesCoverageTimesEndToHclTerraform(struct?: SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesEnd | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hour_of_day: {
-      value: cdktn.numberToHclTerraform(struct!.hourOfDay),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    minute_of_hour: {
-      value: cdktn.numberToHclTerraform(struct!.minuteOfHour),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesEndOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesEnd | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hourOfDay !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hourOfDay = this._hourOfDay;
-    }
-    if (this._minuteOfHour !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minuteOfHour = this._minuteOfHour;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesEnd | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._hourOfDay = undefined;
-      this._minuteOfHour = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._hourOfDay = value.hourOfDay;
-      this._minuteOfHour = value.minuteOfHour;
-    }
-  }
-
-  // hour_of_day - computed: false, optional: false, required: true
-  private _hourOfDay?: number; 
-  public get hourOfDay() {
-    return this.getNumberAttribute('hour_of_day');
-  }
-  public set hourOfDay(value: number) {
-    this._hourOfDay = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hourOfDayInput() {
-    return this._hourOfDay;
-  }
-
-  // minute_of_hour - computed: false, optional: false, required: true
-  private _minuteOfHour?: number; 
-  public get minuteOfHour() {
-    return this.getNumberAttribute('minute_of_hour');
-  }
-  public set minuteOfHour(value: number) {
-    this._minuteOfHour = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minuteOfHourInput() {
-    return this._minuteOfHour;
-  }
-}
-
-export class SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesEndList extends cdktn.ComplexList {
-  public internalValue? : SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesEnd[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesEndOutputReference {
-    return new SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesEndOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ssmcontactsRotationRecurrenceDailySettingsToHclTerraform(struct);
 }
 export interface SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesStart {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#hour_of_day SsmcontactsRotation#hour_of_day}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#hour_of_day SsmcontactsRotation#hour_of_day}
   */
   readonly hourOfDay: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#minute_of_hour SsmcontactsRotation#minute_of_hour}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#minute_of_hour SsmcontactsRotation#minute_of_hour}
   */
   readonly minuteOfHour: number;
 }
 
 export function ssmcontactsRotationRecurrenceShiftCoveragesCoverageTimesStartToTerraform(struct?: SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesStart | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hour_of_day: cdktn.numberToTerraform(struct!.hourOfDay),
-    minute_of_hour: cdktn.numberToTerraform(struct!.minuteOfHour),
-  }
+  return ssmcontactsRotationRecurrenceDailySettingsToTerraform(struct);
 }
-
 
 export function ssmcontactsRotationRecurrenceShiftCoveragesCoverageTimesStartToHclTerraform(struct?: SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesStart | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hour_of_day: {
-      value: cdktn.numberToHclTerraform(struct!.hourOfDay),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    minute_of_hour: {
-      value: cdktn.numberToHclTerraform(struct!.minuteOfHour),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesStartOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesStart | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hourOfDay !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hourOfDay = this._hourOfDay;
-    }
-    if (this._minuteOfHour !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minuteOfHour = this._minuteOfHour;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesStart | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._hourOfDay = undefined;
-      this._minuteOfHour = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._hourOfDay = value.hourOfDay;
-      this._minuteOfHour = value.minuteOfHour;
-    }
-  }
-
-  // hour_of_day - computed: false, optional: false, required: true
-  private _hourOfDay?: number; 
-  public get hourOfDay() {
-    return this.getNumberAttribute('hour_of_day');
-  }
-  public set hourOfDay(value: number) {
-    this._hourOfDay = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hourOfDayInput() {
-    return this._hourOfDay;
-  }
-
-  // minute_of_hour - computed: false, optional: false, required: true
-  private _minuteOfHour?: number; 
-  public get minuteOfHour() {
-    return this.getNumberAttribute('minute_of_hour');
-  }
-  public set minuteOfHour(value: number) {
-    this._minuteOfHour = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minuteOfHourInput() {
-    return this._minuteOfHour;
-  }
-}
-
-export class SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesStartList extends cdktn.ComplexList {
-  public internalValue? : SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesStart[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesStartOutputReference {
-    return new SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesStartOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ssmcontactsRotationRecurrenceDailySettingsToHclTerraform(struct);
 }
 export interface SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimes {
   /**
   * end block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#end SsmcontactsRotation#end}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#end SsmcontactsRotation#end}
   */
   readonly end?: SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesEnd[] | cdktn.IResolvable;
   /**
   * start block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#start SsmcontactsRotation#start}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#start SsmcontactsRotation#start}
   */
   readonly start?: SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesStart[] | cdktn.IResolvable;
 }
@@ -786,8 +411,8 @@ export function ssmcontactsRotationRecurrenceShiftCoveragesCoverageTimesToTerraf
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    end: cdktn.listMapper(ssmcontactsRotationRecurrenceShiftCoveragesCoverageTimesEndToTerraform, true)(struct!.end),
-    start: cdktn.listMapper(ssmcontactsRotationRecurrenceShiftCoveragesCoverageTimesStartToTerraform, true)(struct!.start),
+    end: cdktn.listMapper(ssmcontactsRotationRecurrenceDailySettingsToTerraform, true)(struct!.end),
+    start: cdktn.listMapper(ssmcontactsRotationRecurrenceDailySettingsToTerraform, true)(struct!.start),
   }
 }
 
@@ -799,16 +424,16 @@ export function ssmcontactsRotationRecurrenceShiftCoveragesCoverageTimesToHclTer
   }
   const attrs = {
     end: {
-      value: cdktn.listMapperHcl(ssmcontactsRotationRecurrenceShiftCoveragesCoverageTimesEndToHclTerraform, true)(struct!.end),
+      value: cdktn.listMapperHcl(ssmcontactsRotationRecurrenceDailySettingsToHclTerraform, true)(struct!.end),
       isBlock: true,
       type: "list",
-      storageClassType: "SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesEndList",
+      storageClassType: "SsmcontactsRotationRecurrenceDailySettingsList",
     },
     start: {
-      value: cdktn.listMapperHcl(ssmcontactsRotationRecurrenceShiftCoveragesCoverageTimesStartToHclTerraform, true)(struct!.start),
+      value: cdktn.listMapperHcl(ssmcontactsRotationRecurrenceDailySettingsToHclTerraform, true)(struct!.start),
       isBlock: true,
       type: "list",
-      storageClassType: "SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesStartList",
+      storageClassType: "SsmcontactsRotationRecurrenceDailySettingsList",
     },
   };
 
@@ -867,7 +492,7 @@ export class SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesOutputRefer
   }
 
   // end - computed: false, optional: true, required: false
-  private _end = new SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesEndList(this, "end", false);
+  private _end = new SsmcontactsRotationRecurrenceDailySettingsList(this, "end", false);
   public get end() {
     return this._end;
   }
@@ -878,12 +503,12 @@ export class SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesOutputRefer
     this._end.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get endInput() {
+  public get endInput(): SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesEnd[] | cdktn.IResolvable | undefined {
     return this._end.internalValue;
   }
 
   // start - computed: false, optional: true, required: false
-  private _start = new SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesStartList(this, "start", false);
+  private _start = new SsmcontactsRotationRecurrenceDailySettingsList(this, "start", false);
   public get start() {
     return this._start;
   }
@@ -894,7 +519,7 @@ export class SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesOutputRefer
     this._start.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get startInput() {
+  public get startInput(): SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesStart[] | cdktn.IResolvable | undefined {
     return this._start.internalValue;
   }
 }
@@ -920,13 +545,13 @@ export class SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimesList extend
 }
 export interface SsmcontactsRotationRecurrenceShiftCoverages {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#map_block_key SsmcontactsRotation#map_block_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#map_block_key SsmcontactsRotation#map_block_key}
   */
   readonly mapBlockKey: string;
   /**
   * coverage_times block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#coverage_times SsmcontactsRotation#coverage_times}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#coverage_times SsmcontactsRotation#coverage_times}
   */
   readonly coverageTimes?: SsmcontactsRotationRecurrenceShiftCoveragesCoverageTimes[] | cdktn.IResolvable;
 }
@@ -1068,156 +693,31 @@ export class SsmcontactsRotationRecurrenceShiftCoveragesList extends cdktn.Compl
 }
 export interface SsmcontactsRotationRecurrenceWeeklySettingsHandOffTime {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#hour_of_day SsmcontactsRotation#hour_of_day}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#hour_of_day SsmcontactsRotation#hour_of_day}
   */
   readonly hourOfDay: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#minute_of_hour SsmcontactsRotation#minute_of_hour}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#minute_of_hour SsmcontactsRotation#minute_of_hour}
   */
   readonly minuteOfHour: number;
 }
 
 export function ssmcontactsRotationRecurrenceWeeklySettingsHandOffTimeToTerraform(struct?: SsmcontactsRotationRecurrenceWeeklySettingsHandOffTime | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hour_of_day: cdktn.numberToTerraform(struct!.hourOfDay),
-    minute_of_hour: cdktn.numberToTerraform(struct!.minuteOfHour),
-  }
+  return ssmcontactsRotationRecurrenceDailySettingsToTerraform(struct);
 }
-
 
 export function ssmcontactsRotationRecurrenceWeeklySettingsHandOffTimeToHclTerraform(struct?: SsmcontactsRotationRecurrenceWeeklySettingsHandOffTime | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hour_of_day: {
-      value: cdktn.numberToHclTerraform(struct!.hourOfDay),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    minute_of_hour: {
-      value: cdktn.numberToHclTerraform(struct!.minuteOfHour),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class SsmcontactsRotationRecurrenceWeeklySettingsHandOffTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): SsmcontactsRotationRecurrenceWeeklySettingsHandOffTime | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hourOfDay !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hourOfDay = this._hourOfDay;
-    }
-    if (this._minuteOfHour !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minuteOfHour = this._minuteOfHour;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: SsmcontactsRotationRecurrenceWeeklySettingsHandOffTime | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._hourOfDay = undefined;
-      this._minuteOfHour = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._hourOfDay = value.hourOfDay;
-      this._minuteOfHour = value.minuteOfHour;
-    }
-  }
-
-  // hour_of_day - computed: false, optional: false, required: true
-  private _hourOfDay?: number; 
-  public get hourOfDay() {
-    return this.getNumberAttribute('hour_of_day');
-  }
-  public set hourOfDay(value: number) {
-    this._hourOfDay = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hourOfDayInput() {
-    return this._hourOfDay;
-  }
-
-  // minute_of_hour - computed: false, optional: false, required: true
-  private _minuteOfHour?: number; 
-  public get minuteOfHour() {
-    return this.getNumberAttribute('minute_of_hour');
-  }
-  public set minuteOfHour(value: number) {
-    this._minuteOfHour = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minuteOfHourInput() {
-    return this._minuteOfHour;
-  }
-}
-
-export class SsmcontactsRotationRecurrenceWeeklySettingsHandOffTimeList extends cdktn.ComplexList {
-  public internalValue? : SsmcontactsRotationRecurrenceWeeklySettingsHandOffTime[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): SsmcontactsRotationRecurrenceWeeklySettingsHandOffTimeOutputReference {
-    return new SsmcontactsRotationRecurrenceWeeklySettingsHandOffTimeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return ssmcontactsRotationRecurrenceDailySettingsToHclTerraform(struct);
 }
 export interface SsmcontactsRotationRecurrenceWeeklySettings {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#day_of_week SsmcontactsRotation#day_of_week}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#day_of_week SsmcontactsRotation#day_of_week}
   */
   readonly dayOfWeek: string;
   /**
   * hand_off_time block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#hand_off_time SsmcontactsRotation#hand_off_time}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#hand_off_time SsmcontactsRotation#hand_off_time}
   */
   readonly handOffTime?: SsmcontactsRotationRecurrenceWeeklySettingsHandOffTime[] | cdktn.IResolvable;
 }
@@ -1229,7 +729,7 @@ export function ssmcontactsRotationRecurrenceWeeklySettingsToTerraform(struct?: 
   }
   return {
     day_of_week: cdktn.stringToTerraform(struct!.dayOfWeek),
-    hand_off_time: cdktn.listMapper(ssmcontactsRotationRecurrenceWeeklySettingsHandOffTimeToTerraform, true)(struct!.handOffTime),
+    hand_off_time: cdktn.listMapper(ssmcontactsRotationRecurrenceDailySettingsToTerraform, true)(struct!.handOffTime),
   }
 }
 
@@ -1247,10 +747,10 @@ export function ssmcontactsRotationRecurrenceWeeklySettingsToHclTerraform(struct
       storageClassType: "string",
     },
     hand_off_time: {
-      value: cdktn.listMapperHcl(ssmcontactsRotationRecurrenceWeeklySettingsHandOffTimeToHclTerraform, true)(struct!.handOffTime),
+      value: cdktn.listMapperHcl(ssmcontactsRotationRecurrenceDailySettingsToHclTerraform, true)(struct!.handOffTime),
       isBlock: true,
       type: "list",
-      storageClassType: "SsmcontactsRotationRecurrenceWeeklySettingsHandOffTimeList",
+      storageClassType: "SsmcontactsRotationRecurrenceDailySettingsList",
     },
   };
 
@@ -1322,7 +822,7 @@ export class SsmcontactsRotationRecurrenceWeeklySettingsOutputReference extends 
   }
 
   // hand_off_time - computed: false, optional: true, required: false
-  private _handOffTime = new SsmcontactsRotationRecurrenceWeeklySettingsHandOffTimeList(this, "hand_off_time", false);
+  private _handOffTime = new SsmcontactsRotationRecurrenceDailySettingsList(this, "hand_off_time", false);
   public get handOffTime() {
     return this._handOffTime;
   }
@@ -1333,7 +833,7 @@ export class SsmcontactsRotationRecurrenceWeeklySettingsOutputReference extends 
     this._handOffTime.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get handOffTimeInput() {
+  public get handOffTimeInput(): SsmcontactsRotationRecurrenceWeeklySettingsHandOffTime[] | cdktn.IResolvable | undefined {
     return this._handOffTime.internalValue;
   }
 }
@@ -1359,35 +859,35 @@ export class SsmcontactsRotationRecurrenceWeeklySettingsList extends cdktn.Compl
 }
 export interface SsmcontactsRotationRecurrence {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#number_of_on_calls SsmcontactsRotation#number_of_on_calls}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#number_of_on_calls SsmcontactsRotation#number_of_on_calls}
   */
   readonly numberOfOnCalls: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#recurrence_multiplier SsmcontactsRotation#recurrence_multiplier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#recurrence_multiplier SsmcontactsRotation#recurrence_multiplier}
   */
   readonly recurrenceMultiplier: number;
   /**
   * daily_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#daily_settings SsmcontactsRotation#daily_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#daily_settings SsmcontactsRotation#daily_settings}
   */
   readonly dailySettings?: SsmcontactsRotationRecurrenceDailySettings[] | cdktn.IResolvable;
   /**
   * monthly_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#monthly_settings SsmcontactsRotation#monthly_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#monthly_settings SsmcontactsRotation#monthly_settings}
   */
   readonly monthlySettings?: SsmcontactsRotationRecurrenceMonthlySettings[] | cdktn.IResolvable;
   /**
   * shift_coverages block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#shift_coverages SsmcontactsRotation#shift_coverages}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#shift_coverages SsmcontactsRotation#shift_coverages}
   */
   readonly shiftCoverages?: SsmcontactsRotationRecurrenceShiftCoverages[] | cdktn.IResolvable;
   /**
   * weekly_settings block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#weekly_settings SsmcontactsRotation#weekly_settings}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#weekly_settings SsmcontactsRotation#weekly_settings}
   */
   readonly weeklySettings?: SsmcontactsRotationRecurrenceWeeklySettings[] | cdktn.IResolvable;
 }
@@ -1642,7 +1142,7 @@ export class SsmcontactsRotationRecurrenceList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation aws_ssmcontacts_rotation}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation aws_ssmcontacts_rotation}
 */
 export class SsmcontactsRotation extends cdktn.TerraformResource {
 
@@ -1658,7 +1158,7 @@ export class SsmcontactsRotation extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a SsmcontactsRotation resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the SsmcontactsRotation to import
-  * @param importFromId The id of the existing SsmcontactsRotation that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing SsmcontactsRotation that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the SsmcontactsRotation to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1670,7 +1170,7 @@ export class SsmcontactsRotation extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/ssmcontacts_rotation aws_ssmcontacts_rotation} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ssmcontacts_rotation aws_ssmcontacts_rotation} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1681,7 +1181,7 @@ export class SsmcontactsRotation extends cdktn.TerraformResource {
       terraformResourceType: 'aws_ssmcontacts_rotation',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

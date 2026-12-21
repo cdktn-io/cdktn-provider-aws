@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,63 +13,63 @@ import * as cdktn from 'cdktn';
 
 export interface DmsMigrationProjectConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project#description DmsMigrationProject#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project#description DmsMigrationProject#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project#instance_profile_arn DmsMigrationProject#instance_profile_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project#instance_profile_arn DmsMigrationProject#instance_profile_arn}
   */
   readonly instanceProfileArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project#name DmsMigrationProject#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project#name DmsMigrationProject#name}
   */
   readonly name?: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project#region DmsMigrationProject#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project#region DmsMigrationProject#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project#tags DmsMigrationProject#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project#tags DmsMigrationProject#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project#transformation_rules DmsMigrationProject#transformation_rules}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project#transformation_rules DmsMigrationProject#transformation_rules}
   */
   readonly transformationRules?: string;
   /**
   * schema_conversion_application_attributes block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project#schema_conversion_application_attributes DmsMigrationProject#schema_conversion_application_attributes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project#schema_conversion_application_attributes DmsMigrationProject#schema_conversion_application_attributes}
   */
   readonly schemaConversionApplicationAttributes?: DmsMigrationProjectSchemaConversionApplicationAttributes[] | cdktn.IResolvable;
   /**
   * source_data_provider_descriptor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project#source_data_provider_descriptor DmsMigrationProject#source_data_provider_descriptor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project#source_data_provider_descriptor DmsMigrationProject#source_data_provider_descriptor}
   */
   readonly sourceDataProviderDescriptor?: DmsMigrationProjectSourceDataProviderDescriptor[] | cdktn.IResolvable;
   /**
   * target_data_provider_descriptor block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project#target_data_provider_descriptor DmsMigrationProject#target_data_provider_descriptor}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project#target_data_provider_descriptor DmsMigrationProject#target_data_provider_descriptor}
   */
   readonly targetDataProviderDescriptor?: DmsMigrationProjectTargetDataProviderDescriptor[] | cdktn.IResolvable;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project#timeouts DmsMigrationProject#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project#timeouts DmsMigrationProject#timeouts}
   */
   readonly timeouts?: DmsMigrationProjectTimeouts;
 }
 export interface DmsMigrationProjectSchemaConversionApplicationAttributes {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project#s3_bucket_path DmsMigrationProject#s3_bucket_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project#s3_bucket_path DmsMigrationProject#s3_bucket_path}
   */
   readonly s3BucketPath?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project#s3_bucket_role_arn DmsMigrationProject#s3_bucket_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project#s3_bucket_role_arn DmsMigrationProject#s3_bucket_role_arn}
   */
   readonly s3BucketRoleArn?: string;
 }
@@ -214,15 +214,15 @@ export class DmsMigrationProjectSchemaConversionApplicationAttributesList extend
 }
 export interface DmsMigrationProjectSourceDataProviderDescriptor {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project#data_provider_arn DmsMigrationProject#data_provider_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project#data_provider_arn DmsMigrationProject#data_provider_arn}
   */
   readonly dataProviderArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project#secrets_manager_access_role_arn DmsMigrationProject#secrets_manager_access_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project#secrets_manager_access_role_arn DmsMigrationProject#secrets_manager_access_role_arn}
   */
   readonly secretsManagerAccessRoleArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project#secrets_manager_secret_id DmsMigrationProject#secrets_manager_secret_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project#secrets_manager_secret_id DmsMigrationProject#secrets_manager_secret_id}
   */
   readonly secretsManagerSecretId?: string;
 }
@@ -398,193 +398,31 @@ export class DmsMigrationProjectSourceDataProviderDescriptorList extends cdktn.C
 }
 export interface DmsMigrationProjectTargetDataProviderDescriptor {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project#data_provider_arn DmsMigrationProject#data_provider_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project#data_provider_arn DmsMigrationProject#data_provider_arn}
   */
   readonly dataProviderArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project#secrets_manager_access_role_arn DmsMigrationProject#secrets_manager_access_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project#secrets_manager_access_role_arn DmsMigrationProject#secrets_manager_access_role_arn}
   */
   readonly secretsManagerAccessRoleArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project#secrets_manager_secret_id DmsMigrationProject#secrets_manager_secret_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project#secrets_manager_secret_id DmsMigrationProject#secrets_manager_secret_id}
   */
   readonly secretsManagerSecretId?: string;
 }
 
 export function dmsMigrationProjectTargetDataProviderDescriptorToTerraform(struct?: DmsMigrationProjectTargetDataProviderDescriptor | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data_provider_arn: cdktn.stringToTerraform(struct!.dataProviderArn),
-    secrets_manager_access_role_arn: cdktn.stringToTerraform(struct!.secretsManagerAccessRoleArn),
-    secrets_manager_secret_id: cdktn.stringToTerraform(struct!.secretsManagerSecretId),
-  }
+  return dmsMigrationProjectSourceDataProviderDescriptorToTerraform(struct);
 }
-
 
 export function dmsMigrationProjectTargetDataProviderDescriptorToHclTerraform(struct?: DmsMigrationProjectTargetDataProviderDescriptor | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data_provider_arn: {
-      value: cdktn.stringToHclTerraform(struct!.dataProviderArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secrets_manager_access_role_arn: {
-      value: cdktn.stringToHclTerraform(struct!.secretsManagerAccessRoleArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secrets_manager_secret_id: {
-      value: cdktn.stringToHclTerraform(struct!.secretsManagerSecretId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DmsMigrationProjectTargetDataProviderDescriptorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DmsMigrationProjectTargetDataProviderDescriptor | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dataProviderArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataProviderArn = this._dataProviderArn;
-    }
-    if (this._secretsManagerAccessRoleArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretsManagerAccessRoleArn = this._secretsManagerAccessRoleArn;
-    }
-    if (this._secretsManagerSecretId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretsManagerSecretId = this._secretsManagerSecretId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DmsMigrationProjectTargetDataProviderDescriptor | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dataProviderArn = undefined;
-      this._secretsManagerAccessRoleArn = undefined;
-      this._secretsManagerSecretId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dataProviderArn = value.dataProviderArn;
-      this._secretsManagerAccessRoleArn = value.secretsManagerAccessRoleArn;
-      this._secretsManagerSecretId = value.secretsManagerSecretId;
-    }
-  }
-
-  // data_provider_arn - computed: false, optional: false, required: true
-  private _dataProviderArn?: string; 
-  public get dataProviderArn() {
-    return this.getStringAttribute('data_provider_arn');
-  }
-  public set dataProviderArn(value: string) {
-    this._dataProviderArn = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataProviderArnInput() {
-    return this._dataProviderArn;
-  }
-
-  // data_provider_name - computed: true, optional: false, required: false
-  public get dataProviderName() {
-    return this.getStringAttribute('data_provider_name');
-  }
-
-  // secrets_manager_access_role_arn - computed: false, optional: true, required: false
-  private _secretsManagerAccessRoleArn?: string; 
-  public get secretsManagerAccessRoleArn() {
-    return this.getStringAttribute('secrets_manager_access_role_arn');
-  }
-  public set secretsManagerAccessRoleArn(value: string) {
-    this._secretsManagerAccessRoleArn = value;
-  }
-  public resetSecretsManagerAccessRoleArn() {
-    this._secretsManagerAccessRoleArn = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretsManagerAccessRoleArnInput() {
-    return this._secretsManagerAccessRoleArn;
-  }
-
-  // secrets_manager_secret_id - computed: false, optional: true, required: false
-  private _secretsManagerSecretId?: string; 
-  public get secretsManagerSecretId() {
-    return this.getStringAttribute('secrets_manager_secret_id');
-  }
-  public set secretsManagerSecretId(value: string) {
-    this._secretsManagerSecretId = value;
-  }
-  public resetSecretsManagerSecretId() {
-    this._secretsManagerSecretId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretsManagerSecretIdInput() {
-    return this._secretsManagerSecretId;
-  }
-}
-
-export class DmsMigrationProjectTargetDataProviderDescriptorList extends cdktn.ComplexList {
-  public internalValue? : DmsMigrationProjectTargetDataProviderDescriptor[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DmsMigrationProjectTargetDataProviderDescriptorOutputReference {
-    return new DmsMigrationProjectTargetDataProviderDescriptorOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dmsMigrationProjectSourceDataProviderDescriptorToHclTerraform(struct);
 }
 export interface DmsMigrationProjectTimeouts {
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project#create DmsMigrationProject#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project#create DmsMigrationProject#create}
   */
   readonly create?: string;
 }
@@ -678,7 +516,7 @@ export class DmsMigrationProjectTimeoutsOutputReference extends cdktn.ComplexObj
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project aws_dms_migration_project}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project aws_dms_migration_project}
 */
 export class DmsMigrationProject extends cdktn.TerraformResource {
 
@@ -694,7 +532,7 @@ export class DmsMigrationProject extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a DmsMigrationProject resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DmsMigrationProject to import
-  * @param importFromId The id of the existing DmsMigrationProject that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DmsMigrationProject that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DmsMigrationProject to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -706,7 +544,7 @@ export class DmsMigrationProject extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/dms_migration_project aws_dms_migration_project} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/dms_migration_project aws_dms_migration_project} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -717,7 +555,7 @@ export class DmsMigrationProject extends cdktn.TerraformResource {
       terraformResourceType: 'aws_dms_migration_project',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -891,7 +729,7 @@ export class DmsMigrationProject extends cdktn.TerraformResource {
   }
 
   // target_data_provider_descriptor - computed: false, optional: true, required: false
-  private _targetDataProviderDescriptor = new DmsMigrationProjectTargetDataProviderDescriptorList(this, "target_data_provider_descriptor", false);
+  private _targetDataProviderDescriptor = new DmsMigrationProjectSourceDataProviderDescriptorList(this, "target_data_provider_descriptor", false);
   public get targetDataProviderDescriptor() {
     return this._targetDataProviderDescriptor;
   }
@@ -902,7 +740,7 @@ export class DmsMigrationProject extends cdktn.TerraformResource {
     this._targetDataProviderDescriptor.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get targetDataProviderDescriptorInput() {
+  public get targetDataProviderDescriptorInput(): DmsMigrationProjectTargetDataProviderDescriptor[] | cdktn.IResolvable | undefined {
     return this._targetDataProviderDescriptor.internalValue;
   }
 
@@ -936,7 +774,7 @@ export class DmsMigrationProject extends cdktn.TerraformResource {
       transformation_rules: cdktn.stringToTerraform(this._transformationRules),
       schema_conversion_application_attributes: cdktn.listMapper(dmsMigrationProjectSchemaConversionApplicationAttributesToTerraform, true)(this._schemaConversionApplicationAttributes.internalValue),
       source_data_provider_descriptor: cdktn.listMapper(dmsMigrationProjectSourceDataProviderDescriptorToTerraform, true)(this._sourceDataProviderDescriptor.internalValue),
-      target_data_provider_descriptor: cdktn.listMapper(dmsMigrationProjectTargetDataProviderDescriptorToTerraform, true)(this._targetDataProviderDescriptor.internalValue),
+      target_data_provider_descriptor: cdktn.listMapper(dmsMigrationProjectSourceDataProviderDescriptorToTerraform, true)(this._targetDataProviderDescriptor.internalValue),
       timeouts: dmsMigrationProjectTimeoutsToTerraform(this._timeouts.internalValue),
     };
   }
@@ -992,10 +830,10 @@ export class DmsMigrationProject extends cdktn.TerraformResource {
         storageClassType: "DmsMigrationProjectSourceDataProviderDescriptorList",
       },
       target_data_provider_descriptor: {
-        value: cdktn.listMapperHcl(dmsMigrationProjectTargetDataProviderDescriptorToHclTerraform, true)(this._targetDataProviderDescriptor.internalValue),
+        value: cdktn.listMapperHcl(dmsMigrationProjectSourceDataProviderDescriptorToHclTerraform, true)(this._targetDataProviderDescriptor.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "DmsMigrationProjectTargetDataProviderDescriptorList",
+        storageClassType: "DmsMigrationProjectSourceDataProviderDescriptorList",
       },
       timeouts: {
         value: dmsMigrationProjectTimeoutsToHclTerraform(this._timeouts.internalValue),

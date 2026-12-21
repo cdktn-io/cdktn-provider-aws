@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,81 +13,81 @@ import * as cdktn from 'cdktn';
 
 export interface Route53DomainsDomainConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#admin_privacy Route53DomainsDomain#admin_privacy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#admin_privacy Route53DomainsDomain#admin_privacy}
   */
   readonly adminPrivacy?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#auto_renew Route53DomainsDomain#auto_renew}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#auto_renew Route53DomainsDomain#auto_renew}
   */
   readonly autoRenew?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#billing_contact Route53DomainsDomain#billing_contact}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#billing_contact Route53DomainsDomain#billing_contact}
   */
   readonly billingContact?: Route53DomainsDomainBillingContact[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#billing_privacy Route53DomainsDomain#billing_privacy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#billing_privacy Route53DomainsDomain#billing_privacy}
   */
   readonly billingPrivacy?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#domain_name Route53DomainsDomain#domain_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#domain_name Route53DomainsDomain#domain_name}
   */
   readonly domainName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#duration_in_years Route53DomainsDomain#duration_in_years}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#duration_in_years Route53DomainsDomain#duration_in_years}
   */
   readonly durationInYears?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#name_server Route53DomainsDomain#name_server}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#name_server Route53DomainsDomain#name_server}
   */
   readonly nameServer?: Route53DomainsDomainNameServer[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#registrant_privacy Route53DomainsDomain#registrant_privacy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#registrant_privacy Route53DomainsDomain#registrant_privacy}
   */
   readonly registrantPrivacy?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#tags Route53DomainsDomain#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#tags Route53DomainsDomain#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#tech_privacy Route53DomainsDomain#tech_privacy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#tech_privacy Route53DomainsDomain#tech_privacy}
   */
   readonly techPrivacy?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#transfer_lock Route53DomainsDomain#transfer_lock}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#transfer_lock Route53DomainsDomain#transfer_lock}
   */
   readonly transferLock?: boolean | cdktn.IResolvable;
   /**
   * admin_contact block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#admin_contact Route53DomainsDomain#admin_contact}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#admin_contact Route53DomainsDomain#admin_contact}
   */
   readonly adminContact?: Route53DomainsDomainAdminContact[] | cdktn.IResolvable;
   /**
   * registrant_contact block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#registrant_contact Route53DomainsDomain#registrant_contact}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#registrant_contact Route53DomainsDomain#registrant_contact}
   */
   readonly registrantContact?: Route53DomainsDomainRegistrantContact[] | cdktn.IResolvable;
   /**
   * tech_contact block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#tech_contact Route53DomainsDomain#tech_contact}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#tech_contact Route53DomainsDomain#tech_contact}
   */
   readonly techContact?: Route53DomainsDomainTechContact[] | cdktn.IResolvable;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#timeouts Route53DomainsDomain#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#timeouts Route53DomainsDomain#timeouts}
   */
   readonly timeouts?: Route53DomainsDomainTimeouts;
 }
 export interface Route53DomainsDomainBillingContactExtraParam {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#name Route53DomainsDomain#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#name Route53DomainsDomain#name}
   */
   readonly name?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#value Route53DomainsDomain#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#value Route53DomainsDomain#value}
   */
   readonly value?: string;
 }
@@ -232,59 +232,59 @@ export class Route53DomainsDomainBillingContactExtraParamList extends cdktn.Comp
 }
 export interface Route53DomainsDomainBillingContact {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#address_line_1 Route53DomainsDomain#address_line_1}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#address_line_1 Route53DomainsDomain#address_line_1}
   */
   readonly addressLine1?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#address_line_2 Route53DomainsDomain#address_line_2}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#address_line_2 Route53DomainsDomain#address_line_2}
   */
   readonly addressLine2?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#city Route53DomainsDomain#city}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#city Route53DomainsDomain#city}
   */
   readonly city?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#contact_type Route53DomainsDomain#contact_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#contact_type Route53DomainsDomain#contact_type}
   */
   readonly contactType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#country_code Route53DomainsDomain#country_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#country_code Route53DomainsDomain#country_code}
   */
   readonly countryCode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#email Route53DomainsDomain#email}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#email Route53DomainsDomain#email}
   */
   readonly email?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#extra_param Route53DomainsDomain#extra_param}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#extra_param Route53DomainsDomain#extra_param}
   */
   readonly extraParam?: Route53DomainsDomainBillingContactExtraParam[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#fax Route53DomainsDomain#fax}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#fax Route53DomainsDomain#fax}
   */
   readonly fax?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#first_name Route53DomainsDomain#first_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#first_name Route53DomainsDomain#first_name}
   */
   readonly firstName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#last_name Route53DomainsDomain#last_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#last_name Route53DomainsDomain#last_name}
   */
   readonly lastName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#organization_name Route53DomainsDomain#organization_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#organization_name Route53DomainsDomain#organization_name}
   */
   readonly organizationName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#phone_number Route53DomainsDomain#phone_number}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#phone_number Route53DomainsDomain#phone_number}
   */
   readonly phoneNumber?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#state Route53DomainsDomain#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#state Route53DomainsDomain#state}
   */
   readonly state?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#zip_code Route53DomainsDomain#zip_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#zip_code Route53DomainsDomain#zip_code}
   */
   readonly zipCode?: string;
 }
@@ -777,11 +777,11 @@ export class Route53DomainsDomainBillingContactList extends cdktn.ComplexList {
 }
 export interface Route53DomainsDomainNameServer {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#glue_ips Route53DomainsDomain#glue_ips}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#glue_ips Route53DomainsDomain#glue_ips}
   */
   readonly glueIps?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#name Route53DomainsDomain#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#name Route53DomainsDomain#name}
   */
   readonly name?: string;
 }
@@ -926,1391 +926,183 @@ export class Route53DomainsDomainNameServerList extends cdktn.ComplexList {
 }
 export interface Route53DomainsDomainAdminContactExtraParam {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#name Route53DomainsDomain#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#name Route53DomainsDomain#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#value Route53DomainsDomain#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#value Route53DomainsDomain#value}
   */
   readonly value: string;
 }
 
 export function route53DomainsDomainAdminContactExtraParamToTerraform(struct?: Route53DomainsDomainAdminContactExtraParam | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return route53DomainsDomainTechContactExtraParamToTerraform(struct);
 }
-
 
 export function route53DomainsDomainAdminContactExtraParamToHclTerraform(struct?: Route53DomainsDomainAdminContactExtraParam | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Route53DomainsDomainAdminContactExtraParamOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Route53DomainsDomainAdminContactExtraParam | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Route53DomainsDomainAdminContactExtraParam | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Route53DomainsDomainAdminContactExtraParamList extends cdktn.ComplexList {
-  public internalValue? : Route53DomainsDomainAdminContactExtraParam[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Route53DomainsDomainAdminContactExtraParamOutputReference {
-    return new Route53DomainsDomainAdminContactExtraParamOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return route53DomainsDomainTechContactExtraParamToHclTerraform(struct);
 }
 export interface Route53DomainsDomainAdminContact {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#address_line_1 Route53DomainsDomain#address_line_1}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#address_line_1 Route53DomainsDomain#address_line_1}
   */
   readonly addressLine1?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#address_line_2 Route53DomainsDomain#address_line_2}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#address_line_2 Route53DomainsDomain#address_line_2}
   */
   readonly addressLine2?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#city Route53DomainsDomain#city}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#city Route53DomainsDomain#city}
   */
   readonly city?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#contact_type Route53DomainsDomain#contact_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#contact_type Route53DomainsDomain#contact_type}
   */
   readonly contactType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#country_code Route53DomainsDomain#country_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#country_code Route53DomainsDomain#country_code}
   */
   readonly countryCode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#email Route53DomainsDomain#email}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#email Route53DomainsDomain#email}
   */
   readonly email?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#fax Route53DomainsDomain#fax}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#fax Route53DomainsDomain#fax}
   */
   readonly fax?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#first_name Route53DomainsDomain#first_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#first_name Route53DomainsDomain#first_name}
   */
   readonly firstName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#last_name Route53DomainsDomain#last_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#last_name Route53DomainsDomain#last_name}
   */
   readonly lastName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#organization_name Route53DomainsDomain#organization_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#organization_name Route53DomainsDomain#organization_name}
   */
   readonly organizationName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#phone_number Route53DomainsDomain#phone_number}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#phone_number Route53DomainsDomain#phone_number}
   */
   readonly phoneNumber?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#state Route53DomainsDomain#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#state Route53DomainsDomain#state}
   */
   readonly state?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#zip_code Route53DomainsDomain#zip_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#zip_code Route53DomainsDomain#zip_code}
   */
   readonly zipCode?: string;
   /**
   * extra_param block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#extra_param Route53DomainsDomain#extra_param}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#extra_param Route53DomainsDomain#extra_param}
   */
   readonly extraParam?: Route53DomainsDomainAdminContactExtraParam[] | cdktn.IResolvable;
 }
 
 export function route53DomainsDomainAdminContactToTerraform(struct?: Route53DomainsDomainAdminContact | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    address_line_1: cdktn.stringToTerraform(struct!.addressLine1),
-    address_line_2: cdktn.stringToTerraform(struct!.addressLine2),
-    city: cdktn.stringToTerraform(struct!.city),
-    contact_type: cdktn.stringToTerraform(struct!.contactType),
-    country_code: cdktn.stringToTerraform(struct!.countryCode),
-    email: cdktn.stringToTerraform(struct!.email),
-    fax: cdktn.stringToTerraform(struct!.fax),
-    first_name: cdktn.stringToTerraform(struct!.firstName),
-    last_name: cdktn.stringToTerraform(struct!.lastName),
-    organization_name: cdktn.stringToTerraform(struct!.organizationName),
-    phone_number: cdktn.stringToTerraform(struct!.phoneNumber),
-    state: cdktn.stringToTerraform(struct!.state),
-    zip_code: cdktn.stringToTerraform(struct!.zipCode),
-    extra_param: cdktn.listMapper(route53DomainsDomainAdminContactExtraParamToTerraform, true)(struct!.extraParam),
-  }
+  return route53DomainsDomainTechContactToTerraform(struct);
 }
-
 
 export function route53DomainsDomainAdminContactToHclTerraform(struct?: Route53DomainsDomainAdminContact | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    address_line_1: {
-      value: cdktn.stringToHclTerraform(struct!.addressLine1),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    address_line_2: {
-      value: cdktn.stringToHclTerraform(struct!.addressLine2),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    city: {
-      value: cdktn.stringToHclTerraform(struct!.city),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    contact_type: {
-      value: cdktn.stringToHclTerraform(struct!.contactType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    country_code: {
-      value: cdktn.stringToHclTerraform(struct!.countryCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    email: {
-      value: cdktn.stringToHclTerraform(struct!.email),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    fax: {
-      value: cdktn.stringToHclTerraform(struct!.fax),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    first_name: {
-      value: cdktn.stringToHclTerraform(struct!.firstName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    last_name: {
-      value: cdktn.stringToHclTerraform(struct!.lastName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    organization_name: {
-      value: cdktn.stringToHclTerraform(struct!.organizationName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    phone_number: {
-      value: cdktn.stringToHclTerraform(struct!.phoneNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    zip_code: {
-      value: cdktn.stringToHclTerraform(struct!.zipCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    extra_param: {
-      value: cdktn.listMapperHcl(route53DomainsDomainAdminContactExtraParamToHclTerraform, true)(struct!.extraParam),
-      isBlock: true,
-      type: "list",
-      storageClassType: "Route53DomainsDomainAdminContactExtraParamList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Route53DomainsDomainAdminContactOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Route53DomainsDomainAdminContact | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._addressLine1 !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.addressLine1 = this._addressLine1;
-    }
-    if (this._addressLine2 !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.addressLine2 = this._addressLine2;
-    }
-    if (this._city !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.city = this._city;
-    }
-    if (this._contactType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contactType = this._contactType;
-    }
-    if (this._countryCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.countryCode = this._countryCode;
-    }
-    if (this._email !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.email = this._email;
-    }
-    if (this._fax !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fax = this._fax;
-    }
-    if (this._firstName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.firstName = this._firstName;
-    }
-    if (this._lastName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lastName = this._lastName;
-    }
-    if (this._organizationName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.organizationName = this._organizationName;
-    }
-    if (this._phoneNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.phoneNumber = this._phoneNumber;
-    }
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    if (this._zipCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.zipCode = this._zipCode;
-    }
-    if (this._extraParam?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.extraParam = this._extraParam?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Route53DomainsDomainAdminContact | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._addressLine1 = undefined;
-      this._addressLine2 = undefined;
-      this._city = undefined;
-      this._contactType = undefined;
-      this._countryCode = undefined;
-      this._email = undefined;
-      this._fax = undefined;
-      this._firstName = undefined;
-      this._lastName = undefined;
-      this._organizationName = undefined;
-      this._phoneNumber = undefined;
-      this._state = undefined;
-      this._zipCode = undefined;
-      this._extraParam.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._addressLine1 = value.addressLine1;
-      this._addressLine2 = value.addressLine2;
-      this._city = value.city;
-      this._contactType = value.contactType;
-      this._countryCode = value.countryCode;
-      this._email = value.email;
-      this._fax = value.fax;
-      this._firstName = value.firstName;
-      this._lastName = value.lastName;
-      this._organizationName = value.organizationName;
-      this._phoneNumber = value.phoneNumber;
-      this._state = value.state;
-      this._zipCode = value.zipCode;
-      this._extraParam.internalValue = value.extraParam;
-    }
-  }
-
-  // address_line_1 - computed: false, optional: true, required: false
-  private _addressLine1?: string; 
-  public get addressLine1() {
-    return this.getStringAttribute('address_line_1');
-  }
-  public set addressLine1(value: string) {
-    this._addressLine1 = value;
-  }
-  public resetAddressLine1() {
-    this._addressLine1 = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get addressLine1Input() {
-    return this._addressLine1;
-  }
-
-  // address_line_2 - computed: false, optional: true, required: false
-  private _addressLine2?: string; 
-  public get addressLine2() {
-    return this.getStringAttribute('address_line_2');
-  }
-  public set addressLine2(value: string) {
-    this._addressLine2 = value;
-  }
-  public resetAddressLine2() {
-    this._addressLine2 = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get addressLine2Input() {
-    return this._addressLine2;
-  }
-
-  // city - computed: false, optional: true, required: false
-  private _city?: string; 
-  public get city() {
-    return this.getStringAttribute('city');
-  }
-  public set city(value: string) {
-    this._city = value;
-  }
-  public resetCity() {
-    this._city = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cityInput() {
-    return this._city;
-  }
-
-  // contact_type - computed: false, optional: true, required: false
-  private _contactType?: string; 
-  public get contactType() {
-    return this.getStringAttribute('contact_type');
-  }
-  public set contactType(value: string) {
-    this._contactType = value;
-  }
-  public resetContactType() {
-    this._contactType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contactTypeInput() {
-    return this._contactType;
-  }
-
-  // country_code - computed: false, optional: true, required: false
-  private _countryCode?: string; 
-  public get countryCode() {
-    return this.getStringAttribute('country_code');
-  }
-  public set countryCode(value: string) {
-    this._countryCode = value;
-  }
-  public resetCountryCode() {
-    this._countryCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countryCodeInput() {
-    return this._countryCode;
-  }
-
-  // email - computed: false, optional: true, required: false
-  private _email?: string; 
-  public get email() {
-    return this.getStringAttribute('email');
-  }
-  public set email(value: string) {
-    this._email = value;
-  }
-  public resetEmail() {
-    this._email = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get emailInput() {
-    return this._email;
-  }
-
-  // fax - computed: false, optional: true, required: false
-  private _fax?: string; 
-  public get fax() {
-    return this.getStringAttribute('fax');
-  }
-  public set fax(value: string) {
-    this._fax = value;
-  }
-  public resetFax() {
-    this._fax = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get faxInput() {
-    return this._fax;
-  }
-
-  // first_name - computed: false, optional: true, required: false
-  private _firstName?: string; 
-  public get firstName() {
-    return this.getStringAttribute('first_name');
-  }
-  public set firstName(value: string) {
-    this._firstName = value;
-  }
-  public resetFirstName() {
-    this._firstName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get firstNameInput() {
-    return this._firstName;
-  }
-
-  // last_name - computed: false, optional: true, required: false
-  private _lastName?: string; 
-  public get lastName() {
-    return this.getStringAttribute('last_name');
-  }
-  public set lastName(value: string) {
-    this._lastName = value;
-  }
-  public resetLastName() {
-    this._lastName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lastNameInput() {
-    return this._lastName;
-  }
-
-  // organization_name - computed: false, optional: true, required: false
-  private _organizationName?: string; 
-  public get organizationName() {
-    return this.getStringAttribute('organization_name');
-  }
-  public set organizationName(value: string) {
-    this._organizationName = value;
-  }
-  public resetOrganizationName() {
-    this._organizationName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get organizationNameInput() {
-    return this._organizationName;
-  }
-
-  // phone_number - computed: false, optional: true, required: false
-  private _phoneNumber?: string; 
-  public get phoneNumber() {
-    return this.getStringAttribute('phone_number');
-  }
-  public set phoneNumber(value: string) {
-    this._phoneNumber = value;
-  }
-  public resetPhoneNumber() {
-    this._phoneNumber = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get phoneNumberInput() {
-    return this._phoneNumber;
-  }
-
-  // state - computed: false, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-
-  // zip_code - computed: false, optional: true, required: false
-  private _zipCode?: string; 
-  public get zipCode() {
-    return this.getStringAttribute('zip_code');
-  }
-  public set zipCode(value: string) {
-    this._zipCode = value;
-  }
-  public resetZipCode() {
-    this._zipCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get zipCodeInput() {
-    return this._zipCode;
-  }
-
-  // extra_param - computed: false, optional: true, required: false
-  private _extraParam = new Route53DomainsDomainAdminContactExtraParamList(this, "extra_param", false);
-  public get extraParam() {
-    return this._extraParam;
-  }
-  public putExtraParam(value: Route53DomainsDomainAdminContactExtraParam[] | cdktn.IResolvable) {
-    this._extraParam.internalValue = value;
-  }
-  public resetExtraParam() {
-    this._extraParam.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get extraParamInput() {
-    return this._extraParam.internalValue;
-  }
-}
-
-export class Route53DomainsDomainAdminContactList extends cdktn.ComplexList {
-  public internalValue? : Route53DomainsDomainAdminContact[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Route53DomainsDomainAdminContactOutputReference {
-    return new Route53DomainsDomainAdminContactOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return route53DomainsDomainTechContactToHclTerraform(struct);
 }
 export interface Route53DomainsDomainRegistrantContactExtraParam {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#name Route53DomainsDomain#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#name Route53DomainsDomain#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#value Route53DomainsDomain#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#value Route53DomainsDomain#value}
   */
   readonly value: string;
 }
 
 export function route53DomainsDomainRegistrantContactExtraParamToTerraform(struct?: Route53DomainsDomainRegistrantContactExtraParam | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return route53DomainsDomainTechContactExtraParamToTerraform(struct);
 }
-
 
 export function route53DomainsDomainRegistrantContactExtraParamToHclTerraform(struct?: Route53DomainsDomainRegistrantContactExtraParam | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Route53DomainsDomainRegistrantContactExtraParamOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Route53DomainsDomainRegistrantContactExtraParam | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Route53DomainsDomainRegistrantContactExtraParam | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class Route53DomainsDomainRegistrantContactExtraParamList extends cdktn.ComplexList {
-  public internalValue? : Route53DomainsDomainRegistrantContactExtraParam[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Route53DomainsDomainRegistrantContactExtraParamOutputReference {
-    return new Route53DomainsDomainRegistrantContactExtraParamOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return route53DomainsDomainTechContactExtraParamToHclTerraform(struct);
 }
 export interface Route53DomainsDomainRegistrantContact {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#address_line_1 Route53DomainsDomain#address_line_1}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#address_line_1 Route53DomainsDomain#address_line_1}
   */
   readonly addressLine1?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#address_line_2 Route53DomainsDomain#address_line_2}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#address_line_2 Route53DomainsDomain#address_line_2}
   */
   readonly addressLine2?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#city Route53DomainsDomain#city}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#city Route53DomainsDomain#city}
   */
   readonly city?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#contact_type Route53DomainsDomain#contact_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#contact_type Route53DomainsDomain#contact_type}
   */
   readonly contactType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#country_code Route53DomainsDomain#country_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#country_code Route53DomainsDomain#country_code}
   */
   readonly countryCode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#email Route53DomainsDomain#email}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#email Route53DomainsDomain#email}
   */
   readonly email?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#fax Route53DomainsDomain#fax}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#fax Route53DomainsDomain#fax}
   */
   readonly fax?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#first_name Route53DomainsDomain#first_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#first_name Route53DomainsDomain#first_name}
   */
   readonly firstName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#last_name Route53DomainsDomain#last_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#last_name Route53DomainsDomain#last_name}
   */
   readonly lastName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#organization_name Route53DomainsDomain#organization_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#organization_name Route53DomainsDomain#organization_name}
   */
   readonly organizationName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#phone_number Route53DomainsDomain#phone_number}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#phone_number Route53DomainsDomain#phone_number}
   */
   readonly phoneNumber?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#state Route53DomainsDomain#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#state Route53DomainsDomain#state}
   */
   readonly state?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#zip_code Route53DomainsDomain#zip_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#zip_code Route53DomainsDomain#zip_code}
   */
   readonly zipCode?: string;
   /**
   * extra_param block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#extra_param Route53DomainsDomain#extra_param}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#extra_param Route53DomainsDomain#extra_param}
   */
   readonly extraParam?: Route53DomainsDomainRegistrantContactExtraParam[] | cdktn.IResolvable;
 }
 
 export function route53DomainsDomainRegistrantContactToTerraform(struct?: Route53DomainsDomainRegistrantContact | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    address_line_1: cdktn.stringToTerraform(struct!.addressLine1),
-    address_line_2: cdktn.stringToTerraform(struct!.addressLine2),
-    city: cdktn.stringToTerraform(struct!.city),
-    contact_type: cdktn.stringToTerraform(struct!.contactType),
-    country_code: cdktn.stringToTerraform(struct!.countryCode),
-    email: cdktn.stringToTerraform(struct!.email),
-    fax: cdktn.stringToTerraform(struct!.fax),
-    first_name: cdktn.stringToTerraform(struct!.firstName),
-    last_name: cdktn.stringToTerraform(struct!.lastName),
-    organization_name: cdktn.stringToTerraform(struct!.organizationName),
-    phone_number: cdktn.stringToTerraform(struct!.phoneNumber),
-    state: cdktn.stringToTerraform(struct!.state),
-    zip_code: cdktn.stringToTerraform(struct!.zipCode),
-    extra_param: cdktn.listMapper(route53DomainsDomainRegistrantContactExtraParamToTerraform, true)(struct!.extraParam),
-  }
+  return route53DomainsDomainTechContactToTerraform(struct);
 }
-
 
 export function route53DomainsDomainRegistrantContactToHclTerraform(struct?: Route53DomainsDomainRegistrantContact | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    address_line_1: {
-      value: cdktn.stringToHclTerraform(struct!.addressLine1),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    address_line_2: {
-      value: cdktn.stringToHclTerraform(struct!.addressLine2),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    city: {
-      value: cdktn.stringToHclTerraform(struct!.city),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    contact_type: {
-      value: cdktn.stringToHclTerraform(struct!.contactType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    country_code: {
-      value: cdktn.stringToHclTerraform(struct!.countryCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    email: {
-      value: cdktn.stringToHclTerraform(struct!.email),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    fax: {
-      value: cdktn.stringToHclTerraform(struct!.fax),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    first_name: {
-      value: cdktn.stringToHclTerraform(struct!.firstName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    last_name: {
-      value: cdktn.stringToHclTerraform(struct!.lastName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    organization_name: {
-      value: cdktn.stringToHclTerraform(struct!.organizationName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    phone_number: {
-      value: cdktn.stringToHclTerraform(struct!.phoneNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    state: {
-      value: cdktn.stringToHclTerraform(struct!.state),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    zip_code: {
-      value: cdktn.stringToHclTerraform(struct!.zipCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    extra_param: {
-      value: cdktn.listMapperHcl(route53DomainsDomainRegistrantContactExtraParamToHclTerraform, true)(struct!.extraParam),
-      isBlock: true,
-      type: "list",
-      storageClassType: "Route53DomainsDomainRegistrantContactExtraParamList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class Route53DomainsDomainRegistrantContactOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): Route53DomainsDomainRegistrantContact | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._addressLine1 !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.addressLine1 = this._addressLine1;
-    }
-    if (this._addressLine2 !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.addressLine2 = this._addressLine2;
-    }
-    if (this._city !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.city = this._city;
-    }
-    if (this._contactType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contactType = this._contactType;
-    }
-    if (this._countryCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.countryCode = this._countryCode;
-    }
-    if (this._email !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.email = this._email;
-    }
-    if (this._fax !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fax = this._fax;
-    }
-    if (this._firstName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.firstName = this._firstName;
-    }
-    if (this._lastName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lastName = this._lastName;
-    }
-    if (this._organizationName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.organizationName = this._organizationName;
-    }
-    if (this._phoneNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.phoneNumber = this._phoneNumber;
-    }
-    if (this._state !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.state = this._state;
-    }
-    if (this._zipCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.zipCode = this._zipCode;
-    }
-    if (this._extraParam?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.extraParam = this._extraParam?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: Route53DomainsDomainRegistrantContact | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._addressLine1 = undefined;
-      this._addressLine2 = undefined;
-      this._city = undefined;
-      this._contactType = undefined;
-      this._countryCode = undefined;
-      this._email = undefined;
-      this._fax = undefined;
-      this._firstName = undefined;
-      this._lastName = undefined;
-      this._organizationName = undefined;
-      this._phoneNumber = undefined;
-      this._state = undefined;
-      this._zipCode = undefined;
-      this._extraParam.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._addressLine1 = value.addressLine1;
-      this._addressLine2 = value.addressLine2;
-      this._city = value.city;
-      this._contactType = value.contactType;
-      this._countryCode = value.countryCode;
-      this._email = value.email;
-      this._fax = value.fax;
-      this._firstName = value.firstName;
-      this._lastName = value.lastName;
-      this._organizationName = value.organizationName;
-      this._phoneNumber = value.phoneNumber;
-      this._state = value.state;
-      this._zipCode = value.zipCode;
-      this._extraParam.internalValue = value.extraParam;
-    }
-  }
-
-  // address_line_1 - computed: false, optional: true, required: false
-  private _addressLine1?: string; 
-  public get addressLine1() {
-    return this.getStringAttribute('address_line_1');
-  }
-  public set addressLine1(value: string) {
-    this._addressLine1 = value;
-  }
-  public resetAddressLine1() {
-    this._addressLine1 = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get addressLine1Input() {
-    return this._addressLine1;
-  }
-
-  // address_line_2 - computed: false, optional: true, required: false
-  private _addressLine2?: string; 
-  public get addressLine2() {
-    return this.getStringAttribute('address_line_2');
-  }
-  public set addressLine2(value: string) {
-    this._addressLine2 = value;
-  }
-  public resetAddressLine2() {
-    this._addressLine2 = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get addressLine2Input() {
-    return this._addressLine2;
-  }
-
-  // city - computed: false, optional: true, required: false
-  private _city?: string; 
-  public get city() {
-    return this.getStringAttribute('city');
-  }
-  public set city(value: string) {
-    this._city = value;
-  }
-  public resetCity() {
-    this._city = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cityInput() {
-    return this._city;
-  }
-
-  // contact_type - computed: false, optional: true, required: false
-  private _contactType?: string; 
-  public get contactType() {
-    return this.getStringAttribute('contact_type');
-  }
-  public set contactType(value: string) {
-    this._contactType = value;
-  }
-  public resetContactType() {
-    this._contactType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contactTypeInput() {
-    return this._contactType;
-  }
-
-  // country_code - computed: false, optional: true, required: false
-  private _countryCode?: string; 
-  public get countryCode() {
-    return this.getStringAttribute('country_code');
-  }
-  public set countryCode(value: string) {
-    this._countryCode = value;
-  }
-  public resetCountryCode() {
-    this._countryCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countryCodeInput() {
-    return this._countryCode;
-  }
-
-  // email - computed: false, optional: true, required: false
-  private _email?: string; 
-  public get email() {
-    return this.getStringAttribute('email');
-  }
-  public set email(value: string) {
-    this._email = value;
-  }
-  public resetEmail() {
-    this._email = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get emailInput() {
-    return this._email;
-  }
-
-  // fax - computed: false, optional: true, required: false
-  private _fax?: string; 
-  public get fax() {
-    return this.getStringAttribute('fax');
-  }
-  public set fax(value: string) {
-    this._fax = value;
-  }
-  public resetFax() {
-    this._fax = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get faxInput() {
-    return this._fax;
-  }
-
-  // first_name - computed: false, optional: true, required: false
-  private _firstName?: string; 
-  public get firstName() {
-    return this.getStringAttribute('first_name');
-  }
-  public set firstName(value: string) {
-    this._firstName = value;
-  }
-  public resetFirstName() {
-    this._firstName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get firstNameInput() {
-    return this._firstName;
-  }
-
-  // last_name - computed: false, optional: true, required: false
-  private _lastName?: string; 
-  public get lastName() {
-    return this.getStringAttribute('last_name');
-  }
-  public set lastName(value: string) {
-    this._lastName = value;
-  }
-  public resetLastName() {
-    this._lastName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lastNameInput() {
-    return this._lastName;
-  }
-
-  // organization_name - computed: false, optional: true, required: false
-  private _organizationName?: string; 
-  public get organizationName() {
-    return this.getStringAttribute('organization_name');
-  }
-  public set organizationName(value: string) {
-    this._organizationName = value;
-  }
-  public resetOrganizationName() {
-    this._organizationName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get organizationNameInput() {
-    return this._organizationName;
-  }
-
-  // phone_number - computed: false, optional: true, required: false
-  private _phoneNumber?: string; 
-  public get phoneNumber() {
-    return this.getStringAttribute('phone_number');
-  }
-  public set phoneNumber(value: string) {
-    this._phoneNumber = value;
-  }
-  public resetPhoneNumber() {
-    this._phoneNumber = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get phoneNumberInput() {
-    return this._phoneNumber;
-  }
-
-  // state - computed: false, optional: true, required: false
-  private _state?: string; 
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-  public set state(value: string) {
-    this._state = value;
-  }
-  public resetState() {
-    this._state = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stateInput() {
-    return this._state;
-  }
-
-  // zip_code - computed: false, optional: true, required: false
-  private _zipCode?: string; 
-  public get zipCode() {
-    return this.getStringAttribute('zip_code');
-  }
-  public set zipCode(value: string) {
-    this._zipCode = value;
-  }
-  public resetZipCode() {
-    this._zipCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get zipCodeInput() {
-    return this._zipCode;
-  }
-
-  // extra_param - computed: false, optional: true, required: false
-  private _extraParam = new Route53DomainsDomainRegistrantContactExtraParamList(this, "extra_param", false);
-  public get extraParam() {
-    return this._extraParam;
-  }
-  public putExtraParam(value: Route53DomainsDomainRegistrantContactExtraParam[] | cdktn.IResolvable) {
-    this._extraParam.internalValue = value;
-  }
-  public resetExtraParam() {
-    this._extraParam.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get extraParamInput() {
-    return this._extraParam.internalValue;
-  }
-}
-
-export class Route53DomainsDomainRegistrantContactList extends cdktn.ComplexList {
-  public internalValue? : Route53DomainsDomainRegistrantContact[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): Route53DomainsDomainRegistrantContactOutputReference {
-    return new Route53DomainsDomainRegistrantContactOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return route53DomainsDomainTechContactToHclTerraform(struct);
 }
 export interface Route53DomainsDomainTechContactExtraParam {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#name Route53DomainsDomain#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#name Route53DomainsDomain#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#value Route53DomainsDomain#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#value Route53DomainsDomain#value}
   */
   readonly value: string;
 }
@@ -2449,61 +1241,61 @@ export class Route53DomainsDomainTechContactExtraParamList extends cdktn.Complex
 }
 export interface Route53DomainsDomainTechContact {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#address_line_1 Route53DomainsDomain#address_line_1}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#address_line_1 Route53DomainsDomain#address_line_1}
   */
   readonly addressLine1?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#address_line_2 Route53DomainsDomain#address_line_2}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#address_line_2 Route53DomainsDomain#address_line_2}
   */
   readonly addressLine2?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#city Route53DomainsDomain#city}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#city Route53DomainsDomain#city}
   */
   readonly city?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#contact_type Route53DomainsDomain#contact_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#contact_type Route53DomainsDomain#contact_type}
   */
   readonly contactType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#country_code Route53DomainsDomain#country_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#country_code Route53DomainsDomain#country_code}
   */
   readonly countryCode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#email Route53DomainsDomain#email}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#email Route53DomainsDomain#email}
   */
   readonly email?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#fax Route53DomainsDomain#fax}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#fax Route53DomainsDomain#fax}
   */
   readonly fax?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#first_name Route53DomainsDomain#first_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#first_name Route53DomainsDomain#first_name}
   */
   readonly firstName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#last_name Route53DomainsDomain#last_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#last_name Route53DomainsDomain#last_name}
   */
   readonly lastName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#organization_name Route53DomainsDomain#organization_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#organization_name Route53DomainsDomain#organization_name}
   */
   readonly organizationName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#phone_number Route53DomainsDomain#phone_number}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#phone_number Route53DomainsDomain#phone_number}
   */
   readonly phoneNumber?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#state Route53DomainsDomain#state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#state Route53DomainsDomain#state}
   */
   readonly state?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#zip_code Route53DomainsDomain#zip_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#zip_code Route53DomainsDomain#zip_code}
   */
   readonly zipCode?: string;
   /**
   * extra_param block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#extra_param Route53DomainsDomain#extra_param}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#extra_param Route53DomainsDomain#extra_param}
   */
   readonly extraParam?: Route53DomainsDomainTechContactExtraParam[] | cdktn.IResolvable;
 }
@@ -2998,19 +1790,19 @@ export interface Route53DomainsDomainTimeouts {
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#create Route53DomainsDomain#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#create Route53DomainsDomain#create}
   */
   readonly create?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Setting a timeout for a Delete operation is only applicable if changes are saved into state before the destroy operation occurs.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#delete Route53DomainsDomain#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#delete Route53DomainsDomain#delete}
   */
   readonly delete?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#update Route53DomainsDomain#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#update Route53DomainsDomain#update}
   */
   readonly update?: string;
 }
@@ -3162,7 +1954,7 @@ export class Route53DomainsDomainTimeoutsOutputReference extends cdktn.ComplexOb
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain aws_route53domains_domain}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain aws_route53domains_domain}
 */
 export class Route53DomainsDomain extends cdktn.TerraformResource {
 
@@ -3178,7 +1970,7 @@ export class Route53DomainsDomain extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a Route53DomainsDomain resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the Route53DomainsDomain to import
-  * @param importFromId The id of the existing Route53DomainsDomain that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing Route53DomainsDomain that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the Route53DomainsDomain to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -3190,7 +1982,7 @@ export class Route53DomainsDomain extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/route53domains_domain aws_route53domains_domain} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/route53domains_domain aws_route53domains_domain} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -3201,7 +1993,7 @@ export class Route53DomainsDomain extends cdktn.TerraformResource {
       terraformResourceType: 'aws_route53domains_domain',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -3463,7 +2255,7 @@ export class Route53DomainsDomain extends cdktn.TerraformResource {
   }
 
   // admin_contact - computed: false, optional: true, required: false
-  private _adminContact = new Route53DomainsDomainAdminContactList(this, "admin_contact", false);
+  private _adminContact = new Route53DomainsDomainTechContactList(this, "admin_contact", false);
   public get adminContact() {
     return this._adminContact;
   }
@@ -3474,12 +2266,12 @@ export class Route53DomainsDomain extends cdktn.TerraformResource {
     this._adminContact.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get adminContactInput() {
+  public get adminContactInput(): Route53DomainsDomainAdminContact[] | cdktn.IResolvable | undefined {
     return this._adminContact.internalValue;
   }
 
   // registrant_contact - computed: false, optional: true, required: false
-  private _registrantContact = new Route53DomainsDomainRegistrantContactList(this, "registrant_contact", false);
+  private _registrantContact = new Route53DomainsDomainTechContactList(this, "registrant_contact", false);
   public get registrantContact() {
     return this._registrantContact;
   }
@@ -3490,7 +2282,7 @@ export class Route53DomainsDomain extends cdktn.TerraformResource {
     this._registrantContact.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get registrantContactInput() {
+  public get registrantContactInput(): Route53DomainsDomainRegistrantContact[] | cdktn.IResolvable | undefined {
     return this._registrantContact.internalValue;
   }
 
@@ -3543,8 +2335,8 @@ export class Route53DomainsDomain extends cdktn.TerraformResource {
       tags: cdktn.hashMapper(cdktn.stringToTerraform)(this._tags),
       tech_privacy: cdktn.booleanToTerraform(this._techPrivacy),
       transfer_lock: cdktn.booleanToTerraform(this._transferLock),
-      admin_contact: cdktn.listMapper(route53DomainsDomainAdminContactToTerraform, true)(this._adminContact.internalValue),
-      registrant_contact: cdktn.listMapper(route53DomainsDomainRegistrantContactToTerraform, true)(this._registrantContact.internalValue),
+      admin_contact: cdktn.listMapper(route53DomainsDomainTechContactToTerraform, true)(this._adminContact.internalValue),
+      registrant_contact: cdktn.listMapper(route53DomainsDomainTechContactToTerraform, true)(this._registrantContact.internalValue),
       tech_contact: cdktn.listMapper(route53DomainsDomainTechContactToTerraform, true)(this._techContact.internalValue),
       timeouts: route53DomainsDomainTimeoutsToTerraform(this._timeouts.internalValue),
     };
@@ -3619,16 +2411,16 @@ export class Route53DomainsDomain extends cdktn.TerraformResource {
         storageClassType: "boolean",
       },
       admin_contact: {
-        value: cdktn.listMapperHcl(route53DomainsDomainAdminContactToHclTerraform, true)(this._adminContact.internalValue),
+        value: cdktn.listMapperHcl(route53DomainsDomainTechContactToHclTerraform, true)(this._adminContact.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "Route53DomainsDomainAdminContactList",
+        storageClassType: "Route53DomainsDomainTechContactList",
       },
       registrant_contact: {
-        value: cdktn.listMapperHcl(route53DomainsDomainRegistrantContactToHclTerraform, true)(this._registrantContact.internalValue),
+        value: cdktn.listMapperHcl(route53DomainsDomainTechContactToHclTerraform, true)(this._registrantContact.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "Route53DomainsDomainRegistrantContactList",
+        storageClassType: "Route53DomainsDomainTechContactList",
       },
       tech_contact: {
         value: cdktn.listMapperHcl(route53DomainsDomainTechContactToHclTerraform, true)(this._techContact.internalValue),

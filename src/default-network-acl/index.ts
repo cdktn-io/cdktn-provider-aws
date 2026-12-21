@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,11 +13,11 @@ import * as cdktn from 'cdktn';
 
 export interface DefaultNetworkAclConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#default_network_acl_id DefaultNetworkAcl#default_network_acl_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#default_network_acl_id DefaultNetworkAcl#default_network_acl_id}
   */
   readonly defaultNetworkAclId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#id DefaultNetworkAcl#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#id DefaultNetworkAcl#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -26,69 +26,69 @@ export interface DefaultNetworkAclConfig extends cdktn.TerraformMetaArguments {
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#region DefaultNetworkAcl#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#region DefaultNetworkAcl#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#subnet_ids DefaultNetworkAcl#subnet_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#subnet_ids DefaultNetworkAcl#subnet_ids}
   */
   readonly subnetIds?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#tags DefaultNetworkAcl#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#tags DefaultNetworkAcl#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#tags_all DefaultNetworkAcl#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#tags_all DefaultNetworkAcl#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
   * egress block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#egress DefaultNetworkAcl#egress}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#egress DefaultNetworkAcl#egress}
   */
   readonly egress?: DefaultNetworkAclEgress[] | cdktn.IResolvable;
   /**
   * ingress block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#ingress DefaultNetworkAcl#ingress}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#ingress DefaultNetworkAcl#ingress}
   */
   readonly ingress?: DefaultNetworkAclIngress[] | cdktn.IResolvable;
 }
 export interface DefaultNetworkAclEgress {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#action DefaultNetworkAcl#action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#action DefaultNetworkAcl#action}
   */
   readonly action: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#cidr_block DefaultNetworkAcl#cidr_block}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#cidr_block DefaultNetworkAcl#cidr_block}
   */
   readonly cidrBlock?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#from_port DefaultNetworkAcl#from_port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#from_port DefaultNetworkAcl#from_port}
   */
   readonly fromPort: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#icmp_code DefaultNetworkAcl#icmp_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#icmp_code DefaultNetworkAcl#icmp_code}
   */
   readonly icmpCode?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#icmp_type DefaultNetworkAcl#icmp_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#icmp_type DefaultNetworkAcl#icmp_type}
   */
   readonly icmpType?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#ipv6_cidr_block DefaultNetworkAcl#ipv6_cidr_block}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#ipv6_cidr_block DefaultNetworkAcl#ipv6_cidr_block}
   */
   readonly ipv6CidrBlock?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#protocol DefaultNetworkAcl#protocol}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#protocol DefaultNetworkAcl#protocol}
   */
   readonly protocol: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#rule_no DefaultNetworkAcl#rule_no}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#rule_no DefaultNetworkAcl#rule_no}
   */
   readonly ruleNo: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#to_port DefaultNetworkAcl#to_port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#to_port DefaultNetworkAcl#to_port}
   */
   readonly toPort: number;
 }
@@ -421,372 +421,53 @@ export class DefaultNetworkAclEgressList extends cdktn.ComplexList {
 }
 export interface DefaultNetworkAclIngress {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#action DefaultNetworkAcl#action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#action DefaultNetworkAcl#action}
   */
   readonly action: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#cidr_block DefaultNetworkAcl#cidr_block}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#cidr_block DefaultNetworkAcl#cidr_block}
   */
   readonly cidrBlock?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#from_port DefaultNetworkAcl#from_port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#from_port DefaultNetworkAcl#from_port}
   */
   readonly fromPort: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#icmp_code DefaultNetworkAcl#icmp_code}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#icmp_code DefaultNetworkAcl#icmp_code}
   */
   readonly icmpCode?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#icmp_type DefaultNetworkAcl#icmp_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#icmp_type DefaultNetworkAcl#icmp_type}
   */
   readonly icmpType?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#ipv6_cidr_block DefaultNetworkAcl#ipv6_cidr_block}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#ipv6_cidr_block DefaultNetworkAcl#ipv6_cidr_block}
   */
   readonly ipv6CidrBlock?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#protocol DefaultNetworkAcl#protocol}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#protocol DefaultNetworkAcl#protocol}
   */
   readonly protocol: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#rule_no DefaultNetworkAcl#rule_no}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#rule_no DefaultNetworkAcl#rule_no}
   */
   readonly ruleNo: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#to_port DefaultNetworkAcl#to_port}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#to_port DefaultNetworkAcl#to_port}
   */
   readonly toPort: number;
 }
 
 export function defaultNetworkAclIngressToTerraform(struct?: DefaultNetworkAclIngress | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    action: cdktn.stringToTerraform(struct!.action),
-    cidr_block: cdktn.stringToTerraform(struct!.cidrBlock),
-    from_port: cdktn.numberToTerraform(struct!.fromPort),
-    icmp_code: cdktn.numberToTerraform(struct!.icmpCode),
-    icmp_type: cdktn.numberToTerraform(struct!.icmpType),
-    ipv6_cidr_block: cdktn.stringToTerraform(struct!.ipv6CidrBlock),
-    protocol: cdktn.stringToTerraform(struct!.protocol),
-    rule_no: cdktn.numberToTerraform(struct!.ruleNo),
-    to_port: cdktn.numberToTerraform(struct!.toPort),
-  }
+  return defaultNetworkAclEgressToTerraform(struct);
 }
-
 
 export function defaultNetworkAclIngressToHclTerraform(struct?: DefaultNetworkAclIngress | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    action: {
-      value: cdktn.stringToHclTerraform(struct!.action),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    cidr_block: {
-      value: cdktn.stringToHclTerraform(struct!.cidrBlock),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    from_port: {
-      value: cdktn.numberToHclTerraform(struct!.fromPort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    icmp_code: {
-      value: cdktn.numberToHclTerraform(struct!.icmpCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    icmp_type: {
-      value: cdktn.numberToHclTerraform(struct!.icmpType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    ipv6_cidr_block: {
-      value: cdktn.stringToHclTerraform(struct!.ipv6CidrBlock),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    protocol: {
-      value: cdktn.stringToHclTerraform(struct!.protocol),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rule_no: {
-      value: cdktn.numberToHclTerraform(struct!.ruleNo),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    to_port: {
-      value: cdktn.numberToHclTerraform(struct!.toPort),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DefaultNetworkAclIngressOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DefaultNetworkAclIngress | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._action !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.action = this._action;
-    }
-    if (this._cidrBlock !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cidrBlock = this._cidrBlock;
-    }
-    if (this._fromPort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fromPort = this._fromPort;
-    }
-    if (this._icmpCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.icmpCode = this._icmpCode;
-    }
-    if (this._icmpType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.icmpType = this._icmpType;
-    }
-    if (this._ipv6CidrBlock !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipv6CidrBlock = this._ipv6CidrBlock;
-    }
-    if (this._protocol !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.protocol = this._protocol;
-    }
-    if (this._ruleNo !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ruleNo = this._ruleNo;
-    }
-    if (this._toPort !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toPort = this._toPort;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DefaultNetworkAclIngress | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._action = undefined;
-      this._cidrBlock = undefined;
-      this._fromPort = undefined;
-      this._icmpCode = undefined;
-      this._icmpType = undefined;
-      this._ipv6CidrBlock = undefined;
-      this._protocol = undefined;
-      this._ruleNo = undefined;
-      this._toPort = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._action = value.action;
-      this._cidrBlock = value.cidrBlock;
-      this._fromPort = value.fromPort;
-      this._icmpCode = value.icmpCode;
-      this._icmpType = value.icmpType;
-      this._ipv6CidrBlock = value.ipv6CidrBlock;
-      this._protocol = value.protocol;
-      this._ruleNo = value.ruleNo;
-      this._toPort = value.toPort;
-    }
-  }
-
-  // action - computed: false, optional: false, required: true
-  private _action?: string; 
-  public get action() {
-    return this.getStringAttribute('action');
-  }
-  public set action(value: string) {
-    this._action = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get actionInput() {
-    return this._action;
-  }
-
-  // cidr_block - computed: false, optional: true, required: false
-  private _cidrBlock?: string; 
-  public get cidrBlock() {
-    return this.getStringAttribute('cidr_block');
-  }
-  public set cidrBlock(value: string) {
-    this._cidrBlock = value;
-  }
-  public resetCidrBlock() {
-    this._cidrBlock = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cidrBlockInput() {
-    return this._cidrBlock;
-  }
-
-  // from_port - computed: false, optional: false, required: true
-  private _fromPort?: number; 
-  public get fromPort() {
-    return this.getNumberAttribute('from_port');
-  }
-  public set fromPort(value: number) {
-    this._fromPort = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fromPortInput() {
-    return this._fromPort;
-  }
-
-  // icmp_code - computed: false, optional: true, required: false
-  private _icmpCode?: number; 
-  public get icmpCode() {
-    return this.getNumberAttribute('icmp_code');
-  }
-  public set icmpCode(value: number) {
-    this._icmpCode = value;
-  }
-  public resetIcmpCode() {
-    this._icmpCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get icmpCodeInput() {
-    return this._icmpCode;
-  }
-
-  // icmp_type - computed: false, optional: true, required: false
-  private _icmpType?: number; 
-  public get icmpType() {
-    return this.getNumberAttribute('icmp_type');
-  }
-  public set icmpType(value: number) {
-    this._icmpType = value;
-  }
-  public resetIcmpType() {
-    this._icmpType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get icmpTypeInput() {
-    return this._icmpType;
-  }
-
-  // ipv6_cidr_block - computed: false, optional: true, required: false
-  private _ipv6CidrBlock?: string; 
-  public get ipv6CidrBlock() {
-    return this.getStringAttribute('ipv6_cidr_block');
-  }
-  public set ipv6CidrBlock(value: string) {
-    this._ipv6CidrBlock = value;
-  }
-  public resetIpv6CidrBlock() {
-    this._ipv6CidrBlock = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipv6CidrBlockInput() {
-    return this._ipv6CidrBlock;
-  }
-
-  // protocol - computed: false, optional: false, required: true
-  private _protocol?: string; 
-  public get protocol() {
-    return this.getStringAttribute('protocol');
-  }
-  public set protocol(value: string) {
-    this._protocol = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get protocolInput() {
-    return this._protocol;
-  }
-
-  // rule_no - computed: false, optional: false, required: true
-  private _ruleNo?: number; 
-  public get ruleNo() {
-    return this.getNumberAttribute('rule_no');
-  }
-  public set ruleNo(value: number) {
-    this._ruleNo = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ruleNoInput() {
-    return this._ruleNo;
-  }
-
-  // to_port - computed: false, optional: false, required: true
-  private _toPort?: number; 
-  public get toPort() {
-    return this.getNumberAttribute('to_port');
-  }
-  public set toPort(value: number) {
-    this._toPort = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toPortInput() {
-    return this._toPort;
-  }
-}
-
-export class DefaultNetworkAclIngressList extends cdktn.ComplexList {
-  public internalValue? : DefaultNetworkAclIngress[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DefaultNetworkAclIngressOutputReference {
-    return new DefaultNetworkAclIngressOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return defaultNetworkAclEgressToHclTerraform(struct);
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl aws_default_network_acl}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl aws_default_network_acl}
 */
 export class DefaultNetworkAcl extends cdktn.TerraformResource {
 
@@ -802,7 +483,7 @@ export class DefaultNetworkAcl extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a DefaultNetworkAcl resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DefaultNetworkAcl to import
-  * @param importFromId The id of the existing DefaultNetworkAcl that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DefaultNetworkAcl that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DefaultNetworkAcl to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -814,7 +495,7 @@ export class DefaultNetworkAcl extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_network_acl aws_default_network_acl} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_network_acl aws_default_network_acl} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -825,7 +506,7 @@ export class DefaultNetworkAcl extends cdktn.TerraformResource {
       terraformResourceType: 'aws_default_network_acl',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -975,7 +656,7 @@ export class DefaultNetworkAcl extends cdktn.TerraformResource {
   }
 
   // ingress - computed: false, optional: true, required: false
-  private _ingress = new DefaultNetworkAclIngressList(this, "ingress", true);
+  private _ingress = new DefaultNetworkAclEgressList(this, "ingress", true);
   public get ingress() {
     return this._ingress;
   }
@@ -986,7 +667,7 @@ export class DefaultNetworkAcl extends cdktn.TerraformResource {
     this._ingress.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ingressInput() {
+  public get ingressInput(): DefaultNetworkAclIngress[] | cdktn.IResolvable | undefined {
     return this._ingress.internalValue;
   }
 
@@ -1003,7 +684,7 @@ export class DefaultNetworkAcl extends cdktn.TerraformResource {
       tags: cdktn.hashMapper(cdktn.stringToTerraform)(this._tags),
       tags_all: cdktn.hashMapper(cdktn.stringToTerraform)(this._tagsAll),
       egress: cdktn.listMapper(defaultNetworkAclEgressToTerraform, true)(this._egress.internalValue),
-      ingress: cdktn.listMapper(defaultNetworkAclIngressToTerraform, true)(this._ingress.internalValue),
+      ingress: cdktn.listMapper(defaultNetworkAclEgressToTerraform, true)(this._ingress.internalValue),
     };
   }
 
@@ -1052,10 +733,10 @@ export class DefaultNetworkAcl extends cdktn.TerraformResource {
         storageClassType: "DefaultNetworkAclEgressList",
       },
       ingress: {
-        value: cdktn.listMapperHcl(defaultNetworkAclIngressToHclTerraform, true)(this._ingress.internalValue),
+        value: cdktn.listMapperHcl(defaultNetworkAclEgressToHclTerraform, true)(this._ingress.internalValue),
         isBlock: true,
         type: "set",
-        storageClassType: "DefaultNetworkAclIngressList",
+        storageClassType: "DefaultNetworkAclEgressList",
       },
     };
 

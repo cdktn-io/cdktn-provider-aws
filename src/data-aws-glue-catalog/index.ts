@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/glue_catalog
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/glue_catalog
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,13 +13,13 @@ import * as cdktn from 'cdktn';
 
 export interface DataAwsGlueCatalogConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/glue_catalog#name DataAwsGlueCatalog#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/glue_catalog#name DataAwsGlueCatalog#name}
   */
   readonly name: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/glue_catalog#region DataAwsGlueCatalog#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/glue_catalog#region DataAwsGlueCatalog#region}
   */
   readonly region?: string;
 }
@@ -318,157 +318,21 @@ export interface DataAwsGlueCatalogCreateDatabaseDefaultPermissionsPrincipal {
 }
 
 export function dataAwsGlueCatalogCreateDatabaseDefaultPermissionsPrincipalToTerraform(struct?: DataAwsGlueCatalogCreateDatabaseDefaultPermissionsPrincipal): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsGlueCatalogCreateTableDefaultPermissionsPrincipalToTerraform(struct);
 }
-
 
 export function dataAwsGlueCatalogCreateDatabaseDefaultPermissionsPrincipalToHclTerraform(struct?: DataAwsGlueCatalogCreateDatabaseDefaultPermissionsPrincipal): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsGlueCatalogCreateDatabaseDefaultPermissionsPrincipalOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsGlueCatalogCreateDatabaseDefaultPermissionsPrincipal | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsGlueCatalogCreateDatabaseDefaultPermissionsPrincipal | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // data_lake_principal_identifier - computed: true, optional: false, required: false
-  public get dataLakePrincipalIdentifier() {
-    return this.getStringAttribute('data_lake_principal_identifier');
-  }
-}
-
-export class DataAwsGlueCatalogCreateDatabaseDefaultPermissionsPrincipalList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsGlueCatalogCreateDatabaseDefaultPermissionsPrincipalOutputReference {
-    return new DataAwsGlueCatalogCreateDatabaseDefaultPermissionsPrincipalOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsGlueCatalogCreateTableDefaultPermissionsPrincipalToHclTerraform(struct);
 }
 export interface DataAwsGlueCatalogCreateDatabaseDefaultPermissions {
 }
 
 export function dataAwsGlueCatalogCreateDatabaseDefaultPermissionsToTerraform(struct?: DataAwsGlueCatalogCreateDatabaseDefaultPermissions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return dataAwsGlueCatalogCreateTableDefaultPermissionsToTerraform(struct);
 }
-
 
 export function dataAwsGlueCatalogCreateDatabaseDefaultPermissionsToHclTerraform(struct?: DataAwsGlueCatalogCreateDatabaseDefaultPermissions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DataAwsGlueCatalogCreateDatabaseDefaultPermissionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DataAwsGlueCatalogCreateDatabaseDefaultPermissions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DataAwsGlueCatalogCreateDatabaseDefaultPermissions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // permissions - computed: true, optional: false, required: false
-  public get permissions() {
-    return this.getListAttribute('permissions');
-  }
-
-  // principal - computed: true, optional: false, required: false
-  private _principal = new DataAwsGlueCatalogCreateDatabaseDefaultPermissionsPrincipalList(this, "principal", false);
-  public get principal() {
-    return this._principal;
-  }
-}
-
-export class DataAwsGlueCatalogCreateDatabaseDefaultPermissionsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DataAwsGlueCatalogCreateDatabaseDefaultPermissionsOutputReference {
-    return new DataAwsGlueCatalogCreateDatabaseDefaultPermissionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return dataAwsGlueCatalogCreateTableDefaultPermissionsToHclTerraform(struct);
 }
 export interface DataAwsGlueCatalogCreateTableDefaultPermissionsPrincipal {
 }
@@ -788,7 +652,7 @@ export class DataAwsGlueCatalogTargetRedshiftCatalogList extends cdktn.ComplexLi
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/glue_catalog aws_glue_catalog}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/glue_catalog aws_glue_catalog}
 */
 export class DataAwsGlueCatalog extends cdktn.TerraformDataSource {
 
@@ -804,7 +668,7 @@ export class DataAwsGlueCatalog extends cdktn.TerraformDataSource {
   * Generates CDKTN code for importing a DataAwsGlueCatalog resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DataAwsGlueCatalog to import
-  * @param importFromId The id of the existing DataAwsGlueCatalog that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/glue_catalog#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DataAwsGlueCatalog that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/glue_catalog#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DataAwsGlueCatalog to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -816,7 +680,7 @@ export class DataAwsGlueCatalog extends cdktn.TerraformDataSource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/data-sources/glue_catalog aws_glue_catalog} Data Source
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/glue_catalog aws_glue_catalog} Data Source
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -827,7 +691,7 @@ export class DataAwsGlueCatalog extends cdktn.TerraformDataSource {
       terraformResourceType: 'aws_glue_catalog',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -868,7 +732,7 @@ export class DataAwsGlueCatalog extends cdktn.TerraformDataSource {
   }
 
   // create_database_default_permissions - computed: true, optional: false, required: false
-  private _createDatabaseDefaultPermissions = new DataAwsGlueCatalogCreateDatabaseDefaultPermissionsList(this, "create_database_default_permissions", false);
+  private _createDatabaseDefaultPermissions = new DataAwsGlueCatalogCreateTableDefaultPermissionsList(this, "create_database_default_permissions", false);
   public get createDatabaseDefaultPermissions() {
     return this._createDatabaseDefaultPermissions;
   }

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,387 +13,81 @@ import * as cdktn from 'cdktn';
 
 export interface DatazonePolicyGrantConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#domain_identifier DatazonePolicyGrant#domain_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#domain_identifier DatazonePolicyGrant#domain_identifier}
   */
   readonly domainIdentifier: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#entity_identifier DatazonePolicyGrant#entity_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#entity_identifier DatazonePolicyGrant#entity_identifier}
   */
   readonly entityIdentifier: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#entity_type DatazonePolicyGrant#entity_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#entity_type DatazonePolicyGrant#entity_type}
   */
   readonly entityType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#policy_type DatazonePolicyGrant#policy_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#policy_type DatazonePolicyGrant#policy_type}
   */
   readonly policyType: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#region DatazonePolicyGrant#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#region DatazonePolicyGrant#region}
   */
   readonly region?: string;
   /**
   * detail block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#detail DatazonePolicyGrant#detail}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#detail DatazonePolicyGrant#detail}
   */
   readonly detail?: DatazonePolicyGrantDetail[] | cdktn.IResolvable;
   /**
   * principal block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#principal DatazonePolicyGrant#principal}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#principal DatazonePolicyGrant#principal}
   */
   readonly principal?: DatazonePolicyGrantPrincipal[] | cdktn.IResolvable;
 }
 export interface DatazonePolicyGrantDetailAddToProjectMemberPool {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#include_child_domain_units DatazonePolicyGrant#include_child_domain_units}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#include_child_domain_units DatazonePolicyGrant#include_child_domain_units}
   */
   readonly includeChildDomainUnits?: boolean | cdktn.IResolvable;
 }
 
 export function datazonePolicyGrantDetailAddToProjectMemberPoolToTerraform(struct?: DatazonePolicyGrantDetailAddToProjectMemberPool | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    include_child_domain_units: cdktn.booleanToTerraform(struct!.includeChildDomainUnits),
-  }
+  return datazonePolicyGrantDetailCreateProjectToTerraform(struct);
 }
-
 
 export function datazonePolicyGrantDetailAddToProjectMemberPoolToHclTerraform(struct?: DatazonePolicyGrantDetailAddToProjectMemberPool | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    include_child_domain_units: {
-      value: cdktn.booleanToHclTerraform(struct!.includeChildDomainUnits),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatazonePolicyGrantDetailAddToProjectMemberPoolOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DatazonePolicyGrantDetailAddToProjectMemberPool | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._includeChildDomainUnits !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.includeChildDomainUnits = this._includeChildDomainUnits;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatazonePolicyGrantDetailAddToProjectMemberPool | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._includeChildDomainUnits = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._includeChildDomainUnits = value.includeChildDomainUnits;
-    }
-  }
-
-  // include_child_domain_units - computed: false, optional: true, required: false
-  private _includeChildDomainUnits?: boolean | cdktn.IResolvable; 
-  public get includeChildDomainUnits() {
-    return this.getBooleanAttribute('include_child_domain_units');
-  }
-  public set includeChildDomainUnits(value: boolean | cdktn.IResolvable) {
-    this._includeChildDomainUnits = value;
-  }
-  public resetIncludeChildDomainUnits() {
-    this._includeChildDomainUnits = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includeChildDomainUnitsInput() {
-    return this._includeChildDomainUnits;
-  }
-}
-
-export class DatazonePolicyGrantDetailAddToProjectMemberPoolList extends cdktn.ComplexList {
-  public internalValue? : DatazonePolicyGrantDetailAddToProjectMemberPool[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DatazonePolicyGrantDetailAddToProjectMemberPoolOutputReference {
-    return new DatazonePolicyGrantDetailAddToProjectMemberPoolOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return datazonePolicyGrantDetailCreateProjectToHclTerraform(struct);
 }
 export interface DatazonePolicyGrantDetailCreateAssetType {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#include_child_domain_units DatazonePolicyGrant#include_child_domain_units}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#include_child_domain_units DatazonePolicyGrant#include_child_domain_units}
   */
   readonly includeChildDomainUnits?: boolean | cdktn.IResolvable;
 }
 
 export function datazonePolicyGrantDetailCreateAssetTypeToTerraform(struct?: DatazonePolicyGrantDetailCreateAssetType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    include_child_domain_units: cdktn.booleanToTerraform(struct!.includeChildDomainUnits),
-  }
+  return datazonePolicyGrantDetailCreateProjectToTerraform(struct);
 }
-
 
 export function datazonePolicyGrantDetailCreateAssetTypeToHclTerraform(struct?: DatazonePolicyGrantDetailCreateAssetType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    include_child_domain_units: {
-      value: cdktn.booleanToHclTerraform(struct!.includeChildDomainUnits),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatazonePolicyGrantDetailCreateAssetTypeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DatazonePolicyGrantDetailCreateAssetType | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._includeChildDomainUnits !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.includeChildDomainUnits = this._includeChildDomainUnits;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatazonePolicyGrantDetailCreateAssetType | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._includeChildDomainUnits = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._includeChildDomainUnits = value.includeChildDomainUnits;
-    }
-  }
-
-  // include_child_domain_units - computed: false, optional: true, required: false
-  private _includeChildDomainUnits?: boolean | cdktn.IResolvable; 
-  public get includeChildDomainUnits() {
-    return this.getBooleanAttribute('include_child_domain_units');
-  }
-  public set includeChildDomainUnits(value: boolean | cdktn.IResolvable) {
-    this._includeChildDomainUnits = value;
-  }
-  public resetIncludeChildDomainUnits() {
-    this._includeChildDomainUnits = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includeChildDomainUnitsInput() {
-    return this._includeChildDomainUnits;
-  }
-}
-
-export class DatazonePolicyGrantDetailCreateAssetTypeList extends cdktn.ComplexList {
-  public internalValue? : DatazonePolicyGrantDetailCreateAssetType[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DatazonePolicyGrantDetailCreateAssetTypeOutputReference {
-    return new DatazonePolicyGrantDetailCreateAssetTypeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return datazonePolicyGrantDetailCreateProjectToHclTerraform(struct);
 }
 export interface DatazonePolicyGrantDetailCreateDomainUnit {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#include_child_domain_units DatazonePolicyGrant#include_child_domain_units}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#include_child_domain_units DatazonePolicyGrant#include_child_domain_units}
   */
   readonly includeChildDomainUnits?: boolean | cdktn.IResolvable;
 }
 
 export function datazonePolicyGrantDetailCreateDomainUnitToTerraform(struct?: DatazonePolicyGrantDetailCreateDomainUnit | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    include_child_domain_units: cdktn.booleanToTerraform(struct!.includeChildDomainUnits),
-  }
+  return datazonePolicyGrantDetailCreateProjectToTerraform(struct);
 }
-
 
 export function datazonePolicyGrantDetailCreateDomainUnitToHclTerraform(struct?: DatazonePolicyGrantDetailCreateDomainUnit | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    include_child_domain_units: {
-      value: cdktn.booleanToHclTerraform(struct!.includeChildDomainUnits),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatazonePolicyGrantDetailCreateDomainUnitOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DatazonePolicyGrantDetailCreateDomainUnit | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._includeChildDomainUnits !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.includeChildDomainUnits = this._includeChildDomainUnits;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatazonePolicyGrantDetailCreateDomainUnit | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._includeChildDomainUnits = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._includeChildDomainUnits = value.includeChildDomainUnits;
-    }
-  }
-
-  // include_child_domain_units - computed: false, optional: true, required: false
-  private _includeChildDomainUnits?: boolean | cdktn.IResolvable; 
-  public get includeChildDomainUnits() {
-    return this.getBooleanAttribute('include_child_domain_units');
-  }
-  public set includeChildDomainUnits(value: boolean | cdktn.IResolvable) {
-    this._includeChildDomainUnits = value;
-  }
-  public resetIncludeChildDomainUnits() {
-    this._includeChildDomainUnits = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includeChildDomainUnitsInput() {
-    return this._includeChildDomainUnits;
-  }
-}
-
-export class DatazonePolicyGrantDetailCreateDomainUnitList extends cdktn.ComplexList {
-  public internalValue? : DatazonePolicyGrantDetailCreateDomainUnit[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DatazonePolicyGrantDetailCreateDomainUnitOutputReference {
-    return new DatazonePolicyGrantDetailCreateDomainUnitOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return datazonePolicyGrantDetailCreateProjectToHclTerraform(struct);
 }
 export interface DatazonePolicyGrantDetailCreateEnvironment {
 }
@@ -480,434 +174,57 @@ export interface DatazonePolicyGrantDetailCreateEnvironmentFromBlueprint {
 }
 
 export function datazonePolicyGrantDetailCreateEnvironmentFromBlueprintToTerraform(struct?: DatazonePolicyGrantDetailCreateEnvironmentFromBlueprint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return datazonePolicyGrantDetailCreateEnvironmentToTerraform(struct);
 }
-
 
 export function datazonePolicyGrantDetailCreateEnvironmentFromBlueprintToHclTerraform(struct?: DatazonePolicyGrantDetailCreateEnvironmentFromBlueprint | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DatazonePolicyGrantDetailCreateEnvironmentFromBlueprintOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DatazonePolicyGrantDetailCreateEnvironmentFromBlueprint | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatazonePolicyGrantDetailCreateEnvironmentFromBlueprint | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-}
-
-export class DatazonePolicyGrantDetailCreateEnvironmentFromBlueprintList extends cdktn.ComplexList {
-  public internalValue? : DatazonePolicyGrantDetailCreateEnvironmentFromBlueprint[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DatazonePolicyGrantDetailCreateEnvironmentFromBlueprintOutputReference {
-    return new DatazonePolicyGrantDetailCreateEnvironmentFromBlueprintOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return datazonePolicyGrantDetailCreateEnvironmentToHclTerraform(struct);
 }
 export interface DatazonePolicyGrantDetailCreateEnvironmentProfile {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#domain_unit_id DatazonePolicyGrant#domain_unit_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#domain_unit_id DatazonePolicyGrant#domain_unit_id}
   */
   readonly domainUnitId?: string;
 }
 
 export function datazonePolicyGrantDetailCreateEnvironmentProfileToTerraform(struct?: DatazonePolicyGrantDetailCreateEnvironmentProfile | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    domain_unit_id: cdktn.stringToTerraform(struct!.domainUnitId),
-  }
+  return datazonePolicyGrantDetailUseAssetTypeToTerraform(struct);
 }
-
 
 export function datazonePolicyGrantDetailCreateEnvironmentProfileToHclTerraform(struct?: DatazonePolicyGrantDetailCreateEnvironmentProfile | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    domain_unit_id: {
-      value: cdktn.stringToHclTerraform(struct!.domainUnitId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatazonePolicyGrantDetailCreateEnvironmentProfileOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DatazonePolicyGrantDetailCreateEnvironmentProfile | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._domainUnitId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.domainUnitId = this._domainUnitId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatazonePolicyGrantDetailCreateEnvironmentProfile | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._domainUnitId = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._domainUnitId = value.domainUnitId;
-    }
-  }
-
-  // domain_unit_id - computed: false, optional: true, required: false
-  private _domainUnitId?: string; 
-  public get domainUnitId() {
-    return this.getStringAttribute('domain_unit_id');
-  }
-  public set domainUnitId(value: string) {
-    this._domainUnitId = value;
-  }
-  public resetDomainUnitId() {
-    this._domainUnitId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get domainUnitIdInput() {
-    return this._domainUnitId;
-  }
-}
-
-export class DatazonePolicyGrantDetailCreateEnvironmentProfileList extends cdktn.ComplexList {
-  public internalValue? : DatazonePolicyGrantDetailCreateEnvironmentProfile[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DatazonePolicyGrantDetailCreateEnvironmentProfileOutputReference {
-    return new DatazonePolicyGrantDetailCreateEnvironmentProfileOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return datazonePolicyGrantDetailUseAssetTypeToHclTerraform(struct);
 }
 export interface DatazonePolicyGrantDetailCreateFormType {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#include_child_domain_units DatazonePolicyGrant#include_child_domain_units}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#include_child_domain_units DatazonePolicyGrant#include_child_domain_units}
   */
   readonly includeChildDomainUnits?: boolean | cdktn.IResolvable;
 }
 
 export function datazonePolicyGrantDetailCreateFormTypeToTerraform(struct?: DatazonePolicyGrantDetailCreateFormType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    include_child_domain_units: cdktn.booleanToTerraform(struct!.includeChildDomainUnits),
-  }
+  return datazonePolicyGrantDetailCreateProjectToTerraform(struct);
 }
-
 
 export function datazonePolicyGrantDetailCreateFormTypeToHclTerraform(struct?: DatazonePolicyGrantDetailCreateFormType | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    include_child_domain_units: {
-      value: cdktn.booleanToHclTerraform(struct!.includeChildDomainUnits),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatazonePolicyGrantDetailCreateFormTypeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DatazonePolicyGrantDetailCreateFormType | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._includeChildDomainUnits !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.includeChildDomainUnits = this._includeChildDomainUnits;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatazonePolicyGrantDetailCreateFormType | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._includeChildDomainUnits = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._includeChildDomainUnits = value.includeChildDomainUnits;
-    }
-  }
-
-  // include_child_domain_units - computed: false, optional: true, required: false
-  private _includeChildDomainUnits?: boolean | cdktn.IResolvable; 
-  public get includeChildDomainUnits() {
-    return this.getBooleanAttribute('include_child_domain_units');
-  }
-  public set includeChildDomainUnits(value: boolean | cdktn.IResolvable) {
-    this._includeChildDomainUnits = value;
-  }
-  public resetIncludeChildDomainUnits() {
-    this._includeChildDomainUnits = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includeChildDomainUnitsInput() {
-    return this._includeChildDomainUnits;
-  }
-}
-
-export class DatazonePolicyGrantDetailCreateFormTypeList extends cdktn.ComplexList {
-  public internalValue? : DatazonePolicyGrantDetailCreateFormType[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DatazonePolicyGrantDetailCreateFormTypeOutputReference {
-    return new DatazonePolicyGrantDetailCreateFormTypeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return datazonePolicyGrantDetailCreateProjectToHclTerraform(struct);
 }
 export interface DatazonePolicyGrantDetailCreateGlossary {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#include_child_domain_units DatazonePolicyGrant#include_child_domain_units}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#include_child_domain_units DatazonePolicyGrant#include_child_domain_units}
   */
   readonly includeChildDomainUnits?: boolean | cdktn.IResolvable;
 }
 
 export function datazonePolicyGrantDetailCreateGlossaryToTerraform(struct?: DatazonePolicyGrantDetailCreateGlossary | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    include_child_domain_units: cdktn.booleanToTerraform(struct!.includeChildDomainUnits),
-  }
+  return datazonePolicyGrantDetailCreateProjectToTerraform(struct);
 }
-
 
 export function datazonePolicyGrantDetailCreateGlossaryToHclTerraform(struct?: DatazonePolicyGrantDetailCreateGlossary | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    include_child_domain_units: {
-      value: cdktn.booleanToHclTerraform(struct!.includeChildDomainUnits),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatazonePolicyGrantDetailCreateGlossaryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DatazonePolicyGrantDetailCreateGlossary | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._includeChildDomainUnits !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.includeChildDomainUnits = this._includeChildDomainUnits;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatazonePolicyGrantDetailCreateGlossary | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._includeChildDomainUnits = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._includeChildDomainUnits = value.includeChildDomainUnits;
-    }
-  }
-
-  // include_child_domain_units - computed: false, optional: true, required: false
-  private _includeChildDomainUnits?: boolean | cdktn.IResolvable; 
-  public get includeChildDomainUnits() {
-    return this.getBooleanAttribute('include_child_domain_units');
-  }
-  public set includeChildDomainUnits(value: boolean | cdktn.IResolvable) {
-    this._includeChildDomainUnits = value;
-  }
-  public resetIncludeChildDomainUnits() {
-    this._includeChildDomainUnits = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includeChildDomainUnitsInput() {
-    return this._includeChildDomainUnits;
-  }
-}
-
-export class DatazonePolicyGrantDetailCreateGlossaryList extends cdktn.ComplexList {
-  public internalValue? : DatazonePolicyGrantDetailCreateGlossary[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DatazonePolicyGrantDetailCreateGlossaryOutputReference {
-    return new DatazonePolicyGrantDetailCreateGlossaryOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return datazonePolicyGrantDetailCreateProjectToHclTerraform(struct);
 }
 export interface DatazonePolicyGrantDetailCreateProject {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#include_child_domain_units DatazonePolicyGrant#include_child_domain_units}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#include_child_domain_units DatazonePolicyGrant#include_child_domain_units}
   */
   readonly includeChildDomainUnits?: boolean | cdktn.IResolvable;
 }
@@ -1023,11 +340,11 @@ export class DatazonePolicyGrantDetailCreateProjectList extends cdktn.ComplexLis
 }
 export interface DatazonePolicyGrantDetailCreateProjectFromProjectProfile {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#include_child_domain_units DatazonePolicyGrant#include_child_domain_units}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#include_child_domain_units DatazonePolicyGrant#include_child_domain_units}
   */
   readonly includeChildDomainUnits?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#project_profiles DatazonePolicyGrant#project_profiles}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#project_profiles DatazonePolicyGrant#project_profiles}
   */
   readonly projectProfiles?: string[];
 }
@@ -1174,318 +491,43 @@ export interface DatazonePolicyGrantDetailDelegateCreateEnvironmentProfile {
 }
 
 export function datazonePolicyGrantDetailDelegateCreateEnvironmentProfileToTerraform(struct?: DatazonePolicyGrantDetailDelegateCreateEnvironmentProfile | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return datazonePolicyGrantDetailCreateEnvironmentToTerraform(struct);
 }
-
 
 export function datazonePolicyGrantDetailDelegateCreateEnvironmentProfileToHclTerraform(struct?: DatazonePolicyGrantDetailDelegateCreateEnvironmentProfile | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DatazonePolicyGrantDetailDelegateCreateEnvironmentProfileOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DatazonePolicyGrantDetailDelegateCreateEnvironmentProfile | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatazonePolicyGrantDetailDelegateCreateEnvironmentProfile | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-}
-
-export class DatazonePolicyGrantDetailDelegateCreateEnvironmentProfileList extends cdktn.ComplexList {
-  public internalValue? : DatazonePolicyGrantDetailDelegateCreateEnvironmentProfile[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DatazonePolicyGrantDetailDelegateCreateEnvironmentProfileOutputReference {
-    return new DatazonePolicyGrantDetailDelegateCreateEnvironmentProfileOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return datazonePolicyGrantDetailCreateEnvironmentToHclTerraform(struct);
 }
 export interface DatazonePolicyGrantDetailOverrideDomainUnitOwners {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#include_child_domain_units DatazonePolicyGrant#include_child_domain_units}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#include_child_domain_units DatazonePolicyGrant#include_child_domain_units}
   */
   readonly includeChildDomainUnits?: boolean | cdktn.IResolvable;
 }
 
 export function datazonePolicyGrantDetailOverrideDomainUnitOwnersToTerraform(struct?: DatazonePolicyGrantDetailOverrideDomainUnitOwners | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    include_child_domain_units: cdktn.booleanToTerraform(struct!.includeChildDomainUnits),
-  }
+  return datazonePolicyGrantDetailCreateProjectToTerraform(struct);
 }
-
 
 export function datazonePolicyGrantDetailOverrideDomainUnitOwnersToHclTerraform(struct?: DatazonePolicyGrantDetailOverrideDomainUnitOwners | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    include_child_domain_units: {
-      value: cdktn.booleanToHclTerraform(struct!.includeChildDomainUnits),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatazonePolicyGrantDetailOverrideDomainUnitOwnersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DatazonePolicyGrantDetailOverrideDomainUnitOwners | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._includeChildDomainUnits !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.includeChildDomainUnits = this._includeChildDomainUnits;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatazonePolicyGrantDetailOverrideDomainUnitOwners | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._includeChildDomainUnits = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._includeChildDomainUnits = value.includeChildDomainUnits;
-    }
-  }
-
-  // include_child_domain_units - computed: false, optional: true, required: false
-  private _includeChildDomainUnits?: boolean | cdktn.IResolvable; 
-  public get includeChildDomainUnits() {
-    return this.getBooleanAttribute('include_child_domain_units');
-  }
-  public set includeChildDomainUnits(value: boolean | cdktn.IResolvable) {
-    this._includeChildDomainUnits = value;
-  }
-  public resetIncludeChildDomainUnits() {
-    this._includeChildDomainUnits = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includeChildDomainUnitsInput() {
-    return this._includeChildDomainUnits;
-  }
-}
-
-export class DatazonePolicyGrantDetailOverrideDomainUnitOwnersList extends cdktn.ComplexList {
-  public internalValue? : DatazonePolicyGrantDetailOverrideDomainUnitOwners[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DatazonePolicyGrantDetailOverrideDomainUnitOwnersOutputReference {
-    return new DatazonePolicyGrantDetailOverrideDomainUnitOwnersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return datazonePolicyGrantDetailCreateProjectToHclTerraform(struct);
 }
 export interface DatazonePolicyGrantDetailOverrideProjectOwners {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#include_child_domain_units DatazonePolicyGrant#include_child_domain_units}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#include_child_domain_units DatazonePolicyGrant#include_child_domain_units}
   */
   readonly includeChildDomainUnits?: boolean | cdktn.IResolvable;
 }
 
 export function datazonePolicyGrantDetailOverrideProjectOwnersToTerraform(struct?: DatazonePolicyGrantDetailOverrideProjectOwners | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    include_child_domain_units: cdktn.booleanToTerraform(struct!.includeChildDomainUnits),
-  }
+  return datazonePolicyGrantDetailCreateProjectToTerraform(struct);
 }
-
 
 export function datazonePolicyGrantDetailOverrideProjectOwnersToHclTerraform(struct?: DatazonePolicyGrantDetailOverrideProjectOwners | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    include_child_domain_units: {
-      value: cdktn.booleanToHclTerraform(struct!.includeChildDomainUnits),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class DatazonePolicyGrantDetailOverrideProjectOwnersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DatazonePolicyGrantDetailOverrideProjectOwners | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._includeChildDomainUnits !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.includeChildDomainUnits = this._includeChildDomainUnits;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatazonePolicyGrantDetailOverrideProjectOwners | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._includeChildDomainUnits = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._includeChildDomainUnits = value.includeChildDomainUnits;
-    }
-  }
-
-  // include_child_domain_units - computed: false, optional: true, required: false
-  private _includeChildDomainUnits?: boolean | cdktn.IResolvable; 
-  public get includeChildDomainUnits() {
-    return this.getBooleanAttribute('include_child_domain_units');
-  }
-  public set includeChildDomainUnits(value: boolean | cdktn.IResolvable) {
-    this._includeChildDomainUnits = value;
-  }
-  public resetIncludeChildDomainUnits() {
-    this._includeChildDomainUnits = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includeChildDomainUnitsInput() {
-    return this._includeChildDomainUnits;
-  }
-}
-
-export class DatazonePolicyGrantDetailOverrideProjectOwnersList extends cdktn.ComplexList {
-  public internalValue? : DatazonePolicyGrantDetailOverrideProjectOwners[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DatazonePolicyGrantDetailOverrideProjectOwnersOutputReference {
-    return new DatazonePolicyGrantDetailOverrideProjectOwnersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return datazonePolicyGrantDetailCreateProjectToHclTerraform(struct);
 }
 export interface DatazonePolicyGrantDetailUseAssetType {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#domain_unit_id DatazonePolicyGrant#domain_unit_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#domain_unit_id DatazonePolicyGrant#domain_unit_id}
   */
   readonly domainUnitId?: string;
 }
@@ -1603,85 +645,85 @@ export interface DatazonePolicyGrantDetail {
   /**
   * add_to_project_member_pool block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#add_to_project_member_pool DatazonePolicyGrant#add_to_project_member_pool}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#add_to_project_member_pool DatazonePolicyGrant#add_to_project_member_pool}
   */
   readonly addToProjectMemberPool?: DatazonePolicyGrantDetailAddToProjectMemberPool[] | cdktn.IResolvable;
   /**
   * create_asset_type block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#create_asset_type DatazonePolicyGrant#create_asset_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#create_asset_type DatazonePolicyGrant#create_asset_type}
   */
   readonly createAssetType?: DatazonePolicyGrantDetailCreateAssetType[] | cdktn.IResolvable;
   /**
   * create_domain_unit block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#create_domain_unit DatazonePolicyGrant#create_domain_unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#create_domain_unit DatazonePolicyGrant#create_domain_unit}
   */
   readonly createDomainUnit?: DatazonePolicyGrantDetailCreateDomainUnit[] | cdktn.IResolvable;
   /**
   * create_environment block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#create_environment DatazonePolicyGrant#create_environment}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#create_environment DatazonePolicyGrant#create_environment}
   */
   readonly createEnvironment?: DatazonePolicyGrantDetailCreateEnvironment[] | cdktn.IResolvable;
   /**
   * create_environment_from_blueprint block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#create_environment_from_blueprint DatazonePolicyGrant#create_environment_from_blueprint}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#create_environment_from_blueprint DatazonePolicyGrant#create_environment_from_blueprint}
   */
   readonly createEnvironmentFromBlueprint?: DatazonePolicyGrantDetailCreateEnvironmentFromBlueprint[] | cdktn.IResolvable;
   /**
   * create_environment_profile block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#create_environment_profile DatazonePolicyGrant#create_environment_profile}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#create_environment_profile DatazonePolicyGrant#create_environment_profile}
   */
   readonly createEnvironmentProfile?: DatazonePolicyGrantDetailCreateEnvironmentProfile[] | cdktn.IResolvable;
   /**
   * create_form_type block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#create_form_type DatazonePolicyGrant#create_form_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#create_form_type DatazonePolicyGrant#create_form_type}
   */
   readonly createFormType?: DatazonePolicyGrantDetailCreateFormType[] | cdktn.IResolvable;
   /**
   * create_glossary block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#create_glossary DatazonePolicyGrant#create_glossary}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#create_glossary DatazonePolicyGrant#create_glossary}
   */
   readonly createGlossary?: DatazonePolicyGrantDetailCreateGlossary[] | cdktn.IResolvable;
   /**
   * create_project block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#create_project DatazonePolicyGrant#create_project}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#create_project DatazonePolicyGrant#create_project}
   */
   readonly createProject?: DatazonePolicyGrantDetailCreateProject[] | cdktn.IResolvable;
   /**
   * create_project_from_project_profile block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#create_project_from_project_profile DatazonePolicyGrant#create_project_from_project_profile}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#create_project_from_project_profile DatazonePolicyGrant#create_project_from_project_profile}
   */
   readonly createProjectFromProjectProfile?: DatazonePolicyGrantDetailCreateProjectFromProjectProfile[] | cdktn.IResolvable;
   /**
   * delegate_create_environment_profile block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#delegate_create_environment_profile DatazonePolicyGrant#delegate_create_environment_profile}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#delegate_create_environment_profile DatazonePolicyGrant#delegate_create_environment_profile}
   */
   readonly delegateCreateEnvironmentProfile?: DatazonePolicyGrantDetailDelegateCreateEnvironmentProfile[] | cdktn.IResolvable;
   /**
   * override_domain_unit_owners block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#override_domain_unit_owners DatazonePolicyGrant#override_domain_unit_owners}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#override_domain_unit_owners DatazonePolicyGrant#override_domain_unit_owners}
   */
   readonly overrideDomainUnitOwners?: DatazonePolicyGrantDetailOverrideDomainUnitOwners[] | cdktn.IResolvable;
   /**
   * override_project_owners block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#override_project_owners DatazonePolicyGrant#override_project_owners}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#override_project_owners DatazonePolicyGrant#override_project_owners}
   */
   readonly overrideProjectOwners?: DatazonePolicyGrantDetailOverrideProjectOwners[] | cdktn.IResolvable;
   /**
   * use_asset_type block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#use_asset_type DatazonePolicyGrant#use_asset_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#use_asset_type DatazonePolicyGrant#use_asset_type}
   */
   readonly useAssetType?: DatazonePolicyGrantDetailUseAssetType[] | cdktn.IResolvable;
 }
@@ -1692,19 +734,19 @@ export function datazonePolicyGrantDetailToTerraform(struct?: DatazonePolicyGran
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    add_to_project_member_pool: cdktn.listMapper(datazonePolicyGrantDetailAddToProjectMemberPoolToTerraform, true)(struct!.addToProjectMemberPool),
-    create_asset_type: cdktn.listMapper(datazonePolicyGrantDetailCreateAssetTypeToTerraform, true)(struct!.createAssetType),
-    create_domain_unit: cdktn.listMapper(datazonePolicyGrantDetailCreateDomainUnitToTerraform, true)(struct!.createDomainUnit),
+    add_to_project_member_pool: cdktn.listMapper(datazonePolicyGrantDetailCreateProjectToTerraform, true)(struct!.addToProjectMemberPool),
+    create_asset_type: cdktn.listMapper(datazonePolicyGrantDetailCreateProjectToTerraform, true)(struct!.createAssetType),
+    create_domain_unit: cdktn.listMapper(datazonePolicyGrantDetailCreateProjectToTerraform, true)(struct!.createDomainUnit),
     create_environment: cdktn.listMapper(datazonePolicyGrantDetailCreateEnvironmentToTerraform, true)(struct!.createEnvironment),
-    create_environment_from_blueprint: cdktn.listMapper(datazonePolicyGrantDetailCreateEnvironmentFromBlueprintToTerraform, true)(struct!.createEnvironmentFromBlueprint),
-    create_environment_profile: cdktn.listMapper(datazonePolicyGrantDetailCreateEnvironmentProfileToTerraform, true)(struct!.createEnvironmentProfile),
-    create_form_type: cdktn.listMapper(datazonePolicyGrantDetailCreateFormTypeToTerraform, true)(struct!.createFormType),
-    create_glossary: cdktn.listMapper(datazonePolicyGrantDetailCreateGlossaryToTerraform, true)(struct!.createGlossary),
+    create_environment_from_blueprint: cdktn.listMapper(datazonePolicyGrantDetailCreateEnvironmentToTerraform, true)(struct!.createEnvironmentFromBlueprint),
+    create_environment_profile: cdktn.listMapper(datazonePolicyGrantDetailUseAssetTypeToTerraform, true)(struct!.createEnvironmentProfile),
+    create_form_type: cdktn.listMapper(datazonePolicyGrantDetailCreateProjectToTerraform, true)(struct!.createFormType),
+    create_glossary: cdktn.listMapper(datazonePolicyGrantDetailCreateProjectToTerraform, true)(struct!.createGlossary),
     create_project: cdktn.listMapper(datazonePolicyGrantDetailCreateProjectToTerraform, true)(struct!.createProject),
     create_project_from_project_profile: cdktn.listMapper(datazonePolicyGrantDetailCreateProjectFromProjectProfileToTerraform, true)(struct!.createProjectFromProjectProfile),
-    delegate_create_environment_profile: cdktn.listMapper(datazonePolicyGrantDetailDelegateCreateEnvironmentProfileToTerraform, true)(struct!.delegateCreateEnvironmentProfile),
-    override_domain_unit_owners: cdktn.listMapper(datazonePolicyGrantDetailOverrideDomainUnitOwnersToTerraform, true)(struct!.overrideDomainUnitOwners),
-    override_project_owners: cdktn.listMapper(datazonePolicyGrantDetailOverrideProjectOwnersToTerraform, true)(struct!.overrideProjectOwners),
+    delegate_create_environment_profile: cdktn.listMapper(datazonePolicyGrantDetailCreateEnvironmentToTerraform, true)(struct!.delegateCreateEnvironmentProfile),
+    override_domain_unit_owners: cdktn.listMapper(datazonePolicyGrantDetailCreateProjectToTerraform, true)(struct!.overrideDomainUnitOwners),
+    override_project_owners: cdktn.listMapper(datazonePolicyGrantDetailCreateProjectToTerraform, true)(struct!.overrideProjectOwners),
     use_asset_type: cdktn.listMapper(datazonePolicyGrantDetailUseAssetTypeToTerraform, true)(struct!.useAssetType),
   }
 }
@@ -1717,22 +759,22 @@ export function datazonePolicyGrantDetailToHclTerraform(struct?: DatazonePolicyG
   }
   const attrs = {
     add_to_project_member_pool: {
-      value: cdktn.listMapperHcl(datazonePolicyGrantDetailAddToProjectMemberPoolToHclTerraform, true)(struct!.addToProjectMemberPool),
+      value: cdktn.listMapperHcl(datazonePolicyGrantDetailCreateProjectToHclTerraform, true)(struct!.addToProjectMemberPool),
       isBlock: true,
       type: "list",
-      storageClassType: "DatazonePolicyGrantDetailAddToProjectMemberPoolList",
+      storageClassType: "DatazonePolicyGrantDetailCreateProjectList",
     },
     create_asset_type: {
-      value: cdktn.listMapperHcl(datazonePolicyGrantDetailCreateAssetTypeToHclTerraform, true)(struct!.createAssetType),
+      value: cdktn.listMapperHcl(datazonePolicyGrantDetailCreateProjectToHclTerraform, true)(struct!.createAssetType),
       isBlock: true,
       type: "list",
-      storageClassType: "DatazonePolicyGrantDetailCreateAssetTypeList",
+      storageClassType: "DatazonePolicyGrantDetailCreateProjectList",
     },
     create_domain_unit: {
-      value: cdktn.listMapperHcl(datazonePolicyGrantDetailCreateDomainUnitToHclTerraform, true)(struct!.createDomainUnit),
+      value: cdktn.listMapperHcl(datazonePolicyGrantDetailCreateProjectToHclTerraform, true)(struct!.createDomainUnit),
       isBlock: true,
       type: "list",
-      storageClassType: "DatazonePolicyGrantDetailCreateDomainUnitList",
+      storageClassType: "DatazonePolicyGrantDetailCreateProjectList",
     },
     create_environment: {
       value: cdktn.listMapperHcl(datazonePolicyGrantDetailCreateEnvironmentToHclTerraform, true)(struct!.createEnvironment),
@@ -1741,28 +783,28 @@ export function datazonePolicyGrantDetailToHclTerraform(struct?: DatazonePolicyG
       storageClassType: "DatazonePolicyGrantDetailCreateEnvironmentList",
     },
     create_environment_from_blueprint: {
-      value: cdktn.listMapperHcl(datazonePolicyGrantDetailCreateEnvironmentFromBlueprintToHclTerraform, true)(struct!.createEnvironmentFromBlueprint),
+      value: cdktn.listMapperHcl(datazonePolicyGrantDetailCreateEnvironmentToHclTerraform, true)(struct!.createEnvironmentFromBlueprint),
       isBlock: true,
       type: "list",
-      storageClassType: "DatazonePolicyGrantDetailCreateEnvironmentFromBlueprintList",
+      storageClassType: "DatazonePolicyGrantDetailCreateEnvironmentList",
     },
     create_environment_profile: {
-      value: cdktn.listMapperHcl(datazonePolicyGrantDetailCreateEnvironmentProfileToHclTerraform, true)(struct!.createEnvironmentProfile),
+      value: cdktn.listMapperHcl(datazonePolicyGrantDetailUseAssetTypeToHclTerraform, true)(struct!.createEnvironmentProfile),
       isBlock: true,
       type: "list",
-      storageClassType: "DatazonePolicyGrantDetailCreateEnvironmentProfileList",
+      storageClassType: "DatazonePolicyGrantDetailUseAssetTypeList",
     },
     create_form_type: {
-      value: cdktn.listMapperHcl(datazonePolicyGrantDetailCreateFormTypeToHclTerraform, true)(struct!.createFormType),
+      value: cdktn.listMapperHcl(datazonePolicyGrantDetailCreateProjectToHclTerraform, true)(struct!.createFormType),
       isBlock: true,
       type: "list",
-      storageClassType: "DatazonePolicyGrantDetailCreateFormTypeList",
+      storageClassType: "DatazonePolicyGrantDetailCreateProjectList",
     },
     create_glossary: {
-      value: cdktn.listMapperHcl(datazonePolicyGrantDetailCreateGlossaryToHclTerraform, true)(struct!.createGlossary),
+      value: cdktn.listMapperHcl(datazonePolicyGrantDetailCreateProjectToHclTerraform, true)(struct!.createGlossary),
       isBlock: true,
       type: "list",
-      storageClassType: "DatazonePolicyGrantDetailCreateGlossaryList",
+      storageClassType: "DatazonePolicyGrantDetailCreateProjectList",
     },
     create_project: {
       value: cdktn.listMapperHcl(datazonePolicyGrantDetailCreateProjectToHclTerraform, true)(struct!.createProject),
@@ -1777,22 +819,22 @@ export function datazonePolicyGrantDetailToHclTerraform(struct?: DatazonePolicyG
       storageClassType: "DatazonePolicyGrantDetailCreateProjectFromProjectProfileList",
     },
     delegate_create_environment_profile: {
-      value: cdktn.listMapperHcl(datazonePolicyGrantDetailDelegateCreateEnvironmentProfileToHclTerraform, true)(struct!.delegateCreateEnvironmentProfile),
+      value: cdktn.listMapperHcl(datazonePolicyGrantDetailCreateEnvironmentToHclTerraform, true)(struct!.delegateCreateEnvironmentProfile),
       isBlock: true,
       type: "list",
-      storageClassType: "DatazonePolicyGrantDetailDelegateCreateEnvironmentProfileList",
+      storageClassType: "DatazonePolicyGrantDetailCreateEnvironmentList",
     },
     override_domain_unit_owners: {
-      value: cdktn.listMapperHcl(datazonePolicyGrantDetailOverrideDomainUnitOwnersToHclTerraform, true)(struct!.overrideDomainUnitOwners),
+      value: cdktn.listMapperHcl(datazonePolicyGrantDetailCreateProjectToHclTerraform, true)(struct!.overrideDomainUnitOwners),
       isBlock: true,
       type: "list",
-      storageClassType: "DatazonePolicyGrantDetailOverrideDomainUnitOwnersList",
+      storageClassType: "DatazonePolicyGrantDetailCreateProjectList",
     },
     override_project_owners: {
-      value: cdktn.listMapperHcl(datazonePolicyGrantDetailOverrideProjectOwnersToHclTerraform, true)(struct!.overrideProjectOwners),
+      value: cdktn.listMapperHcl(datazonePolicyGrantDetailCreateProjectToHclTerraform, true)(struct!.overrideProjectOwners),
       isBlock: true,
       type: "list",
-      storageClassType: "DatazonePolicyGrantDetailOverrideProjectOwnersList",
+      storageClassType: "DatazonePolicyGrantDetailCreateProjectList",
     },
     use_asset_type: {
       value: cdktn.listMapperHcl(datazonePolicyGrantDetailUseAssetTypeToHclTerraform, true)(struct!.useAssetType),
@@ -1929,7 +971,7 @@ export class DatazonePolicyGrantDetailOutputReference extends cdktn.ComplexObjec
   }
 
   // add_to_project_member_pool - computed: false, optional: true, required: false
-  private _addToProjectMemberPool = new DatazonePolicyGrantDetailAddToProjectMemberPoolList(this, "add_to_project_member_pool", false);
+  private _addToProjectMemberPool = new DatazonePolicyGrantDetailCreateProjectList(this, "add_to_project_member_pool", false);
   public get addToProjectMemberPool() {
     return this._addToProjectMemberPool;
   }
@@ -1940,12 +982,12 @@ export class DatazonePolicyGrantDetailOutputReference extends cdktn.ComplexObjec
     this._addToProjectMemberPool.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get addToProjectMemberPoolInput() {
+  public get addToProjectMemberPoolInput(): DatazonePolicyGrantDetailAddToProjectMemberPool[] | cdktn.IResolvable | undefined {
     return this._addToProjectMemberPool.internalValue;
   }
 
   // create_asset_type - computed: false, optional: true, required: false
-  private _createAssetType = new DatazonePolicyGrantDetailCreateAssetTypeList(this, "create_asset_type", false);
+  private _createAssetType = new DatazonePolicyGrantDetailCreateProjectList(this, "create_asset_type", false);
   public get createAssetType() {
     return this._createAssetType;
   }
@@ -1956,12 +998,12 @@ export class DatazonePolicyGrantDetailOutputReference extends cdktn.ComplexObjec
     this._createAssetType.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get createAssetTypeInput() {
+  public get createAssetTypeInput(): DatazonePolicyGrantDetailCreateAssetType[] | cdktn.IResolvable | undefined {
     return this._createAssetType.internalValue;
   }
 
   // create_domain_unit - computed: false, optional: true, required: false
-  private _createDomainUnit = new DatazonePolicyGrantDetailCreateDomainUnitList(this, "create_domain_unit", false);
+  private _createDomainUnit = new DatazonePolicyGrantDetailCreateProjectList(this, "create_domain_unit", false);
   public get createDomainUnit() {
     return this._createDomainUnit;
   }
@@ -1972,7 +1014,7 @@ export class DatazonePolicyGrantDetailOutputReference extends cdktn.ComplexObjec
     this._createDomainUnit.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get createDomainUnitInput() {
+  public get createDomainUnitInput(): DatazonePolicyGrantDetailCreateDomainUnit[] | cdktn.IResolvable | undefined {
     return this._createDomainUnit.internalValue;
   }
 
@@ -1993,7 +1035,7 @@ export class DatazonePolicyGrantDetailOutputReference extends cdktn.ComplexObjec
   }
 
   // create_environment_from_blueprint - computed: false, optional: true, required: false
-  private _createEnvironmentFromBlueprint = new DatazonePolicyGrantDetailCreateEnvironmentFromBlueprintList(this, "create_environment_from_blueprint", false);
+  private _createEnvironmentFromBlueprint = new DatazonePolicyGrantDetailCreateEnvironmentList(this, "create_environment_from_blueprint", false);
   public get createEnvironmentFromBlueprint() {
     return this._createEnvironmentFromBlueprint;
   }
@@ -2004,12 +1046,12 @@ export class DatazonePolicyGrantDetailOutputReference extends cdktn.ComplexObjec
     this._createEnvironmentFromBlueprint.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get createEnvironmentFromBlueprintInput() {
+  public get createEnvironmentFromBlueprintInput(): DatazonePolicyGrantDetailCreateEnvironmentFromBlueprint[] | cdktn.IResolvable | undefined {
     return this._createEnvironmentFromBlueprint.internalValue;
   }
 
   // create_environment_profile - computed: false, optional: true, required: false
-  private _createEnvironmentProfile = new DatazonePolicyGrantDetailCreateEnvironmentProfileList(this, "create_environment_profile", false);
+  private _createEnvironmentProfile = new DatazonePolicyGrantDetailUseAssetTypeList(this, "create_environment_profile", false);
   public get createEnvironmentProfile() {
     return this._createEnvironmentProfile;
   }
@@ -2020,12 +1062,12 @@ export class DatazonePolicyGrantDetailOutputReference extends cdktn.ComplexObjec
     this._createEnvironmentProfile.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get createEnvironmentProfileInput() {
+  public get createEnvironmentProfileInput(): DatazonePolicyGrantDetailCreateEnvironmentProfile[] | cdktn.IResolvable | undefined {
     return this._createEnvironmentProfile.internalValue;
   }
 
   // create_form_type - computed: false, optional: true, required: false
-  private _createFormType = new DatazonePolicyGrantDetailCreateFormTypeList(this, "create_form_type", false);
+  private _createFormType = new DatazonePolicyGrantDetailCreateProjectList(this, "create_form_type", false);
   public get createFormType() {
     return this._createFormType;
   }
@@ -2036,12 +1078,12 @@ export class DatazonePolicyGrantDetailOutputReference extends cdktn.ComplexObjec
     this._createFormType.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get createFormTypeInput() {
+  public get createFormTypeInput(): DatazonePolicyGrantDetailCreateFormType[] | cdktn.IResolvable | undefined {
     return this._createFormType.internalValue;
   }
 
   // create_glossary - computed: false, optional: true, required: false
-  private _createGlossary = new DatazonePolicyGrantDetailCreateGlossaryList(this, "create_glossary", false);
+  private _createGlossary = new DatazonePolicyGrantDetailCreateProjectList(this, "create_glossary", false);
   public get createGlossary() {
     return this._createGlossary;
   }
@@ -2052,7 +1094,7 @@ export class DatazonePolicyGrantDetailOutputReference extends cdktn.ComplexObjec
     this._createGlossary.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get createGlossaryInput() {
+  public get createGlossaryInput(): DatazonePolicyGrantDetailCreateGlossary[] | cdktn.IResolvable | undefined {
     return this._createGlossary.internalValue;
   }
 
@@ -2089,7 +1131,7 @@ export class DatazonePolicyGrantDetailOutputReference extends cdktn.ComplexObjec
   }
 
   // delegate_create_environment_profile - computed: false, optional: true, required: false
-  private _delegateCreateEnvironmentProfile = new DatazonePolicyGrantDetailDelegateCreateEnvironmentProfileList(this, "delegate_create_environment_profile", false);
+  private _delegateCreateEnvironmentProfile = new DatazonePolicyGrantDetailCreateEnvironmentList(this, "delegate_create_environment_profile", false);
   public get delegateCreateEnvironmentProfile() {
     return this._delegateCreateEnvironmentProfile;
   }
@@ -2100,12 +1142,12 @@ export class DatazonePolicyGrantDetailOutputReference extends cdktn.ComplexObjec
     this._delegateCreateEnvironmentProfile.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get delegateCreateEnvironmentProfileInput() {
+  public get delegateCreateEnvironmentProfileInput(): DatazonePolicyGrantDetailDelegateCreateEnvironmentProfile[] | cdktn.IResolvable | undefined {
     return this._delegateCreateEnvironmentProfile.internalValue;
   }
 
   // override_domain_unit_owners - computed: false, optional: true, required: false
-  private _overrideDomainUnitOwners = new DatazonePolicyGrantDetailOverrideDomainUnitOwnersList(this, "override_domain_unit_owners", false);
+  private _overrideDomainUnitOwners = new DatazonePolicyGrantDetailCreateProjectList(this, "override_domain_unit_owners", false);
   public get overrideDomainUnitOwners() {
     return this._overrideDomainUnitOwners;
   }
@@ -2116,12 +1158,12 @@ export class DatazonePolicyGrantDetailOutputReference extends cdktn.ComplexObjec
     this._overrideDomainUnitOwners.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get overrideDomainUnitOwnersInput() {
+  public get overrideDomainUnitOwnersInput(): DatazonePolicyGrantDetailOverrideDomainUnitOwners[] | cdktn.IResolvable | undefined {
     return this._overrideDomainUnitOwners.internalValue;
   }
 
   // override_project_owners - computed: false, optional: true, required: false
-  private _overrideProjectOwners = new DatazonePolicyGrantDetailOverrideProjectOwnersList(this, "override_project_owners", false);
+  private _overrideProjectOwners = new DatazonePolicyGrantDetailCreateProjectList(this, "override_project_owners", false);
   public get overrideProjectOwners() {
     return this._overrideProjectOwners;
   }
@@ -2132,7 +1174,7 @@ export class DatazonePolicyGrantDetailOutputReference extends cdktn.ComplexObjec
     this._overrideProjectOwners.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get overrideProjectOwnersInput() {
+  public get overrideProjectOwnersInput(): DatazonePolicyGrantDetailOverrideProjectOwners[] | cdktn.IResolvable | undefined {
     return this._overrideProjectOwners.internalValue;
   }
 
@@ -2176,96 +1218,25 @@ export interface DatazonePolicyGrantPrincipalDomainUnitAllDomainUnitsGrantFilter
 }
 
 export function datazonePolicyGrantPrincipalDomainUnitAllDomainUnitsGrantFilterToTerraform(struct?: DatazonePolicyGrantPrincipalDomainUnitAllDomainUnitsGrantFilter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return datazonePolicyGrantDetailCreateEnvironmentToTerraform(struct);
 }
-
 
 export function datazonePolicyGrantPrincipalDomainUnitAllDomainUnitsGrantFilterToHclTerraform(struct?: DatazonePolicyGrantPrincipalDomainUnitAllDomainUnitsGrantFilter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DatazonePolicyGrantPrincipalDomainUnitAllDomainUnitsGrantFilterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DatazonePolicyGrantPrincipalDomainUnitAllDomainUnitsGrantFilter | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatazonePolicyGrantPrincipalDomainUnitAllDomainUnitsGrantFilter | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-}
-
-export class DatazonePolicyGrantPrincipalDomainUnitAllDomainUnitsGrantFilterList extends cdktn.ComplexList {
-  public internalValue? : DatazonePolicyGrantPrincipalDomainUnitAllDomainUnitsGrantFilter[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DatazonePolicyGrantPrincipalDomainUnitAllDomainUnitsGrantFilterOutputReference {
-    return new DatazonePolicyGrantPrincipalDomainUnitAllDomainUnitsGrantFilterOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return datazonePolicyGrantDetailCreateEnvironmentToHclTerraform(struct);
 }
 export interface DatazonePolicyGrantPrincipalDomainUnit {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#domain_unit_designation DatazonePolicyGrant#domain_unit_designation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#domain_unit_designation DatazonePolicyGrant#domain_unit_designation}
   */
   readonly domainUnitDesignation: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#domain_unit_identifier DatazonePolicyGrant#domain_unit_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#domain_unit_identifier DatazonePolicyGrant#domain_unit_identifier}
   */
   readonly domainUnitIdentifier?: string;
   /**
   * all_domain_units_grant_filter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#all_domain_units_grant_filter DatazonePolicyGrant#all_domain_units_grant_filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#all_domain_units_grant_filter DatazonePolicyGrant#all_domain_units_grant_filter}
   */
   readonly allDomainUnitsGrantFilter?: DatazonePolicyGrantPrincipalDomainUnitAllDomainUnitsGrantFilter[] | cdktn.IResolvable;
 }
@@ -2278,7 +1249,7 @@ export function datazonePolicyGrantPrincipalDomainUnitToTerraform(struct?: Dataz
   return {
     domain_unit_designation: cdktn.stringToTerraform(struct!.domainUnitDesignation),
     domain_unit_identifier: cdktn.stringToTerraform(struct!.domainUnitIdentifier),
-    all_domain_units_grant_filter: cdktn.listMapper(datazonePolicyGrantPrincipalDomainUnitAllDomainUnitsGrantFilterToTerraform, true)(struct!.allDomainUnitsGrantFilter),
+    all_domain_units_grant_filter: cdktn.listMapper(datazonePolicyGrantDetailCreateEnvironmentToTerraform, true)(struct!.allDomainUnitsGrantFilter),
   }
 }
 
@@ -2302,10 +1273,10 @@ export function datazonePolicyGrantPrincipalDomainUnitToHclTerraform(struct?: Da
       storageClassType: "string",
     },
     all_domain_units_grant_filter: {
-      value: cdktn.listMapperHcl(datazonePolicyGrantPrincipalDomainUnitAllDomainUnitsGrantFilterToHclTerraform, true)(struct!.allDomainUnitsGrantFilter),
+      value: cdktn.listMapperHcl(datazonePolicyGrantDetailCreateEnvironmentToHclTerraform, true)(struct!.allDomainUnitsGrantFilter),
       isBlock: true,
       type: "list",
-      storageClassType: "DatazonePolicyGrantPrincipalDomainUnitAllDomainUnitsGrantFilterList",
+      storageClassType: "DatazonePolicyGrantDetailCreateEnvironmentList",
     },
   };
 
@@ -2399,7 +1370,7 @@ export class DatazonePolicyGrantPrincipalDomainUnitOutputReference extends cdktn
   }
 
   // all_domain_units_grant_filter - computed: false, optional: true, required: false
-  private _allDomainUnitsGrantFilter = new DatazonePolicyGrantPrincipalDomainUnitAllDomainUnitsGrantFilterList(this, "all_domain_units_grant_filter", false);
+  private _allDomainUnitsGrantFilter = new DatazonePolicyGrantDetailCreateEnvironmentList(this, "all_domain_units_grant_filter", false);
   public get allDomainUnitsGrantFilter() {
     return this._allDomainUnitsGrantFilter;
   }
@@ -2410,7 +1381,7 @@ export class DatazonePolicyGrantPrincipalDomainUnitOutputReference extends cdktn
     this._allDomainUnitsGrantFilter.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get allDomainUnitsGrantFilterInput() {
+  public get allDomainUnitsGrantFilterInput(): DatazonePolicyGrantPrincipalDomainUnitAllDomainUnitsGrantFilter[] | cdktn.IResolvable | undefined {
     return this._allDomainUnitsGrantFilter.internalValue;
   }
 }
@@ -2436,7 +1407,7 @@ export class DatazonePolicyGrantPrincipalDomainUnitList extends cdktn.ComplexLis
 }
 export interface DatazonePolicyGrantPrincipalGroup {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#group_identifier DatazonePolicyGrant#group_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#group_identifier DatazonePolicyGrant#group_identifier}
   */
   readonly groupIdentifier: string;
 }
@@ -2549,11 +1520,11 @@ export class DatazonePolicyGrantPrincipalGroupList extends cdktn.ComplexList {
 }
 export interface DatazonePolicyGrantPrincipalProjectDomainUnitFilter {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#domain_unit DatazonePolicyGrant#domain_unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#domain_unit DatazonePolicyGrant#domain_unit}
   */
   readonly domainUnit: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#include_child_domain_units DatazonePolicyGrant#include_child_domain_units}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#include_child_domain_units DatazonePolicyGrant#include_child_domain_units}
   */
   readonly includeChildDomainUnits?: boolean | cdktn.IResolvable;
 }
@@ -2695,17 +1666,17 @@ export class DatazonePolicyGrantPrincipalProjectDomainUnitFilterList extends cdk
 }
 export interface DatazonePolicyGrantPrincipalProject {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#project_designation DatazonePolicyGrant#project_designation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#project_designation DatazonePolicyGrant#project_designation}
   */
   readonly projectDesignation: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#project_identifier DatazonePolicyGrant#project_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#project_identifier DatazonePolicyGrant#project_identifier}
   */
   readonly projectIdentifier?: string;
   /**
   * domain_unit_filter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#domain_unit_filter DatazonePolicyGrant#domain_unit_filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#domain_unit_filter DatazonePolicyGrant#domain_unit_filter}
   */
   readonly domainUnitFilter?: DatazonePolicyGrantPrincipalProjectDomainUnitFilter[] | cdktn.IResolvable;
 }
@@ -2878,92 +1849,21 @@ export interface DatazonePolicyGrantPrincipalUserAllUsersGrantFilter {
 }
 
 export function datazonePolicyGrantPrincipalUserAllUsersGrantFilterToTerraform(struct?: DatazonePolicyGrantPrincipalUserAllUsersGrantFilter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return datazonePolicyGrantDetailCreateEnvironmentToTerraform(struct);
 }
-
 
 export function datazonePolicyGrantPrincipalUserAllUsersGrantFilterToHclTerraform(struct?: DatazonePolicyGrantPrincipalUserAllUsersGrantFilter | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class DatazonePolicyGrantPrincipalUserAllUsersGrantFilterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): DatazonePolicyGrantPrincipalUserAllUsersGrantFilter | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: DatazonePolicyGrantPrincipalUserAllUsersGrantFilter | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-    }
-  }
-}
-
-export class DatazonePolicyGrantPrincipalUserAllUsersGrantFilterList extends cdktn.ComplexList {
-  public internalValue? : DatazonePolicyGrantPrincipalUserAllUsersGrantFilter[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): DatazonePolicyGrantPrincipalUserAllUsersGrantFilterOutputReference {
-    return new DatazonePolicyGrantPrincipalUserAllUsersGrantFilterOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return datazonePolicyGrantDetailCreateEnvironmentToHclTerraform(struct);
 }
 export interface DatazonePolicyGrantPrincipalUser {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#user_identifier DatazonePolicyGrant#user_identifier}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#user_identifier DatazonePolicyGrant#user_identifier}
   */
   readonly userIdentifier?: string;
   /**
   * all_users_grant_filter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#all_users_grant_filter DatazonePolicyGrant#all_users_grant_filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#all_users_grant_filter DatazonePolicyGrant#all_users_grant_filter}
   */
   readonly allUsersGrantFilter?: DatazonePolicyGrantPrincipalUserAllUsersGrantFilter[] | cdktn.IResolvable;
 }
@@ -2975,7 +1875,7 @@ export function datazonePolicyGrantPrincipalUserToTerraform(struct?: DatazonePol
   }
   return {
     user_identifier: cdktn.stringToTerraform(struct!.userIdentifier),
-    all_users_grant_filter: cdktn.listMapper(datazonePolicyGrantPrincipalUserAllUsersGrantFilterToTerraform, true)(struct!.allUsersGrantFilter),
+    all_users_grant_filter: cdktn.listMapper(datazonePolicyGrantDetailCreateEnvironmentToTerraform, true)(struct!.allUsersGrantFilter),
   }
 }
 
@@ -2993,10 +1893,10 @@ export function datazonePolicyGrantPrincipalUserToHclTerraform(struct?: Datazone
       storageClassType: "string",
     },
     all_users_grant_filter: {
-      value: cdktn.listMapperHcl(datazonePolicyGrantPrincipalUserAllUsersGrantFilterToHclTerraform, true)(struct!.allUsersGrantFilter),
+      value: cdktn.listMapperHcl(datazonePolicyGrantDetailCreateEnvironmentToHclTerraform, true)(struct!.allUsersGrantFilter),
       isBlock: true,
       type: "list",
-      storageClassType: "DatazonePolicyGrantPrincipalUserAllUsersGrantFilterList",
+      storageClassType: "DatazonePolicyGrantDetailCreateEnvironmentList",
     },
   };
 
@@ -3071,7 +1971,7 @@ export class DatazonePolicyGrantPrincipalUserOutputReference extends cdktn.Compl
   }
 
   // all_users_grant_filter - computed: false, optional: true, required: false
-  private _allUsersGrantFilter = new DatazonePolicyGrantPrincipalUserAllUsersGrantFilterList(this, "all_users_grant_filter", false);
+  private _allUsersGrantFilter = new DatazonePolicyGrantDetailCreateEnvironmentList(this, "all_users_grant_filter", false);
   public get allUsersGrantFilter() {
     return this._allUsersGrantFilter;
   }
@@ -3082,7 +1982,7 @@ export class DatazonePolicyGrantPrincipalUserOutputReference extends cdktn.Compl
     this._allUsersGrantFilter.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get allUsersGrantFilterInput() {
+  public get allUsersGrantFilterInput(): DatazonePolicyGrantPrincipalUserAllUsersGrantFilter[] | cdktn.IResolvable | undefined {
     return this._allUsersGrantFilter.internalValue;
   }
 }
@@ -3110,25 +2010,25 @@ export interface DatazonePolicyGrantPrincipal {
   /**
   * domain_unit block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#domain_unit DatazonePolicyGrant#domain_unit}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#domain_unit DatazonePolicyGrant#domain_unit}
   */
   readonly domainUnit?: DatazonePolicyGrantPrincipalDomainUnit[] | cdktn.IResolvable;
   /**
   * group block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#group DatazonePolicyGrant#group}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#group DatazonePolicyGrant#group}
   */
   readonly group?: DatazonePolicyGrantPrincipalGroup[] | cdktn.IResolvable;
   /**
   * project block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#project DatazonePolicyGrant#project}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#project DatazonePolicyGrant#project}
   */
   readonly project?: DatazonePolicyGrantPrincipalProject[] | cdktn.IResolvable;
   /**
   * user block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#user DatazonePolicyGrant#user}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#user DatazonePolicyGrant#user}
   */
   readonly user?: DatazonePolicyGrantPrincipalUser[] | cdktn.IResolvable;
 }
@@ -3331,7 +2231,7 @@ export class DatazonePolicyGrantPrincipalList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant aws_datazone_policy_grant}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant aws_datazone_policy_grant}
 */
 export class DatazonePolicyGrant extends cdktn.TerraformResource {
 
@@ -3347,7 +2247,7 @@ export class DatazonePolicyGrant extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a DatazonePolicyGrant resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the DatazonePolicyGrant to import
-  * @param importFromId The id of the existing DatazonePolicyGrant that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing DatazonePolicyGrant that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the DatazonePolicyGrant to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -3359,7 +2259,7 @@ export class DatazonePolicyGrant extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/datazone_policy_grant aws_datazone_policy_grant} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_policy_grant aws_datazone_policy_grant} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -3370,7 +2270,7 @@ export class DatazonePolicyGrant extends cdktn.TerraformResource {
       terraformResourceType: 'aws_datazone_policy_grant',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

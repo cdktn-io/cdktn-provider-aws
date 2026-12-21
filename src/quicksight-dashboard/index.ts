@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,590 +13,170 @@ import * as cdktn from 'cdktn';
 
 export interface QuicksightDashboardConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#aws_account_id QuicksightDashboard#aws_account_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#aws_account_id QuicksightDashboard#aws_account_id}
   */
   readonly awsAccountId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#dashboard_id QuicksightDashboard#dashboard_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#dashboard_id QuicksightDashboard#dashboard_id}
   */
   readonly dashboardId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#id QuicksightDashboard#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#id QuicksightDashboard#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#name QuicksightDashboard#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#name QuicksightDashboard#name}
   */
   readonly name: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#region QuicksightDashboard#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#region QuicksightDashboard#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#tags QuicksightDashboard#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#tags QuicksightDashboard#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#tags_all QuicksightDashboard#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#tags_all QuicksightDashboard#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#theme_arn QuicksightDashboard#theme_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#theme_arn QuicksightDashboard#theme_arn}
   */
   readonly themeArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#version_description QuicksightDashboard#version_description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#version_description QuicksightDashboard#version_description}
   */
   readonly versionDescription: string;
   /**
   * dashboard_publish_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#dashboard_publish_options QuicksightDashboard#dashboard_publish_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#dashboard_publish_options QuicksightDashboard#dashboard_publish_options}
   */
   readonly dashboardPublishOptions?: QuicksightDashboardDashboardPublishOptions;
   /**
   * definition block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#definition QuicksightDashboard#definition}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#definition QuicksightDashboard#definition}
   */
   readonly definition?: any;
   /**
   * parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#parameters QuicksightDashboard#parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#parameters QuicksightDashboard#parameters}
   */
   readonly parameters?: QuicksightDashboardParameters;
   /**
   * permissions block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#permissions QuicksightDashboard#permissions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#permissions QuicksightDashboard#permissions}
   */
   readonly permissions?: QuicksightDashboardPermissions[] | cdktn.IResolvable;
   /**
   * source_entity block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#source_entity QuicksightDashboard#source_entity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#source_entity QuicksightDashboard#source_entity}
   */
   readonly sourceEntity?: QuicksightDashboardSourceEntity;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#timeouts QuicksightDashboard#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#timeouts QuicksightDashboard#timeouts}
   */
   readonly timeouts?: QuicksightDashboardTimeouts;
 }
 export interface QuicksightDashboardDashboardPublishOptionsAdHocFilteringOption {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#availability_status QuicksightDashboard#availability_status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#availability_status QuicksightDashboard#availability_status}
   */
   readonly availabilityStatus?: string;
 }
 
-export function quicksightDashboardDashboardPublishOptionsAdHocFilteringOptionToTerraform(struct?: QuicksightDashboardDashboardPublishOptionsAdHocFilteringOptionOutputReference | QuicksightDashboardDashboardPublishOptionsAdHocFilteringOption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    availability_status: cdktn.stringToTerraform(struct!.availabilityStatus),
-  }
+export function quicksightDashboardDashboardPublishOptionsAdHocFilteringOptionToTerraform(struct?: QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference | QuicksightDashboardDashboardPublishOptionsAdHocFilteringOption): any {
+  return quicksightDashboardDashboardPublishOptionsVisualMenuOptionToTerraform(struct);
 }
 
-
-export function quicksightDashboardDashboardPublishOptionsAdHocFilteringOptionToHclTerraform(struct?: QuicksightDashboardDashboardPublishOptionsAdHocFilteringOptionOutputReference | QuicksightDashboardDashboardPublishOptionsAdHocFilteringOption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    availability_status: {
-      value: cdktn.stringToHclTerraform(struct!.availabilityStatus),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDashboardDashboardPublishOptionsAdHocFilteringOptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): QuicksightDashboardDashboardPublishOptionsAdHocFilteringOption | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._availabilityStatus !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.availabilityStatus = this._availabilityStatus;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDashboardDashboardPublishOptionsAdHocFilteringOption | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._availabilityStatus = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._availabilityStatus = value.availabilityStatus;
-    }
-  }
-
-  // availability_status - computed: false, optional: true, required: false
-  private _availabilityStatus?: string; 
-  public get availabilityStatus() {
-    return this.getStringAttribute('availability_status');
-  }
-  public set availabilityStatus(value: string) {
-    this._availabilityStatus = value;
-  }
-  public resetAvailabilityStatus() {
-    this._availabilityStatus = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get availabilityStatusInput() {
-    return this._availabilityStatus;
-  }
+export function quicksightDashboardDashboardPublishOptionsAdHocFilteringOptionToHclTerraform(struct?: QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference | QuicksightDashboardDashboardPublishOptionsAdHocFilteringOption): any {
+  return quicksightDashboardDashboardPublishOptionsVisualMenuOptionToHclTerraform(struct);
 }
 export interface QuicksightDashboardDashboardPublishOptionsDataPointDrillUpDownOption {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#availability_status QuicksightDashboard#availability_status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#availability_status QuicksightDashboard#availability_status}
   */
   readonly availabilityStatus?: string;
 }
 
-export function quicksightDashboardDashboardPublishOptionsDataPointDrillUpDownOptionToTerraform(struct?: QuicksightDashboardDashboardPublishOptionsDataPointDrillUpDownOptionOutputReference | QuicksightDashboardDashboardPublishOptionsDataPointDrillUpDownOption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    availability_status: cdktn.stringToTerraform(struct!.availabilityStatus),
-  }
+export function quicksightDashboardDashboardPublishOptionsDataPointDrillUpDownOptionToTerraform(struct?: QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference | QuicksightDashboardDashboardPublishOptionsDataPointDrillUpDownOption): any {
+  return quicksightDashboardDashboardPublishOptionsVisualMenuOptionToTerraform(struct);
 }
 
-
-export function quicksightDashboardDashboardPublishOptionsDataPointDrillUpDownOptionToHclTerraform(struct?: QuicksightDashboardDashboardPublishOptionsDataPointDrillUpDownOptionOutputReference | QuicksightDashboardDashboardPublishOptionsDataPointDrillUpDownOption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    availability_status: {
-      value: cdktn.stringToHclTerraform(struct!.availabilityStatus),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDashboardDashboardPublishOptionsDataPointDrillUpDownOptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): QuicksightDashboardDashboardPublishOptionsDataPointDrillUpDownOption | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._availabilityStatus !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.availabilityStatus = this._availabilityStatus;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDashboardDashboardPublishOptionsDataPointDrillUpDownOption | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._availabilityStatus = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._availabilityStatus = value.availabilityStatus;
-    }
-  }
-
-  // availability_status - computed: false, optional: true, required: false
-  private _availabilityStatus?: string; 
-  public get availabilityStatus() {
-    return this.getStringAttribute('availability_status');
-  }
-  public set availabilityStatus(value: string) {
-    this._availabilityStatus = value;
-  }
-  public resetAvailabilityStatus() {
-    this._availabilityStatus = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get availabilityStatusInput() {
-    return this._availabilityStatus;
-  }
+export function quicksightDashboardDashboardPublishOptionsDataPointDrillUpDownOptionToHclTerraform(struct?: QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference | QuicksightDashboardDashboardPublishOptionsDataPointDrillUpDownOption): any {
+  return quicksightDashboardDashboardPublishOptionsVisualMenuOptionToHclTerraform(struct);
 }
 export interface QuicksightDashboardDashboardPublishOptionsDataPointMenuLabelOption {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#availability_status QuicksightDashboard#availability_status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#availability_status QuicksightDashboard#availability_status}
   */
   readonly availabilityStatus?: string;
 }
 
-export function quicksightDashboardDashboardPublishOptionsDataPointMenuLabelOptionToTerraform(struct?: QuicksightDashboardDashboardPublishOptionsDataPointMenuLabelOptionOutputReference | QuicksightDashboardDashboardPublishOptionsDataPointMenuLabelOption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    availability_status: cdktn.stringToTerraform(struct!.availabilityStatus),
-  }
+export function quicksightDashboardDashboardPublishOptionsDataPointMenuLabelOptionToTerraform(struct?: QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference | QuicksightDashboardDashboardPublishOptionsDataPointMenuLabelOption): any {
+  return quicksightDashboardDashboardPublishOptionsVisualMenuOptionToTerraform(struct);
 }
 
-
-export function quicksightDashboardDashboardPublishOptionsDataPointMenuLabelOptionToHclTerraform(struct?: QuicksightDashboardDashboardPublishOptionsDataPointMenuLabelOptionOutputReference | QuicksightDashboardDashboardPublishOptionsDataPointMenuLabelOption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    availability_status: {
-      value: cdktn.stringToHclTerraform(struct!.availabilityStatus),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDashboardDashboardPublishOptionsDataPointMenuLabelOptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): QuicksightDashboardDashboardPublishOptionsDataPointMenuLabelOption | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._availabilityStatus !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.availabilityStatus = this._availabilityStatus;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDashboardDashboardPublishOptionsDataPointMenuLabelOption | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._availabilityStatus = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._availabilityStatus = value.availabilityStatus;
-    }
-  }
-
-  // availability_status - computed: false, optional: true, required: false
-  private _availabilityStatus?: string; 
-  public get availabilityStatus() {
-    return this.getStringAttribute('availability_status');
-  }
-  public set availabilityStatus(value: string) {
-    this._availabilityStatus = value;
-  }
-  public resetAvailabilityStatus() {
-    this._availabilityStatus = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get availabilityStatusInput() {
-    return this._availabilityStatus;
-  }
+export function quicksightDashboardDashboardPublishOptionsDataPointMenuLabelOptionToHclTerraform(struct?: QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference | QuicksightDashboardDashboardPublishOptionsDataPointMenuLabelOption): any {
+  return quicksightDashboardDashboardPublishOptionsVisualMenuOptionToHclTerraform(struct);
 }
 export interface QuicksightDashboardDashboardPublishOptionsDataPointTooltipOption {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#availability_status QuicksightDashboard#availability_status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#availability_status QuicksightDashboard#availability_status}
   */
   readonly availabilityStatus?: string;
 }
 
-export function quicksightDashboardDashboardPublishOptionsDataPointTooltipOptionToTerraform(struct?: QuicksightDashboardDashboardPublishOptionsDataPointTooltipOptionOutputReference | QuicksightDashboardDashboardPublishOptionsDataPointTooltipOption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    availability_status: cdktn.stringToTerraform(struct!.availabilityStatus),
-  }
+export function quicksightDashboardDashboardPublishOptionsDataPointTooltipOptionToTerraform(struct?: QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference | QuicksightDashboardDashboardPublishOptionsDataPointTooltipOption): any {
+  return quicksightDashboardDashboardPublishOptionsVisualMenuOptionToTerraform(struct);
 }
 
-
-export function quicksightDashboardDashboardPublishOptionsDataPointTooltipOptionToHclTerraform(struct?: QuicksightDashboardDashboardPublishOptionsDataPointTooltipOptionOutputReference | QuicksightDashboardDashboardPublishOptionsDataPointTooltipOption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    availability_status: {
-      value: cdktn.stringToHclTerraform(struct!.availabilityStatus),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDashboardDashboardPublishOptionsDataPointTooltipOptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): QuicksightDashboardDashboardPublishOptionsDataPointTooltipOption | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._availabilityStatus !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.availabilityStatus = this._availabilityStatus;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDashboardDashboardPublishOptionsDataPointTooltipOption | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._availabilityStatus = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._availabilityStatus = value.availabilityStatus;
-    }
-  }
-
-  // availability_status - computed: false, optional: true, required: false
-  private _availabilityStatus?: string; 
-  public get availabilityStatus() {
-    return this.getStringAttribute('availability_status');
-  }
-  public set availabilityStatus(value: string) {
-    this._availabilityStatus = value;
-  }
-  public resetAvailabilityStatus() {
-    this._availabilityStatus = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get availabilityStatusInput() {
-    return this._availabilityStatus;
-  }
+export function quicksightDashboardDashboardPublishOptionsDataPointTooltipOptionToHclTerraform(struct?: QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference | QuicksightDashboardDashboardPublishOptionsDataPointTooltipOption): any {
+  return quicksightDashboardDashboardPublishOptionsVisualMenuOptionToHclTerraform(struct);
 }
 export interface QuicksightDashboardDashboardPublishOptionsExportToCsvOption {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#availability_status QuicksightDashboard#availability_status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#availability_status QuicksightDashboard#availability_status}
   */
   readonly availabilityStatus?: string;
 }
 
-export function quicksightDashboardDashboardPublishOptionsExportToCsvOptionToTerraform(struct?: QuicksightDashboardDashboardPublishOptionsExportToCsvOptionOutputReference | QuicksightDashboardDashboardPublishOptionsExportToCsvOption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    availability_status: cdktn.stringToTerraform(struct!.availabilityStatus),
-  }
+export function quicksightDashboardDashboardPublishOptionsExportToCsvOptionToTerraform(struct?: QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference | QuicksightDashboardDashboardPublishOptionsExportToCsvOption): any {
+  return quicksightDashboardDashboardPublishOptionsVisualMenuOptionToTerraform(struct);
 }
 
-
-export function quicksightDashboardDashboardPublishOptionsExportToCsvOptionToHclTerraform(struct?: QuicksightDashboardDashboardPublishOptionsExportToCsvOptionOutputReference | QuicksightDashboardDashboardPublishOptionsExportToCsvOption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    availability_status: {
-      value: cdktn.stringToHclTerraform(struct!.availabilityStatus),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDashboardDashboardPublishOptionsExportToCsvOptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): QuicksightDashboardDashboardPublishOptionsExportToCsvOption | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._availabilityStatus !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.availabilityStatus = this._availabilityStatus;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDashboardDashboardPublishOptionsExportToCsvOption | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._availabilityStatus = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._availabilityStatus = value.availabilityStatus;
-    }
-  }
-
-  // availability_status - computed: false, optional: true, required: false
-  private _availabilityStatus?: string; 
-  public get availabilityStatus() {
-    return this.getStringAttribute('availability_status');
-  }
-  public set availabilityStatus(value: string) {
-    this._availabilityStatus = value;
-  }
-  public resetAvailabilityStatus() {
-    this._availabilityStatus = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get availabilityStatusInput() {
-    return this._availabilityStatus;
-  }
+export function quicksightDashboardDashboardPublishOptionsExportToCsvOptionToHclTerraform(struct?: QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference | QuicksightDashboardDashboardPublishOptionsExportToCsvOption): any {
+  return quicksightDashboardDashboardPublishOptionsVisualMenuOptionToHclTerraform(struct);
 }
 export interface QuicksightDashboardDashboardPublishOptionsExportWithHiddenFieldsOption {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#availability_status QuicksightDashboard#availability_status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#availability_status QuicksightDashboard#availability_status}
   */
   readonly availabilityStatus?: string;
 }
 
-export function quicksightDashboardDashboardPublishOptionsExportWithHiddenFieldsOptionToTerraform(struct?: QuicksightDashboardDashboardPublishOptionsExportWithHiddenFieldsOptionOutputReference | QuicksightDashboardDashboardPublishOptionsExportWithHiddenFieldsOption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    availability_status: cdktn.stringToTerraform(struct!.availabilityStatus),
-  }
+export function quicksightDashboardDashboardPublishOptionsExportWithHiddenFieldsOptionToTerraform(struct?: QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference | QuicksightDashboardDashboardPublishOptionsExportWithHiddenFieldsOption): any {
+  return quicksightDashboardDashboardPublishOptionsVisualMenuOptionToTerraform(struct);
 }
 
-
-export function quicksightDashboardDashboardPublishOptionsExportWithHiddenFieldsOptionToHclTerraform(struct?: QuicksightDashboardDashboardPublishOptionsExportWithHiddenFieldsOptionOutputReference | QuicksightDashboardDashboardPublishOptionsExportWithHiddenFieldsOption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    availability_status: {
-      value: cdktn.stringToHclTerraform(struct!.availabilityStatus),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDashboardDashboardPublishOptionsExportWithHiddenFieldsOptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): QuicksightDashboardDashboardPublishOptionsExportWithHiddenFieldsOption | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._availabilityStatus !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.availabilityStatus = this._availabilityStatus;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDashboardDashboardPublishOptionsExportWithHiddenFieldsOption | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._availabilityStatus = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._availabilityStatus = value.availabilityStatus;
-    }
-  }
-
-  // availability_status - computed: false, optional: true, required: false
-  private _availabilityStatus?: string; 
-  public get availabilityStatus() {
-    return this.getStringAttribute('availability_status');
-  }
-  public set availabilityStatus(value: string) {
-    this._availabilityStatus = value;
-  }
-  public resetAvailabilityStatus() {
-    this._availabilityStatus = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get availabilityStatusInput() {
-    return this._availabilityStatus;
-  }
+export function quicksightDashboardDashboardPublishOptionsExportWithHiddenFieldsOptionToHclTerraform(struct?: QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference | QuicksightDashboardDashboardPublishOptionsExportWithHiddenFieldsOption): any {
+  return quicksightDashboardDashboardPublishOptionsVisualMenuOptionToHclTerraform(struct);
 }
 export interface QuicksightDashboardDashboardPublishOptionsSheetControlsOption {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#visibility_state QuicksightDashboard#visibility_state}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#visibility_state QuicksightDashboard#visibility_state}
   */
   readonly visibilityState?: string;
 }
@@ -680,175 +260,35 @@ export class QuicksightDashboardDashboardPublishOptionsSheetControlsOptionOutput
 }
 export interface QuicksightDashboardDashboardPublishOptionsSheetLayoutElementMaximizationOption {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#availability_status QuicksightDashboard#availability_status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#availability_status QuicksightDashboard#availability_status}
   */
   readonly availabilityStatus?: string;
 }
 
-export function quicksightDashboardDashboardPublishOptionsSheetLayoutElementMaximizationOptionToTerraform(struct?: QuicksightDashboardDashboardPublishOptionsSheetLayoutElementMaximizationOptionOutputReference | QuicksightDashboardDashboardPublishOptionsSheetLayoutElementMaximizationOption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    availability_status: cdktn.stringToTerraform(struct!.availabilityStatus),
-  }
+export function quicksightDashboardDashboardPublishOptionsSheetLayoutElementMaximizationOptionToTerraform(struct?: QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference | QuicksightDashboardDashboardPublishOptionsSheetLayoutElementMaximizationOption): any {
+  return quicksightDashboardDashboardPublishOptionsVisualMenuOptionToTerraform(struct);
 }
 
-
-export function quicksightDashboardDashboardPublishOptionsSheetLayoutElementMaximizationOptionToHclTerraform(struct?: QuicksightDashboardDashboardPublishOptionsSheetLayoutElementMaximizationOptionOutputReference | QuicksightDashboardDashboardPublishOptionsSheetLayoutElementMaximizationOption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    availability_status: {
-      value: cdktn.stringToHclTerraform(struct!.availabilityStatus),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDashboardDashboardPublishOptionsSheetLayoutElementMaximizationOptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): QuicksightDashboardDashboardPublishOptionsSheetLayoutElementMaximizationOption | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._availabilityStatus !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.availabilityStatus = this._availabilityStatus;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDashboardDashboardPublishOptionsSheetLayoutElementMaximizationOption | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._availabilityStatus = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._availabilityStatus = value.availabilityStatus;
-    }
-  }
-
-  // availability_status - computed: false, optional: true, required: false
-  private _availabilityStatus?: string; 
-  public get availabilityStatus() {
-    return this.getStringAttribute('availability_status');
-  }
-  public set availabilityStatus(value: string) {
-    this._availabilityStatus = value;
-  }
-  public resetAvailabilityStatus() {
-    this._availabilityStatus = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get availabilityStatusInput() {
-    return this._availabilityStatus;
-  }
+export function quicksightDashboardDashboardPublishOptionsSheetLayoutElementMaximizationOptionToHclTerraform(struct?: QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference | QuicksightDashboardDashboardPublishOptionsSheetLayoutElementMaximizationOption): any {
+  return quicksightDashboardDashboardPublishOptionsVisualMenuOptionToHclTerraform(struct);
 }
 export interface QuicksightDashboardDashboardPublishOptionsVisualAxisSortOption {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#availability_status QuicksightDashboard#availability_status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#availability_status QuicksightDashboard#availability_status}
   */
   readonly availabilityStatus?: string;
 }
 
-export function quicksightDashboardDashboardPublishOptionsVisualAxisSortOptionToTerraform(struct?: QuicksightDashboardDashboardPublishOptionsVisualAxisSortOptionOutputReference | QuicksightDashboardDashboardPublishOptionsVisualAxisSortOption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    availability_status: cdktn.stringToTerraform(struct!.availabilityStatus),
-  }
+export function quicksightDashboardDashboardPublishOptionsVisualAxisSortOptionToTerraform(struct?: QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference | QuicksightDashboardDashboardPublishOptionsVisualAxisSortOption): any {
+  return quicksightDashboardDashboardPublishOptionsVisualMenuOptionToTerraform(struct);
 }
 
-
-export function quicksightDashboardDashboardPublishOptionsVisualAxisSortOptionToHclTerraform(struct?: QuicksightDashboardDashboardPublishOptionsVisualAxisSortOptionOutputReference | QuicksightDashboardDashboardPublishOptionsVisualAxisSortOption): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    availability_status: {
-      value: cdktn.stringToHclTerraform(struct!.availabilityStatus),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDashboardDashboardPublishOptionsVisualAxisSortOptionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): QuicksightDashboardDashboardPublishOptionsVisualAxisSortOption | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._availabilityStatus !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.availabilityStatus = this._availabilityStatus;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDashboardDashboardPublishOptionsVisualAxisSortOption | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._availabilityStatus = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._availabilityStatus = value.availabilityStatus;
-    }
-  }
-
-  // availability_status - computed: false, optional: true, required: false
-  private _availabilityStatus?: string; 
-  public get availabilityStatus() {
-    return this.getStringAttribute('availability_status');
-  }
-  public set availabilityStatus(value: string) {
-    this._availabilityStatus = value;
-  }
-  public resetAvailabilityStatus() {
-    this._availabilityStatus = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get availabilityStatusInput() {
-    return this._availabilityStatus;
-  }
+export function quicksightDashboardDashboardPublishOptionsVisualAxisSortOptionToHclTerraform(struct?: QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference | QuicksightDashboardDashboardPublishOptionsVisualAxisSortOption): any {
+  return quicksightDashboardDashboardPublishOptionsVisualMenuOptionToHclTerraform(struct);
 }
 export interface QuicksightDashboardDashboardPublishOptionsVisualMenuOption {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#availability_status QuicksightDashboard#availability_status}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#availability_status QuicksightDashboard#availability_status}
   */
   readonly availabilityStatus?: string;
 }
@@ -934,61 +374,61 @@ export interface QuicksightDashboardDashboardPublishOptions {
   /**
   * ad_hoc_filtering_option block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#ad_hoc_filtering_option QuicksightDashboard#ad_hoc_filtering_option}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#ad_hoc_filtering_option QuicksightDashboard#ad_hoc_filtering_option}
   */
   readonly adHocFilteringOption?: QuicksightDashboardDashboardPublishOptionsAdHocFilteringOption;
   /**
   * data_point_drill_up_down_option block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#data_point_drill_up_down_option QuicksightDashboard#data_point_drill_up_down_option}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#data_point_drill_up_down_option QuicksightDashboard#data_point_drill_up_down_option}
   */
   readonly dataPointDrillUpDownOption?: QuicksightDashboardDashboardPublishOptionsDataPointDrillUpDownOption;
   /**
   * data_point_menu_label_option block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#data_point_menu_label_option QuicksightDashboard#data_point_menu_label_option}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#data_point_menu_label_option QuicksightDashboard#data_point_menu_label_option}
   */
   readonly dataPointMenuLabelOption?: QuicksightDashboardDashboardPublishOptionsDataPointMenuLabelOption;
   /**
   * data_point_tooltip_option block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#data_point_tooltip_option QuicksightDashboard#data_point_tooltip_option}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#data_point_tooltip_option QuicksightDashboard#data_point_tooltip_option}
   */
   readonly dataPointTooltipOption?: QuicksightDashboardDashboardPublishOptionsDataPointTooltipOption;
   /**
   * export_to_csv_option block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#export_to_csv_option QuicksightDashboard#export_to_csv_option}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#export_to_csv_option QuicksightDashboard#export_to_csv_option}
   */
   readonly exportToCsvOption?: QuicksightDashboardDashboardPublishOptionsExportToCsvOption;
   /**
   * export_with_hidden_fields_option block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#export_with_hidden_fields_option QuicksightDashboard#export_with_hidden_fields_option}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#export_with_hidden_fields_option QuicksightDashboard#export_with_hidden_fields_option}
   */
   readonly exportWithHiddenFieldsOption?: QuicksightDashboardDashboardPublishOptionsExportWithHiddenFieldsOption;
   /**
   * sheet_controls_option block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#sheet_controls_option QuicksightDashboard#sheet_controls_option}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#sheet_controls_option QuicksightDashboard#sheet_controls_option}
   */
   readonly sheetControlsOption?: QuicksightDashboardDashboardPublishOptionsSheetControlsOption;
   /**
   * sheet_layout_element_maximization_option block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#sheet_layout_element_maximization_option QuicksightDashboard#sheet_layout_element_maximization_option}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#sheet_layout_element_maximization_option QuicksightDashboard#sheet_layout_element_maximization_option}
   */
   readonly sheetLayoutElementMaximizationOption?: QuicksightDashboardDashboardPublishOptionsSheetLayoutElementMaximizationOption;
   /**
   * visual_axis_sort_option block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#visual_axis_sort_option QuicksightDashboard#visual_axis_sort_option}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#visual_axis_sort_option QuicksightDashboard#visual_axis_sort_option}
   */
   readonly visualAxisSortOption?: QuicksightDashboardDashboardPublishOptionsVisualAxisSortOption;
   /**
   * visual_menu_option block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#visual_menu_option QuicksightDashboard#visual_menu_option}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#visual_menu_option QuicksightDashboard#visual_menu_option}
   */
   readonly visualMenuOption?: QuicksightDashboardDashboardPublishOptionsVisualMenuOption;
 }
@@ -999,15 +439,15 @@ export function quicksightDashboardDashboardPublishOptionsToTerraform(struct?: Q
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    ad_hoc_filtering_option: quicksightDashboardDashboardPublishOptionsAdHocFilteringOptionToTerraform(struct!.adHocFilteringOption),
-    data_point_drill_up_down_option: quicksightDashboardDashboardPublishOptionsDataPointDrillUpDownOptionToTerraform(struct!.dataPointDrillUpDownOption),
-    data_point_menu_label_option: quicksightDashboardDashboardPublishOptionsDataPointMenuLabelOptionToTerraform(struct!.dataPointMenuLabelOption),
-    data_point_tooltip_option: quicksightDashboardDashboardPublishOptionsDataPointTooltipOptionToTerraform(struct!.dataPointTooltipOption),
-    export_to_csv_option: quicksightDashboardDashboardPublishOptionsExportToCsvOptionToTerraform(struct!.exportToCsvOption),
-    export_with_hidden_fields_option: quicksightDashboardDashboardPublishOptionsExportWithHiddenFieldsOptionToTerraform(struct!.exportWithHiddenFieldsOption),
+    ad_hoc_filtering_option: quicksightDashboardDashboardPublishOptionsVisualMenuOptionToTerraform(struct!.adHocFilteringOption),
+    data_point_drill_up_down_option: quicksightDashboardDashboardPublishOptionsVisualMenuOptionToTerraform(struct!.dataPointDrillUpDownOption),
+    data_point_menu_label_option: quicksightDashboardDashboardPublishOptionsVisualMenuOptionToTerraform(struct!.dataPointMenuLabelOption),
+    data_point_tooltip_option: quicksightDashboardDashboardPublishOptionsVisualMenuOptionToTerraform(struct!.dataPointTooltipOption),
+    export_to_csv_option: quicksightDashboardDashboardPublishOptionsVisualMenuOptionToTerraform(struct!.exportToCsvOption),
+    export_with_hidden_fields_option: quicksightDashboardDashboardPublishOptionsVisualMenuOptionToTerraform(struct!.exportWithHiddenFieldsOption),
     sheet_controls_option: quicksightDashboardDashboardPublishOptionsSheetControlsOptionToTerraform(struct!.sheetControlsOption),
-    sheet_layout_element_maximization_option: quicksightDashboardDashboardPublishOptionsSheetLayoutElementMaximizationOptionToTerraform(struct!.sheetLayoutElementMaximizationOption),
-    visual_axis_sort_option: quicksightDashboardDashboardPublishOptionsVisualAxisSortOptionToTerraform(struct!.visualAxisSortOption),
+    sheet_layout_element_maximization_option: quicksightDashboardDashboardPublishOptionsVisualMenuOptionToTerraform(struct!.sheetLayoutElementMaximizationOption),
+    visual_axis_sort_option: quicksightDashboardDashboardPublishOptionsVisualMenuOptionToTerraform(struct!.visualAxisSortOption),
     visual_menu_option: quicksightDashboardDashboardPublishOptionsVisualMenuOptionToTerraform(struct!.visualMenuOption),
   }
 }
@@ -1020,40 +460,40 @@ export function quicksightDashboardDashboardPublishOptionsToHclTerraform(struct?
   }
   const attrs = {
     ad_hoc_filtering_option: {
-      value: quicksightDashboardDashboardPublishOptionsAdHocFilteringOptionToHclTerraform(struct!.adHocFilteringOption),
+      value: quicksightDashboardDashboardPublishOptionsVisualMenuOptionToHclTerraform(struct!.adHocFilteringOption),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDashboardDashboardPublishOptionsAdHocFilteringOptionList",
+      storageClassType: "QuicksightDashboardDashboardPublishOptionsVisualMenuOptionList",
     },
     data_point_drill_up_down_option: {
-      value: quicksightDashboardDashboardPublishOptionsDataPointDrillUpDownOptionToHclTerraform(struct!.dataPointDrillUpDownOption),
+      value: quicksightDashboardDashboardPublishOptionsVisualMenuOptionToHclTerraform(struct!.dataPointDrillUpDownOption),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDashboardDashboardPublishOptionsDataPointDrillUpDownOptionList",
+      storageClassType: "QuicksightDashboardDashboardPublishOptionsVisualMenuOptionList",
     },
     data_point_menu_label_option: {
-      value: quicksightDashboardDashboardPublishOptionsDataPointMenuLabelOptionToHclTerraform(struct!.dataPointMenuLabelOption),
+      value: quicksightDashboardDashboardPublishOptionsVisualMenuOptionToHclTerraform(struct!.dataPointMenuLabelOption),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDashboardDashboardPublishOptionsDataPointMenuLabelOptionList",
+      storageClassType: "QuicksightDashboardDashboardPublishOptionsVisualMenuOptionList",
     },
     data_point_tooltip_option: {
-      value: quicksightDashboardDashboardPublishOptionsDataPointTooltipOptionToHclTerraform(struct!.dataPointTooltipOption),
+      value: quicksightDashboardDashboardPublishOptionsVisualMenuOptionToHclTerraform(struct!.dataPointTooltipOption),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDashboardDashboardPublishOptionsDataPointTooltipOptionList",
+      storageClassType: "QuicksightDashboardDashboardPublishOptionsVisualMenuOptionList",
     },
     export_to_csv_option: {
-      value: quicksightDashboardDashboardPublishOptionsExportToCsvOptionToHclTerraform(struct!.exportToCsvOption),
+      value: quicksightDashboardDashboardPublishOptionsVisualMenuOptionToHclTerraform(struct!.exportToCsvOption),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDashboardDashboardPublishOptionsExportToCsvOptionList",
+      storageClassType: "QuicksightDashboardDashboardPublishOptionsVisualMenuOptionList",
     },
     export_with_hidden_fields_option: {
-      value: quicksightDashboardDashboardPublishOptionsExportWithHiddenFieldsOptionToHclTerraform(struct!.exportWithHiddenFieldsOption),
+      value: quicksightDashboardDashboardPublishOptionsVisualMenuOptionToHclTerraform(struct!.exportWithHiddenFieldsOption),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDashboardDashboardPublishOptionsExportWithHiddenFieldsOptionList",
+      storageClassType: "QuicksightDashboardDashboardPublishOptionsVisualMenuOptionList",
     },
     sheet_controls_option: {
       value: quicksightDashboardDashboardPublishOptionsSheetControlsOptionToHclTerraform(struct!.sheetControlsOption),
@@ -1062,16 +502,16 @@ export function quicksightDashboardDashboardPublishOptionsToHclTerraform(struct?
       storageClassType: "QuicksightDashboardDashboardPublishOptionsSheetControlsOptionList",
     },
     sheet_layout_element_maximization_option: {
-      value: quicksightDashboardDashboardPublishOptionsSheetLayoutElementMaximizationOptionToHclTerraform(struct!.sheetLayoutElementMaximizationOption),
+      value: quicksightDashboardDashboardPublishOptionsVisualMenuOptionToHclTerraform(struct!.sheetLayoutElementMaximizationOption),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDashboardDashboardPublishOptionsSheetLayoutElementMaximizationOptionList",
+      storageClassType: "QuicksightDashboardDashboardPublishOptionsVisualMenuOptionList",
     },
     visual_axis_sort_option: {
-      value: quicksightDashboardDashboardPublishOptionsVisualAxisSortOptionToHclTerraform(struct!.visualAxisSortOption),
+      value: quicksightDashboardDashboardPublishOptionsVisualMenuOptionToHclTerraform(struct!.visualAxisSortOption),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDashboardDashboardPublishOptionsVisualAxisSortOptionList",
+      storageClassType: "QuicksightDashboardDashboardPublishOptionsVisualMenuOptionList",
     },
     visual_menu_option: {
       value: quicksightDashboardDashboardPublishOptionsVisualMenuOptionToHclTerraform(struct!.visualMenuOption),
@@ -1172,7 +612,7 @@ export class QuicksightDashboardDashboardPublishOptionsOutputReference extends c
   }
 
   // ad_hoc_filtering_option - computed: false, optional: true, required: false
-  private _adHocFilteringOption = new QuicksightDashboardDashboardPublishOptionsAdHocFilteringOptionOutputReference(this, "ad_hoc_filtering_option");
+  private _adHocFilteringOption = new QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference(this, "ad_hoc_filtering_option");
   public get adHocFilteringOption() {
     return this._adHocFilteringOption;
   }
@@ -1183,12 +623,12 @@ export class QuicksightDashboardDashboardPublishOptionsOutputReference extends c
     this._adHocFilteringOption.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get adHocFilteringOptionInput() {
+  public get adHocFilteringOptionInput(): QuicksightDashboardDashboardPublishOptionsAdHocFilteringOption | undefined {
     return this._adHocFilteringOption.internalValue;
   }
 
   // data_point_drill_up_down_option - computed: false, optional: true, required: false
-  private _dataPointDrillUpDownOption = new QuicksightDashboardDashboardPublishOptionsDataPointDrillUpDownOptionOutputReference(this, "data_point_drill_up_down_option");
+  private _dataPointDrillUpDownOption = new QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference(this, "data_point_drill_up_down_option");
   public get dataPointDrillUpDownOption() {
     return this._dataPointDrillUpDownOption;
   }
@@ -1199,12 +639,12 @@ export class QuicksightDashboardDashboardPublishOptionsOutputReference extends c
     this._dataPointDrillUpDownOption.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dataPointDrillUpDownOptionInput() {
+  public get dataPointDrillUpDownOptionInput(): QuicksightDashboardDashboardPublishOptionsDataPointDrillUpDownOption | undefined {
     return this._dataPointDrillUpDownOption.internalValue;
   }
 
   // data_point_menu_label_option - computed: false, optional: true, required: false
-  private _dataPointMenuLabelOption = new QuicksightDashboardDashboardPublishOptionsDataPointMenuLabelOptionOutputReference(this, "data_point_menu_label_option");
+  private _dataPointMenuLabelOption = new QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference(this, "data_point_menu_label_option");
   public get dataPointMenuLabelOption() {
     return this._dataPointMenuLabelOption;
   }
@@ -1215,12 +655,12 @@ export class QuicksightDashboardDashboardPublishOptionsOutputReference extends c
     this._dataPointMenuLabelOption.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dataPointMenuLabelOptionInput() {
+  public get dataPointMenuLabelOptionInput(): QuicksightDashboardDashboardPublishOptionsDataPointMenuLabelOption | undefined {
     return this._dataPointMenuLabelOption.internalValue;
   }
 
   // data_point_tooltip_option - computed: false, optional: true, required: false
-  private _dataPointTooltipOption = new QuicksightDashboardDashboardPublishOptionsDataPointTooltipOptionOutputReference(this, "data_point_tooltip_option");
+  private _dataPointTooltipOption = new QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference(this, "data_point_tooltip_option");
   public get dataPointTooltipOption() {
     return this._dataPointTooltipOption;
   }
@@ -1231,12 +671,12 @@ export class QuicksightDashboardDashboardPublishOptionsOutputReference extends c
     this._dataPointTooltipOption.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dataPointTooltipOptionInput() {
+  public get dataPointTooltipOptionInput(): QuicksightDashboardDashboardPublishOptionsDataPointTooltipOption | undefined {
     return this._dataPointTooltipOption.internalValue;
   }
 
   // export_to_csv_option - computed: false, optional: true, required: false
-  private _exportToCsvOption = new QuicksightDashboardDashboardPublishOptionsExportToCsvOptionOutputReference(this, "export_to_csv_option");
+  private _exportToCsvOption = new QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference(this, "export_to_csv_option");
   public get exportToCsvOption() {
     return this._exportToCsvOption;
   }
@@ -1247,12 +687,12 @@ export class QuicksightDashboardDashboardPublishOptionsOutputReference extends c
     this._exportToCsvOption.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get exportToCsvOptionInput() {
+  public get exportToCsvOptionInput(): QuicksightDashboardDashboardPublishOptionsExportToCsvOption | undefined {
     return this._exportToCsvOption.internalValue;
   }
 
   // export_with_hidden_fields_option - computed: false, optional: true, required: false
-  private _exportWithHiddenFieldsOption = new QuicksightDashboardDashboardPublishOptionsExportWithHiddenFieldsOptionOutputReference(this, "export_with_hidden_fields_option");
+  private _exportWithHiddenFieldsOption = new QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference(this, "export_with_hidden_fields_option");
   public get exportWithHiddenFieldsOption() {
     return this._exportWithHiddenFieldsOption;
   }
@@ -1263,7 +703,7 @@ export class QuicksightDashboardDashboardPublishOptionsOutputReference extends c
     this._exportWithHiddenFieldsOption.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get exportWithHiddenFieldsOptionInput() {
+  public get exportWithHiddenFieldsOptionInput(): QuicksightDashboardDashboardPublishOptionsExportWithHiddenFieldsOption | undefined {
     return this._exportWithHiddenFieldsOption.internalValue;
   }
 
@@ -1284,7 +724,7 @@ export class QuicksightDashboardDashboardPublishOptionsOutputReference extends c
   }
 
   // sheet_layout_element_maximization_option - computed: false, optional: true, required: false
-  private _sheetLayoutElementMaximizationOption = new QuicksightDashboardDashboardPublishOptionsSheetLayoutElementMaximizationOptionOutputReference(this, "sheet_layout_element_maximization_option");
+  private _sheetLayoutElementMaximizationOption = new QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference(this, "sheet_layout_element_maximization_option");
   public get sheetLayoutElementMaximizationOption() {
     return this._sheetLayoutElementMaximizationOption;
   }
@@ -1295,12 +735,12 @@ export class QuicksightDashboardDashboardPublishOptionsOutputReference extends c
     this._sheetLayoutElementMaximizationOption.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sheetLayoutElementMaximizationOptionInput() {
+  public get sheetLayoutElementMaximizationOptionInput(): QuicksightDashboardDashboardPublishOptionsSheetLayoutElementMaximizationOption | undefined {
     return this._sheetLayoutElementMaximizationOption.internalValue;
   }
 
   // visual_axis_sort_option - computed: false, optional: true, required: false
-  private _visualAxisSortOption = new QuicksightDashboardDashboardPublishOptionsVisualAxisSortOptionOutputReference(this, "visual_axis_sort_option");
+  private _visualAxisSortOption = new QuicksightDashboardDashboardPublishOptionsVisualMenuOptionOutputReference(this, "visual_axis_sort_option");
   public get visualAxisSortOption() {
     return this._visualAxisSortOption;
   }
@@ -1311,7 +751,7 @@ export class QuicksightDashboardDashboardPublishOptionsOutputReference extends c
     this._visualAxisSortOption.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get visualAxisSortOptionInput() {
+  public get visualAxisSortOptionInput(): QuicksightDashboardDashboardPublishOptionsVisualAxisSortOption | undefined {
     return this._visualAxisSortOption.internalValue;
   }
 
@@ -1333,154 +773,29 @@ export class QuicksightDashboardDashboardPublishOptionsOutputReference extends c
 }
 export interface QuicksightDashboardParametersDateTimeParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#name QuicksightDashboard#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#name QuicksightDashboard#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#values QuicksightDashboard#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#values QuicksightDashboard#values}
   */
   readonly values: string[];
 }
 
 export function quicksightDashboardParametersDateTimeParametersToTerraform(struct?: QuicksightDashboardParametersDateTimeParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+  return quicksightDashboardParametersStringParametersToTerraform(struct);
 }
-
 
 export function quicksightDashboardParametersDateTimeParametersToHclTerraform(struct?: QuicksightDashboardParametersDateTimeParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDashboardParametersDateTimeParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): QuicksightDashboardParametersDateTimeParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDashboardParametersDateTimeParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._values = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._values = value.values;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // values - computed: false, optional: false, required: true
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
-}
-
-export class QuicksightDashboardParametersDateTimeParametersList extends cdktn.ComplexList {
-  public internalValue? : QuicksightDashboardParametersDateTimeParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): QuicksightDashboardParametersDateTimeParametersOutputReference {
-    return new QuicksightDashboardParametersDateTimeParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return quicksightDashboardParametersStringParametersToHclTerraform(struct);
 }
 export interface QuicksightDashboardParametersDecimalParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#name QuicksightDashboard#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#name QuicksightDashboard#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#values QuicksightDashboard#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#values QuicksightDashboard#values}
   */
   readonly values: number[];
 }
@@ -1619,154 +934,29 @@ export class QuicksightDashboardParametersDecimalParametersList extends cdktn.Co
 }
 export interface QuicksightDashboardParametersIntegerParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#name QuicksightDashboard#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#name QuicksightDashboard#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#values QuicksightDashboard#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#values QuicksightDashboard#values}
   */
   readonly values: number[];
 }
 
 export function quicksightDashboardParametersIntegerParametersToTerraform(struct?: QuicksightDashboardParametersIntegerParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    values: cdktn.listMapper(cdktn.numberToTerraform, false)(struct!.values),
-  }
+  return quicksightDashboardParametersDecimalParametersToTerraform(struct);
 }
-
 
 export function quicksightDashboardParametersIntegerParametersToHclTerraform(struct?: QuicksightDashboardParametersIntegerParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.numberToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "numberList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class QuicksightDashboardParametersIntegerParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): QuicksightDashboardParametersIntegerParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: QuicksightDashboardParametersIntegerParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._values = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._values = value.values;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // values - computed: false, optional: false, required: true
-  private _values?: number[]; 
-  public get values() {
-    return this.getNumberListAttribute('values');
-  }
-  public set values(value: number[]) {
-    this._values = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
-}
-
-export class QuicksightDashboardParametersIntegerParametersList extends cdktn.ComplexList {
-  public internalValue? : QuicksightDashboardParametersIntegerParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): QuicksightDashboardParametersIntegerParametersOutputReference {
-    return new QuicksightDashboardParametersIntegerParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return quicksightDashboardParametersDecimalParametersToHclTerraform(struct);
 }
 export interface QuicksightDashboardParametersStringParameters {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#name QuicksightDashboard#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#name QuicksightDashboard#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#values QuicksightDashboard#values}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#values QuicksightDashboard#values}
   */
   readonly values: string[];
 }
@@ -1907,25 +1097,25 @@ export interface QuicksightDashboardParameters {
   /**
   * date_time_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#date_time_parameters QuicksightDashboard#date_time_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#date_time_parameters QuicksightDashboard#date_time_parameters}
   */
   readonly dateTimeParameters?: QuicksightDashboardParametersDateTimeParameters[] | cdktn.IResolvable;
   /**
   * decimal_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#decimal_parameters QuicksightDashboard#decimal_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#decimal_parameters QuicksightDashboard#decimal_parameters}
   */
   readonly decimalParameters?: QuicksightDashboardParametersDecimalParameters[] | cdktn.IResolvable;
   /**
   * integer_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#integer_parameters QuicksightDashboard#integer_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#integer_parameters QuicksightDashboard#integer_parameters}
   */
   readonly integerParameters?: QuicksightDashboardParametersIntegerParameters[] | cdktn.IResolvable;
   /**
   * string_parameters block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#string_parameters QuicksightDashboard#string_parameters}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#string_parameters QuicksightDashboard#string_parameters}
   */
   readonly stringParameters?: QuicksightDashboardParametersStringParameters[] | cdktn.IResolvable;
 }
@@ -1936,9 +1126,9 @@ export function quicksightDashboardParametersToTerraform(struct?: QuicksightDash
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    date_time_parameters: cdktn.listMapper(quicksightDashboardParametersDateTimeParametersToTerraform, true)(struct!.dateTimeParameters),
+    date_time_parameters: cdktn.listMapper(quicksightDashboardParametersStringParametersToTerraform, true)(struct!.dateTimeParameters),
     decimal_parameters: cdktn.listMapper(quicksightDashboardParametersDecimalParametersToTerraform, true)(struct!.decimalParameters),
-    integer_parameters: cdktn.listMapper(quicksightDashboardParametersIntegerParametersToTerraform, true)(struct!.integerParameters),
+    integer_parameters: cdktn.listMapper(quicksightDashboardParametersDecimalParametersToTerraform, true)(struct!.integerParameters),
     string_parameters: cdktn.listMapper(quicksightDashboardParametersStringParametersToTerraform, true)(struct!.stringParameters),
   }
 }
@@ -1951,10 +1141,10 @@ export function quicksightDashboardParametersToHclTerraform(struct?: QuicksightD
   }
   const attrs = {
     date_time_parameters: {
-      value: cdktn.listMapperHcl(quicksightDashboardParametersDateTimeParametersToHclTerraform, true)(struct!.dateTimeParameters),
+      value: cdktn.listMapperHcl(quicksightDashboardParametersStringParametersToHclTerraform, true)(struct!.dateTimeParameters),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDashboardParametersDateTimeParametersList",
+      storageClassType: "QuicksightDashboardParametersStringParametersList",
     },
     decimal_parameters: {
       value: cdktn.listMapperHcl(quicksightDashboardParametersDecimalParametersToHclTerraform, true)(struct!.decimalParameters),
@@ -1963,10 +1153,10 @@ export function quicksightDashboardParametersToHclTerraform(struct?: QuicksightD
       storageClassType: "QuicksightDashboardParametersDecimalParametersList",
     },
     integer_parameters: {
-      value: cdktn.listMapperHcl(quicksightDashboardParametersIntegerParametersToHclTerraform, true)(struct!.integerParameters),
+      value: cdktn.listMapperHcl(quicksightDashboardParametersDecimalParametersToHclTerraform, true)(struct!.integerParameters),
       isBlock: true,
       type: "list",
-      storageClassType: "QuicksightDashboardParametersIntegerParametersList",
+      storageClassType: "QuicksightDashboardParametersDecimalParametersList",
     },
     string_parameters: {
       value: cdktn.listMapperHcl(quicksightDashboardParametersStringParametersToHclTerraform, true)(struct!.stringParameters),
@@ -2031,7 +1221,7 @@ export class QuicksightDashboardParametersOutputReference extends cdktn.ComplexO
   }
 
   // date_time_parameters - computed: false, optional: true, required: false
-  private _dateTimeParameters = new QuicksightDashboardParametersDateTimeParametersList(this, "date_time_parameters", false);
+  private _dateTimeParameters = new QuicksightDashboardParametersStringParametersList(this, "date_time_parameters", false);
   public get dateTimeParameters() {
     return this._dateTimeParameters;
   }
@@ -2042,7 +1232,7 @@ export class QuicksightDashboardParametersOutputReference extends cdktn.ComplexO
     this._dateTimeParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dateTimeParametersInput() {
+  public get dateTimeParametersInput(): QuicksightDashboardParametersDateTimeParameters[] | cdktn.IResolvable | undefined {
     return this._dateTimeParameters.internalValue;
   }
 
@@ -2063,7 +1253,7 @@ export class QuicksightDashboardParametersOutputReference extends cdktn.ComplexO
   }
 
   // integer_parameters - computed: false, optional: true, required: false
-  private _integerParameters = new QuicksightDashboardParametersIntegerParametersList(this, "integer_parameters", false);
+  private _integerParameters = new QuicksightDashboardParametersDecimalParametersList(this, "integer_parameters", false);
   public get integerParameters() {
     return this._integerParameters;
   }
@@ -2074,7 +1264,7 @@ export class QuicksightDashboardParametersOutputReference extends cdktn.ComplexO
     this._integerParameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get integerParametersInput() {
+  public get integerParametersInput(): QuicksightDashboardParametersIntegerParameters[] | cdktn.IResolvable | undefined {
     return this._integerParameters.internalValue;
   }
 
@@ -2096,11 +1286,11 @@ export class QuicksightDashboardParametersOutputReference extends cdktn.ComplexO
 }
 export interface QuicksightDashboardPermissions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#actions QuicksightDashboard#actions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#actions QuicksightDashboard#actions}
   */
   readonly actions: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#principal QuicksightDashboard#principal}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#principal QuicksightDashboard#principal}
   */
   readonly principal: string;
 }
@@ -2239,11 +1429,11 @@ export class QuicksightDashboardPermissionsList extends cdktn.ComplexList {
 }
 export interface QuicksightDashboardSourceEntitySourceTemplateDataSetReferences {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#data_set_arn QuicksightDashboard#data_set_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#data_set_arn QuicksightDashboard#data_set_arn}
   */
   readonly dataSetArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#data_set_placeholder QuicksightDashboard#data_set_placeholder}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#data_set_placeholder QuicksightDashboard#data_set_placeholder}
   */
   readonly dataSetPlaceholder: string;
 }
@@ -2382,13 +1572,13 @@ export class QuicksightDashboardSourceEntitySourceTemplateDataSetReferencesList 
 }
 export interface QuicksightDashboardSourceEntitySourceTemplate {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#arn QuicksightDashboard#arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#arn QuicksightDashboard#arn}
   */
   readonly arn: string;
   /**
   * data_set_references block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#data_set_references QuicksightDashboard#data_set_references}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#data_set_references QuicksightDashboard#data_set_references}
   */
   readonly dataSetReferences: QuicksightDashboardSourceEntitySourceTemplateDataSetReferences[] | cdktn.IResolvable;
 }
@@ -2497,7 +1687,7 @@ export interface QuicksightDashboardSourceEntity {
   /**
   * source_template block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#source_template QuicksightDashboard#source_template}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#source_template QuicksightDashboard#source_template}
   */
   readonly sourceTemplate?: QuicksightDashboardSourceEntitySourceTemplate;
 }
@@ -2581,15 +1771,15 @@ export class QuicksightDashboardSourceEntityOutputReference extends cdktn.Comple
 }
 export interface QuicksightDashboardTimeouts {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#create QuicksightDashboard#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#create QuicksightDashboard#create}
   */
   readonly create?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#delete QuicksightDashboard#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#delete QuicksightDashboard#delete}
   */
   readonly delete?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#update QuicksightDashboard#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#update QuicksightDashboard#update}
   */
   readonly update?: string;
 }
@@ -2741,7 +1931,7 @@ export class QuicksightDashboardTimeoutsOutputReference extends cdktn.ComplexObj
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard aws_quicksight_dashboard}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard aws_quicksight_dashboard}
 */
 export class QuicksightDashboard extends cdktn.TerraformResource {
 
@@ -2757,7 +1947,7 @@ export class QuicksightDashboard extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a QuicksightDashboard resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the QuicksightDashboard to import
-  * @param importFromId The id of the existing QuicksightDashboard that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing QuicksightDashboard that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the QuicksightDashboard to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -2769,7 +1959,7 @@ export class QuicksightDashboard extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/quicksight_dashboard aws_quicksight_dashboard} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/quicksight_dashboard aws_quicksight_dashboard} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -2780,7 +1970,7 @@ export class QuicksightDashboard extends cdktn.TerraformResource {
       terraformResourceType: 'aws_quicksight_dashboard',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,11 +13,11 @@ import * as cdktn from 'cdktn';
 
 export interface CognitoRiskConfigurationConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#client_id CognitoRiskConfiguration#client_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#client_id CognitoRiskConfiguration#client_id}
   */
   readonly clientId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#id CognitoRiskConfiguration#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#id CognitoRiskConfiguration#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -26,150 +26,57 @@ export interface CognitoRiskConfigurationConfig extends cdktn.TerraformMetaArgum
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#region CognitoRiskConfiguration#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#region CognitoRiskConfiguration#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#user_pool_id CognitoRiskConfiguration#user_pool_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#user_pool_id CognitoRiskConfiguration#user_pool_id}
   */
   readonly userPoolId: string;
   /**
   * account_takeover_risk_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#account_takeover_risk_configuration CognitoRiskConfiguration#account_takeover_risk_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#account_takeover_risk_configuration CognitoRiskConfiguration#account_takeover_risk_configuration}
   */
   readonly accountTakeoverRiskConfiguration?: CognitoRiskConfigurationAccountTakeoverRiskConfiguration;
   /**
   * compromised_credentials_risk_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#compromised_credentials_risk_configuration CognitoRiskConfiguration#compromised_credentials_risk_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#compromised_credentials_risk_configuration CognitoRiskConfiguration#compromised_credentials_risk_configuration}
   */
   readonly compromisedCredentialsRiskConfiguration?: CognitoRiskConfigurationCompromisedCredentialsRiskConfiguration;
   /**
   * risk_exception_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#risk_exception_configuration CognitoRiskConfiguration#risk_exception_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#risk_exception_configuration CognitoRiskConfiguration#risk_exception_configuration}
   */
   readonly riskExceptionConfiguration?: CognitoRiskConfigurationRiskExceptionConfiguration;
 }
 export interface CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsHighAction {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#event_action CognitoRiskConfiguration#event_action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#event_action CognitoRiskConfiguration#event_action}
   */
   readonly eventAction: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#notify CognitoRiskConfiguration#notify}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#notify CognitoRiskConfiguration#notify}
   */
   readonly notify: boolean | cdktn.IResolvable;
 }
 
-export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsHighActionToTerraform(struct?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsHighActionOutputReference | CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsHighAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    event_action: cdktn.stringToTerraform(struct!.eventAction),
-    notify: cdktn.booleanToTerraform(struct!.notify),
-  }
+export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsHighActionToTerraform(struct?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowActionOutputReference | CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsHighAction): any {
+  return cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowActionToTerraform(struct);
 }
 
-
-export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsHighActionToHclTerraform(struct?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsHighActionOutputReference | CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsHighAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    event_action: {
-      value: cdktn.stringToHclTerraform(struct!.eventAction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    notify: {
-      value: cdktn.booleanToHclTerraform(struct!.notify),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsHighActionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsHighAction | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._eventAction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.eventAction = this._eventAction;
-    }
-    if (this._notify !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.notify = this._notify;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsHighAction | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._eventAction = undefined;
-      this._notify = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._eventAction = value.eventAction;
-      this._notify = value.notify;
-    }
-  }
-
-  // event_action - computed: false, optional: false, required: true
-  private _eventAction?: string; 
-  public get eventAction() {
-    return this.getStringAttribute('event_action');
-  }
-  public set eventAction(value: string) {
-    this._eventAction = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get eventActionInput() {
-    return this._eventAction;
-  }
-
-  // notify - computed: false, optional: false, required: true
-  private _notify?: boolean | cdktn.IResolvable; 
-  public get notify() {
-    return this.getBooleanAttribute('notify');
-  }
-  public set notify(value: boolean | cdktn.IResolvable) {
-    this._notify = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get notifyInput() {
-    return this._notify;
-  }
+export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsHighActionToHclTerraform(struct?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowActionOutputReference | CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsHighAction): any {
+  return cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowActionToHclTerraform(struct);
 }
 export interface CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowAction {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#event_action CognitoRiskConfiguration#event_action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#event_action CognitoRiskConfiguration#event_action}
   */
   readonly eventAction: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#notify CognitoRiskConfiguration#notify}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#notify CognitoRiskConfiguration#notify}
   */
   readonly notify: boolean | cdktn.IResolvable;
 }
@@ -276,132 +183,39 @@ export class CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowA
 }
 export interface CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsMediumAction {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#event_action CognitoRiskConfiguration#event_action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#event_action CognitoRiskConfiguration#event_action}
   */
   readonly eventAction: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#notify CognitoRiskConfiguration#notify}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#notify CognitoRiskConfiguration#notify}
   */
   readonly notify: boolean | cdktn.IResolvable;
 }
 
-export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsMediumActionToTerraform(struct?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsMediumActionOutputReference | CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsMediumAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    event_action: cdktn.stringToTerraform(struct!.eventAction),
-    notify: cdktn.booleanToTerraform(struct!.notify),
-  }
+export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsMediumActionToTerraform(struct?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowActionOutputReference | CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsMediumAction): any {
+  return cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowActionToTerraform(struct);
 }
 
-
-export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsMediumActionToHclTerraform(struct?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsMediumActionOutputReference | CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsMediumAction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    event_action: {
-      value: cdktn.stringToHclTerraform(struct!.eventAction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    notify: {
-      value: cdktn.booleanToHclTerraform(struct!.notify),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsMediumActionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsMediumAction | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._eventAction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.eventAction = this._eventAction;
-    }
-    if (this._notify !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.notify = this._notify;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsMediumAction | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._eventAction = undefined;
-      this._notify = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._eventAction = value.eventAction;
-      this._notify = value.notify;
-    }
-  }
-
-  // event_action - computed: false, optional: false, required: true
-  private _eventAction?: string; 
-  public get eventAction() {
-    return this.getStringAttribute('event_action');
-  }
-  public set eventAction(value: string) {
-    this._eventAction = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get eventActionInput() {
-    return this._eventAction;
-  }
-
-  // notify - computed: false, optional: false, required: true
-  private _notify?: boolean | cdktn.IResolvable; 
-  public get notify() {
-    return this.getBooleanAttribute('notify');
-  }
-  public set notify(value: boolean | cdktn.IResolvable) {
-    this._notify = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get notifyInput() {
-    return this._notify;
-  }
+export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsMediumActionToHclTerraform(struct?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowActionOutputReference | CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsMediumAction): any {
+  return cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowActionToHclTerraform(struct);
 }
 export interface CognitoRiskConfigurationAccountTakeoverRiskConfigurationActions {
   /**
   * high_action block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#high_action CognitoRiskConfiguration#high_action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#high_action CognitoRiskConfiguration#high_action}
   */
   readonly highAction?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsHighAction;
   /**
   * low_action block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#low_action CognitoRiskConfiguration#low_action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#low_action CognitoRiskConfiguration#low_action}
   */
   readonly lowAction?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowAction;
   /**
   * medium_action block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#medium_action CognitoRiskConfiguration#medium_action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#medium_action CognitoRiskConfiguration#medium_action}
   */
   readonly mediumAction?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsMediumAction;
 }
@@ -412,9 +226,9 @@ export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsT
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    high_action: cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsHighActionToTerraform(struct!.highAction),
+    high_action: cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowActionToTerraform(struct!.highAction),
     low_action: cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowActionToTerraform(struct!.lowAction),
-    medium_action: cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsMediumActionToTerraform(struct!.mediumAction),
+    medium_action: cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowActionToTerraform(struct!.mediumAction),
   }
 }
 
@@ -426,10 +240,10 @@ export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsT
   }
   const attrs = {
     high_action: {
-      value: cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsHighActionToHclTerraform(struct!.highAction),
+      value: cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowActionToHclTerraform(struct!.highAction),
       isBlock: true,
       type: "list",
-      storageClassType: "CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsHighActionList",
+      storageClassType: "CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowActionList",
     },
     low_action: {
       value: cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowActionToHclTerraform(struct!.lowAction),
@@ -438,10 +252,10 @@ export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsT
       storageClassType: "CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowActionList",
     },
     medium_action: {
-      value: cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsMediumActionToHclTerraform(struct!.mediumAction),
+      value: cognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowActionToHclTerraform(struct!.mediumAction),
       isBlock: true,
       type: "list",
-      storageClassType: "CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsMediumActionList",
+      storageClassType: "CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowActionList",
     },
   };
 
@@ -494,7 +308,7 @@ export class CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsOutp
   }
 
   // high_action - computed: false, optional: true, required: false
-  private _highAction = new CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsHighActionOutputReference(this, "high_action");
+  private _highAction = new CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowActionOutputReference(this, "high_action");
   public get highAction() {
     return this._highAction;
   }
@@ -505,7 +319,7 @@ export class CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsOutp
     this._highAction.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get highActionInput() {
+  public get highActionInput(): CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsHighAction | undefined {
     return this._highAction.internalValue;
   }
 
@@ -526,7 +340,7 @@ export class CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsOutp
   }
 
   // medium_action - computed: false, optional: true, required: false
-  private _mediumAction = new CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsMediumActionOutputReference(this, "medium_action");
+  private _mediumAction = new CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsLowActionOutputReference(this, "medium_action");
   public get mediumAction() {
     return this._mediumAction;
   }
@@ -537,162 +351,43 @@ export class CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsOutp
     this._mediumAction.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get mediumActionInput() {
+  public get mediumActionInput(): CognitoRiskConfigurationAccountTakeoverRiskConfigurationActionsMediumAction | undefined {
     return this._mediumAction.internalValue;
   }
 }
 export interface CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmail {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#html_body CognitoRiskConfiguration#html_body}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#html_body CognitoRiskConfiguration#html_body}
   */
   readonly htmlBody: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#subject CognitoRiskConfiguration#subject}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#subject CognitoRiskConfiguration#subject}
   */
   readonly subject: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#text_body CognitoRiskConfiguration#text_body}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#text_body CognitoRiskConfiguration#text_body}
   */
   readonly textBody: string;
 }
 
-export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmailToTerraform(struct?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmailOutputReference | CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmail): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    html_body: cdktn.stringToTerraform(struct!.htmlBody),
-    subject: cdktn.stringToTerraform(struct!.subject),
-    text_body: cdktn.stringToTerraform(struct!.textBody),
-  }
+export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmailToTerraform(struct?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailOutputReference | CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmail): any {
+  return cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailToTerraform(struct);
 }
 
-
-export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmailToHclTerraform(struct?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmailOutputReference | CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmail): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    html_body: {
-      value: cdktn.stringToHclTerraform(struct!.htmlBody),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    subject: {
-      value: cdktn.stringToHclTerraform(struct!.subject),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    text_body: {
-      value: cdktn.stringToHclTerraform(struct!.textBody),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmailOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmail | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._htmlBody !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.htmlBody = this._htmlBody;
-    }
-    if (this._subject !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subject = this._subject;
-    }
-    if (this._textBody !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.textBody = this._textBody;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmail | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._htmlBody = undefined;
-      this._subject = undefined;
-      this._textBody = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._htmlBody = value.htmlBody;
-      this._subject = value.subject;
-      this._textBody = value.textBody;
-    }
-  }
-
-  // html_body - computed: false, optional: false, required: true
-  private _htmlBody?: string; 
-  public get htmlBody() {
-    return this.getStringAttribute('html_body');
-  }
-  public set htmlBody(value: string) {
-    this._htmlBody = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get htmlBodyInput() {
-    return this._htmlBody;
-  }
-
-  // subject - computed: false, optional: false, required: true
-  private _subject?: string; 
-  public get subject() {
-    return this.getStringAttribute('subject');
-  }
-  public set subject(value: string) {
-    this._subject = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subjectInput() {
-    return this._subject;
-  }
-
-  // text_body - computed: false, optional: false, required: true
-  private _textBody?: string; 
-  public get textBody() {
-    return this.getStringAttribute('text_body');
-  }
-  public set textBody(value: string) {
-    this._textBody = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textBodyInput() {
-    return this._textBody;
-  }
+export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmailToHclTerraform(struct?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailOutputReference | CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmail): any {
+  return cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailToHclTerraform(struct);
 }
 export interface CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmail {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#html_body CognitoRiskConfiguration#html_body}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#html_body CognitoRiskConfiguration#html_body}
   */
   readonly htmlBody: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#subject CognitoRiskConfiguration#subject}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#subject CognitoRiskConfiguration#subject}
   */
   readonly subject: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#text_body CognitoRiskConfiguration#text_body}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#text_body CognitoRiskConfiguration#text_body}
   */
   readonly textBody: string;
 }
@@ -825,174 +520,55 @@ export class CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfi
 }
 export interface CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmail {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#html_body CognitoRiskConfiguration#html_body}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#html_body CognitoRiskConfiguration#html_body}
   */
   readonly htmlBody: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#subject CognitoRiskConfiguration#subject}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#subject CognitoRiskConfiguration#subject}
   */
   readonly subject: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#text_body CognitoRiskConfiguration#text_body}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#text_body CognitoRiskConfiguration#text_body}
   */
   readonly textBody: string;
 }
 
-export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmailToTerraform(struct?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmailOutputReference | CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmail): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    html_body: cdktn.stringToTerraform(struct!.htmlBody),
-    subject: cdktn.stringToTerraform(struct!.subject),
-    text_body: cdktn.stringToTerraform(struct!.textBody),
-  }
+export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmailToTerraform(struct?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailOutputReference | CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmail): any {
+  return cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailToTerraform(struct);
 }
 
-
-export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmailToHclTerraform(struct?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmailOutputReference | CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmail): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    html_body: {
-      value: cdktn.stringToHclTerraform(struct!.htmlBody),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    subject: {
-      value: cdktn.stringToHclTerraform(struct!.subject),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    text_body: {
-      value: cdktn.stringToHclTerraform(struct!.textBody),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmailOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmail | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._htmlBody !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.htmlBody = this._htmlBody;
-    }
-    if (this._subject !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subject = this._subject;
-    }
-    if (this._textBody !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.textBody = this._textBody;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmail | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._htmlBody = undefined;
-      this._subject = undefined;
-      this._textBody = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._htmlBody = value.htmlBody;
-      this._subject = value.subject;
-      this._textBody = value.textBody;
-    }
-  }
-
-  // html_body - computed: false, optional: false, required: true
-  private _htmlBody?: string; 
-  public get htmlBody() {
-    return this.getStringAttribute('html_body');
-  }
-  public set htmlBody(value: string) {
-    this._htmlBody = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get htmlBodyInput() {
-    return this._htmlBody;
-  }
-
-  // subject - computed: false, optional: false, required: true
-  private _subject?: string; 
-  public get subject() {
-    return this.getStringAttribute('subject');
-  }
-  public set subject(value: string) {
-    this._subject = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subjectInput() {
-    return this._subject;
-  }
-
-  // text_body - computed: false, optional: false, required: true
-  private _textBody?: string; 
-  public get textBody() {
-    return this.getStringAttribute('text_body');
-  }
-  public set textBody(value: string) {
-    this._textBody = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textBodyInput() {
-    return this._textBody;
-  }
+export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmailToHclTerraform(struct?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailOutputReference | CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmail): any {
+  return cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailToHclTerraform(struct);
 }
 export interface CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#from CognitoRiskConfiguration#from}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#from CognitoRiskConfiguration#from}
   */
   readonly from?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#reply_to CognitoRiskConfiguration#reply_to}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#reply_to CognitoRiskConfiguration#reply_to}
   */
   readonly replyTo?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#source_arn CognitoRiskConfiguration#source_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#source_arn CognitoRiskConfiguration#source_arn}
   */
   readonly sourceArn: string;
   /**
   * block_email block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#block_email CognitoRiskConfiguration#block_email}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#block_email CognitoRiskConfiguration#block_email}
   */
   readonly blockEmail?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmail;
   /**
   * mfa_email block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#mfa_email CognitoRiskConfiguration#mfa_email}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#mfa_email CognitoRiskConfiguration#mfa_email}
   */
   readonly mfaEmail?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmail;
   /**
   * no_action_email block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#no_action_email CognitoRiskConfiguration#no_action_email}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#no_action_email CognitoRiskConfiguration#no_action_email}
   */
   readonly noActionEmail?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmail;
 }
@@ -1006,9 +582,9 @@ export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyCo
     from: cdktn.stringToTerraform(struct!.from),
     reply_to: cdktn.stringToTerraform(struct!.replyTo),
     source_arn: cdktn.stringToTerraform(struct!.sourceArn),
-    block_email: cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmailToTerraform(struct!.blockEmail),
+    block_email: cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailToTerraform(struct!.blockEmail),
     mfa_email: cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailToTerraform(struct!.mfaEmail),
-    no_action_email: cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmailToTerraform(struct!.noActionEmail),
+    no_action_email: cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailToTerraform(struct!.noActionEmail),
   }
 }
 
@@ -1038,10 +614,10 @@ export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyCo
       storageClassType: "string",
     },
     block_email: {
-      value: cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmailToHclTerraform(struct!.blockEmail),
+      value: cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailToHclTerraform(struct!.blockEmail),
       isBlock: true,
       type: "list",
-      storageClassType: "CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmailList",
+      storageClassType: "CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailList",
     },
     mfa_email: {
       value: cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailToHclTerraform(struct!.mfaEmail),
@@ -1050,10 +626,10 @@ export function cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyCo
       storageClassType: "CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailList",
     },
     no_action_email: {
-      value: cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmailToHclTerraform(struct!.noActionEmail),
+      value: cognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailToHclTerraform(struct!.noActionEmail),
       isBlock: true,
       type: "list",
-      storageClassType: "CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmailList",
+      storageClassType: "CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailList",
     },
   };
 
@@ -1169,7 +745,7 @@ export class CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfi
   }
 
   // block_email - computed: false, optional: true, required: false
-  private _blockEmail = new CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmailOutputReference(this, "block_email");
+  private _blockEmail = new CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailOutputReference(this, "block_email");
   public get blockEmail() {
     return this._blockEmail;
   }
@@ -1180,7 +756,7 @@ export class CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfi
     this._blockEmail.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get blockEmailInput() {
+  public get blockEmailInput(): CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationBlockEmail | undefined {
     return this._blockEmail.internalValue;
   }
 
@@ -1201,7 +777,7 @@ export class CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfi
   }
 
   // no_action_email - computed: false, optional: true, required: false
-  private _noActionEmail = new CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmailOutputReference(this, "no_action_email");
+  private _noActionEmail = new CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationMfaEmailOutputReference(this, "no_action_email");
   public get noActionEmail() {
     return this._noActionEmail;
   }
@@ -1212,7 +788,7 @@ export class CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfi
     this._noActionEmail.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get noActionEmailInput() {
+  public get noActionEmailInput(): CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfigurationNoActionEmail | undefined {
     return this._noActionEmail.internalValue;
   }
 }
@@ -1220,13 +796,13 @@ export interface CognitoRiskConfigurationAccountTakeoverRiskConfiguration {
   /**
   * actions block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#actions CognitoRiskConfiguration#actions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#actions CognitoRiskConfiguration#actions}
   */
   readonly actions: CognitoRiskConfigurationAccountTakeoverRiskConfigurationActions;
   /**
   * notify_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#notify_configuration CognitoRiskConfiguration#notify_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#notify_configuration CognitoRiskConfiguration#notify_configuration}
   */
   readonly notifyConfiguration?: CognitoRiskConfigurationAccountTakeoverRiskConfigurationNotifyConfiguration;
 }
@@ -1336,7 +912,7 @@ export class CognitoRiskConfigurationAccountTakeoverRiskConfigurationOutputRefer
 }
 export interface CognitoRiskConfigurationCompromisedCredentialsRiskConfigurationActions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#event_action CognitoRiskConfiguration#event_action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#event_action CognitoRiskConfiguration#event_action}
   */
   readonly eventAction: string;
 }
@@ -1417,13 +993,13 @@ export class CognitoRiskConfigurationCompromisedCredentialsRiskConfigurationActi
 }
 export interface CognitoRiskConfigurationCompromisedCredentialsRiskConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#event_filter CognitoRiskConfiguration#event_filter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#event_filter CognitoRiskConfiguration#event_filter}
   */
   readonly eventFilter?: string[];
   /**
   * actions block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#actions CognitoRiskConfiguration#actions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#actions CognitoRiskConfiguration#actions}
   */
   readonly actions: CognitoRiskConfigurationCompromisedCredentialsRiskConfigurationActions;
 }
@@ -1533,11 +1109,11 @@ export class CognitoRiskConfigurationCompromisedCredentialsRiskConfigurationOutp
 }
 export interface CognitoRiskConfigurationRiskExceptionConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#blocked_ip_range_list CognitoRiskConfiguration#blocked_ip_range_list}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#blocked_ip_range_list CognitoRiskConfiguration#blocked_ip_range_list}
   */
   readonly blockedIpRangeList?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#skipped_ip_range_list CognitoRiskConfiguration#skipped_ip_range_list}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#skipped_ip_range_list CognitoRiskConfiguration#skipped_ip_range_list}
   */
   readonly skippedIpRangeList?: string[];
 }
@@ -1650,7 +1226,7 @@ export class CognitoRiskConfigurationRiskExceptionConfigurationOutputReference e
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration aws_cognito_risk_configuration}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration aws_cognito_risk_configuration}
 */
 export class CognitoRiskConfiguration extends cdktn.TerraformResource {
 
@@ -1666,7 +1242,7 @@ export class CognitoRiskConfiguration extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a CognitoRiskConfiguration resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the CognitoRiskConfiguration to import
-  * @param importFromId The id of the existing CognitoRiskConfiguration that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing CognitoRiskConfiguration that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the CognitoRiskConfiguration to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1678,7 +1254,7 @@ export class CognitoRiskConfiguration extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cognito_risk_configuration aws_cognito_risk_configuration} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cognito_risk_configuration aws_cognito_risk_configuration} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1689,7 +1265,7 @@ export class CognitoRiskConfiguration extends cdktn.TerraformResource {
       terraformResourceType: 'aws_cognito_risk_configuration',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

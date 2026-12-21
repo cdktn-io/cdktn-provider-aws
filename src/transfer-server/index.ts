@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,144 +13,144 @@ import * as cdktn from 'cdktn';
 
 export interface TransferServerConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#certificate TransferServer#certificate}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#certificate TransferServer#certificate}
   */
   readonly certificate?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#directory_id TransferServer#directory_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#directory_id TransferServer#directory_id}
   */
   readonly directoryId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#domain TransferServer#domain}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#domain TransferServer#domain}
   */
   readonly domain?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#endpoint_type TransferServer#endpoint_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#endpoint_type TransferServer#endpoint_type}
   */
   readonly endpointType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#force_destroy TransferServer#force_destroy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#force_destroy TransferServer#force_destroy}
   */
   readonly forceDestroy?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#function TransferServer#function}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#function TransferServer#function}
   */
   readonly function?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#host_key TransferServer#host_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#host_key TransferServer#host_key}
   */
   readonly hostKey?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#id TransferServer#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#id TransferServer#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#identity_provider_type TransferServer#identity_provider_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#identity_provider_type TransferServer#identity_provider_type}
   */
   readonly identityProviderType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#invocation_role TransferServer#invocation_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#invocation_role TransferServer#invocation_role}
   */
   readonly invocationRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#ip_address_type TransferServer#ip_address_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#ip_address_type TransferServer#ip_address_type}
   */
   readonly ipAddressType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#logging_role TransferServer#logging_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#logging_role TransferServer#logging_role}
   */
   readonly loggingRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#post_authentication_login_banner TransferServer#post_authentication_login_banner}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#post_authentication_login_banner TransferServer#post_authentication_login_banner}
   */
   readonly postAuthenticationLoginBanner?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#pre_authentication_login_banner TransferServer#pre_authentication_login_banner}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#pre_authentication_login_banner TransferServer#pre_authentication_login_banner}
   */
   readonly preAuthenticationLoginBanner?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#protocols TransferServer#protocols}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#protocols TransferServer#protocols}
   */
   readonly protocols?: string[];
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#region TransferServer#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#region TransferServer#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#security_policy_name TransferServer#security_policy_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#security_policy_name TransferServer#security_policy_name}
   */
   readonly securityPolicyName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#sftp_authentication_methods TransferServer#sftp_authentication_methods}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#sftp_authentication_methods TransferServer#sftp_authentication_methods}
   */
   readonly sftpAuthenticationMethods?: string;
   /**
   * This is a set of arns of destinations that will receive structured logs from the transfer server
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#structured_log_destinations TransferServer#structured_log_destinations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#structured_log_destinations TransferServer#structured_log_destinations}
   */
   readonly structuredLogDestinations?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#tags TransferServer#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#tags TransferServer#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#tags_all TransferServer#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#tags_all TransferServer#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#url TransferServer#url}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#url TransferServer#url}
   */
   readonly url?: string;
   /**
   * endpoint_details block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#endpoint_details TransferServer#endpoint_details}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#endpoint_details TransferServer#endpoint_details}
   */
   readonly endpointDetails?: TransferServerEndpointDetails;
   /**
   * protocol_details block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#protocol_details TransferServer#protocol_details}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#protocol_details TransferServer#protocol_details}
   */
   readonly protocolDetails?: TransferServerProtocolDetails;
   /**
   * s3_storage_options block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#s3_storage_options TransferServer#s3_storage_options}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#s3_storage_options TransferServer#s3_storage_options}
   */
   readonly s3StorageOptions?: TransferServerS3StorageOptions;
   /**
   * workflow_details block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#workflow_details TransferServer#workflow_details}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#workflow_details TransferServer#workflow_details}
   */
   readonly workflowDetails?: TransferServerWorkflowDetails;
 }
 export interface TransferServerEndpointDetails {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#address_allocation_ids TransferServer#address_allocation_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#address_allocation_ids TransferServer#address_allocation_ids}
   */
   readonly addressAllocationIds?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#security_group_ids TransferServer#security_group_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#security_group_ids TransferServer#security_group_ids}
   */
   readonly securityGroupIds?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#subnet_ids TransferServer#subnet_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#subnet_ids TransferServer#subnet_ids}
   */
   readonly subnetIds?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#vpc_endpoint_id TransferServer#vpc_endpoint_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#vpc_endpoint_id TransferServer#vpc_endpoint_id}
   */
   readonly vpcEndpointId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#vpc_id TransferServer#vpc_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#vpc_id TransferServer#vpc_id}
   */
   readonly vpcId?: string;
 }
@@ -350,19 +350,19 @@ export class TransferServerEndpointDetailsOutputReference extends cdktn.ComplexO
 }
 export interface TransferServerProtocolDetails {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#as2_transports TransferServer#as2_transports}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#as2_transports TransferServer#as2_transports}
   */
   readonly as2Transports?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#passive_ip TransferServer#passive_ip}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#passive_ip TransferServer#passive_ip}
   */
   readonly passiveIp?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#set_stat_option TransferServer#set_stat_option}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#set_stat_option TransferServer#set_stat_option}
   */
   readonly setStatOption?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#tls_session_resumption_mode TransferServer#tls_session_resumption_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#tls_session_resumption_mode TransferServer#tls_session_resumption_mode}
   */
   readonly tlsSessionResumptionMode?: string;
 }
@@ -533,7 +533,7 @@ export class TransferServerProtocolDetailsOutputReference extends cdktn.ComplexO
 }
 export interface TransferServerS3StorageOptions {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#directory_listing_optimization TransferServer#directory_listing_optimization}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#directory_listing_optimization TransferServer#directory_listing_optimization}
   */
   readonly directoryListingOptimization?: string;
 }
@@ -617,122 +617,29 @@ export class TransferServerS3StorageOptionsOutputReference extends cdktn.Complex
 }
 export interface TransferServerWorkflowDetailsOnPartialUpload {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#execution_role TransferServer#execution_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#execution_role TransferServer#execution_role}
   */
   readonly executionRole: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#workflow_id TransferServer#workflow_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#workflow_id TransferServer#workflow_id}
   */
   readonly workflowId: string;
 }
 
-export function transferServerWorkflowDetailsOnPartialUploadToTerraform(struct?: TransferServerWorkflowDetailsOnPartialUploadOutputReference | TransferServerWorkflowDetailsOnPartialUpload): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    execution_role: cdktn.stringToTerraform(struct!.executionRole),
-    workflow_id: cdktn.stringToTerraform(struct!.workflowId),
-  }
+export function transferServerWorkflowDetailsOnPartialUploadToTerraform(struct?: TransferServerWorkflowDetailsOnUploadOutputReference | TransferServerWorkflowDetailsOnPartialUpload): any {
+  return transferServerWorkflowDetailsOnUploadToTerraform(struct);
 }
 
-
-export function transferServerWorkflowDetailsOnPartialUploadToHclTerraform(struct?: TransferServerWorkflowDetailsOnPartialUploadOutputReference | TransferServerWorkflowDetailsOnPartialUpload): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    execution_role: {
-      value: cdktn.stringToHclTerraform(struct!.executionRole),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    workflow_id: {
-      value: cdktn.stringToHclTerraform(struct!.workflowId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class TransferServerWorkflowDetailsOnPartialUploadOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): TransferServerWorkflowDetailsOnPartialUpload | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._executionRole !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.executionRole = this._executionRole;
-    }
-    if (this._workflowId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.workflowId = this._workflowId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: TransferServerWorkflowDetailsOnPartialUpload | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._executionRole = undefined;
-      this._workflowId = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._executionRole = value.executionRole;
-      this._workflowId = value.workflowId;
-    }
-  }
-
-  // execution_role - computed: false, optional: false, required: true
-  private _executionRole?: string; 
-  public get executionRole() {
-    return this.getStringAttribute('execution_role');
-  }
-  public set executionRole(value: string) {
-    this._executionRole = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get executionRoleInput() {
-    return this._executionRole;
-  }
-
-  // workflow_id - computed: false, optional: false, required: true
-  private _workflowId?: string; 
-  public get workflowId() {
-    return this.getStringAttribute('workflow_id');
-  }
-  public set workflowId(value: string) {
-    this._workflowId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get workflowIdInput() {
-    return this._workflowId;
-  }
+export function transferServerWorkflowDetailsOnPartialUploadToHclTerraform(struct?: TransferServerWorkflowDetailsOnUploadOutputReference | TransferServerWorkflowDetailsOnPartialUpload): any {
+  return transferServerWorkflowDetailsOnUploadToHclTerraform(struct);
 }
 export interface TransferServerWorkflowDetailsOnUpload {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#execution_role TransferServer#execution_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#execution_role TransferServer#execution_role}
   */
   readonly executionRole: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#workflow_id TransferServer#workflow_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#workflow_id TransferServer#workflow_id}
   */
   readonly workflowId: string;
 }
@@ -841,13 +748,13 @@ export interface TransferServerWorkflowDetails {
   /**
   * on_partial_upload block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#on_partial_upload TransferServer#on_partial_upload}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#on_partial_upload TransferServer#on_partial_upload}
   */
   readonly onPartialUpload?: TransferServerWorkflowDetailsOnPartialUpload;
   /**
   * on_upload block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#on_upload TransferServer#on_upload}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#on_upload TransferServer#on_upload}
   */
   readonly onUpload?: TransferServerWorkflowDetailsOnUpload;
 }
@@ -858,7 +765,7 @@ export function transferServerWorkflowDetailsToTerraform(struct?: TransferServer
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    on_partial_upload: transferServerWorkflowDetailsOnPartialUploadToTerraform(struct!.onPartialUpload),
+    on_partial_upload: transferServerWorkflowDetailsOnUploadToTerraform(struct!.onPartialUpload),
     on_upload: transferServerWorkflowDetailsOnUploadToTerraform(struct!.onUpload),
   }
 }
@@ -871,10 +778,10 @@ export function transferServerWorkflowDetailsToHclTerraform(struct?: TransferSer
   }
   const attrs = {
     on_partial_upload: {
-      value: transferServerWorkflowDetailsOnPartialUploadToHclTerraform(struct!.onPartialUpload),
+      value: transferServerWorkflowDetailsOnUploadToHclTerraform(struct!.onPartialUpload),
       isBlock: true,
       type: "list",
-      storageClassType: "TransferServerWorkflowDetailsOnPartialUploadList",
+      storageClassType: "TransferServerWorkflowDetailsOnUploadList",
     },
     on_upload: {
       value: transferServerWorkflowDetailsOnUploadToHclTerraform(struct!.onUpload),
@@ -927,7 +834,7 @@ export class TransferServerWorkflowDetailsOutputReference extends cdktn.ComplexO
   }
 
   // on_partial_upload - computed: false, optional: true, required: false
-  private _onPartialUpload = new TransferServerWorkflowDetailsOnPartialUploadOutputReference(this, "on_partial_upload");
+  private _onPartialUpload = new TransferServerWorkflowDetailsOnUploadOutputReference(this, "on_partial_upload");
   public get onPartialUpload() {
     return this._onPartialUpload;
   }
@@ -938,7 +845,7 @@ export class TransferServerWorkflowDetailsOutputReference extends cdktn.ComplexO
     this._onPartialUpload.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get onPartialUploadInput() {
+  public get onPartialUploadInput(): TransferServerWorkflowDetailsOnPartialUpload | undefined {
     return this._onPartialUpload.internalValue;
   }
 
@@ -960,7 +867,7 @@ export class TransferServerWorkflowDetailsOutputReference extends cdktn.ComplexO
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server aws_transfer_server}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server aws_transfer_server}
 */
 export class TransferServer extends cdktn.TerraformResource {
 
@@ -976,7 +883,7 @@ export class TransferServer extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a TransferServer resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the TransferServer to import
-  * @param importFromId The id of the existing TransferServer that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing TransferServer that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the TransferServer to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -988,7 +895,7 @@ export class TransferServer extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/transfer_server aws_transfer_server} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/transfer_server aws_transfer_server} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -999,7 +906,7 @@ export class TransferServer extends cdktn.TerraformResource {
       terraformResourceType: 'aws_transfer_server',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

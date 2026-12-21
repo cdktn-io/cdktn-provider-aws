@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,63 +13,63 @@ import * as cdktn from 'cdktn';
 
 export interface MskChannelConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#channel_name MskChannel#channel_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#channel_name MskChannel#channel_name}
   */
   readonly channelName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#cluster_arn MskChannel#cluster_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#cluster_arn MskChannel#cluster_arn}
   */
   readonly clusterArn: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#region MskChannel#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#region MskChannel#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#tags MskChannel#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#tags MskChannel#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * encryption_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#encryption_configuration MskChannel#encryption_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#encryption_configuration MskChannel#encryption_configuration}
   */
   readonly encryptionConfiguration?: MskChannelEncryptionConfiguration[] | cdktn.IResolvable;
   /**
   * iceberg_destination block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#iceberg_destination MskChannel#iceberg_destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#iceberg_destination MskChannel#iceberg_destination}
   */
   readonly icebergDestination?: MskChannelIcebergDestination[] | cdktn.IResolvable;
   /**
   * logging_info block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#logging_info MskChannel#logging_info}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#logging_info MskChannel#logging_info}
   */
   readonly loggingInfo?: MskChannelLoggingInfo[] | cdktn.IResolvable;
   /**
   * s3_destination block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#s3_destination MskChannel#s3_destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#s3_destination MskChannel#s3_destination}
   */
   readonly s3Destination?: MskChannelS3Destination[] | cdktn.IResolvable;
   /**
   * timeouts block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#timeouts MskChannel#timeouts}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#timeouts MskChannel#timeouts}
   */
   readonly timeouts?: MskChannelTimeouts;
   /**
   * topic_configuration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#topic_configuration MskChannel#topic_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#topic_configuration MskChannel#topic_configuration}
   */
   readonly topicConfiguration?: MskChannelTopicConfiguration[] | cdktn.IResolvable;
 }
 export interface MskChannelEncryptionConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#kms_key_arn MskChannel#kms_key_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#kms_key_arn MskChannel#kms_key_arn}
   */
   readonly kmsKeyArn: string;
 }
@@ -182,11 +182,11 @@ export class MskChannelEncryptionConfigurationList extends cdktn.ComplexList {
 }
 export interface MskChannelIcebergDestinationCatalog {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#catalog_arn MskChannel#catalog_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#catalog_arn MskChannel#catalog_arn}
   */
   readonly catalogArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#warehouse_location MskChannel#warehouse_location}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#warehouse_location MskChannel#warehouse_location}
   */
   readonly warehouseLocation?: string;
 }
@@ -331,186 +331,29 @@ export class MskChannelIcebergDestinationCatalogList extends cdktn.ComplexList {
 }
 export interface MskChannelIcebergDestinationDeadLetterQueueS3 {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#bucket_arn MskChannel#bucket_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#bucket_arn MskChannel#bucket_arn}
   */
   readonly bucketArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#error_output_prefix MskChannel#error_output_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#error_output_prefix MskChannel#error_output_prefix}
   */
   readonly errorOutputPrefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#expected_bucket_owner MskChannel#expected_bucket_owner}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#expected_bucket_owner MskChannel#expected_bucket_owner}
   */
   readonly expectedBucketOwner?: string;
 }
 
 export function mskChannelIcebergDestinationDeadLetterQueueS3ToTerraform(struct?: MskChannelIcebergDestinationDeadLetterQueueS3 | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_arn: cdktn.stringToTerraform(struct!.bucketArn),
-    error_output_prefix: cdktn.stringToTerraform(struct!.errorOutputPrefix),
-    expected_bucket_owner: cdktn.stringToTerraform(struct!.expectedBucketOwner),
-  }
+  return mskChannelS3DestinationDeadLetterQueueS3ToTerraform(struct);
 }
-
 
 export function mskChannelIcebergDestinationDeadLetterQueueS3ToHclTerraform(struct?: MskChannelIcebergDestinationDeadLetterQueueS3 | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_arn: {
-      value: cdktn.stringToHclTerraform(struct!.bucketArn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    error_output_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.errorOutputPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    expected_bucket_owner: {
-      value: cdktn.stringToHclTerraform(struct!.expectedBucketOwner),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class MskChannelIcebergDestinationDeadLetterQueueS3OutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): MskChannelIcebergDestinationDeadLetterQueueS3 | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketArn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketArn = this._bucketArn;
-    }
-    if (this._errorOutputPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.errorOutputPrefix = this._errorOutputPrefix;
-    }
-    if (this._expectedBucketOwner !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.expectedBucketOwner = this._expectedBucketOwner;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: MskChannelIcebergDestinationDeadLetterQueueS3 | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bucketArn = undefined;
-      this._errorOutputPrefix = undefined;
-      this._expectedBucketOwner = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bucketArn = value.bucketArn;
-      this._errorOutputPrefix = value.errorOutputPrefix;
-      this._expectedBucketOwner = value.expectedBucketOwner;
-    }
-  }
-
-  // bucket_arn - computed: false, optional: false, required: true
-  private _bucketArn?: string; 
-  public get bucketArn() {
-    return this.getStringAttribute('bucket_arn');
-  }
-  public set bucketArn(value: string) {
-    this._bucketArn = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketArnInput() {
-    return this._bucketArn;
-  }
-
-  // error_output_prefix - computed: false, optional: true, required: false
-  private _errorOutputPrefix?: string; 
-  public get errorOutputPrefix() {
-    return this.getStringAttribute('error_output_prefix');
-  }
-  public set errorOutputPrefix(value: string) {
-    this._errorOutputPrefix = value;
-  }
-  public resetErrorOutputPrefix() {
-    this._errorOutputPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get errorOutputPrefixInput() {
-    return this._errorOutputPrefix;
-  }
-
-  // expected_bucket_owner - computed: false, optional: true, required: false
-  private _expectedBucketOwner?: string; 
-  public get expectedBucketOwner() {
-    return this.getStringAttribute('expected_bucket_owner');
-  }
-  public set expectedBucketOwner(value: string) {
-    this._expectedBucketOwner = value;
-  }
-  public resetExpectedBucketOwner() {
-    this._expectedBucketOwner = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get expectedBucketOwnerInput() {
-    return this._expectedBucketOwner;
-  }
-}
-
-export class MskChannelIcebergDestinationDeadLetterQueueS3List extends cdktn.ComplexList {
-  public internalValue? : MskChannelIcebergDestinationDeadLetterQueueS3[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): MskChannelIcebergDestinationDeadLetterQueueS3OutputReference {
-    return new MskChannelIcebergDestinationDeadLetterQueueS3OutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return mskChannelS3DestinationDeadLetterQueueS3ToHclTerraform(struct);
 }
 export interface MskChannelIcebergDestinationDestinationTablePartitionSpecSource {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#source_name MskChannel#source_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#source_name MskChannel#source_name}
   */
   readonly sourceName?: string;
 }
@@ -626,13 +469,13 @@ export class MskChannelIcebergDestinationDestinationTablePartitionSpecSourceList
 }
 export interface MskChannelIcebergDestinationDestinationTablePartitionSpec {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#partition_strategy MskChannel#partition_strategy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#partition_strategy MskChannel#partition_strategy}
   */
   readonly partitionStrategy: string;
   /**
   * source block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#source MskChannel#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#source MskChannel#source}
   */
   readonly source?: MskChannelIcebergDestinationDestinationTablePartitionSpecSource[] | cdktn.IResolvable;
 }
@@ -774,17 +617,17 @@ export class MskChannelIcebergDestinationDestinationTablePartitionSpecList exten
 }
 export interface MskChannelIcebergDestinationDestinationTable {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#destination_database_name MskChannel#destination_database_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#destination_database_name MskChannel#destination_database_name}
   */
   readonly destinationDatabaseName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#destination_table_name MskChannel#destination_table_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#destination_table_name MskChannel#destination_table_name}
   */
   readonly destinationTableName?: string;
   /**
   * partition_spec block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#partition_spec MskChannel#partition_spec}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#partition_spec MskChannel#partition_spec}
   */
   readonly partitionSpec?: MskChannelIcebergDestinationDestinationTablePartitionSpec[] | cdktn.IResolvable;
 }
@@ -958,7 +801,7 @@ export class MskChannelIcebergDestinationDestinationTableList extends cdktn.Comp
 }
 export interface MskChannelIcebergDestinationSchemaEvolution {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#enable_schema_evolution MskChannel#enable_schema_evolution}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#enable_schema_evolution MskChannel#enable_schema_evolution}
   */
   readonly enableSchemaEvolution?: boolean | cdktn.IResolvable;
 }
@@ -1074,7 +917,7 @@ export class MskChannelIcebergDestinationSchemaEvolutionList extends cdktn.Compl
 }
 export interface MskChannelIcebergDestinationTableCreation {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#enable_table_creation MskChannel#enable_table_creation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#enable_table_creation MskChannel#enable_table_creation}
   */
   readonly enableTableCreation?: boolean | cdktn.IResolvable;
 }
@@ -1190,49 +1033,49 @@ export class MskChannelIcebergDestinationTableCreationList extends cdktn.Complex
 }
 export interface MskChannelIcebergDestination {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#append_only MskChannel#append_only}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#append_only MskChannel#append_only}
   */
   readonly appendOnly: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#compression_type MskChannel#compression_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#compression_type MskChannel#compression_type}
   */
   readonly compressionType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#data_freshness_in_seconds MskChannel#data_freshness_in_seconds}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#data_freshness_in_seconds MskChannel#data_freshness_in_seconds}
   */
   readonly dataFreshnessInSeconds?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#service_execution_role_arn MskChannel#service_execution_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#service_execution_role_arn MskChannel#service_execution_role_arn}
   */
   readonly serviceExecutionRoleArn: string;
   /**
   * catalog block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#catalog MskChannel#catalog}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#catalog MskChannel#catalog}
   */
   readonly catalog?: MskChannelIcebergDestinationCatalog[] | cdktn.IResolvable;
   /**
   * dead_letter_queue_s3 block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#dead_letter_queue_s3 MskChannel#dead_letter_queue_s3}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#dead_letter_queue_s3 MskChannel#dead_letter_queue_s3}
   */
   readonly deadLetterQueueS3?: MskChannelIcebergDestinationDeadLetterQueueS3[] | cdktn.IResolvable;
   /**
   * destination_table block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#destination_table MskChannel#destination_table}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#destination_table MskChannel#destination_table}
   */
   readonly destinationTable?: MskChannelIcebergDestinationDestinationTable[] | cdktn.IResolvable;
   /**
   * schema_evolution block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#schema_evolution MskChannel#schema_evolution}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#schema_evolution MskChannel#schema_evolution}
   */
   readonly schemaEvolution?: MskChannelIcebergDestinationSchemaEvolution[] | cdktn.IResolvable;
   /**
   * table_creation block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#table_creation MskChannel#table_creation}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#table_creation MskChannel#table_creation}
   */
   readonly tableCreation?: MskChannelIcebergDestinationTableCreation[] | cdktn.IResolvable;
 }
@@ -1248,7 +1091,7 @@ export function mskChannelIcebergDestinationToTerraform(struct?: MskChannelIcebe
     data_freshness_in_seconds: cdktn.numberToTerraform(struct!.dataFreshnessInSeconds),
     service_execution_role_arn: cdktn.stringToTerraform(struct!.serviceExecutionRoleArn),
     catalog: cdktn.listMapper(mskChannelIcebergDestinationCatalogToTerraform, true)(struct!.catalog),
-    dead_letter_queue_s3: cdktn.listMapper(mskChannelIcebergDestinationDeadLetterQueueS3ToTerraform, true)(struct!.deadLetterQueueS3),
+    dead_letter_queue_s3: cdktn.listMapper(mskChannelS3DestinationDeadLetterQueueS3ToTerraform, true)(struct!.deadLetterQueueS3),
     destination_table: cdktn.listMapper(mskChannelIcebergDestinationDestinationTableToTerraform, true)(struct!.destinationTable),
     schema_evolution: cdktn.listMapper(mskChannelIcebergDestinationSchemaEvolutionToTerraform, true)(struct!.schemaEvolution),
     table_creation: cdktn.listMapper(mskChannelIcebergDestinationTableCreationToTerraform, true)(struct!.tableCreation),
@@ -1293,10 +1136,10 @@ export function mskChannelIcebergDestinationToHclTerraform(struct?: MskChannelIc
       storageClassType: "MskChannelIcebergDestinationCatalogList",
     },
     dead_letter_queue_s3: {
-      value: cdktn.listMapperHcl(mskChannelIcebergDestinationDeadLetterQueueS3ToHclTerraform, true)(struct!.deadLetterQueueS3),
+      value: cdktn.listMapperHcl(mskChannelS3DestinationDeadLetterQueueS3ToHclTerraform, true)(struct!.deadLetterQueueS3),
       isBlock: true,
       type: "list",
-      storageClassType: "MskChannelIcebergDestinationDeadLetterQueueS3List",
+      storageClassType: "MskChannelS3DestinationDeadLetterQueueS3List",
     },
     destination_table: {
       value: cdktn.listMapperHcl(mskChannelIcebergDestinationDestinationTableToHclTerraform, true)(struct!.destinationTable),
@@ -1489,7 +1332,7 @@ export class MskChannelIcebergDestinationOutputReference extends cdktn.ComplexOb
   }
 
   // dead_letter_queue_s3 - computed: false, optional: true, required: false
-  private _deadLetterQueueS3 = new MskChannelIcebergDestinationDeadLetterQueueS3List(this, "dead_letter_queue_s3", false);
+  private _deadLetterQueueS3 = new MskChannelS3DestinationDeadLetterQueueS3List(this, "dead_letter_queue_s3", false);
   public get deadLetterQueueS3() {
     return this._deadLetterQueueS3;
   }
@@ -1500,7 +1343,7 @@ export class MskChannelIcebergDestinationOutputReference extends cdktn.ComplexOb
     this._deadLetterQueueS3.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get deadLetterQueueS3Input() {
+  public get deadLetterQueueS3Input(): MskChannelIcebergDestinationDeadLetterQueueS3[] | cdktn.IResolvable | undefined {
     return this._deadLetterQueueS3.internalValue;
   }
 
@@ -1574,11 +1417,11 @@ export class MskChannelIcebergDestinationList extends cdktn.ComplexList {
 }
 export interface MskChannelLoggingInfoCloudwatchLogs {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#enabled MskChannel#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#enabled MskChannel#enabled}
   */
   readonly enabled: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#log_group MskChannel#log_group}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#log_group MskChannel#log_group}
   */
   readonly logGroup?: string;
 }
@@ -1720,11 +1563,11 @@ export class MskChannelLoggingInfoCloudwatchLogsList extends cdktn.ComplexList {
 }
 export interface MskChannelLoggingInfoFirehose {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#delivery_stream MskChannel#delivery_stream}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#delivery_stream MskChannel#delivery_stream}
   */
   readonly deliveryStream?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#enabled MskChannel#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#enabled MskChannel#enabled}
   */
   readonly enabled: boolean | cdktn.IResolvable;
 }
@@ -1866,15 +1709,15 @@ export class MskChannelLoggingInfoFirehoseList extends cdktn.ComplexList {
 }
 export interface MskChannelLoggingInfoS3 {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#bucket MskChannel#bucket}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#bucket MskChannel#bucket}
   */
   readonly bucket?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#enabled MskChannel#enabled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#enabled MskChannel#enabled}
   */
   readonly enabled: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#prefix MskChannel#prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#prefix MskChannel#prefix}
   */
   readonly prefix?: string;
 }
@@ -2047,19 +1890,19 @@ export interface MskChannelLoggingInfo {
   /**
   * cloudwatch_logs block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#cloudwatch_logs MskChannel#cloudwatch_logs}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#cloudwatch_logs MskChannel#cloudwatch_logs}
   */
   readonly cloudwatchLogs?: MskChannelLoggingInfoCloudwatchLogs[] | cdktn.IResolvable;
   /**
   * firehose block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#firehose MskChannel#firehose}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#firehose MskChannel#firehose}
   */
   readonly firehose?: MskChannelLoggingInfoFirehose[] | cdktn.IResolvable;
   /**
   * s3 block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#s3 MskChannel#s3}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#s3 MskChannel#s3}
   */
   readonly s3?: MskChannelLoggingInfoS3[] | cdktn.IResolvable;
 }
@@ -2233,15 +2076,15 @@ export class MskChannelLoggingInfoList extends cdktn.ComplexList {
 }
 export interface MskChannelS3DestinationDeadLetterQueueS3 {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#bucket_arn MskChannel#bucket_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#bucket_arn MskChannel#bucket_arn}
   */
   readonly bucketArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#error_output_prefix MskChannel#error_output_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#error_output_prefix MskChannel#error_output_prefix}
   */
   readonly errorOutputPrefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#expected_bucket_owner MskChannel#expected_bucket_owner}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#expected_bucket_owner MskChannel#expected_bucket_owner}
   */
   readonly expectedBucketOwner?: string;
 }
@@ -2412,27 +2255,27 @@ export class MskChannelS3DestinationDeadLetterQueueS3List extends cdktn.ComplexL
 }
 export interface MskChannelS3DestinationStorage {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#bucket_arn MskChannel#bucket_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#bucket_arn MskChannel#bucket_arn}
   */
   readonly bucketArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#compression_type MskChannel#compression_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#compression_type MskChannel#compression_type}
   */
   readonly compressionType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#expected_bucket_owner MskChannel#expected_bucket_owner}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#expected_bucket_owner MskChannel#expected_bucket_owner}
   */
   readonly expectedBucketOwner?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#output_key_template MskChannel#output_key_template}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#output_key_template MskChannel#output_key_template}
   */
   readonly outputKeyTemplate?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#output_prefix MskChannel#output_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#output_prefix MskChannel#output_prefix}
   */
   readonly outputPrefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#storage_class MskChannel#storage_class}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#storage_class MskChannel#storage_class}
   */
   readonly storageClass: string;
 }
@@ -2684,23 +2527,23 @@ export class MskChannelS3DestinationStorageList extends cdktn.ComplexList {
 }
 export interface MskChannelS3Destination {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#data_freshness_in_seconds MskChannel#data_freshness_in_seconds}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#data_freshness_in_seconds MskChannel#data_freshness_in_seconds}
   */
   readonly dataFreshnessInSeconds?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#service_execution_role_arn MskChannel#service_execution_role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#service_execution_role_arn MskChannel#service_execution_role_arn}
   */
   readonly serviceExecutionRoleArn: string;
   /**
   * dead_letter_queue_s3 block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#dead_letter_queue_s3 MskChannel#dead_letter_queue_s3}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#dead_letter_queue_s3 MskChannel#dead_letter_queue_s3}
   */
   readonly deadLetterQueueS3?: MskChannelS3DestinationDeadLetterQueueS3[] | cdktn.IResolvable;
   /**
   * storage block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#storage MskChannel#storage}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#storage MskChannel#storage}
   */
   readonly storage?: MskChannelS3DestinationStorage[] | cdktn.IResolvable;
 }
@@ -2902,19 +2745,19 @@ export interface MskChannelTimeouts {
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#create MskChannel#create}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#create MskChannel#create}
   */
   readonly create?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Setting a timeout for a Delete operation is only applicable if changes are saved into state before the destroy operation occurs.
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#delete MskChannel#delete}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#delete MskChannel#delete}
   */
   readonly delete?: string;
   /**
   * A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#update MskChannel#update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#update MskChannel#update}
   */
   readonly update?: string;
 }
@@ -3066,7 +2909,7 @@ export class MskChannelTimeoutsOutputReference extends cdktn.ComplexObject {
 }
 export interface MskChannelTopicConfigurationRecordConverter {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#value_converter MskChannel#value_converter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#value_converter MskChannel#value_converter}
   */
   readonly valueConverter: string;
 }
@@ -3179,7 +3022,7 @@ export class MskChannelTopicConfigurationRecordConverterList extends cdktn.Compl
 }
 export interface MskChannelTopicConfigurationRecordSchema {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#gsr_arn MskChannel#gsr_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#gsr_arn MskChannel#gsr_arn}
   */
   readonly gsrArn: string;
 }
@@ -3292,19 +3135,19 @@ export class MskChannelTopicConfigurationRecordSchemaList extends cdktn.ComplexL
 }
 export interface MskChannelTopicConfiguration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#topic_arn MskChannel#topic_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#topic_arn MskChannel#topic_arn}
   */
   readonly topicArn: string;
   /**
   * record_converter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#record_converter MskChannel#record_converter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#record_converter MskChannel#record_converter}
   */
   readonly recordConverter?: MskChannelTopicConfigurationRecordConverter[] | cdktn.IResolvable;
   /**
   * record_schema block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#record_schema MskChannel#record_schema}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#record_schema MskChannel#record_schema}
   */
   readonly recordSchema?: MskChannelTopicConfigurationRecordSchema[] | cdktn.IResolvable;
 }
@@ -3475,7 +3318,7 @@ export class MskChannelTopicConfigurationList extends cdktn.ComplexList {
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel aws_msk_channel}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel aws_msk_channel}
 */
 export class MskChannel extends cdktn.TerraformResource {
 
@@ -3491,7 +3334,7 @@ export class MskChannel extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a MskChannel resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the MskChannel to import
-  * @param importFromId The id of the existing MskChannel that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing MskChannel that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the MskChannel to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -3503,7 +3346,7 @@ export class MskChannel extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/msk_channel aws_msk_channel} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_channel aws_msk_channel} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -3514,7 +3357,7 @@ export class MskChannel extends cdktn.TerraformResource {
       terraformResourceType: 'aws_msk_channel',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

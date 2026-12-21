@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,240 +13,112 @@ import * as cdktn from 'cdktn';
 
 export interface AppflowFlowConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#description AppflowFlow#description}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#description AppflowFlow#description}
   */
   readonly description?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#id AppflowFlow#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#id AppflowFlow#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#kms_arn AppflowFlow#kms_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#kms_arn AppflowFlow#kms_arn}
   */
   readonly kmsArn?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#name AppflowFlow#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#name AppflowFlow#name}
   */
   readonly name: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#region AppflowFlow#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#region AppflowFlow#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#tags AppflowFlow#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#tags AppflowFlow#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#tags_all AppflowFlow#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#tags_all AppflowFlow#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
   * destination_flow_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#destination_flow_config AppflowFlow#destination_flow_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#destination_flow_config AppflowFlow#destination_flow_config}
   */
   readonly destinationFlowConfig: AppflowFlowDestinationFlowConfig[] | cdktn.IResolvable;
   /**
   * metadata_catalog_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#metadata_catalog_config AppflowFlow#metadata_catalog_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#metadata_catalog_config AppflowFlow#metadata_catalog_config}
   */
   readonly metadataCatalogConfig?: AppflowFlowMetadataCatalogConfig;
   /**
   * source_flow_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#source_flow_config AppflowFlow#source_flow_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#source_flow_config AppflowFlow#source_flow_config}
   */
   readonly sourceFlowConfig: AppflowFlowSourceFlowConfig;
   /**
   * task block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#task AppflowFlow#task}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#task AppflowFlow#task}
   */
   readonly task: AppflowFlowTask[] | cdktn.IResolvable;
   /**
   * trigger_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#trigger_config AppflowFlow#trigger_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#trigger_config AppflowFlow#trigger_config}
   */
   readonly triggerConfig: AppflowFlowTriggerConfig;
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnectorErrorHandlingConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
   */
   readonly bucketName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
   */
   readonly bucketPrefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#fail_on_first_destination_error AppflowFlow#fail_on_first_destination_error}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#fail_on_first_destination_error AppflowFlow#fail_on_first_destination_error}
   */
   readonly failOnFirstDestinationError?: boolean | cdktn.IResolvable;
 }
 
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnectorErrorHandlingConfigToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnectorErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnectorErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_name: cdktn.stringToTerraform(struct!.bucketName),
-    bucket_prefix: cdktn.stringToTerraform(struct!.bucketPrefix),
-    fail_on_first_destination_error: cdktn.booleanToTerraform(struct!.failOnFirstDestinationError),
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnectorErrorHandlingConfigToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnectorErrorHandlingConfig): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToTerraform(struct);
 }
 
-
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnectorErrorHandlingConfigToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnectorErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnectorErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_name: {
-      value: cdktn.stringToHclTerraform(struct!.bucketName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    bucket_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.bucketPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    fail_on_first_destination_error: {
-      value: cdktn.booleanToHclTerraform(struct!.failOnFirstDestinationError),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnectorErrorHandlingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnectorErrorHandlingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketName = this._bucketName;
-    }
-    if (this._bucketPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketPrefix = this._bucketPrefix;
-    }
-    if (this._failOnFirstDestinationError !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.failOnFirstDestinationError = this._failOnFirstDestinationError;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnectorErrorHandlingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucketName = undefined;
-      this._bucketPrefix = undefined;
-      this._failOnFirstDestinationError = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucketName = value.bucketName;
-      this._bucketPrefix = value.bucketPrefix;
-      this._failOnFirstDestinationError = value.failOnFirstDestinationError;
-    }
-  }
-
-  // bucket_name - computed: false, optional: true, required: false
-  private _bucketName?: string; 
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-  public set bucketName(value: string) {
-    this._bucketName = value;
-  }
-  public resetBucketName() {
-    this._bucketName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketNameInput() {
-    return this._bucketName;
-  }
-
-  // bucket_prefix - computed: false, optional: true, required: false
-  private _bucketPrefix?: string; 
-  public get bucketPrefix() {
-    return this.getStringAttribute('bucket_prefix');
-  }
-  public set bucketPrefix(value: string) {
-    this._bucketPrefix = value;
-  }
-  public resetBucketPrefix() {
-    this._bucketPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketPrefixInput() {
-    return this._bucketPrefix;
-  }
-
-  // fail_on_first_destination_error - computed: false, optional: true, required: false
-  private _failOnFirstDestinationError?: boolean | cdktn.IResolvable; 
-  public get failOnFirstDestinationError() {
-    return this.getBooleanAttribute('fail_on_first_destination_error');
-  }
-  public set failOnFirstDestinationError(value: boolean | cdktn.IResolvable) {
-    this._failOnFirstDestinationError = value;
-  }
-  public resetFailOnFirstDestinationError() {
-    this._failOnFirstDestinationError = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get failOnFirstDestinationErrorInput() {
-    return this._failOnFirstDestinationError;
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnectorErrorHandlingConfigToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnectorErrorHandlingConfig): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToHclTerraform(struct);
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnector {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#custom_properties AppflowFlow#custom_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#custom_properties AppflowFlow#custom_properties}
   */
   readonly customProperties?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#entity_name AppflowFlow#entity_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#entity_name AppflowFlow#entity_name}
   */
   readonly entityName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#id_field_names AppflowFlow#id_field_names}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#id_field_names AppflowFlow#id_field_names}
   */
   readonly idFieldNames?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#write_operation_type AppflowFlow#write_operation_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#write_operation_type AppflowFlow#write_operation_type}
   */
   readonly writeOperationType?: string;
   /**
   * error_handling_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#error_handling_config AppflowFlow#error_handling_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#error_handling_config AppflowFlow#error_handling_config}
   */
   readonly errorHandlingConfig?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnectorErrorHandlingConfig;
 }
@@ -261,7 +133,7 @@ export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesCu
     entity_name: cdktn.stringToTerraform(struct!.entityName),
     id_field_names: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.idFieldNames),
     write_operation_type: cdktn.stringToTerraform(struct!.writeOperationType),
-    error_handling_config: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnectorErrorHandlingConfigToTerraform(struct!.errorHandlingConfig),
+    error_handling_config: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToTerraform(struct!.errorHandlingConfig),
   }
 }
 
@@ -297,10 +169,10 @@ export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesCu
       storageClassType: "string",
     },
     error_handling_config: {
-      value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnectorErrorHandlingConfigToHclTerraform(struct!.errorHandlingConfig),
+      value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToHclTerraform(struct!.errorHandlingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnectorErrorHandlingConfigList",
+      storageClassType: "AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigList",
     },
   };
 
@@ -426,7 +298,7 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCusto
   }
 
   // error_handling_config - computed: false, optional: true, required: false
-  private _errorHandlingConfig = new AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnectorErrorHandlingConfigOutputReference(this, "error_handling_config");
+  private _errorHandlingConfig = new AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference(this, "error_handling_config");
   public get errorHandlingConfig() {
     return this._errorHandlingConfig;
   }
@@ -437,17 +309,17 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCusto
     this._errorHandlingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get errorHandlingConfigInput() {
+  public get errorHandlingConfigInput(): AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnectorErrorHandlingConfig | undefined {
     return this._errorHandlingConfig.internalValue;
   }
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomerProfiles {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#domain_name AppflowFlow#domain_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#domain_name AppflowFlow#domain_name}
   */
   readonly domainName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object_type_name AppflowFlow#object_type_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object_type_name AppflowFlow#object_type_name}
   */
   readonly objectTypeName?: string;
 }
@@ -557,535 +429,87 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCusto
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeErrorHandlingConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
   */
   readonly bucketName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
   */
   readonly bucketPrefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#fail_on_first_destination_error AppflowFlow#fail_on_first_destination_error}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#fail_on_first_destination_error AppflowFlow#fail_on_first_destination_error}
   */
   readonly failOnFirstDestinationError?: boolean | cdktn.IResolvable;
 }
 
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeErrorHandlingConfigToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_name: cdktn.stringToTerraform(struct!.bucketName),
-    bucket_prefix: cdktn.stringToTerraform(struct!.bucketPrefix),
-    fail_on_first_destination_error: cdktn.booleanToTerraform(struct!.failOnFirstDestinationError),
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeErrorHandlingConfigToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeErrorHandlingConfig): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToTerraform(struct);
 }
 
-
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeErrorHandlingConfigToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_name: {
-      value: cdktn.stringToHclTerraform(struct!.bucketName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    bucket_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.bucketPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    fail_on_first_destination_error: {
-      value: cdktn.booleanToHclTerraform(struct!.failOnFirstDestinationError),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeErrorHandlingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeErrorHandlingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketName = this._bucketName;
-    }
-    if (this._bucketPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketPrefix = this._bucketPrefix;
-    }
-    if (this._failOnFirstDestinationError !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.failOnFirstDestinationError = this._failOnFirstDestinationError;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeErrorHandlingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucketName = undefined;
-      this._bucketPrefix = undefined;
-      this._failOnFirstDestinationError = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucketName = value.bucketName;
-      this._bucketPrefix = value.bucketPrefix;
-      this._failOnFirstDestinationError = value.failOnFirstDestinationError;
-    }
-  }
-
-  // bucket_name - computed: false, optional: true, required: false
-  private _bucketName?: string; 
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-  public set bucketName(value: string) {
-    this._bucketName = value;
-  }
-  public resetBucketName() {
-    this._bucketName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketNameInput() {
-    return this._bucketName;
-  }
-
-  // bucket_prefix - computed: false, optional: true, required: false
-  private _bucketPrefix?: string; 
-  public get bucketPrefix() {
-    return this.getStringAttribute('bucket_prefix');
-  }
-  public set bucketPrefix(value: string) {
-    this._bucketPrefix = value;
-  }
-  public resetBucketPrefix() {
-    this._bucketPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketPrefixInput() {
-    return this._bucketPrefix;
-  }
-
-  // fail_on_first_destination_error - computed: false, optional: true, required: false
-  private _failOnFirstDestinationError?: boolean | cdktn.IResolvable; 
-  public get failOnFirstDestinationError() {
-    return this.getBooleanAttribute('fail_on_first_destination_error');
-  }
-  public set failOnFirstDestinationError(value: boolean | cdktn.IResolvable) {
-    this._failOnFirstDestinationError = value;
-  }
-  public resetFailOnFirstDestinationError() {
-    this._failOnFirstDestinationError = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get failOnFirstDestinationErrorInput() {
-    return this._failOnFirstDestinationError;
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeErrorHandlingConfigToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeErrorHandlingConfig): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToHclTerraform(struct);
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridge {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object AppflowFlow#object}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object AppflowFlow#object}
   */
   readonly object: string;
   /**
   * error_handling_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#error_handling_config AppflowFlow#error_handling_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#error_handling_config AppflowFlow#error_handling_config}
   */
   readonly errorHandlingConfig?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeErrorHandlingConfig;
 }
 
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridge): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    object: cdktn.stringToTerraform(struct!.object),
-    error_handling_config: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeErrorHandlingConfigToTerraform(struct!.errorHandlingConfig),
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridge): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoToTerraform(struct);
 }
 
-
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridge): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    error_handling_config: {
-      value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeErrorHandlingConfigToHclTerraform(struct!.errorHandlingConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeErrorHandlingConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridge | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    if (this._errorHandlingConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.errorHandlingConfig = this._errorHandlingConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridge | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._object = undefined;
-      this._errorHandlingConfig.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._object = value.object;
-      this._errorHandlingConfig.internalValue = value.errorHandlingConfig;
-    }
-  }
-
-  // object - computed: false, optional: false, required: true
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
-
-  // error_handling_config - computed: false, optional: true, required: false
-  private _errorHandlingConfig = new AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeErrorHandlingConfigOutputReference(this, "error_handling_config");
-  public get errorHandlingConfig() {
-    return this._errorHandlingConfig;
-  }
-  public putErrorHandlingConfig(value: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeErrorHandlingConfig) {
-    this._errorHandlingConfig.internalValue = value;
-  }
-  public resetErrorHandlingConfig() {
-    this._errorHandlingConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get errorHandlingConfigInput() {
-    return this._errorHandlingConfig.internalValue;
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridge): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoToHclTerraform(struct);
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeErrorHandlingConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
   */
   readonly bucketName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
   */
   readonly bucketPrefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#fail_on_first_destination_error AppflowFlow#fail_on_first_destination_error}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#fail_on_first_destination_error AppflowFlow#fail_on_first_destination_error}
   */
   readonly failOnFirstDestinationError?: boolean | cdktn.IResolvable;
 }
 
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeErrorHandlingConfigToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_name: cdktn.stringToTerraform(struct!.bucketName),
-    bucket_prefix: cdktn.stringToTerraform(struct!.bucketPrefix),
-    fail_on_first_destination_error: cdktn.booleanToTerraform(struct!.failOnFirstDestinationError),
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeErrorHandlingConfigToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeErrorHandlingConfig): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToTerraform(struct);
 }
 
-
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeErrorHandlingConfigToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_name: {
-      value: cdktn.stringToHclTerraform(struct!.bucketName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    bucket_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.bucketPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    fail_on_first_destination_error: {
-      value: cdktn.booleanToHclTerraform(struct!.failOnFirstDestinationError),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeErrorHandlingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeErrorHandlingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketName = this._bucketName;
-    }
-    if (this._bucketPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketPrefix = this._bucketPrefix;
-    }
-    if (this._failOnFirstDestinationError !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.failOnFirstDestinationError = this._failOnFirstDestinationError;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeErrorHandlingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucketName = undefined;
-      this._bucketPrefix = undefined;
-      this._failOnFirstDestinationError = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucketName = value.bucketName;
-      this._bucketPrefix = value.bucketPrefix;
-      this._failOnFirstDestinationError = value.failOnFirstDestinationError;
-    }
-  }
-
-  // bucket_name - computed: false, optional: true, required: false
-  private _bucketName?: string; 
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-  public set bucketName(value: string) {
-    this._bucketName = value;
-  }
-  public resetBucketName() {
-    this._bucketName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketNameInput() {
-    return this._bucketName;
-  }
-
-  // bucket_prefix - computed: false, optional: true, required: false
-  private _bucketPrefix?: string; 
-  public get bucketPrefix() {
-    return this.getStringAttribute('bucket_prefix');
-  }
-  public set bucketPrefix(value: string) {
-    this._bucketPrefix = value;
-  }
-  public resetBucketPrefix() {
-    this._bucketPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketPrefixInput() {
-    return this._bucketPrefix;
-  }
-
-  // fail_on_first_destination_error - computed: false, optional: true, required: false
-  private _failOnFirstDestinationError?: boolean | cdktn.IResolvable; 
-  public get failOnFirstDestinationError() {
-    return this.getBooleanAttribute('fail_on_first_destination_error');
-  }
-  public set failOnFirstDestinationError(value: boolean | cdktn.IResolvable) {
-    this._failOnFirstDestinationError = value;
-  }
-  public resetFailOnFirstDestinationError() {
-    this._failOnFirstDestinationError = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get failOnFirstDestinationErrorInput() {
-    return this._failOnFirstDestinationError;
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeErrorHandlingConfigToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeErrorHandlingConfig): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToHclTerraform(struct);
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycode {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object AppflowFlow#object}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object AppflowFlow#object}
   */
   readonly object: string;
   /**
   * error_handling_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#error_handling_config AppflowFlow#error_handling_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#error_handling_config AppflowFlow#error_handling_config}
   */
   readonly errorHandlingConfig?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeErrorHandlingConfig;
 }
 
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycode): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    object: cdktn.stringToTerraform(struct!.object),
-    error_handling_config: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeErrorHandlingConfigToTerraform(struct!.errorHandlingConfig),
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycode): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoToTerraform(struct);
 }
 
-
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycode): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    error_handling_config: {
-      value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeErrorHandlingConfigToHclTerraform(struct!.errorHandlingConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeErrorHandlingConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycode | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    if (this._errorHandlingConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.errorHandlingConfig = this._errorHandlingConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycode | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._object = undefined;
-      this._errorHandlingConfig.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._object = value.object;
-      this._errorHandlingConfig.internalValue = value.errorHandlingConfig;
-    }
-  }
-
-  // object - computed: false, optional: false, required: true
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
-
-  // error_handling_config - computed: false, optional: true, required: false
-  private _errorHandlingConfig = new AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeErrorHandlingConfigOutputReference(this, "error_handling_config");
-  public get errorHandlingConfig() {
-    return this._errorHandlingConfig;
-  }
-  public putErrorHandlingConfig(value: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeErrorHandlingConfig) {
-    this._errorHandlingConfig.internalValue = value;
-  }
-  public resetErrorHandlingConfig() {
-    this._errorHandlingConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get errorHandlingConfigInput() {
-    return this._errorHandlingConfig.internalValue;
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycode): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoToHclTerraform(struct);
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesLookoutMetrics {
 }
@@ -1138,15 +562,15 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesLooko
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
   */
   readonly bucketName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
   */
   readonly bucketPrefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#fail_on_first_destination_error AppflowFlow#fail_on_first_destination_error}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#fail_on_first_destination_error AppflowFlow#fail_on_first_destination_error}
   */
   readonly failOnFirstDestinationError?: boolean | cdktn.IResolvable;
 }
@@ -1288,13 +712,13 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarke
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketo {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object AppflowFlow#object}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object AppflowFlow#object}
   */
   readonly object: string;
   /**
   * error_handling_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#error_handling_config AppflowFlow#error_handling_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#error_handling_config AppflowFlow#error_handling_config}
   */
   readonly errorHandlingConfig?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfig;
 }
@@ -1404,171 +828,43 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarke
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftErrorHandlingConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
   */
   readonly bucketName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
   */
   readonly bucketPrefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#fail_on_first_destination_error AppflowFlow#fail_on_first_destination_error}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#fail_on_first_destination_error AppflowFlow#fail_on_first_destination_error}
   */
   readonly failOnFirstDestinationError?: boolean | cdktn.IResolvable;
 }
 
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftErrorHandlingConfigToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_name: cdktn.stringToTerraform(struct!.bucketName),
-    bucket_prefix: cdktn.stringToTerraform(struct!.bucketPrefix),
-    fail_on_first_destination_error: cdktn.booleanToTerraform(struct!.failOnFirstDestinationError),
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftErrorHandlingConfigToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftErrorHandlingConfig): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToTerraform(struct);
 }
 
-
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftErrorHandlingConfigToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_name: {
-      value: cdktn.stringToHclTerraform(struct!.bucketName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    bucket_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.bucketPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    fail_on_first_destination_error: {
-      value: cdktn.booleanToHclTerraform(struct!.failOnFirstDestinationError),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftErrorHandlingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftErrorHandlingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketName = this._bucketName;
-    }
-    if (this._bucketPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketPrefix = this._bucketPrefix;
-    }
-    if (this._failOnFirstDestinationError !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.failOnFirstDestinationError = this._failOnFirstDestinationError;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftErrorHandlingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucketName = undefined;
-      this._bucketPrefix = undefined;
-      this._failOnFirstDestinationError = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucketName = value.bucketName;
-      this._bucketPrefix = value.bucketPrefix;
-      this._failOnFirstDestinationError = value.failOnFirstDestinationError;
-    }
-  }
-
-  // bucket_name - computed: false, optional: true, required: false
-  private _bucketName?: string; 
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-  public set bucketName(value: string) {
-    this._bucketName = value;
-  }
-  public resetBucketName() {
-    this._bucketName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketNameInput() {
-    return this._bucketName;
-  }
-
-  // bucket_prefix - computed: false, optional: true, required: false
-  private _bucketPrefix?: string; 
-  public get bucketPrefix() {
-    return this.getStringAttribute('bucket_prefix');
-  }
-  public set bucketPrefix(value: string) {
-    this._bucketPrefix = value;
-  }
-  public resetBucketPrefix() {
-    this._bucketPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketPrefixInput() {
-    return this._bucketPrefix;
-  }
-
-  // fail_on_first_destination_error - computed: false, optional: true, required: false
-  private _failOnFirstDestinationError?: boolean | cdktn.IResolvable; 
-  public get failOnFirstDestinationError() {
-    return this.getBooleanAttribute('fail_on_first_destination_error');
-  }
-  public set failOnFirstDestinationError(value: boolean | cdktn.IResolvable) {
-    this._failOnFirstDestinationError = value;
-  }
-  public resetFailOnFirstDestinationError() {
-    this._failOnFirstDestinationError = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get failOnFirstDestinationErrorInput() {
-    return this._failOnFirstDestinationError;
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftErrorHandlingConfigToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftErrorHandlingConfig): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToHclTerraform(struct);
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshift {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
   */
   readonly bucketPrefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#intermediate_bucket_name AppflowFlow#intermediate_bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#intermediate_bucket_name AppflowFlow#intermediate_bucket_name}
   */
   readonly intermediateBucketName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object AppflowFlow#object}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object AppflowFlow#object}
   */
   readonly object: string;
   /**
   * error_handling_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#error_handling_config AppflowFlow#error_handling_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#error_handling_config AppflowFlow#error_handling_config}
   */
   readonly errorHandlingConfig?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftErrorHandlingConfig;
 }
@@ -1582,7 +878,7 @@ export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesRe
     bucket_prefix: cdktn.stringToTerraform(struct!.bucketPrefix),
     intermediate_bucket_name: cdktn.stringToTerraform(struct!.intermediateBucketName),
     object: cdktn.stringToTerraform(struct!.object),
-    error_handling_config: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftErrorHandlingConfigToTerraform(struct!.errorHandlingConfig),
+    error_handling_config: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToTerraform(struct!.errorHandlingConfig),
   }
 }
 
@@ -1612,10 +908,10 @@ export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesRe
       storageClassType: "string",
     },
     error_handling_config: {
-      value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftErrorHandlingConfigToHclTerraform(struct!.errorHandlingConfig),
+      value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToHclTerraform(struct!.errorHandlingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftErrorHandlingConfigList",
+      storageClassType: "AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigList",
     },
   };
 
@@ -1716,7 +1012,7 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedsh
   }
 
   // error_handling_config - computed: false, optional: true, required: false
-  private _errorHandlingConfig = new AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftErrorHandlingConfigOutputReference(this, "error_handling_config");
+  private _errorHandlingConfig = new AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference(this, "error_handling_config");
   public get errorHandlingConfig() {
     return this._errorHandlingConfig;
   }
@@ -1727,17 +1023,17 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedsh
     this._errorHandlingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get errorHandlingConfigInput() {
+  public get errorHandlingConfigInput(): AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftErrorHandlingConfig | undefined {
     return this._errorHandlingConfig.internalValue;
   }
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesS3S3OutputFormatConfigAggregationConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#aggregation_type AppflowFlow#aggregation_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#aggregation_type AppflowFlow#aggregation_type}
   */
   readonly aggregationType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#target_file_size AppflowFlow#target_file_size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#target_file_size AppflowFlow#target_file_size}
   */
   readonly targetFileSize?: number;
 }
@@ -1850,15 +1146,15 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesS3S3O
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesS3S3OutputFormatConfigPrefixConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#prefix_format AppflowFlow#prefix_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#prefix_format AppflowFlow#prefix_format}
   */
   readonly prefixFormat?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#prefix_hierarchy AppflowFlow#prefix_hierarchy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#prefix_hierarchy AppflowFlow#prefix_hierarchy}
   */
   readonly prefixHierarchy?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#prefix_type AppflowFlow#prefix_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#prefix_type AppflowFlow#prefix_type}
   */
   readonly prefixType?: string;
 }
@@ -2000,23 +1296,23 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesS3S3O
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesS3S3OutputFormatConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#file_type AppflowFlow#file_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#file_type AppflowFlow#file_type}
   */
   readonly fileType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#preserve_source_data_typing AppflowFlow#preserve_source_data_typing}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#preserve_source_data_typing AppflowFlow#preserve_source_data_typing}
   */
   readonly preserveSourceDataTyping?: boolean | cdktn.IResolvable;
   /**
   * aggregation_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#aggregation_config AppflowFlow#aggregation_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#aggregation_config AppflowFlow#aggregation_config}
   */
   readonly aggregationConfig?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesS3S3OutputFormatConfigAggregationConfig;
   /**
   * prefix_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#prefix_config AppflowFlow#prefix_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#prefix_config AppflowFlow#prefix_config}
   */
   readonly prefixConfig?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesS3S3OutputFormatConfigPrefixConfig;
 }
@@ -2187,17 +1483,17 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesS3S3O
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesS3 {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
   */
   readonly bucketName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
   */
   readonly bucketPrefix?: string;
   /**
   * s3_output_format_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#s3_output_format_config AppflowFlow#s3_output_format_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#s3_output_format_config AppflowFlow#s3_output_format_config}
   */
   readonly s3OutputFormatConfig?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesS3S3OutputFormatConfig;
 }
@@ -2336,175 +1632,47 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesS3Out
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforceErrorHandlingConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
   */
   readonly bucketName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
   */
   readonly bucketPrefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#fail_on_first_destination_error AppflowFlow#fail_on_first_destination_error}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#fail_on_first_destination_error AppflowFlow#fail_on_first_destination_error}
   */
   readonly failOnFirstDestinationError?: boolean | cdktn.IResolvable;
 }
 
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforceErrorHandlingConfigToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforceErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforceErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_name: cdktn.stringToTerraform(struct!.bucketName),
-    bucket_prefix: cdktn.stringToTerraform(struct!.bucketPrefix),
-    fail_on_first_destination_error: cdktn.booleanToTerraform(struct!.failOnFirstDestinationError),
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforceErrorHandlingConfigToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforceErrorHandlingConfig): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToTerraform(struct);
 }
 
-
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforceErrorHandlingConfigToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforceErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforceErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_name: {
-      value: cdktn.stringToHclTerraform(struct!.bucketName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    bucket_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.bucketPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    fail_on_first_destination_error: {
-      value: cdktn.booleanToHclTerraform(struct!.failOnFirstDestinationError),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforceErrorHandlingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforceErrorHandlingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketName = this._bucketName;
-    }
-    if (this._bucketPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketPrefix = this._bucketPrefix;
-    }
-    if (this._failOnFirstDestinationError !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.failOnFirstDestinationError = this._failOnFirstDestinationError;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforceErrorHandlingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucketName = undefined;
-      this._bucketPrefix = undefined;
-      this._failOnFirstDestinationError = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucketName = value.bucketName;
-      this._bucketPrefix = value.bucketPrefix;
-      this._failOnFirstDestinationError = value.failOnFirstDestinationError;
-    }
-  }
-
-  // bucket_name - computed: false, optional: true, required: false
-  private _bucketName?: string; 
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-  public set bucketName(value: string) {
-    this._bucketName = value;
-  }
-  public resetBucketName() {
-    this._bucketName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketNameInput() {
-    return this._bucketName;
-  }
-
-  // bucket_prefix - computed: false, optional: true, required: false
-  private _bucketPrefix?: string; 
-  public get bucketPrefix() {
-    return this.getStringAttribute('bucket_prefix');
-  }
-  public set bucketPrefix(value: string) {
-    this._bucketPrefix = value;
-  }
-  public resetBucketPrefix() {
-    this._bucketPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketPrefixInput() {
-    return this._bucketPrefix;
-  }
-
-  // fail_on_first_destination_error - computed: false, optional: true, required: false
-  private _failOnFirstDestinationError?: boolean | cdktn.IResolvable; 
-  public get failOnFirstDestinationError() {
-    return this.getBooleanAttribute('fail_on_first_destination_error');
-  }
-  public set failOnFirstDestinationError(value: boolean | cdktn.IResolvable) {
-    this._failOnFirstDestinationError = value;
-  }
-  public resetFailOnFirstDestinationError() {
-    this._failOnFirstDestinationError = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get failOnFirstDestinationErrorInput() {
-    return this._failOnFirstDestinationError;
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforceErrorHandlingConfigToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforceErrorHandlingConfig): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToHclTerraform(struct);
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforce {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#data_transfer_api AppflowFlow#data_transfer_api}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#data_transfer_api AppflowFlow#data_transfer_api}
   */
   readonly dataTransferApi?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#id_field_names AppflowFlow#id_field_names}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#id_field_names AppflowFlow#id_field_names}
   */
   readonly idFieldNames?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object AppflowFlow#object}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object AppflowFlow#object}
   */
   readonly object: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#write_operation_type AppflowFlow#write_operation_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#write_operation_type AppflowFlow#write_operation_type}
   */
   readonly writeOperationType?: string;
   /**
   * error_handling_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#error_handling_config AppflowFlow#error_handling_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#error_handling_config AppflowFlow#error_handling_config}
   */
   readonly errorHandlingConfig?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforceErrorHandlingConfig;
 }
@@ -2519,7 +1687,7 @@ export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSa
     id_field_names: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.idFieldNames),
     object: cdktn.stringToTerraform(struct!.object),
     write_operation_type: cdktn.stringToTerraform(struct!.writeOperationType),
-    error_handling_config: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforceErrorHandlingConfigToTerraform(struct!.errorHandlingConfig),
+    error_handling_config: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToTerraform(struct!.errorHandlingConfig),
   }
 }
 
@@ -2555,10 +1723,10 @@ export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSa
       storageClassType: "string",
     },
     error_handling_config: {
-      value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforceErrorHandlingConfigToHclTerraform(struct!.errorHandlingConfig),
+      value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToHclTerraform(struct!.errorHandlingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforceErrorHandlingConfigList",
+      storageClassType: "AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigList",
     },
   };
 
@@ -2684,7 +1852,7 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSales
   }
 
   // error_handling_config - computed: false, optional: true, required: false
-  private _errorHandlingConfig = new AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforceErrorHandlingConfigOutputReference(this, "error_handling_config");
+  private _errorHandlingConfig = new AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference(this, "error_handling_config");
   public get errorHandlingConfig() {
     return this._errorHandlingConfig;
   }
@@ -2695,167 +1863,39 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSales
     this._errorHandlingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get errorHandlingConfigInput() {
+  public get errorHandlingConfigInput(): AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforceErrorHandlingConfig | undefined {
     return this._errorHandlingConfig.internalValue;
   }
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataErrorHandlingConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
   */
   readonly bucketName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
   */
   readonly bucketPrefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#fail_on_first_destination_error AppflowFlow#fail_on_first_destination_error}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#fail_on_first_destination_error AppflowFlow#fail_on_first_destination_error}
   */
   readonly failOnFirstDestinationError?: boolean | cdktn.IResolvable;
 }
 
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataErrorHandlingConfigToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_name: cdktn.stringToTerraform(struct!.bucketName),
-    bucket_prefix: cdktn.stringToTerraform(struct!.bucketPrefix),
-    fail_on_first_destination_error: cdktn.booleanToTerraform(struct!.failOnFirstDestinationError),
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataErrorHandlingConfigToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataErrorHandlingConfig): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToTerraform(struct);
 }
 
-
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataErrorHandlingConfigToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_name: {
-      value: cdktn.stringToHclTerraform(struct!.bucketName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    bucket_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.bucketPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    fail_on_first_destination_error: {
-      value: cdktn.booleanToHclTerraform(struct!.failOnFirstDestinationError),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataErrorHandlingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataErrorHandlingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketName = this._bucketName;
-    }
-    if (this._bucketPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketPrefix = this._bucketPrefix;
-    }
-    if (this._failOnFirstDestinationError !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.failOnFirstDestinationError = this._failOnFirstDestinationError;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataErrorHandlingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucketName = undefined;
-      this._bucketPrefix = undefined;
-      this._failOnFirstDestinationError = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucketName = value.bucketName;
-      this._bucketPrefix = value.bucketPrefix;
-      this._failOnFirstDestinationError = value.failOnFirstDestinationError;
-    }
-  }
-
-  // bucket_name - computed: false, optional: true, required: false
-  private _bucketName?: string; 
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-  public set bucketName(value: string) {
-    this._bucketName = value;
-  }
-  public resetBucketName() {
-    this._bucketName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketNameInput() {
-    return this._bucketName;
-  }
-
-  // bucket_prefix - computed: false, optional: true, required: false
-  private _bucketPrefix?: string; 
-  public get bucketPrefix() {
-    return this.getStringAttribute('bucket_prefix');
-  }
-  public set bucketPrefix(value: string) {
-    this._bucketPrefix = value;
-  }
-  public resetBucketPrefix() {
-    this._bucketPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketPrefixInput() {
-    return this._bucketPrefix;
-  }
-
-  // fail_on_first_destination_error - computed: false, optional: true, required: false
-  private _failOnFirstDestinationError?: boolean | cdktn.IResolvable; 
-  public get failOnFirstDestinationError() {
-    return this.getBooleanAttribute('fail_on_first_destination_error');
-  }
-  public set failOnFirstDestinationError(value: boolean | cdktn.IResolvable) {
-    this._failOnFirstDestinationError = value;
-  }
-  public resetFailOnFirstDestinationError() {
-    this._failOnFirstDestinationError = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get failOnFirstDestinationErrorInput() {
-    return this._failOnFirstDestinationError;
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataErrorHandlingConfigToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataErrorHandlingConfig): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToHclTerraform(struct);
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataSuccessResponseHandlingConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
   */
   readonly bucketName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
   */
   readonly bucketPrefix?: string;
 }
@@ -2968,27 +2008,27 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoD
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoData {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#id_field_names AppflowFlow#id_field_names}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#id_field_names AppflowFlow#id_field_names}
   */
   readonly idFieldNames?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object_path AppflowFlow#object_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object_path AppflowFlow#object_path}
   */
   readonly objectPath: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#write_operation_type AppflowFlow#write_operation_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#write_operation_type AppflowFlow#write_operation_type}
   */
   readonly writeOperationType?: string;
   /**
   * error_handling_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#error_handling_config AppflowFlow#error_handling_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#error_handling_config AppflowFlow#error_handling_config}
   */
   readonly errorHandlingConfig?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataErrorHandlingConfig;
   /**
   * success_response_handling_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#success_response_handling_config AppflowFlow#success_response_handling_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#success_response_handling_config AppflowFlow#success_response_handling_config}
   */
   readonly successResponseHandlingConfig?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataSuccessResponseHandlingConfig;
 }
@@ -3002,7 +2042,7 @@ export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSa
     id_field_names: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.idFieldNames),
     object_path: cdktn.stringToTerraform(struct!.objectPath),
     write_operation_type: cdktn.stringToTerraform(struct!.writeOperationType),
-    error_handling_config: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataErrorHandlingConfigToTerraform(struct!.errorHandlingConfig),
+    error_handling_config: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToTerraform(struct!.errorHandlingConfig),
     success_response_handling_config: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataSuccessResponseHandlingConfigToTerraform(struct!.successResponseHandlingConfig),
   }
 }
@@ -3033,10 +2073,10 @@ export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSa
       storageClassType: "string",
     },
     error_handling_config: {
-      value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataErrorHandlingConfigToHclTerraform(struct!.errorHandlingConfig),
+      value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToHclTerraform(struct!.errorHandlingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataErrorHandlingConfigList",
+      storageClassType: "AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigList",
     },
     success_response_handling_config: {
       value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataSuccessResponseHandlingConfigToHclTerraform(struct!.successResponseHandlingConfig),
@@ -3152,7 +2192,7 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoD
   }
 
   // error_handling_config - computed: false, optional: true, required: false
-  private _errorHandlingConfig = new AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataErrorHandlingConfigOutputReference(this, "error_handling_config");
+  private _errorHandlingConfig = new AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference(this, "error_handling_config");
   public get errorHandlingConfig() {
     return this._errorHandlingConfig;
   }
@@ -3163,7 +2203,7 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoD
     this._errorHandlingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get errorHandlingConfigInput() {
+  public get errorHandlingConfigInput(): AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataErrorHandlingConfig | undefined {
     return this._errorHandlingConfig.internalValue;
   }
 
@@ -3185,336 +2225,57 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoD
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeErrorHandlingConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
   */
   readonly bucketName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
   */
   readonly bucketPrefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#fail_on_first_destination_error AppflowFlow#fail_on_first_destination_error}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#fail_on_first_destination_error AppflowFlow#fail_on_first_destination_error}
   */
   readonly failOnFirstDestinationError?: boolean | cdktn.IResolvable;
 }
 
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeErrorHandlingConfigToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_name: cdktn.stringToTerraform(struct!.bucketName),
-    bucket_prefix: cdktn.stringToTerraform(struct!.bucketPrefix),
-    fail_on_first_destination_error: cdktn.booleanToTerraform(struct!.failOnFirstDestinationError),
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeErrorHandlingConfigToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeErrorHandlingConfig): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToTerraform(struct);
 }
 
-
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeErrorHandlingConfigToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_name: {
-      value: cdktn.stringToHclTerraform(struct!.bucketName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    bucket_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.bucketPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    fail_on_first_destination_error: {
-      value: cdktn.booleanToHclTerraform(struct!.failOnFirstDestinationError),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeErrorHandlingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeErrorHandlingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketName = this._bucketName;
-    }
-    if (this._bucketPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketPrefix = this._bucketPrefix;
-    }
-    if (this._failOnFirstDestinationError !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.failOnFirstDestinationError = this._failOnFirstDestinationError;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeErrorHandlingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucketName = undefined;
-      this._bucketPrefix = undefined;
-      this._failOnFirstDestinationError = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucketName = value.bucketName;
-      this._bucketPrefix = value.bucketPrefix;
-      this._failOnFirstDestinationError = value.failOnFirstDestinationError;
-    }
-  }
-
-  // bucket_name - computed: false, optional: true, required: false
-  private _bucketName?: string; 
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-  public set bucketName(value: string) {
-    this._bucketName = value;
-  }
-  public resetBucketName() {
-    this._bucketName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketNameInput() {
-    return this._bucketName;
-  }
-
-  // bucket_prefix - computed: false, optional: true, required: false
-  private _bucketPrefix?: string; 
-  public get bucketPrefix() {
-    return this.getStringAttribute('bucket_prefix');
-  }
-  public set bucketPrefix(value: string) {
-    this._bucketPrefix = value;
-  }
-  public resetBucketPrefix() {
-    this._bucketPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketPrefixInput() {
-    return this._bucketPrefix;
-  }
-
-  // fail_on_first_destination_error - computed: false, optional: true, required: false
-  private _failOnFirstDestinationError?: boolean | cdktn.IResolvable; 
-  public get failOnFirstDestinationError() {
-    return this.getBooleanAttribute('fail_on_first_destination_error');
-  }
-  public set failOnFirstDestinationError(value: boolean | cdktn.IResolvable) {
-    this._failOnFirstDestinationError = value;
-  }
-  public resetFailOnFirstDestinationError() {
-    this._failOnFirstDestinationError = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get failOnFirstDestinationErrorInput() {
-    return this._failOnFirstDestinationError;
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeErrorHandlingConfigToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeErrorHandlingConfig): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToHclTerraform(struct);
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflake {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
   */
   readonly bucketPrefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#intermediate_bucket_name AppflowFlow#intermediate_bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#intermediate_bucket_name AppflowFlow#intermediate_bucket_name}
   */
   readonly intermediateBucketName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object AppflowFlow#object}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object AppflowFlow#object}
   */
   readonly object: string;
   /**
   * error_handling_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#error_handling_config AppflowFlow#error_handling_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#error_handling_config AppflowFlow#error_handling_config}
   */
   readonly errorHandlingConfig?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeErrorHandlingConfig;
 }
 
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflake): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_prefix: cdktn.stringToTerraform(struct!.bucketPrefix),
-    intermediate_bucket_name: cdktn.stringToTerraform(struct!.intermediateBucketName),
-    object: cdktn.stringToTerraform(struct!.object),
-    error_handling_config: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeErrorHandlingConfigToTerraform(struct!.errorHandlingConfig),
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflake): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftToTerraform(struct);
 }
 
-
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflake): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.bucketPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    intermediate_bucket_name: {
-      value: cdktn.stringToHclTerraform(struct!.intermediateBucketName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    error_handling_config: {
-      value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeErrorHandlingConfigToHclTerraform(struct!.errorHandlingConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeErrorHandlingConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflake | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketPrefix = this._bucketPrefix;
-    }
-    if (this._intermediateBucketName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intermediateBucketName = this._intermediateBucketName;
-    }
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    if (this._errorHandlingConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.errorHandlingConfig = this._errorHandlingConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflake | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucketPrefix = undefined;
-      this._intermediateBucketName = undefined;
-      this._object = undefined;
-      this._errorHandlingConfig.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucketPrefix = value.bucketPrefix;
-      this._intermediateBucketName = value.intermediateBucketName;
-      this._object = value.object;
-      this._errorHandlingConfig.internalValue = value.errorHandlingConfig;
-    }
-  }
-
-  // bucket_prefix - computed: false, optional: true, required: false
-  private _bucketPrefix?: string; 
-  public get bucketPrefix() {
-    return this.getStringAttribute('bucket_prefix');
-  }
-  public set bucketPrefix(value: string) {
-    this._bucketPrefix = value;
-  }
-  public resetBucketPrefix() {
-    this._bucketPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketPrefixInput() {
-    return this._bucketPrefix;
-  }
-
-  // intermediate_bucket_name - computed: false, optional: false, required: true
-  private _intermediateBucketName?: string; 
-  public get intermediateBucketName() {
-    return this.getStringAttribute('intermediate_bucket_name');
-  }
-  public set intermediateBucketName(value: string) {
-    this._intermediateBucketName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intermediateBucketNameInput() {
-    return this._intermediateBucketName;
-  }
-
-  // object - computed: false, optional: false, required: true
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
-
-  // error_handling_config - computed: false, optional: true, required: false
-  private _errorHandlingConfig = new AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeErrorHandlingConfigOutputReference(this, "error_handling_config");
-  public get errorHandlingConfig() {
-    return this._errorHandlingConfig;
-  }
-  public putErrorHandlingConfig(value: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeErrorHandlingConfig) {
-    this._errorHandlingConfig.internalValue = value;
-  }
-  public resetErrorHandlingConfig() {
-    this._errorHandlingConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get errorHandlingConfigInput() {
-    return this._errorHandlingConfig.internalValue;
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflake): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftToHclTerraform(struct);
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesUpsolverS3OutputFormatConfigAggregationConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#aggregation_type AppflowFlow#aggregation_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#aggregation_type AppflowFlow#aggregation_type}
   */
   readonly aggregationType?: string;
 }
@@ -3598,15 +2359,15 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesUpsol
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesUpsolverS3OutputFormatConfigPrefixConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#prefix_format AppflowFlow#prefix_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#prefix_format AppflowFlow#prefix_format}
   */
   readonly prefixFormat?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#prefix_hierarchy AppflowFlow#prefix_hierarchy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#prefix_hierarchy AppflowFlow#prefix_hierarchy}
   */
   readonly prefixHierarchy?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#prefix_type AppflowFlow#prefix_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#prefix_type AppflowFlow#prefix_type}
   */
   readonly prefixType: string;
 }
@@ -3745,19 +2506,19 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesUpsol
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesUpsolverS3OutputFormatConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#file_type AppflowFlow#file_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#file_type AppflowFlow#file_type}
   */
   readonly fileType?: string;
   /**
   * aggregation_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#aggregation_config AppflowFlow#aggregation_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#aggregation_config AppflowFlow#aggregation_config}
   */
   readonly aggregationConfig?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesUpsolverS3OutputFormatConfigAggregationConfig;
   /**
   * prefix_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#prefix_config AppflowFlow#prefix_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#prefix_config AppflowFlow#prefix_config}
   */
   readonly prefixConfig: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesUpsolverS3OutputFormatConfigPrefixConfig;
 }
@@ -3896,17 +2657,17 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesUpsol
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesUpsolver {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
   */
   readonly bucketName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
   */
   readonly bucketPrefix?: string;
   /**
   * s3_output_format_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#s3_output_format_config AppflowFlow#s3_output_format_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#s3_output_format_config AppflowFlow#s3_output_format_config}
   */
   readonly s3OutputFormatConfig: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesUpsolverS3OutputFormatConfig;
 }
@@ -4042,171 +2803,43 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesUpsol
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendeskErrorHandlingConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
   */
   readonly bucketName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
   */
   readonly bucketPrefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#fail_on_first_destination_error AppflowFlow#fail_on_first_destination_error}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#fail_on_first_destination_error AppflowFlow#fail_on_first_destination_error}
   */
   readonly failOnFirstDestinationError?: boolean | cdktn.IResolvable;
 }
 
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendeskErrorHandlingConfigToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendeskErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendeskErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_name: cdktn.stringToTerraform(struct!.bucketName),
-    bucket_prefix: cdktn.stringToTerraform(struct!.bucketPrefix),
-    fail_on_first_destination_error: cdktn.booleanToTerraform(struct!.failOnFirstDestinationError),
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendeskErrorHandlingConfigToTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendeskErrorHandlingConfig): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToTerraform(struct);
 }
 
-
-export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendeskErrorHandlingConfigToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendeskErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendeskErrorHandlingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_name: {
-      value: cdktn.stringToHclTerraform(struct!.bucketName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    bucket_prefix: {
-      value: cdktn.stringToHclTerraform(struct!.bucketPrefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    fail_on_first_destination_error: {
-      value: cdktn.booleanToHclTerraform(struct!.failOnFirstDestinationError),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendeskErrorHandlingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendeskErrorHandlingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketName = this._bucketName;
-    }
-    if (this._bucketPrefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketPrefix = this._bucketPrefix;
-    }
-    if (this._failOnFirstDestinationError !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.failOnFirstDestinationError = this._failOnFirstDestinationError;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendeskErrorHandlingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucketName = undefined;
-      this._bucketPrefix = undefined;
-      this._failOnFirstDestinationError = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucketName = value.bucketName;
-      this._bucketPrefix = value.bucketPrefix;
-      this._failOnFirstDestinationError = value.failOnFirstDestinationError;
-    }
-  }
-
-  // bucket_name - computed: false, optional: true, required: false
-  private _bucketName?: string; 
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-  public set bucketName(value: string) {
-    this._bucketName = value;
-  }
-  public resetBucketName() {
-    this._bucketName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketNameInput() {
-    return this._bucketName;
-  }
-
-  // bucket_prefix - computed: false, optional: true, required: false
-  private _bucketPrefix?: string; 
-  public get bucketPrefix() {
-    return this.getStringAttribute('bucket_prefix');
-  }
-  public set bucketPrefix(value: string) {
-    this._bucketPrefix = value;
-  }
-  public resetBucketPrefix() {
-    this._bucketPrefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketPrefixInput() {
-    return this._bucketPrefix;
-  }
-
-  // fail_on_first_destination_error - computed: false, optional: true, required: false
-  private _failOnFirstDestinationError?: boolean | cdktn.IResolvable; 
-  public get failOnFirstDestinationError() {
-    return this.getBooleanAttribute('fail_on_first_destination_error');
-  }
-  public set failOnFirstDestinationError(value: boolean | cdktn.IResolvable) {
-    this._failOnFirstDestinationError = value;
-  }
-  public resetFailOnFirstDestinationError() {
-    this._failOnFirstDestinationError = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get failOnFirstDestinationErrorInput() {
-    return this._failOnFirstDestinationError;
-  }
+export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendeskErrorHandlingConfigToHclTerraform(struct?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference | AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendeskErrorHandlingConfig): any {
+  return appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToHclTerraform(struct);
 }
 export interface AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendesk {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#id_field_names AppflowFlow#id_field_names}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#id_field_names AppflowFlow#id_field_names}
   */
   readonly idFieldNames?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object AppflowFlow#object}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object AppflowFlow#object}
   */
   readonly object: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#write_operation_type AppflowFlow#write_operation_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#write_operation_type AppflowFlow#write_operation_type}
   */
   readonly writeOperationType?: string;
   /**
   * error_handling_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#error_handling_config AppflowFlow#error_handling_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#error_handling_config AppflowFlow#error_handling_config}
   */
   readonly errorHandlingConfig?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendeskErrorHandlingConfig;
 }
@@ -4220,7 +2853,7 @@ export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesZe
     id_field_names: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.idFieldNames),
     object: cdktn.stringToTerraform(struct!.object),
     write_operation_type: cdktn.stringToTerraform(struct!.writeOperationType),
-    error_handling_config: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendeskErrorHandlingConfigToTerraform(struct!.errorHandlingConfig),
+    error_handling_config: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToTerraform(struct!.errorHandlingConfig),
   }
 }
 
@@ -4250,10 +2883,10 @@ export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesZe
       storageClassType: "string",
     },
     error_handling_config: {
-      value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendeskErrorHandlingConfigToHclTerraform(struct!.errorHandlingConfig),
+      value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigToHclTerraform(struct!.errorHandlingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendeskErrorHandlingConfigList",
+      storageClassType: "AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigList",
     },
   };
 
@@ -4357,7 +2990,7 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesZende
   }
 
   // error_handling_config - computed: false, optional: true, required: false
-  private _errorHandlingConfig = new AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendeskErrorHandlingConfigOutputReference(this, "error_handling_config");
+  private _errorHandlingConfig = new AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoErrorHandlingConfigOutputReference(this, "error_handling_config");
   public get errorHandlingConfig() {
     return this._errorHandlingConfig;
   }
@@ -4368,7 +3001,7 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesZende
     this._errorHandlingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get errorHandlingConfigInput() {
+  public get errorHandlingConfigInput(): AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendeskErrorHandlingConfig | undefined {
     return this._errorHandlingConfig.internalValue;
   }
 }
@@ -4376,79 +3009,79 @@ export interface AppflowFlowDestinationFlowConfigDestinationConnectorProperties 
   /**
   * custom_connector block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#custom_connector AppflowFlow#custom_connector}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#custom_connector AppflowFlow#custom_connector}
   */
   readonly customConnector?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnector;
   /**
   * customer_profiles block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#customer_profiles AppflowFlow#customer_profiles}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#customer_profiles AppflowFlow#customer_profiles}
   */
   readonly customerProfiles?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomerProfiles;
   /**
   * event_bridge block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#event_bridge AppflowFlow#event_bridge}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#event_bridge AppflowFlow#event_bridge}
   */
   readonly eventBridge?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridge;
   /**
   * honeycode block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#honeycode AppflowFlow#honeycode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#honeycode AppflowFlow#honeycode}
   */
   readonly honeycode?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycode;
   /**
   * lookout_metrics block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#lookout_metrics AppflowFlow#lookout_metrics}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#lookout_metrics AppflowFlow#lookout_metrics}
   */
   readonly lookoutMetrics?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesLookoutMetrics;
   /**
   * marketo block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#marketo AppflowFlow#marketo}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#marketo AppflowFlow#marketo}
   */
   readonly marketo?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketo;
   /**
   * redshift block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#redshift AppflowFlow#redshift}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#redshift AppflowFlow#redshift}
   */
   readonly redshift?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshift;
   /**
   * s3 block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#s3 AppflowFlow#s3}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#s3 AppflowFlow#s3}
   */
   readonly s3?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesS3;
   /**
   * salesforce block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#salesforce AppflowFlow#salesforce}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#salesforce AppflowFlow#salesforce}
   */
   readonly salesforce?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforce;
   /**
   * sapo_data block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#sapo_data AppflowFlow#sapo_data}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#sapo_data AppflowFlow#sapo_data}
   */
   readonly sapoData?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoData;
   /**
   * snowflake block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#snowflake AppflowFlow#snowflake}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#snowflake AppflowFlow#snowflake}
   */
   readonly snowflake?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflake;
   /**
   * upsolver block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#upsolver AppflowFlow#upsolver}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#upsolver AppflowFlow#upsolver}
   */
   readonly upsolver?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesUpsolver;
   /**
   * zendesk block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#zendesk AppflowFlow#zendesk}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#zendesk AppflowFlow#zendesk}
   */
   readonly zendesk?: AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendesk;
 }
@@ -4461,15 +3094,15 @@ export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesTo
   return {
     custom_connector: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomConnectorToTerraform(struct!.customConnector),
     customer_profiles: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomerProfilesToTerraform(struct!.customerProfiles),
-    event_bridge: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeToTerraform(struct!.eventBridge),
-    honeycode: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeToTerraform(struct!.honeycode),
+    event_bridge: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoToTerraform(struct!.eventBridge),
+    honeycode: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoToTerraform(struct!.honeycode),
     lookout_metrics: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesLookoutMetricsToTerraform(struct!.lookoutMetrics),
     marketo: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoToTerraform(struct!.marketo),
     redshift: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftToTerraform(struct!.redshift),
     s3: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesS3ToTerraform(struct!.s3),
     salesforce: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSalesforceToTerraform(struct!.salesforce),
     sapo_data: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataToTerraform(struct!.sapoData),
-    snowflake: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeToTerraform(struct!.snowflake),
+    snowflake: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftToTerraform(struct!.snowflake),
     upsolver: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesUpsolverToTerraform(struct!.upsolver),
     zendesk: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesZendeskToTerraform(struct!.zendesk),
   }
@@ -4495,16 +3128,16 @@ export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesTo
       storageClassType: "AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesCustomerProfilesList",
     },
     event_bridge: {
-      value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeToHclTerraform(struct!.eventBridge),
+      value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoToHclTerraform(struct!.eventBridge),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeList",
+      storageClassType: "AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoList",
     },
     honeycode: {
-      value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeToHclTerraform(struct!.honeycode),
+      value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoToHclTerraform(struct!.honeycode),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeList",
+      storageClassType: "AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoList",
     },
     lookout_metrics: {
       value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesLookoutMetricsToHclTerraform(struct!.lookoutMetrics),
@@ -4543,10 +3176,10 @@ export function appflowFlowDestinationFlowConfigDestinationConnectorPropertiesTo
       storageClassType: "AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSapoDataList",
     },
     snowflake: {
-      value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeToHclTerraform(struct!.snowflake),
+      value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftToHclTerraform(struct!.snowflake),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeList",
+      storageClassType: "AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftList",
     },
     upsolver: {
       value: appflowFlowDestinationFlowConfigDestinationConnectorPropertiesUpsolverToHclTerraform(struct!.upsolver),
@@ -4703,7 +3336,7 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesOutpu
   }
 
   // event_bridge - computed: false, optional: true, required: false
-  private _eventBridge = new AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridgeOutputReference(this, "event_bridge");
+  private _eventBridge = new AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoOutputReference(this, "event_bridge");
   public get eventBridge() {
     return this._eventBridge;
   }
@@ -4714,12 +3347,12 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesOutpu
     this._eventBridge.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get eventBridgeInput() {
+  public get eventBridgeInput(): AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesEventBridge | undefined {
     return this._eventBridge.internalValue;
   }
 
   // honeycode - computed: false, optional: true, required: false
-  private _honeycode = new AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycodeOutputReference(this, "honeycode");
+  private _honeycode = new AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesMarketoOutputReference(this, "honeycode");
   public get honeycode() {
     return this._honeycode;
   }
@@ -4730,7 +3363,7 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesOutpu
     this._honeycode.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get honeycodeInput() {
+  public get honeycodeInput(): AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesHoneycode | undefined {
     return this._honeycode.internalValue;
   }
 
@@ -4831,7 +3464,7 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesOutpu
   }
 
   // snowflake - computed: false, optional: true, required: false
-  private _snowflake = new AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflakeOutputReference(this, "snowflake");
+  private _snowflake = new AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesRedshiftOutputReference(this, "snowflake");
   public get snowflake() {
     return this._snowflake;
   }
@@ -4842,7 +3475,7 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesOutpu
     this._snowflake.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get snowflakeInput() {
+  public get snowflakeInput(): AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesSnowflake | undefined {
     return this._snowflake.internalValue;
   }
 
@@ -4880,21 +3513,21 @@ export class AppflowFlowDestinationFlowConfigDestinationConnectorPropertiesOutpu
 }
 export interface AppflowFlowDestinationFlowConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#api_version AppflowFlow#api_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#api_version AppflowFlow#api_version}
   */
   readonly apiVersion?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#connector_profile_name AppflowFlow#connector_profile_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#connector_profile_name AppflowFlow#connector_profile_name}
   */
   readonly connectorProfileName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#connector_type AppflowFlow#connector_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#connector_type AppflowFlow#connector_type}
   */
   readonly connectorType: string;
   /**
   * destination_connector_properties block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#destination_connector_properties AppflowFlow#destination_connector_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#destination_connector_properties AppflowFlow#destination_connector_properties}
   */
   readonly destinationConnectorProperties: AppflowFlowDestinationFlowConfigDestinationConnectorProperties;
 }
@@ -5091,15 +3724,15 @@ export class AppflowFlowDestinationFlowConfigList extends cdktn.ComplexList {
 }
 export interface AppflowFlowMetadataCatalogConfigGlueDataCatalog {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#database_name AppflowFlow#database_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#database_name AppflowFlow#database_name}
   */
   readonly databaseName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#role_arn AppflowFlow#role_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#role_arn AppflowFlow#role_arn}
   */
   readonly roleArn: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#table_prefix AppflowFlow#table_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#table_prefix AppflowFlow#table_prefix}
   */
   readonly tablePrefix: string;
 }
@@ -5234,7 +3867,7 @@ export interface AppflowFlowMetadataCatalogConfig {
   /**
   * glue_data_catalog block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#glue_data_catalog AppflowFlow#glue_data_catalog}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#glue_data_catalog AppflowFlow#glue_data_catalog}
   */
   readonly glueDataCatalog?: AppflowFlowMetadataCatalogConfigGlueDataCatalog;
 }
@@ -5318,7 +3951,7 @@ export class AppflowFlowMetadataCatalogConfigOutputReference extends cdktn.Compl
 }
 export interface AppflowFlowSourceFlowConfigIncrementalPullConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#datetime_type_field_name AppflowFlow#datetime_type_field_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#datetime_type_field_name AppflowFlow#datetime_type_field_name}
   */
   readonly datetimeTypeFieldName?: string;
 }
@@ -5402,92 +4035,25 @@ export class AppflowFlowSourceFlowConfigIncrementalPullConfigOutputReference ext
 }
 export interface AppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitude {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object AppflowFlow#object}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object AppflowFlow#object}
   */
   readonly object: string;
 }
 
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitudeToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitudeOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitude): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    object: cdktn.stringToTerraform(struct!.object),
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitudeToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitude): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
 
-
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitudeToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitudeOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitude): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitudeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitude | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitude | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._object = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._object = value.object;
-    }
-  }
-
-  // object - computed: false, optional: false, required: true
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitudeToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitude): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowFlowSourceFlowConfigSourceConnectorPropertiesCustomConnector {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#custom_properties AppflowFlow#custom_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#custom_properties AppflowFlow#custom_properties}
   */
   readonly customProperties?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#entity_name AppflowFlow#entity_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#entity_name AppflowFlow#entity_name}
   */
   readonly entityName: string;
 }
@@ -5597,412 +4163,77 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesCustomConnector
 }
 export interface AppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadog {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object AppflowFlow#object}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object AppflowFlow#object}
   */
   readonly object: string;
 }
 
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesDatadogToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadogOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadog): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    object: cdktn.stringToTerraform(struct!.object),
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesDatadogToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadog): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
 
-
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesDatadogToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadogOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadog): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadogOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadog | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadog | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._object = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._object = value.object;
-    }
-  }
-
-  // object - computed: false, optional: false, required: true
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesDatadogToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadog): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatrace {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object AppflowFlow#object}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object AppflowFlow#object}
   */
   readonly object: string;
 }
 
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesDynatraceToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatraceOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatrace): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    object: cdktn.stringToTerraform(struct!.object),
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesDynatraceToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatrace): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
 
-
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesDynatraceToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatraceOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatrace): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatraceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatrace | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatrace | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._object = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._object = value.object;
-    }
-  }
-
-  // object - computed: false, optional: false, required: true
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesDynatraceToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatrace): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalytics {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object AppflowFlow#object}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object AppflowFlow#object}
   */
   readonly object: string;
 }
 
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalyticsToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalyticsOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalytics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    object: cdktn.stringToTerraform(struct!.object),
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalyticsToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalytics): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
 
-
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalyticsToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalyticsOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalytics): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalyticsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalytics | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalytics | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._object = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._object = value.object;
-    }
-  }
-
-  // object - computed: false, optional: false, required: true
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalyticsToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalytics): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexus {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object AppflowFlow#object}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object AppflowFlow#object}
   */
   readonly object: string;
 }
 
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexusToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexusOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    object: cdktn.stringToTerraform(struct!.object),
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexusToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexus): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
 
-
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexusToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexusOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexus): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexusOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexus | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexus | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._object = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._object = value.object;
-    }
-  }
-
-  // object - computed: false, optional: false, required: true
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexusToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexus): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketo {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object AppflowFlow#object}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object AppflowFlow#object}
   */
   readonly object: string;
 }
 
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesMarketoToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketoOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    object: cdktn.stringToTerraform(struct!.object),
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesMarketoToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketo): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
 
-
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesMarketoToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketoOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketo | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketo | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._object = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._object = value.object;
-    }
-  }
-
-  // object - computed: false, optional: false, required: true
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesMarketoToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketo): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowFlowSourceFlowConfigSourceConnectorPropertiesS3S3InputFormatConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#s3_input_file_type AppflowFlow#s3_input_file_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#s3_input_file_type AppflowFlow#s3_input_file_type}
   */
   readonly s3InputFileType?: string;
 }
@@ -6086,17 +4317,17 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesS3S3InputFormat
 }
 export interface AppflowFlowSourceFlowConfigSourceConnectorPropertiesS3 {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_name AppflowFlow#bucket_name}
   */
   readonly bucketName: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#bucket_prefix AppflowFlow#bucket_prefix}
   */
   readonly bucketPrefix: string;
   /**
   * s3_input_format_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#s3_input_format_config AppflowFlow#s3_input_format_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#s3_input_format_config AppflowFlow#s3_input_format_config}
   */
   readonly s3InputFormatConfig?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesS3S3InputFormatConfig;
 }
@@ -6232,19 +4463,19 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesS3OutputReferen
 }
 export interface AppflowFlowSourceFlowConfigSourceConnectorPropertiesSalesforce {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#data_transfer_api AppflowFlow#data_transfer_api}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#data_transfer_api AppflowFlow#data_transfer_api}
   */
   readonly dataTransferApi?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#enable_dynamic_field_update AppflowFlow#enable_dynamic_field_update}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#enable_dynamic_field_update AppflowFlow#enable_dynamic_field_update}
   */
   readonly enableDynamicFieldUpdate?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#include_deleted_records AppflowFlow#include_deleted_records}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#include_deleted_records AppflowFlow#include_deleted_records}
   */
   readonly includeDeletedRecords?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object AppflowFlow#object}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object AppflowFlow#object}
   */
   readonly object: string;
 }
@@ -6412,7 +4643,7 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesSalesforceOutpu
 }
 export interface AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataPaginationConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#max_page_size AppflowFlow#max_page_size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#max_page_size AppflowFlow#max_page_size}
   */
   readonly maxPageSize: number;
 }
@@ -6493,100 +4724,33 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataPaginat
 }
 export interface AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataParallelismConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#max_page_size AppflowFlow#max_page_size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#max_page_size AppflowFlow#max_page_size}
   */
   readonly maxPageSize: number;
 }
 
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataParallelismConfigToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataParallelismConfigOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataParallelismConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max_page_size: cdktn.numberToTerraform(struct!.maxPageSize),
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataParallelismConfigToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataPaginationConfigOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataParallelismConfig): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataPaginationConfigToTerraform(struct);
 }
 
-
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataParallelismConfigToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataParallelismConfigOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataParallelismConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max_page_size: {
-      value: cdktn.numberToHclTerraform(struct!.maxPageSize),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataParallelismConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataParallelismConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._maxPageSize !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxPageSize = this._maxPageSize;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataParallelismConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._maxPageSize = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._maxPageSize = value.maxPageSize;
-    }
-  }
-
-  // max_page_size - computed: false, optional: false, required: true
-  private _maxPageSize?: number; 
-  public get maxPageSize() {
-    return this.getNumberAttribute('max_page_size');
-  }
-  public set maxPageSize(value: number) {
-    this._maxPageSize = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxPageSizeInput() {
-    return this._maxPageSize;
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataParallelismConfigToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataPaginationConfigOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataParallelismConfig): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataPaginationConfigToHclTerraform(struct);
 }
 export interface AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoData {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object_path AppflowFlow#object_path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object_path AppflowFlow#object_path}
   */
   readonly objectPath: string;
   /**
   * pagination_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#pagination_config AppflowFlow#pagination_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#pagination_config AppflowFlow#pagination_config}
   */
   readonly paginationConfig?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataPaginationConfig;
   /**
   * parallelism_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#parallelism_config AppflowFlow#parallelism_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#parallelism_config AppflowFlow#parallelism_config}
   */
   readonly parallelismConfig?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataParallelismConfig;
 }
@@ -6599,7 +4763,7 @@ export function appflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataToTe
   return {
     object_path: cdktn.stringToTerraform(struct!.objectPath),
     pagination_config: appflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataPaginationConfigToTerraform(struct!.paginationConfig),
-    parallelism_config: appflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataParallelismConfigToTerraform(struct!.parallelismConfig),
+    parallelism_config: appflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataPaginationConfigToTerraform(struct!.parallelismConfig),
   }
 }
 
@@ -6623,10 +4787,10 @@ export function appflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataToHc
       storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataPaginationConfigList",
     },
     parallelism_config: {
-      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataParallelismConfigToHclTerraform(struct!.parallelismConfig),
+      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataPaginationConfigToHclTerraform(struct!.parallelismConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataParallelismConfigList",
+      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataPaginationConfigList",
     },
   };
 
@@ -6708,7 +4872,7 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataOutputR
   }
 
   // parallelism_config - computed: false, optional: true, required: false
-  private _parallelismConfig = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataParallelismConfigOutputReference(this, "parallelism_config");
+  private _parallelismConfig = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataPaginationConfigOutputReference(this, "parallelism_config");
   public get parallelismConfig() {
     return this._parallelismConfig;
   }
@@ -6719,175 +4883,41 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataOutputR
     this._parallelismConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get parallelismConfigInput() {
+  public get parallelismConfigInput(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataParallelismConfig | undefined {
     return this._parallelismConfig.internalValue;
   }
 }
 export interface AppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNow {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object AppflowFlow#object}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object AppflowFlow#object}
   */
   readonly object: string;
 }
 
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNowToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNowOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    object: cdktn.stringToTerraform(struct!.object),
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNowToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNow): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
 
-
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNowToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNowOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNowOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNow | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNow | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._object = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._object = value.object;
-    }
-  }
-
-  // object - computed: false, optional: false, required: true
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNowToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNow): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowFlowSourceFlowConfigSourceConnectorPropertiesSingular {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object AppflowFlow#object}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object AppflowFlow#object}
   */
   readonly object: string;
 }
 
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesSingularToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSingularOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesSingular): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    object: cdktn.stringToTerraform(struct!.object),
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesSingularToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesSingular): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
 
-
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesSingularToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSingularOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesSingular): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesSingularOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesSingular | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSingular | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._object = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._object = value.object;
-    }
-  }
-
-  // object - computed: false, optional: false, required: true
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesSingularToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesSingular): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlack {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object AppflowFlow#object}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object AppflowFlow#object}
   */
   readonly object: string;
 }
@@ -6968,104 +4998,37 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputRefe
 }
 export interface AppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicro {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object AppflowFlow#object}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object AppflowFlow#object}
   */
   readonly object: string;
 }
 
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicroToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicroOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicro): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    object: cdktn.stringToTerraform(struct!.object),
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicroToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicro): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
 
-
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicroToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicroOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicro): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicroOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicro | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicro | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._object = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._object = value.object;
-    }
-  }
-
-  // object - computed: false, optional: false, required: true
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicroToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicro): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowFlowSourceFlowConfigSourceConnectorPropertiesVeeva {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#document_type AppflowFlow#document_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#document_type AppflowFlow#document_type}
   */
   readonly documentType?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#include_all_versions AppflowFlow#include_all_versions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#include_all_versions AppflowFlow#include_all_versions}
   */
   readonly includeAllVersions?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#include_renditions AppflowFlow#include_renditions}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#include_renditions AppflowFlow#include_renditions}
   */
   readonly includeRenditions?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#include_source_files AppflowFlow#include_source_files}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#include_source_files AppflowFlow#include_source_files}
   */
   readonly includeSourceFiles?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object AppflowFlow#object}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object AppflowFlow#object}
   */
   readonly object: string;
 }
@@ -7262,180 +5225,113 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesVeevaOutputRefe
 }
 export interface AppflowFlowSourceFlowConfigSourceConnectorPropertiesZendesk {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#object AppflowFlow#object}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#object AppflowFlow#object}
   */
   readonly object: string;
 }
 
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesZendeskToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesZendeskOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesZendesk): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    object: cdktn.stringToTerraform(struct!.object),
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesZendeskToTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesZendesk): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct);
 }
 
-
-export function appflowFlowSourceFlowConfigSourceConnectorPropertiesZendeskToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesZendeskOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesZendesk): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesZendeskOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesZendesk | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppflowFlowSourceFlowConfigSourceConnectorPropertiesZendesk | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._object = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._object = value.object;
-    }
-  }
-
-  // object - computed: false, optional: false, required: true
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
+export function appflowFlowSourceFlowConfigSourceConnectorPropertiesZendeskToHclTerraform(struct?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference | AppflowFlowSourceFlowConfigSourceConnectorPropertiesZendesk): any {
+  return appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct);
 }
 export interface AppflowFlowSourceFlowConfigSourceConnectorProperties {
   /**
   * amplitude block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#amplitude AppflowFlow#amplitude}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#amplitude AppflowFlow#amplitude}
   */
   readonly amplitude?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitude;
   /**
   * custom_connector block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#custom_connector AppflowFlow#custom_connector}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#custom_connector AppflowFlow#custom_connector}
   */
   readonly customConnector?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesCustomConnector;
   /**
   * datadog block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#datadog AppflowFlow#datadog}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#datadog AppflowFlow#datadog}
   */
   readonly datadog?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadog;
   /**
   * dynatrace block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#dynatrace AppflowFlow#dynatrace}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#dynatrace AppflowFlow#dynatrace}
   */
   readonly dynatrace?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatrace;
   /**
   * google_analytics block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#google_analytics AppflowFlow#google_analytics}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#google_analytics AppflowFlow#google_analytics}
   */
   readonly googleAnalytics?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalytics;
   /**
   * infor_nexus block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#infor_nexus AppflowFlow#infor_nexus}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#infor_nexus AppflowFlow#infor_nexus}
   */
   readonly inforNexus?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexus;
   /**
   * marketo block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#marketo AppflowFlow#marketo}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#marketo AppflowFlow#marketo}
   */
   readonly marketo?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketo;
   /**
   * s3 block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#s3 AppflowFlow#s3}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#s3 AppflowFlow#s3}
   */
   readonly s3?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesS3;
   /**
   * salesforce block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#salesforce AppflowFlow#salesforce}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#salesforce AppflowFlow#salesforce}
   */
   readonly salesforce?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSalesforce;
   /**
   * sapo_data block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#sapo_data AppflowFlow#sapo_data}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#sapo_data AppflowFlow#sapo_data}
   */
   readonly sapoData?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoData;
   /**
   * service_now block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#service_now AppflowFlow#service_now}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#service_now AppflowFlow#service_now}
   */
   readonly serviceNow?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNow;
   /**
   * singular block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#singular AppflowFlow#singular}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#singular AppflowFlow#singular}
   */
   readonly singular?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSingular;
   /**
   * slack block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#slack AppflowFlow#slack}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#slack AppflowFlow#slack}
   */
   readonly slack?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlack;
   /**
   * trendmicro block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#trendmicro AppflowFlow#trendmicro}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#trendmicro AppflowFlow#trendmicro}
   */
   readonly trendmicro?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicro;
   /**
   * veeva block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#veeva AppflowFlow#veeva}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#veeva AppflowFlow#veeva}
   */
   readonly veeva?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesVeeva;
   /**
   * zendesk block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#zendesk AppflowFlow#zendesk}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#zendesk AppflowFlow#zendesk}
   */
   readonly zendesk?: AppflowFlowSourceFlowConfigSourceConnectorPropertiesZendesk;
 }
@@ -7446,22 +5342,22 @@ export function appflowFlowSourceFlowConfigSourceConnectorPropertiesToTerraform(
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    amplitude: appflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitudeToTerraform(struct!.amplitude),
+    amplitude: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct!.amplitude),
     custom_connector: appflowFlowSourceFlowConfigSourceConnectorPropertiesCustomConnectorToTerraform(struct!.customConnector),
-    datadog: appflowFlowSourceFlowConfigSourceConnectorPropertiesDatadogToTerraform(struct!.datadog),
-    dynatrace: appflowFlowSourceFlowConfigSourceConnectorPropertiesDynatraceToTerraform(struct!.dynatrace),
-    google_analytics: appflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalyticsToTerraform(struct!.googleAnalytics),
-    infor_nexus: appflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexusToTerraform(struct!.inforNexus),
-    marketo: appflowFlowSourceFlowConfigSourceConnectorPropertiesMarketoToTerraform(struct!.marketo),
+    datadog: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct!.datadog),
+    dynatrace: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct!.dynatrace),
+    google_analytics: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct!.googleAnalytics),
+    infor_nexus: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct!.inforNexus),
+    marketo: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct!.marketo),
     s3: appflowFlowSourceFlowConfigSourceConnectorPropertiesS3ToTerraform(struct!.s3),
     salesforce: appflowFlowSourceFlowConfigSourceConnectorPropertiesSalesforceToTerraform(struct!.salesforce),
     sapo_data: appflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataToTerraform(struct!.sapoData),
-    service_now: appflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNowToTerraform(struct!.serviceNow),
-    singular: appflowFlowSourceFlowConfigSourceConnectorPropertiesSingularToTerraform(struct!.singular),
+    service_now: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct!.serviceNow),
+    singular: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct!.singular),
     slack: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct!.slack),
-    trendmicro: appflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicroToTerraform(struct!.trendmicro),
+    trendmicro: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct!.trendmicro),
     veeva: appflowFlowSourceFlowConfigSourceConnectorPropertiesVeevaToTerraform(struct!.veeva),
-    zendesk: appflowFlowSourceFlowConfigSourceConnectorPropertiesZendeskToTerraform(struct!.zendesk),
+    zendesk: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToTerraform(struct!.zendesk),
   }
 }
 
@@ -7473,10 +5369,10 @@ export function appflowFlowSourceFlowConfigSourceConnectorPropertiesToHclTerrafo
   }
   const attrs = {
     amplitude: {
-      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitudeToHclTerraform(struct!.amplitude),
+      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct!.amplitude),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitudeList",
+      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackList",
     },
     custom_connector: {
       value: appflowFlowSourceFlowConfigSourceConnectorPropertiesCustomConnectorToHclTerraform(struct!.customConnector),
@@ -7485,34 +5381,34 @@ export function appflowFlowSourceFlowConfigSourceConnectorPropertiesToHclTerrafo
       storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesCustomConnectorList",
     },
     datadog: {
-      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesDatadogToHclTerraform(struct!.datadog),
+      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct!.datadog),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadogList",
+      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackList",
     },
     dynatrace: {
-      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesDynatraceToHclTerraform(struct!.dynatrace),
+      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct!.dynatrace),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatraceList",
+      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackList",
     },
     google_analytics: {
-      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalyticsToHclTerraform(struct!.googleAnalytics),
+      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct!.googleAnalytics),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalyticsList",
+      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackList",
     },
     infor_nexus: {
-      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexusToHclTerraform(struct!.inforNexus),
+      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct!.inforNexus),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexusList",
+      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackList",
     },
     marketo: {
-      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesMarketoToHclTerraform(struct!.marketo),
+      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct!.marketo),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketoList",
+      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackList",
     },
     s3: {
       value: appflowFlowSourceFlowConfigSourceConnectorPropertiesS3ToHclTerraform(struct!.s3),
@@ -7533,16 +5429,16 @@ export function appflowFlowSourceFlowConfigSourceConnectorPropertiesToHclTerrafo
       storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesSapoDataList",
     },
     service_now: {
-      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNowToHclTerraform(struct!.serviceNow),
+      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct!.serviceNow),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNowList",
+      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackList",
     },
     singular: {
-      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesSingularToHclTerraform(struct!.singular),
+      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct!.singular),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesSingularList",
+      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackList",
     },
     slack: {
       value: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct!.slack),
@@ -7551,10 +5447,10 @@ export function appflowFlowSourceFlowConfigSourceConnectorPropertiesToHclTerrafo
       storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackList",
     },
     trendmicro: {
-      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicroToHclTerraform(struct!.trendmicro),
+      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct!.trendmicro),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicroList",
+      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackList",
     },
     veeva: {
       value: appflowFlowSourceFlowConfigSourceConnectorPropertiesVeevaToHclTerraform(struct!.veeva),
@@ -7563,10 +5459,10 @@ export function appflowFlowSourceFlowConfigSourceConnectorPropertiesToHclTerrafo
       storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesVeevaList",
     },
     zendesk: {
-      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesZendeskToHclTerraform(struct!.zendesk),
+      value: appflowFlowSourceFlowConfigSourceConnectorPropertiesSlackToHclTerraform(struct!.zendesk),
       isBlock: true,
       type: "list",
-      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesZendeskList",
+      storageClassType: "AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackList",
     },
   };
 
@@ -7697,7 +5593,7 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesOutputReference
   }
 
   // amplitude - computed: false, optional: true, required: false
-  private _amplitude = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitudeOutputReference(this, "amplitude");
+  private _amplitude = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "amplitude");
   public get amplitude() {
     return this._amplitude;
   }
@@ -7708,7 +5604,7 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesOutputReference
     this._amplitude.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get amplitudeInput() {
+  public get amplitudeInput(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesAmplitude | undefined {
     return this._amplitude.internalValue;
   }
 
@@ -7729,7 +5625,7 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesOutputReference
   }
 
   // datadog - computed: false, optional: true, required: false
-  private _datadog = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadogOutputReference(this, "datadog");
+  private _datadog = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "datadog");
   public get datadog() {
     return this._datadog;
   }
@@ -7740,12 +5636,12 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesOutputReference
     this._datadog.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get datadogInput() {
+  public get datadogInput(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesDatadog | undefined {
     return this._datadog.internalValue;
   }
 
   // dynatrace - computed: false, optional: true, required: false
-  private _dynatrace = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatraceOutputReference(this, "dynatrace");
+  private _dynatrace = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "dynatrace");
   public get dynatrace() {
     return this._dynatrace;
   }
@@ -7756,12 +5652,12 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesOutputReference
     this._dynatrace.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dynatraceInput() {
+  public get dynatraceInput(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesDynatrace | undefined {
     return this._dynatrace.internalValue;
   }
 
   // google_analytics - computed: false, optional: true, required: false
-  private _googleAnalytics = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalyticsOutputReference(this, "google_analytics");
+  private _googleAnalytics = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "google_analytics");
   public get googleAnalytics() {
     return this._googleAnalytics;
   }
@@ -7772,12 +5668,12 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesOutputReference
     this._googleAnalytics.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get googleAnalyticsInput() {
+  public get googleAnalyticsInput(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesGoogleAnalytics | undefined {
     return this._googleAnalytics.internalValue;
   }
 
   // infor_nexus - computed: false, optional: true, required: false
-  private _inforNexus = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexusOutputReference(this, "infor_nexus");
+  private _inforNexus = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "infor_nexus");
   public get inforNexus() {
     return this._inforNexus;
   }
@@ -7788,12 +5684,12 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesOutputReference
     this._inforNexus.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get inforNexusInput() {
+  public get inforNexusInput(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesInforNexus | undefined {
     return this._inforNexus.internalValue;
   }
 
   // marketo - computed: false, optional: true, required: false
-  private _marketo = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketoOutputReference(this, "marketo");
+  private _marketo = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "marketo");
   public get marketo() {
     return this._marketo;
   }
@@ -7804,7 +5700,7 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesOutputReference
     this._marketo.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get marketoInput() {
+  public get marketoInput(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesMarketo | undefined {
     return this._marketo.internalValue;
   }
 
@@ -7857,7 +5753,7 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesOutputReference
   }
 
   // service_now - computed: false, optional: true, required: false
-  private _serviceNow = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNowOutputReference(this, "service_now");
+  private _serviceNow = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "service_now");
   public get serviceNow() {
     return this._serviceNow;
   }
@@ -7868,12 +5764,12 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesOutputReference
     this._serviceNow.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get serviceNowInput() {
+  public get serviceNowInput(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesServiceNow | undefined {
     return this._serviceNow.internalValue;
   }
 
   // singular - computed: false, optional: true, required: false
-  private _singular = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesSingularOutputReference(this, "singular");
+  private _singular = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "singular");
   public get singular() {
     return this._singular;
   }
@@ -7884,7 +5780,7 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesOutputReference
     this._singular.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get singularInput() {
+  public get singularInput(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesSingular | undefined {
     return this._singular.internalValue;
   }
 
@@ -7905,7 +5801,7 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesOutputReference
   }
 
   // trendmicro - computed: false, optional: true, required: false
-  private _trendmicro = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicroOutputReference(this, "trendmicro");
+  private _trendmicro = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "trendmicro");
   public get trendmicro() {
     return this._trendmicro;
   }
@@ -7916,7 +5812,7 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesOutputReference
     this._trendmicro.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get trendmicroInput() {
+  public get trendmicroInput(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesTrendmicro | undefined {
     return this._trendmicro.internalValue;
   }
 
@@ -7937,7 +5833,7 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesOutputReference
   }
 
   // zendesk - computed: false, optional: true, required: false
-  private _zendesk = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesZendeskOutputReference(this, "zendesk");
+  private _zendesk = new AppflowFlowSourceFlowConfigSourceConnectorPropertiesSlackOutputReference(this, "zendesk");
   public get zendesk() {
     return this._zendesk;
   }
@@ -7948,33 +5844,33 @@ export class AppflowFlowSourceFlowConfigSourceConnectorPropertiesOutputReference
     this._zendesk.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get zendeskInput() {
+  public get zendeskInput(): AppflowFlowSourceFlowConfigSourceConnectorPropertiesZendesk | undefined {
     return this._zendesk.internalValue;
   }
 }
 export interface AppflowFlowSourceFlowConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#api_version AppflowFlow#api_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#api_version AppflowFlow#api_version}
   */
   readonly apiVersion?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#connector_profile_name AppflowFlow#connector_profile_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#connector_profile_name AppflowFlow#connector_profile_name}
   */
   readonly connectorProfileName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#connector_type AppflowFlow#connector_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#connector_type AppflowFlow#connector_type}
   */
   readonly connectorType: string;
   /**
   * incremental_pull_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#incremental_pull_config AppflowFlow#incremental_pull_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#incremental_pull_config AppflowFlow#incremental_pull_config}
   */
   readonly incrementalPullConfig?: AppflowFlowSourceFlowConfigIncrementalPullConfig;
   /**
   * source_connector_properties block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#source_connector_properties AppflowFlow#source_connector_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#source_connector_properties AppflowFlow#source_connector_properties}
   */
   readonly sourceConnectorProperties: AppflowFlowSourceFlowConfigSourceConnectorProperties;
 }
@@ -8168,67 +6064,67 @@ export class AppflowFlowSourceFlowConfigOutputReference extends cdktn.ComplexObj
 }
 export interface AppflowFlowTaskConnectorOperator {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#amplitude AppflowFlow#amplitude}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#amplitude AppflowFlow#amplitude}
   */
   readonly amplitude?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#custom_connector AppflowFlow#custom_connector}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#custom_connector AppflowFlow#custom_connector}
   */
   readonly customConnector?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#datadog AppflowFlow#datadog}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#datadog AppflowFlow#datadog}
   */
   readonly datadog?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#dynatrace AppflowFlow#dynatrace}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#dynatrace AppflowFlow#dynatrace}
   */
   readonly dynatrace?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#google_analytics AppflowFlow#google_analytics}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#google_analytics AppflowFlow#google_analytics}
   */
   readonly googleAnalytics?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#infor_nexus AppflowFlow#infor_nexus}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#infor_nexus AppflowFlow#infor_nexus}
   */
   readonly inforNexus?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#marketo AppflowFlow#marketo}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#marketo AppflowFlow#marketo}
   */
   readonly marketo?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#s3 AppflowFlow#s3}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#s3 AppflowFlow#s3}
   */
   readonly s3?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#salesforce AppflowFlow#salesforce}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#salesforce AppflowFlow#salesforce}
   */
   readonly salesforce?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#sapo_data AppflowFlow#sapo_data}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#sapo_data AppflowFlow#sapo_data}
   */
   readonly sapoData?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#service_now AppflowFlow#service_now}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#service_now AppflowFlow#service_now}
   */
   readonly serviceNow?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#singular AppflowFlow#singular}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#singular AppflowFlow#singular}
   */
   readonly singular?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#slack AppflowFlow#slack}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#slack AppflowFlow#slack}
   */
   readonly slack?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#trendmicro AppflowFlow#trendmicro}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#trendmicro AppflowFlow#trendmicro}
   */
   readonly trendmicro?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#veeva AppflowFlow#veeva}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#veeva AppflowFlow#veeva}
   */
   readonly veeva?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#zendesk AppflowFlow#zendesk}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#zendesk AppflowFlow#zendesk}
   */
   readonly zendesk?: string;
 }
@@ -8779,25 +6675,25 @@ export class AppflowFlowTaskConnectorOperatorList extends cdktn.ComplexList {
 }
 export interface AppflowFlowTask {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#destination_field AppflowFlow#destination_field}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#destination_field AppflowFlow#destination_field}
   */
   readonly destinationField?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#source_fields AppflowFlow#source_fields}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#source_fields AppflowFlow#source_fields}
   */
   readonly sourceFields?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#task_properties AppflowFlow#task_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#task_properties AppflowFlow#task_properties}
   */
   readonly taskProperties?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#task_type AppflowFlow#task_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#task_type AppflowFlow#task_type}
   */
   readonly taskType: string;
   /**
   * connector_operator block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#connector_operator AppflowFlow#connector_operator}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#connector_operator AppflowFlow#connector_operator}
   */
   readonly connectorOperator?: AppflowFlowTaskConnectorOperator[] | cdktn.IResolvable;
 }
@@ -9026,31 +6922,31 @@ export class AppflowFlowTaskList extends cdktn.ComplexList {
 }
 export interface AppflowFlowTriggerConfigTriggerPropertiesScheduled {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#data_pull_mode AppflowFlow#data_pull_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#data_pull_mode AppflowFlow#data_pull_mode}
   */
   readonly dataPullMode?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#first_execution_from AppflowFlow#first_execution_from}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#first_execution_from AppflowFlow#first_execution_from}
   */
   readonly firstExecutionFrom?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#schedule_end_time AppflowFlow#schedule_end_time}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#schedule_end_time AppflowFlow#schedule_end_time}
   */
   readonly scheduleEndTime?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#schedule_expression AppflowFlow#schedule_expression}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#schedule_expression AppflowFlow#schedule_expression}
   */
   readonly scheduleExpression: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#schedule_offset AppflowFlow#schedule_offset}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#schedule_offset AppflowFlow#schedule_offset}
   */
   readonly scheduleOffset?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#schedule_start_time AppflowFlow#schedule_start_time}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#schedule_start_time AppflowFlow#schedule_start_time}
   */
   readonly scheduleStartTime?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#timezone AppflowFlow#timezone}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#timezone AppflowFlow#timezone}
   */
   readonly timezone?: string;
 }
@@ -9307,7 +7203,7 @@ export interface AppflowFlowTriggerConfigTriggerProperties {
   /**
   * scheduled block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#scheduled AppflowFlow#scheduled}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#scheduled AppflowFlow#scheduled}
   */
   readonly scheduled?: AppflowFlowTriggerConfigTriggerPropertiesScheduled;
 }
@@ -9391,13 +7287,13 @@ export class AppflowFlowTriggerConfigTriggerPropertiesOutputReference extends cd
 }
 export interface AppflowFlowTriggerConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#trigger_type AppflowFlow#trigger_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#trigger_type AppflowFlow#trigger_type}
   */
   readonly triggerType: string;
   /**
   * trigger_properties block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#trigger_properties AppflowFlow#trigger_properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#trigger_properties AppflowFlow#trigger_properties}
   */
   readonly triggerProperties?: AppflowFlowTriggerConfigTriggerProperties;
 }
@@ -9507,7 +7403,7 @@ export class AppflowFlowTriggerConfigOutputReference extends cdktn.ComplexObject
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow aws_appflow_flow}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow aws_appflow_flow}
 */
 export class AppflowFlow extends cdktn.TerraformResource {
 
@@ -9523,7 +7419,7 @@ export class AppflowFlow extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a AppflowFlow resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the AppflowFlow to import
-  * @param importFromId The id of the existing AppflowFlow that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing AppflowFlow that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the AppflowFlow to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -9535,7 +7431,7 @@ export class AppflowFlow extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appflow_flow aws_appflow_flow} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appflow_flow aws_appflow_flow} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -9546,7 +7442,7 @@ export class AppflowFlow extends cdktn.TerraformResource {
       terraformResourceType: 'aws_appflow_flow',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

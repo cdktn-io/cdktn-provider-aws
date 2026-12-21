@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,49 +13,49 @@ import * as cdktn from 'cdktn';
 
 export interface AppsyncChannelNamespaceConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#api_id AppsyncChannelNamespace#api_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#api_id AppsyncChannelNamespace#api_id}
   */
   readonly apiId: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#code_handlers AppsyncChannelNamespace#code_handlers}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#code_handlers AppsyncChannelNamespace#code_handlers}
   */
   readonly codeHandlers?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#name AppsyncChannelNamespace#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#name AppsyncChannelNamespace#name}
   */
   readonly name: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#region AppsyncChannelNamespace#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#region AppsyncChannelNamespace#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#tags AppsyncChannelNamespace#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#tags AppsyncChannelNamespace#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
   * handler_configs block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#handler_configs AppsyncChannelNamespace#handler_configs}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#handler_configs AppsyncChannelNamespace#handler_configs}
   */
   readonly handlerConfigs?: AppsyncChannelNamespaceHandlerConfigs[] | cdktn.IResolvable;
   /**
   * publish_auth_mode block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#publish_auth_mode AppsyncChannelNamespace#publish_auth_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#publish_auth_mode AppsyncChannelNamespace#publish_auth_mode}
   */
   readonly publishAuthMode?: AppsyncChannelNamespacePublishAuthMode[] | cdktn.IResolvable;
   /**
   * subscribe_auth_mode block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#subscribe_auth_mode AppsyncChannelNamespace#subscribe_auth_mode}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#subscribe_auth_mode AppsyncChannelNamespace#subscribe_auth_mode}
   */
   readonly subscribeAuthMode?: AppsyncChannelNamespaceSubscribeAuthMode[] | cdktn.IResolvable;
 }
 export interface AppsyncChannelNamespaceHandlerConfigsOnPublishIntegrationLambdaConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#invoke_type AppsyncChannelNamespace#invoke_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#invoke_type AppsyncChannelNamespace#invoke_type}
   */
   readonly invokeType?: string;
 }
@@ -171,13 +171,13 @@ export class AppsyncChannelNamespaceHandlerConfigsOnPublishIntegrationLambdaConf
 }
 export interface AppsyncChannelNamespaceHandlerConfigsOnPublishIntegration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#data_source_name AppsyncChannelNamespace#data_source_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#data_source_name AppsyncChannelNamespace#data_source_name}
   */
   readonly dataSourceName: string;
   /**
   * lambda_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#lambda_config AppsyncChannelNamespace#lambda_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#lambda_config AppsyncChannelNamespace#lambda_config}
   */
   readonly lambdaConfig?: AppsyncChannelNamespaceHandlerConfigsOnPublishIntegrationLambdaConfig[] | cdktn.IResolvable;
 }
@@ -319,13 +319,13 @@ export class AppsyncChannelNamespaceHandlerConfigsOnPublishIntegrationList exten
 }
 export interface AppsyncChannelNamespaceHandlerConfigsOnPublish {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#behavior AppsyncChannelNamespace#behavior}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#behavior AppsyncChannelNamespace#behavior}
   */
   readonly behavior: string;
   /**
   * integration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#integration AppsyncChannelNamespace#integration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#integration AppsyncChannelNamespace#integration}
   */
   readonly integration?: AppsyncChannelNamespaceHandlerConfigsOnPublishIntegration[] | cdktn.IResolvable;
 }
@@ -467,427 +467,69 @@ export class AppsyncChannelNamespaceHandlerConfigsOnPublishList extends cdktn.Co
 }
 export interface AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#invoke_type AppsyncChannelNamespace#invoke_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#invoke_type AppsyncChannelNamespace#invoke_type}
   */
   readonly invokeType?: string;
 }
 
 export function appsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfigToTerraform(struct?: AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    invoke_type: cdktn.stringToTerraform(struct!.invokeType),
-  }
+  return appsyncChannelNamespaceHandlerConfigsOnPublishIntegrationLambdaConfigToTerraform(struct);
 }
-
 
 export function appsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfigToHclTerraform(struct?: AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    invoke_type: {
-      value: cdktn.stringToHclTerraform(struct!.invokeType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._invokeType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.invokeType = this._invokeType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._invokeType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._invokeType = value.invokeType;
-    }
-  }
-
-  // invoke_type - computed: false, optional: true, required: false
-  private _invokeType?: string; 
-  public get invokeType() {
-    return this.getStringAttribute('invoke_type');
-  }
-  public set invokeType(value: string) {
-    this._invokeType = value;
-  }
-  public resetInvokeType() {
-    this._invokeType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get invokeTypeInput() {
-    return this._invokeType;
-  }
-}
-
-export class AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfigList extends cdktn.ComplexList {
-  public internalValue? : AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfigOutputReference {
-    return new AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return appsyncChannelNamespaceHandlerConfigsOnPublishIntegrationLambdaConfigToHclTerraform(struct);
 }
 export interface AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegration {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#data_source_name AppsyncChannelNamespace#data_source_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#data_source_name AppsyncChannelNamespace#data_source_name}
   */
   readonly dataSourceName: string;
   /**
   * lambda_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#lambda_config AppsyncChannelNamespace#lambda_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#lambda_config AppsyncChannelNamespace#lambda_config}
   */
   readonly lambdaConfig?: AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfig[] | cdktn.IResolvable;
 }
 
 export function appsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationToTerraform(struct?: AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data_source_name: cdktn.stringToTerraform(struct!.dataSourceName),
-    lambda_config: cdktn.listMapper(appsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfigToTerraform, true)(struct!.lambdaConfig),
-  }
+  return appsyncChannelNamespaceHandlerConfigsOnPublishIntegrationToTerraform(struct);
 }
-
 
 export function appsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationToHclTerraform(struct?: AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegration | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data_source_name: {
-      value: cdktn.stringToHclTerraform(struct!.dataSourceName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    lambda_config: {
-      value: cdktn.listMapperHcl(appsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfigToHclTerraform, true)(struct!.lambdaConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegration | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dataSourceName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dataSourceName = this._dataSourceName;
-    }
-    if (this._lambdaConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lambdaConfig = this._lambdaConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegration | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._dataSourceName = undefined;
-      this._lambdaConfig.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._dataSourceName = value.dataSourceName;
-      this._lambdaConfig.internalValue = value.lambdaConfig;
-    }
-  }
-
-  // data_source_name - computed: false, optional: false, required: true
-  private _dataSourceName?: string; 
-  public get dataSourceName() {
-    return this.getStringAttribute('data_source_name');
-  }
-  public set dataSourceName(value: string) {
-    this._dataSourceName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataSourceNameInput() {
-    return this._dataSourceName;
-  }
-
-  // lambda_config - computed: false, optional: true, required: false
-  private _lambdaConfig = new AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfigList(this, "lambda_config", false);
-  public get lambdaConfig() {
-    return this._lambdaConfig;
-  }
-  public putLambdaConfig(value: AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationLambdaConfig[] | cdktn.IResolvable) {
-    this._lambdaConfig.internalValue = value;
-  }
-  public resetLambdaConfig() {
-    this._lambdaConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lambdaConfigInput() {
-    return this._lambdaConfig.internalValue;
-  }
-}
-
-export class AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationList extends cdktn.ComplexList {
-  public internalValue? : AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegration[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationOutputReference {
-    return new AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return appsyncChannelNamespaceHandlerConfigsOnPublishIntegrationToHclTerraform(struct);
 }
 export interface AppsyncChannelNamespaceHandlerConfigsOnSubscribe {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#behavior AppsyncChannelNamespace#behavior}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#behavior AppsyncChannelNamespace#behavior}
   */
   readonly behavior: string;
   /**
   * integration block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#integration AppsyncChannelNamespace#integration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#integration AppsyncChannelNamespace#integration}
   */
   readonly integration?: AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegration[] | cdktn.IResolvable;
 }
 
 export function appsyncChannelNamespaceHandlerConfigsOnSubscribeToTerraform(struct?: AppsyncChannelNamespaceHandlerConfigsOnSubscribe | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    behavior: cdktn.stringToTerraform(struct!.behavior),
-    integration: cdktn.listMapper(appsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationToTerraform, true)(struct!.integration),
-  }
+  return appsyncChannelNamespaceHandlerConfigsOnPublishToTerraform(struct);
 }
-
 
 export function appsyncChannelNamespaceHandlerConfigsOnSubscribeToHclTerraform(struct?: AppsyncChannelNamespaceHandlerConfigsOnSubscribe | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    behavior: {
-      value: cdktn.stringToHclTerraform(struct!.behavior),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    integration: {
-      value: cdktn.listMapperHcl(appsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationToHclTerraform, true)(struct!.integration),
-      isBlock: true,
-      type: "list",
-      storageClassType: "AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppsyncChannelNamespaceHandlerConfigsOnSubscribeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AppsyncChannelNamespaceHandlerConfigsOnSubscribe | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._behavior !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.behavior = this._behavior;
-    }
-    if (this._integration?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.integration = this._integration?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppsyncChannelNamespaceHandlerConfigsOnSubscribe | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._behavior = undefined;
-      this._integration.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._behavior = value.behavior;
-      this._integration.internalValue = value.integration;
-    }
-  }
-
-  // behavior - computed: false, optional: false, required: true
-  private _behavior?: string; 
-  public get behavior() {
-    return this.getStringAttribute('behavior');
-  }
-  public set behavior(value: string) {
-    this._behavior = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get behaviorInput() {
-    return this._behavior;
-  }
-
-  // integration - computed: false, optional: true, required: false
-  private _integration = new AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegrationList(this, "integration", false);
-  public get integration() {
-    return this._integration;
-  }
-  public putIntegration(value: AppsyncChannelNamespaceHandlerConfigsOnSubscribeIntegration[] | cdktn.IResolvable) {
-    this._integration.internalValue = value;
-  }
-  public resetIntegration() {
-    this._integration.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get integrationInput() {
-    return this._integration.internalValue;
-  }
-}
-
-export class AppsyncChannelNamespaceHandlerConfigsOnSubscribeList extends cdktn.ComplexList {
-  public internalValue? : AppsyncChannelNamespaceHandlerConfigsOnSubscribe[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AppsyncChannelNamespaceHandlerConfigsOnSubscribeOutputReference {
-    return new AppsyncChannelNamespaceHandlerConfigsOnSubscribeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return appsyncChannelNamespaceHandlerConfigsOnPublishToHclTerraform(struct);
 }
 export interface AppsyncChannelNamespaceHandlerConfigs {
   /**
   * on_publish block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#on_publish AppsyncChannelNamespace#on_publish}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#on_publish AppsyncChannelNamespace#on_publish}
   */
   readonly onPublish?: AppsyncChannelNamespaceHandlerConfigsOnPublish[] | cdktn.IResolvable;
   /**
   * on_subscribe block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#on_subscribe AppsyncChannelNamespace#on_subscribe}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#on_subscribe AppsyncChannelNamespace#on_subscribe}
   */
   readonly onSubscribe?: AppsyncChannelNamespaceHandlerConfigsOnSubscribe[] | cdktn.IResolvable;
 }
@@ -899,7 +541,7 @@ export function appsyncChannelNamespaceHandlerConfigsToTerraform(struct?: Appsyn
   }
   return {
     on_publish: cdktn.listMapper(appsyncChannelNamespaceHandlerConfigsOnPublishToTerraform, true)(struct!.onPublish),
-    on_subscribe: cdktn.listMapper(appsyncChannelNamespaceHandlerConfigsOnSubscribeToTerraform, true)(struct!.onSubscribe),
+    on_subscribe: cdktn.listMapper(appsyncChannelNamespaceHandlerConfigsOnPublishToTerraform, true)(struct!.onSubscribe),
   }
 }
 
@@ -917,10 +559,10 @@ export function appsyncChannelNamespaceHandlerConfigsToHclTerraform(struct?: App
       storageClassType: "AppsyncChannelNamespaceHandlerConfigsOnPublishList",
     },
     on_subscribe: {
-      value: cdktn.listMapperHcl(appsyncChannelNamespaceHandlerConfigsOnSubscribeToHclTerraform, true)(struct!.onSubscribe),
+      value: cdktn.listMapperHcl(appsyncChannelNamespaceHandlerConfigsOnPublishToHclTerraform, true)(struct!.onSubscribe),
       isBlock: true,
       type: "list",
-      storageClassType: "AppsyncChannelNamespaceHandlerConfigsOnSubscribeList",
+      storageClassType: "AppsyncChannelNamespaceHandlerConfigsOnPublishList",
     },
   };
 
@@ -995,7 +637,7 @@ export class AppsyncChannelNamespaceHandlerConfigsOutputReference extends cdktn.
   }
 
   // on_subscribe - computed: false, optional: true, required: false
-  private _onSubscribe = new AppsyncChannelNamespaceHandlerConfigsOnSubscribeList(this, "on_subscribe", false);
+  private _onSubscribe = new AppsyncChannelNamespaceHandlerConfigsOnPublishList(this, "on_subscribe", false);
   public get onSubscribe() {
     return this._onSubscribe;
   }
@@ -1006,7 +648,7 @@ export class AppsyncChannelNamespaceHandlerConfigsOutputReference extends cdktn.
     this._onSubscribe.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get onSubscribeInput() {
+  public get onSubscribeInput(): AppsyncChannelNamespaceHandlerConfigsOnSubscribe[] | cdktn.IResolvable | undefined {
     return this._onSubscribe.internalValue;
   }
 }
@@ -1032,7 +674,7 @@ export class AppsyncChannelNamespaceHandlerConfigsList extends cdktn.ComplexList
 }
 export interface AppsyncChannelNamespacePublishAuthMode {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#auth_type AppsyncChannelNamespace#auth_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#auth_type AppsyncChannelNamespace#auth_type}
   */
   readonly authType: string;
 }
@@ -1145,120 +787,21 @@ export class AppsyncChannelNamespacePublishAuthModeList extends cdktn.ComplexLis
 }
 export interface AppsyncChannelNamespaceSubscribeAuthMode {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#auth_type AppsyncChannelNamespace#auth_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#auth_type AppsyncChannelNamespace#auth_type}
   */
   readonly authType: string;
 }
 
 export function appsyncChannelNamespaceSubscribeAuthModeToTerraform(struct?: AppsyncChannelNamespaceSubscribeAuthMode | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auth_type: cdktn.stringToTerraform(struct!.authType),
-  }
+  return appsyncChannelNamespacePublishAuthModeToTerraform(struct);
 }
-
 
 export function appsyncChannelNamespaceSubscribeAuthModeToHclTerraform(struct?: AppsyncChannelNamespaceSubscribeAuthMode | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auth_type: {
-      value: cdktn.stringToHclTerraform(struct!.authType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class AppsyncChannelNamespaceSubscribeAuthModeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): AppsyncChannelNamespaceSubscribeAuthMode | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authType = this._authType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: AppsyncChannelNamespaceSubscribeAuthMode | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._authType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._authType = value.authType;
-    }
-  }
-
-  // auth_type - computed: false, optional: false, required: true
-  private _authType?: string; 
-  public get authType() {
-    return this.getStringAttribute('auth_type');
-  }
-  public set authType(value: string) {
-    this._authType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authTypeInput() {
-    return this._authType;
-  }
-}
-
-export class AppsyncChannelNamespaceSubscribeAuthModeList extends cdktn.ComplexList {
-  public internalValue? : AppsyncChannelNamespaceSubscribeAuthMode[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): AppsyncChannelNamespaceSubscribeAuthModeOutputReference {
-    return new AppsyncChannelNamespaceSubscribeAuthModeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return appsyncChannelNamespacePublishAuthModeToHclTerraform(struct);
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace aws_appsync_channel_namespace}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace aws_appsync_channel_namespace}
 */
 export class AppsyncChannelNamespace extends cdktn.TerraformResource {
 
@@ -1274,7 +817,7 @@ export class AppsyncChannelNamespace extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a AppsyncChannelNamespace resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the AppsyncChannelNamespace to import
-  * @param importFromId The id of the existing AppsyncChannelNamespace that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing AppsyncChannelNamespace that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the AppsyncChannelNamespace to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -1286,7 +829,7 @@ export class AppsyncChannelNamespace extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/appsync_channel_namespace aws_appsync_channel_namespace} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/appsync_channel_namespace aws_appsync_channel_namespace} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -1297,7 +840,7 @@ export class AppsyncChannelNamespace extends cdktn.TerraformResource {
       terraformResourceType: 'aws_appsync_channel_namespace',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -1440,7 +983,7 @@ export class AppsyncChannelNamespace extends cdktn.TerraformResource {
   }
 
   // subscribe_auth_mode - computed: false, optional: true, required: false
-  private _subscribeAuthMode = new AppsyncChannelNamespaceSubscribeAuthModeList(this, "subscribe_auth_mode", false);
+  private _subscribeAuthMode = new AppsyncChannelNamespacePublishAuthModeList(this, "subscribe_auth_mode", false);
   public get subscribeAuthMode() {
     return this._subscribeAuthMode;
   }
@@ -1451,7 +994,7 @@ export class AppsyncChannelNamespace extends cdktn.TerraformResource {
     this._subscribeAuthMode.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get subscribeAuthModeInput() {
+  public get subscribeAuthModeInput(): AppsyncChannelNamespaceSubscribeAuthMode[] | cdktn.IResolvable | undefined {
     return this._subscribeAuthMode.internalValue;
   }
 
@@ -1468,7 +1011,7 @@ export class AppsyncChannelNamespace extends cdktn.TerraformResource {
       tags: cdktn.hashMapper(cdktn.stringToTerraform)(this._tags),
       handler_configs: cdktn.listMapper(appsyncChannelNamespaceHandlerConfigsToTerraform, true)(this._handlerConfigs.internalValue),
       publish_auth_mode: cdktn.listMapper(appsyncChannelNamespacePublishAuthModeToTerraform, true)(this._publishAuthMode.internalValue),
-      subscribe_auth_mode: cdktn.listMapper(appsyncChannelNamespaceSubscribeAuthModeToTerraform, true)(this._subscribeAuthMode.internalValue),
+      subscribe_auth_mode: cdktn.listMapper(appsyncChannelNamespacePublishAuthModeToTerraform, true)(this._subscribeAuthMode.internalValue),
     };
   }
 
@@ -1517,10 +1060,10 @@ export class AppsyncChannelNamespace extends cdktn.TerraformResource {
         storageClassType: "AppsyncChannelNamespacePublishAuthModeList",
       },
       subscribe_auth_mode: {
-        value: cdktn.listMapperHcl(appsyncChannelNamespaceSubscribeAuthModeToHclTerraform, true)(this._subscribeAuthMode.internalValue),
+        value: cdktn.listMapperHcl(appsyncChannelNamespacePublishAuthModeToHclTerraform, true)(this._subscribeAuthMode.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "AppsyncChannelNamespaceSubscribeAuthModeList",
+        storageClassType: "AppsyncChannelNamespacePublishAuthModeList",
       },
     };
 

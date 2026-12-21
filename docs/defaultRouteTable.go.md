@@ -4,12 +4,12 @@
 
 ### DefaultRouteTable <a name="DefaultRouteTable" id="@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table aws_default_route_table}.
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table aws_default_route_table}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/defaultroutetable"
+import "github.com/cdktn-io/cdktn-provider-aws-go/ec2/v27/defaultroutetable"
 
 defaultroutetable.NewDefaultRouteTable(scope Construct, id *string, config DefaultRouteTableConfig) DefaultRouteTable
 ```
@@ -58,6 +58,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.toHclTerraform">ToHclTerraform</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.toMetadata">ToMetadata</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.toTerraform">ToTerraform</a></code> | Adds this resource to the terraform JSON output. |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.addDependsOn">AddDependsOn</a></code> | Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`. |
 | <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.addMoveTarget">AddMoveTarget</a></code> | Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move. |
 | <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
@@ -70,6 +71,7 @@ Must be unique amongst siblings in the same scope
 | <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.hasResourceMove">HasResourceMove</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.importFrom">ImportFrom</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.instanceFqn">InstanceFqn</a></code> | Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`. |
 | <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.moveFromId">MoveFromId</a></code> | Move the resource corresponding to "id" to this resource. |
 | <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.moveTo">MoveTo</a></code> | Moves this resource to the target resource given by moveTarget. |
@@ -176,6 +178,20 @@ func ToTerraform() interface{}
 ```
 
 Adds this resource to the terraform JSON output.
+
+##### `AddDependsOn` <a name="AddDependsOn" id="@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.addDependsOn"></a>
+
+```go
+func AddDependsOn(dependency ITerraformDependable)
+```
+
+Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+
+###### `dependency`<sup>Required</sup> <a name="dependency" id="@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.addDependsOn.parameter.dependency"></a>
+
+- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable
+
+---
 
 ##### `AddMoveTarget` <a name="AddMoveTarget" id="@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.addMoveTarget"></a>
 
@@ -322,6 +338,25 @@ func ImportFrom(id *string, provider TerraformProvider)
 ###### `provider`<sup>Optional</sup> <a name="provider" id="@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.importFrom.parameter.provider"></a>
 
 - *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider
+
+---
+
+##### `InstanceFqn` <a name="InstanceFqn" id="@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.instanceFqn"></a>
+
+```go
+func InstanceFqn(key interface{}) *string
+```
+
+Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+
+###### `key`<sup>Required</sup> <a name="key" id="@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.instanceFqn.parameter.key"></a>
+
+- *Type:* interface{}
+
+the `for_each` key (string) or `count` index (number);
+
+may be a
+token, in which case it renders as `type.id[<expression>]`
 
 ---
 
@@ -475,7 +510,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/defaultroutetable"
+import "github.com/cdktn-io/cdktn-provider-aws-go/ec2/v27/defaultroutetable"
 
 defaultroutetable.DefaultRouteTable_IsConstruct(x interface{}) *bool
 ```
@@ -507,7 +542,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/defaultroutetable"
+import "github.com/cdktn-io/cdktn-provider-aws-go/ec2/v27/defaultroutetable"
 
 defaultroutetable.DefaultRouteTable_IsTerraformElement(x interface{}) *bool
 ```
@@ -521,7 +556,7 @@ defaultroutetable.DefaultRouteTable_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/defaultroutetable"
+import "github.com/cdktn-io/cdktn-provider-aws-go/ec2/v27/defaultroutetable"
 
 defaultroutetable.DefaultRouteTable_IsTerraformResource(x interface{}) *bool
 ```
@@ -535,7 +570,7 @@ defaultroutetable.DefaultRouteTable_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-aws.defaultRouteTable.DefaultRouteTable.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/defaultroutetable"
+import "github.com/cdktn-io/cdktn-provider-aws-go/ec2/v27/defaultroutetable"
 
 defaultroutetable.DefaultRouteTable_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -564,7 +599,7 @@ The construct id used in the generated config for the DefaultRouteTable to impor
 
 The id of the existing DefaultRouteTable that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#import import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -973,7 +1008,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/defaultroutetable"
+import "github.com/cdktn-io/cdktn-provider-aws-go/ec2/v27/defaultroutetable"
 
 &defaultroutetable.DefaultRouteTableConfig {
 	Connection: interface{},
@@ -990,7 +1025,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/defaultroutetable"
 	Route: interface{},
 	Tags: *map[string]*string,
 	TagsAll: *map[string]*string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-aws-go/aws/v26.defaultRouteTable.DefaultRouteTableTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-aws-go/ec2/v27.defaultRouteTable.DefaultRouteTableTimeouts,
 }
 ```
 
@@ -1005,13 +1040,13 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/defaultroutetable"
 | <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableConfig.property.defaultRouteTableId">DefaultRouteTableId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#default_route_table_id DefaultRouteTable#default_route_table_id}. |
-| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#id DefaultRouteTable#id}. |
-| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableConfig.property.propagatingVgws">PropagatingVgws</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#propagating_vgws DefaultRouteTable#propagating_vgws}. |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableConfig.property.defaultRouteTableId">DefaultRouteTableId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#default_route_table_id DefaultRouteTable#default_route_table_id}. |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#id DefaultRouteTable#id}. |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableConfig.property.propagatingVgws">PropagatingVgws</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#propagating_vgws DefaultRouteTable#propagating_vgws}. |
 | <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableConfig.property.region">Region</a></code> | <code>*string</code> | Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference). |
-| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableConfig.property.route">Route</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#route DefaultRouteTable#route}. |
-| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#tags DefaultRouteTable#tags}. |
-| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableConfig.property.tagsAll">TagsAll</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#tags_all DefaultRouteTable#tags_all}. |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableConfig.property.route">Route</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#route DefaultRouteTable#route}. |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#tags DefaultRouteTable#tags}. |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableConfig.property.tagsAll">TagsAll</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#tags_all DefaultRouteTable#tags_all}. |
 | <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableTimeouts">DefaultRouteTableTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1094,7 +1129,7 @@ DefaultRouteTableId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#default_route_table_id DefaultRouteTable#default_route_table_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#default_route_table_id DefaultRouteTable#default_route_table_id}.
 
 ---
 
@@ -1106,7 +1141,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#id DefaultRouteTable#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#id DefaultRouteTable#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1121,7 +1156,7 @@ PropagatingVgws *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#propagating_vgws DefaultRouteTable#propagating_vgws}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#propagating_vgws DefaultRouteTable#propagating_vgws}.
 
 ---
 
@@ -1135,7 +1170,7 @@ Region *string
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#region DefaultRouteTable#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#region DefaultRouteTable#region}
 
 ---
 
@@ -1147,7 +1182,7 @@ Route interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#route DefaultRouteTable#route}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#route DefaultRouteTable#route}.
 
 ---
 
@@ -1159,7 +1194,7 @@ Tags *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#tags DefaultRouteTable#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#tags DefaultRouteTable#tags}.
 
 ---
 
@@ -1171,7 +1206,7 @@ TagsAll *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#tags_all DefaultRouteTable#tags_all}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#tags_all DefaultRouteTable#tags_all}.
 
 ---
 
@@ -1185,7 +1220,7 @@ Timeouts DefaultRouteTableTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#timeouts DefaultRouteTable#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#timeouts DefaultRouteTable#timeouts}
 
 ---
 
@@ -1194,7 +1229,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/defaultroutetable"
+import "github.com/cdktn-io/cdktn-provider-aws-go/ec2/v27/defaultroutetable"
 
 &defaultroutetable.DefaultRouteTableRoute {
 	CidrBlock: *string,
@@ -1216,18 +1251,18 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/defaultroutetable"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.cidrBlock">CidrBlock</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#cidr_block DefaultRouteTable#cidr_block}. |
-| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.coreNetworkArn">CoreNetworkArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#core_network_arn DefaultRouteTable#core_network_arn}. |
-| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.destinationPrefixListId">DestinationPrefixListId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#destination_prefix_list_id DefaultRouteTable#destination_prefix_list_id}. |
-| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.egressOnlyGatewayId">EgressOnlyGatewayId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#egress_only_gateway_id DefaultRouteTable#egress_only_gateway_id}. |
-| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.gatewayId">GatewayId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#gateway_id DefaultRouteTable#gateway_id}. |
-| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.instanceId">InstanceId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#instance_id DefaultRouteTable#instance_id}. |
-| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.ipv6CidrBlock">Ipv6CidrBlock</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#ipv6_cidr_block DefaultRouteTable#ipv6_cidr_block}. |
-| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.natGatewayId">NatGatewayId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#nat_gateway_id DefaultRouteTable#nat_gateway_id}. |
-| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.networkInterfaceId">NetworkInterfaceId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#network_interface_id DefaultRouteTable#network_interface_id}. |
-| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.transitGatewayId">TransitGatewayId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#transit_gateway_id DefaultRouteTable#transit_gateway_id}. |
-| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.vpcEndpointId">VpcEndpointId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#vpc_endpoint_id DefaultRouteTable#vpc_endpoint_id}. |
-| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.vpcPeeringConnectionId">VpcPeeringConnectionId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#vpc_peering_connection_id DefaultRouteTable#vpc_peering_connection_id}. |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.cidrBlock">CidrBlock</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#cidr_block DefaultRouteTable#cidr_block}. |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.coreNetworkArn">CoreNetworkArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#core_network_arn DefaultRouteTable#core_network_arn}. |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.destinationPrefixListId">DestinationPrefixListId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#destination_prefix_list_id DefaultRouteTable#destination_prefix_list_id}. |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.egressOnlyGatewayId">EgressOnlyGatewayId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#egress_only_gateway_id DefaultRouteTable#egress_only_gateway_id}. |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.gatewayId">GatewayId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#gateway_id DefaultRouteTable#gateway_id}. |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.instanceId">InstanceId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#instance_id DefaultRouteTable#instance_id}. |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.ipv6CidrBlock">Ipv6CidrBlock</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#ipv6_cidr_block DefaultRouteTable#ipv6_cidr_block}. |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.natGatewayId">NatGatewayId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#nat_gateway_id DefaultRouteTable#nat_gateway_id}. |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.networkInterfaceId">NetworkInterfaceId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#network_interface_id DefaultRouteTable#network_interface_id}. |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.transitGatewayId">TransitGatewayId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#transit_gateway_id DefaultRouteTable#transit_gateway_id}. |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.vpcEndpointId">VpcEndpointId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#vpc_endpoint_id DefaultRouteTable#vpc_endpoint_id}. |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRoute.property.vpcPeeringConnectionId">VpcPeeringConnectionId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#vpc_peering_connection_id DefaultRouteTable#vpc_peering_connection_id}. |
 
 ---
 
@@ -1239,7 +1274,7 @@ CidrBlock *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#cidr_block DefaultRouteTable#cidr_block}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#cidr_block DefaultRouteTable#cidr_block}.
 
 ---
 
@@ -1251,7 +1286,7 @@ CoreNetworkArn *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#core_network_arn DefaultRouteTable#core_network_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#core_network_arn DefaultRouteTable#core_network_arn}.
 
 ---
 
@@ -1263,7 +1298,7 @@ DestinationPrefixListId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#destination_prefix_list_id DefaultRouteTable#destination_prefix_list_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#destination_prefix_list_id DefaultRouteTable#destination_prefix_list_id}.
 
 ---
 
@@ -1275,7 +1310,7 @@ EgressOnlyGatewayId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#egress_only_gateway_id DefaultRouteTable#egress_only_gateway_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#egress_only_gateway_id DefaultRouteTable#egress_only_gateway_id}.
 
 ---
 
@@ -1287,7 +1322,7 @@ GatewayId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#gateway_id DefaultRouteTable#gateway_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#gateway_id DefaultRouteTable#gateway_id}.
 
 ---
 
@@ -1299,7 +1334,7 @@ InstanceId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#instance_id DefaultRouteTable#instance_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#instance_id DefaultRouteTable#instance_id}.
 
 ---
 
@@ -1311,7 +1346,7 @@ Ipv6CidrBlock *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#ipv6_cidr_block DefaultRouteTable#ipv6_cidr_block}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#ipv6_cidr_block DefaultRouteTable#ipv6_cidr_block}.
 
 ---
 
@@ -1323,7 +1358,7 @@ NatGatewayId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#nat_gateway_id DefaultRouteTable#nat_gateway_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#nat_gateway_id DefaultRouteTable#nat_gateway_id}.
 
 ---
 
@@ -1335,7 +1370,7 @@ NetworkInterfaceId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#network_interface_id DefaultRouteTable#network_interface_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#network_interface_id DefaultRouteTable#network_interface_id}.
 
 ---
 
@@ -1347,7 +1382,7 @@ TransitGatewayId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#transit_gateway_id DefaultRouteTable#transit_gateway_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#transit_gateway_id DefaultRouteTable#transit_gateway_id}.
 
 ---
 
@@ -1359,7 +1394,7 @@ VpcEndpointId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#vpc_endpoint_id DefaultRouteTable#vpc_endpoint_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#vpc_endpoint_id DefaultRouteTable#vpc_endpoint_id}.
 
 ---
 
@@ -1371,7 +1406,7 @@ VpcPeeringConnectionId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#vpc_peering_connection_id DefaultRouteTable#vpc_peering_connection_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#vpc_peering_connection_id DefaultRouteTable#vpc_peering_connection_id}.
 
 ---
 
@@ -1380,7 +1415,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/defaultroutetable"
+import "github.com/cdktn-io/cdktn-provider-aws-go/ec2/v27/defaultroutetable"
 
 &defaultroutetable.DefaultRouteTableTimeouts {
 	Create: *string,
@@ -1392,8 +1427,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/defaultroutetable"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#create DefaultRouteTable#create}. |
-| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#update DefaultRouteTable#update}. |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#create DefaultRouteTable#create}. |
+| <code><a href="#@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#update DefaultRouteTable#update}. |
 
 ---
 
@@ -1405,7 +1440,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#create DefaultRouteTable#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#create DefaultRouteTable#create}.
 
 ---
 
@@ -1417,7 +1452,7 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/default_route_table#update DefaultRouteTable#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/default_route_table#update DefaultRouteTable#update}.
 
 ---
 
@@ -1428,7 +1463,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRouteList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/defaultroutetable"
+import "github.com/cdktn-io/cdktn-provider-aws-go/ec2/v27/defaultroutetable"
 
 defaultroutetable.NewDefaultRouteTableRouteList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DefaultRouteTableRouteList
 ```
@@ -1588,7 +1623,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableRouteOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/defaultroutetable"
+import "github.com/cdktn-io/cdktn-provider-aws-go/ec2/v27/defaultroutetable"
 
 defaultroutetable.NewDefaultRouteTableRouteOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DefaultRouteTableRouteOutputReference
 ```
@@ -2203,7 +2238,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.defaultRouteTable.DefaultRouteTableTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-aws-go/aws/v26/defaultroutetable"
+import "github.com/cdktn-io/cdktn-provider-aws-go/ec2/v27/defaultroutetable"
 
 defaultroutetable.NewDefaultRouteTableTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) DefaultRouteTableTimeoutsOutputReference
 ```

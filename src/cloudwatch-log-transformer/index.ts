@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,33 +13,33 @@ import * as cdktn from 'cdktn';
 
 export interface CloudwatchLogTransformerConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#log_group_arn CloudwatchLogTransformer#log_group_arn}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#log_group_arn CloudwatchLogTransformer#log_group_arn}
   */
   readonly logGroupArn: string;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#region CloudwatchLogTransformer#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#region CloudwatchLogTransformer#region}
   */
   readonly region?: string;
   /**
   * transformer_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#transformer_config CloudwatchLogTransformer#transformer_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#transformer_config CloudwatchLogTransformer#transformer_config}
   */
   readonly transformerConfig?: CloudwatchLogTransformerTransformerConfig[] | cdktn.IResolvable;
 }
 export interface CloudwatchLogTransformerTransformerConfigAddKeysEntry {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#key CloudwatchLogTransformer#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#key CloudwatchLogTransformer#key}
   */
   readonly key: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#overwrite_if_exists CloudwatchLogTransformer#overwrite_if_exists}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#overwrite_if_exists CloudwatchLogTransformer#overwrite_if_exists}
   */
   readonly overwriteIfExists?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#value CloudwatchLogTransformer#value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#value CloudwatchLogTransformer#value}
   */
   readonly value: string;
 }
@@ -209,7 +209,7 @@ export interface CloudwatchLogTransformerTransformerConfigAddKeys {
   /**
   * entry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#entry CloudwatchLogTransformer#entry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#entry CloudwatchLogTransformer#entry}
   */
   readonly entry?: CloudwatchLogTransformerTransformerConfigAddKeysEntry[] | cdktn.IResolvable;
 }
@@ -325,313 +325,57 @@ export class CloudwatchLogTransformerTransformerConfigAddKeysList extends cdktn.
 }
 export interface CloudwatchLogTransformerTransformerConfigCopyValueEntry {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#overwrite_if_exists CloudwatchLogTransformer#overwrite_if_exists}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#overwrite_if_exists CloudwatchLogTransformer#overwrite_if_exists}
   */
   readonly overwriteIfExists?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
   */
   readonly source: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#target CloudwatchLogTransformer#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#target CloudwatchLogTransformer#target}
   */
   readonly target: string;
 }
 
 export function cloudwatchLogTransformerTransformerConfigCopyValueEntryToTerraform(struct?: CloudwatchLogTransformerTransformerConfigCopyValueEntry | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    overwrite_if_exists: cdktn.booleanToTerraform(struct!.overwriteIfExists),
-    source: cdktn.stringToTerraform(struct!.source),
-    target: cdktn.stringToTerraform(struct!.target),
-  }
+  return cloudwatchLogTransformerTransformerConfigMoveKeysEntryToTerraform(struct);
 }
-
 
 export function cloudwatchLogTransformerTransformerConfigCopyValueEntryToHclTerraform(struct?: CloudwatchLogTransformerTransformerConfigCopyValueEntry | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    overwrite_if_exists: {
-      value: cdktn.booleanToHclTerraform(struct!.overwriteIfExists),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    source: {
-      value: cdktn.stringToHclTerraform(struct!.source),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudwatchLogTransformerTransformerConfigCopyValueEntryOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CloudwatchLogTransformerTransformerConfigCopyValueEntry | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._overwriteIfExists !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.overwriteIfExists = this._overwriteIfExists;
-    }
-    if (this._source !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.source = this._source;
-    }
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudwatchLogTransformerTransformerConfigCopyValueEntry | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._overwriteIfExists = undefined;
-      this._source = undefined;
-      this._target = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._overwriteIfExists = value.overwriteIfExists;
-      this._source = value.source;
-      this._target = value.target;
-    }
-  }
-
-  // overwrite_if_exists - computed: true, optional: true, required: false
-  private _overwriteIfExists?: boolean | cdktn.IResolvable; 
-  public get overwriteIfExists() {
-    return this.getBooleanAttribute('overwrite_if_exists');
-  }
-  public set overwriteIfExists(value: boolean | cdktn.IResolvable) {
-    this._overwriteIfExists = value;
-  }
-  public resetOverwriteIfExists() {
-    this._overwriteIfExists = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get overwriteIfExistsInput() {
-    return this._overwriteIfExists;
-  }
-
-  // source - computed: false, optional: false, required: true
-  private _source?: string; 
-  public get source() {
-    return this.getStringAttribute('source');
-  }
-  public set source(value: string) {
-    this._source = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceInput() {
-    return this._source;
-  }
-
-  // target - computed: false, optional: false, required: true
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
-}
-
-export class CloudwatchLogTransformerTransformerConfigCopyValueEntryList extends cdktn.ComplexList {
-  public internalValue? : CloudwatchLogTransformerTransformerConfigCopyValueEntry[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CloudwatchLogTransformerTransformerConfigCopyValueEntryOutputReference {
-    return new CloudwatchLogTransformerTransformerConfigCopyValueEntryOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cloudwatchLogTransformerTransformerConfigMoveKeysEntryToHclTerraform(struct);
 }
 export interface CloudwatchLogTransformerTransformerConfigCopyValue {
   /**
   * entry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#entry CloudwatchLogTransformer#entry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#entry CloudwatchLogTransformer#entry}
   */
   readonly entry?: CloudwatchLogTransformerTransformerConfigCopyValueEntry[] | cdktn.IResolvable;
 }
 
 export function cloudwatchLogTransformerTransformerConfigCopyValueToTerraform(struct?: CloudwatchLogTransformerTransformerConfigCopyValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    entry: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigCopyValueEntryToTerraform, true)(struct!.entry),
-  }
+  return cloudwatchLogTransformerTransformerConfigMoveKeysToTerraform(struct);
 }
-
 
 export function cloudwatchLogTransformerTransformerConfigCopyValueToHclTerraform(struct?: CloudwatchLogTransformerTransformerConfigCopyValue | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    entry: {
-      value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigCopyValueEntryToHclTerraform, true)(struct!.entry),
-      isBlock: true,
-      type: "list",
-      storageClassType: "CloudwatchLogTransformerTransformerConfigCopyValueEntryList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudwatchLogTransformerTransformerConfigCopyValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CloudwatchLogTransformerTransformerConfigCopyValue | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._entry?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.entry = this._entry?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudwatchLogTransformerTransformerConfigCopyValue | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._entry.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._entry.internalValue = value.entry;
-    }
-  }
-
-  // entry - computed: false, optional: true, required: false
-  private _entry = new CloudwatchLogTransformerTransformerConfigCopyValueEntryList(this, "entry", false);
-  public get entry() {
-    return this._entry;
-  }
-  public putEntry(value: CloudwatchLogTransformerTransformerConfigCopyValueEntry[] | cdktn.IResolvable) {
-    this._entry.internalValue = value;
-  }
-  public resetEntry() {
-    this._entry.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get entryInput() {
-    return this._entry.internalValue;
-  }
-}
-
-export class CloudwatchLogTransformerTransformerConfigCopyValueList extends cdktn.ComplexList {
-  public internalValue? : CloudwatchLogTransformerTransformerConfigCopyValue[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CloudwatchLogTransformerTransformerConfigCopyValueOutputReference {
-    return new CloudwatchLogTransformerTransformerConfigCopyValueOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cloudwatchLogTransformerTransformerConfigMoveKeysToHclTerraform(struct);
 }
 export interface CloudwatchLogTransformerTransformerConfigCsv {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#columns CloudwatchLogTransformer#columns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#columns CloudwatchLogTransformer#columns}
   */
   readonly columns?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#delimiter CloudwatchLogTransformer#delimiter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#delimiter CloudwatchLogTransformer#delimiter}
   */
   readonly delimiter?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#quote_character CloudwatchLogTransformer#quote_character}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#quote_character CloudwatchLogTransformer#quote_character}
   */
   readonly quoteCharacter?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
   */
   readonly source?: string;
 }
@@ -834,31 +578,31 @@ export class CloudwatchLogTransformerTransformerConfigCsvList extends cdktn.Comp
 }
 export interface CloudwatchLogTransformerTransformerConfigDateTimeConverter {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#locale CloudwatchLogTransformer#locale}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#locale CloudwatchLogTransformer#locale}
   */
   readonly locale?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#match_patterns CloudwatchLogTransformer#match_patterns}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#match_patterns CloudwatchLogTransformer#match_patterns}
   */
   readonly matchPatterns: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
   */
   readonly source: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#source_timezone CloudwatchLogTransformer#source_timezone}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#source_timezone CloudwatchLogTransformer#source_timezone}
   */
   readonly sourceTimezone?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#target CloudwatchLogTransformer#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#target CloudwatchLogTransformer#target}
   */
   readonly target: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#target_format CloudwatchLogTransformer#target_format}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#target_format CloudwatchLogTransformer#target_format}
   */
   readonly targetFormat?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#target_timezone CloudwatchLogTransformer#target_timezone}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#target_timezone CloudwatchLogTransformer#target_timezone}
   */
   readonly targetTimezone?: string;
 }
@@ -1139,7 +883,7 @@ export class CloudwatchLogTransformerTransformerConfigDateTimeConverterList exte
 }
 export interface CloudwatchLogTransformerTransformerConfigDeleteKeys {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#with_keys CloudwatchLogTransformer#with_keys}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#with_keys CloudwatchLogTransformer#with_keys}
   */
   readonly withKeys: string[];
 }
@@ -1252,11 +996,11 @@ export class CloudwatchLogTransformerTransformerConfigDeleteKeysList extends cdk
 }
 export interface CloudwatchLogTransformerTransformerConfigGrok {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#match CloudwatchLogTransformer#match}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#match CloudwatchLogTransformer#match}
   */
   readonly match: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
   */
   readonly source?: string;
 }
@@ -1398,27 +1142,27 @@ export class CloudwatchLogTransformerTransformerConfigGrokList extends cdktn.Com
 }
 export interface CloudwatchLogTransformerTransformerConfigListToMap {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#flatten CloudwatchLogTransformer#flatten}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#flatten CloudwatchLogTransformer#flatten}
   */
   readonly flatten?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#flattened_element CloudwatchLogTransformer#flattened_element}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#flattened_element CloudwatchLogTransformer#flattened_element}
   */
   readonly flattenedElement?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#key CloudwatchLogTransformer#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#key CloudwatchLogTransformer#key}
   */
   readonly key: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
   */
   readonly source: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#target CloudwatchLogTransformer#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#target CloudwatchLogTransformer#target}
   */
   readonly target?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#value_key CloudwatchLogTransformer#value_key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#value_key CloudwatchLogTransformer#value_key}
   */
   readonly valueKey?: string;
 }
@@ -1673,128 +1417,29 @@ export class CloudwatchLogTransformerTransformerConfigListToMapList extends cdkt
 }
 export interface CloudwatchLogTransformerTransformerConfigLowerCaseString {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#with_keys CloudwatchLogTransformer#with_keys}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#with_keys CloudwatchLogTransformer#with_keys}
   */
   readonly withKeys: string[];
 }
 
 export function cloudwatchLogTransformerTransformerConfigLowerCaseStringToTerraform(struct?: CloudwatchLogTransformerTransformerConfigLowerCaseString | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    with_keys: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.withKeys),
-  }
+  return cloudwatchLogTransformerTransformerConfigDeleteKeysToTerraform(struct);
 }
-
 
 export function cloudwatchLogTransformerTransformerConfigLowerCaseStringToHclTerraform(struct?: CloudwatchLogTransformerTransformerConfigLowerCaseString | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    with_keys: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.withKeys),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudwatchLogTransformerTransformerConfigLowerCaseStringOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CloudwatchLogTransformerTransformerConfigLowerCaseString | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._withKeys !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.withKeys = this._withKeys;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudwatchLogTransformerTransformerConfigLowerCaseString | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._withKeys = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._withKeys = value.withKeys;
-    }
-  }
-
-  // with_keys - computed: false, optional: false, required: true
-  private _withKeys?: string[]; 
-  public get withKeys() {
-    return this.getListAttribute('with_keys');
-  }
-  public set withKeys(value: string[]) {
-    this._withKeys = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get withKeysInput() {
-    return this._withKeys;
-  }
-}
-
-export class CloudwatchLogTransformerTransformerConfigLowerCaseStringList extends cdktn.ComplexList {
-  public internalValue? : CloudwatchLogTransformerTransformerConfigLowerCaseString[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CloudwatchLogTransformerTransformerConfigLowerCaseStringOutputReference {
-    return new CloudwatchLogTransformerTransformerConfigLowerCaseStringOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cloudwatchLogTransformerTransformerConfigDeleteKeysToHclTerraform(struct);
 }
 export interface CloudwatchLogTransformerTransformerConfigMoveKeysEntry {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#overwrite_if_exists CloudwatchLogTransformer#overwrite_if_exists}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#overwrite_if_exists CloudwatchLogTransformer#overwrite_if_exists}
   */
   readonly overwriteIfExists?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
   */
   readonly source: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#target CloudwatchLogTransformer#target}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#target CloudwatchLogTransformer#target}
   */
   readonly target: string;
 }
@@ -1964,7 +1609,7 @@ export interface CloudwatchLogTransformerTransformerConfigMoveKeys {
   /**
   * entry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#entry CloudwatchLogTransformer#entry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#entry CloudwatchLogTransformer#entry}
   */
   readonly entry?: CloudwatchLogTransformerTransformerConfigMoveKeysEntry[] | cdktn.IResolvable;
 }
@@ -2080,127 +1725,25 @@ export class CloudwatchLogTransformerTransformerConfigMoveKeysList extends cdktn
 }
 export interface CloudwatchLogTransformerTransformerConfigParseCloudfront {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
   */
   readonly source?: string;
 }
 
 export function cloudwatchLogTransformerTransformerConfigParseCloudfrontToTerraform(struct?: CloudwatchLogTransformerTransformerConfigParseCloudfront | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    source: cdktn.stringToTerraform(struct!.source),
-  }
+  return cloudwatchLogTransformerTransformerConfigParseVpcToTerraform(struct);
 }
-
 
 export function cloudwatchLogTransformerTransformerConfigParseCloudfrontToHclTerraform(struct?: CloudwatchLogTransformerTransformerConfigParseCloudfront | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    source: {
-      value: cdktn.stringToHclTerraform(struct!.source),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudwatchLogTransformerTransformerConfigParseCloudfrontOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CloudwatchLogTransformerTransformerConfigParseCloudfront | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._source !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.source = this._source;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudwatchLogTransformerTransformerConfigParseCloudfront | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._source = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._source = value.source;
-    }
-  }
-
-  // source - computed: true, optional: true, required: false
-  private _source?: string; 
-  public get source() {
-    return this.getStringAttribute('source');
-  }
-  public set source(value: string) {
-    this._source = value;
-  }
-  public resetSource() {
-    this._source = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceInput() {
-    return this._source;
-  }
-}
-
-export class CloudwatchLogTransformerTransformerConfigParseCloudfrontList extends cdktn.ComplexList {
-  public internalValue? : CloudwatchLogTransformerTransformerConfigParseCloudfront[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CloudwatchLogTransformerTransformerConfigParseCloudfrontOutputReference {
-    return new CloudwatchLogTransformerTransformerConfigParseCloudfrontOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cloudwatchLogTransformerTransformerConfigParseVpcToHclTerraform(struct);
 }
 export interface CloudwatchLogTransformerTransformerConfigParseJson {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#destination CloudwatchLogTransformer#destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#destination CloudwatchLogTransformer#destination}
   */
   readonly destination?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
   */
   readonly source?: string;
 }
@@ -2345,31 +1888,31 @@ export class CloudwatchLogTransformerTransformerConfigParseJsonList extends cdkt
 }
 export interface CloudwatchLogTransformerTransformerConfigParseKeyValue {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#destination CloudwatchLogTransformer#destination}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#destination CloudwatchLogTransformer#destination}
   */
   readonly destination?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#field_delimiter CloudwatchLogTransformer#field_delimiter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#field_delimiter CloudwatchLogTransformer#field_delimiter}
   */
   readonly fieldDelimiter?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#key_prefix CloudwatchLogTransformer#key_prefix}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#key_prefix CloudwatchLogTransformer#key_prefix}
   */
   readonly keyPrefix?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#key_value_delimiter CloudwatchLogTransformer#key_value_delimiter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#key_value_delimiter CloudwatchLogTransformer#key_value_delimiter}
   */
   readonly keyValueDelimiter?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#non_match_value CloudwatchLogTransformer#non_match_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#non_match_value CloudwatchLogTransformer#non_match_value}
   */
   readonly nonMatchValue?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#overwrite_if_exists CloudwatchLogTransformer#overwrite_if_exists}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#overwrite_if_exists CloudwatchLogTransformer#overwrite_if_exists}
   */
   readonly overwriteIfExists?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
   */
   readonly source?: string;
 }
@@ -2659,247 +2202,43 @@ export class CloudwatchLogTransformerTransformerConfigParseKeyValueList extends 
 }
 export interface CloudwatchLogTransformerTransformerConfigParsePostgres {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
   */
   readonly source?: string;
 }
 
 export function cloudwatchLogTransformerTransformerConfigParsePostgresToTerraform(struct?: CloudwatchLogTransformerTransformerConfigParsePostgres | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    source: cdktn.stringToTerraform(struct!.source),
-  }
+  return cloudwatchLogTransformerTransformerConfigParseVpcToTerraform(struct);
 }
-
 
 export function cloudwatchLogTransformerTransformerConfigParsePostgresToHclTerraform(struct?: CloudwatchLogTransformerTransformerConfigParsePostgres | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    source: {
-      value: cdktn.stringToHclTerraform(struct!.source),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudwatchLogTransformerTransformerConfigParsePostgresOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CloudwatchLogTransformerTransformerConfigParsePostgres | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._source !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.source = this._source;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudwatchLogTransformerTransformerConfigParsePostgres | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._source = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._source = value.source;
-    }
-  }
-
-  // source - computed: true, optional: true, required: false
-  private _source?: string; 
-  public get source() {
-    return this.getStringAttribute('source');
-  }
-  public set source(value: string) {
-    this._source = value;
-  }
-  public resetSource() {
-    this._source = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceInput() {
-    return this._source;
-  }
-}
-
-export class CloudwatchLogTransformerTransformerConfigParsePostgresList extends cdktn.ComplexList {
-  public internalValue? : CloudwatchLogTransformerTransformerConfigParsePostgres[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CloudwatchLogTransformerTransformerConfigParsePostgresOutputReference {
-    return new CloudwatchLogTransformerTransformerConfigParsePostgresOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cloudwatchLogTransformerTransformerConfigParseVpcToHclTerraform(struct);
 }
 export interface CloudwatchLogTransformerTransformerConfigParseRoute53 {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
   */
   readonly source?: string;
 }
 
 export function cloudwatchLogTransformerTransformerConfigParseRoute53ToTerraform(struct?: CloudwatchLogTransformerTransformerConfigParseRoute53 | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    source: cdktn.stringToTerraform(struct!.source),
-  }
+  return cloudwatchLogTransformerTransformerConfigParseVpcToTerraform(struct);
 }
-
 
 export function cloudwatchLogTransformerTransformerConfigParseRoute53ToHclTerraform(struct?: CloudwatchLogTransformerTransformerConfigParseRoute53 | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    source: {
-      value: cdktn.stringToHclTerraform(struct!.source),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudwatchLogTransformerTransformerConfigParseRoute53OutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CloudwatchLogTransformerTransformerConfigParseRoute53 | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._source !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.source = this._source;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudwatchLogTransformerTransformerConfigParseRoute53 | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._source = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._source = value.source;
-    }
-  }
-
-  // source - computed: true, optional: true, required: false
-  private _source?: string; 
-  public get source() {
-    return this.getStringAttribute('source');
-  }
-  public set source(value: string) {
-    this._source = value;
-  }
-  public resetSource() {
-    this._source = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceInput() {
-    return this._source;
-  }
-}
-
-export class CloudwatchLogTransformerTransformerConfigParseRoute53List extends cdktn.ComplexList {
-  public internalValue? : CloudwatchLogTransformerTransformerConfigParseRoute53[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CloudwatchLogTransformerTransformerConfigParseRoute53OutputReference {
-    return new CloudwatchLogTransformerTransformerConfigParseRoute53OutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cloudwatchLogTransformerTransformerConfigParseVpcToHclTerraform(struct);
 }
 export interface CloudwatchLogTransformerTransformerConfigParseToOcsf {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#event_source CloudwatchLogTransformer#event_source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#event_source CloudwatchLogTransformer#event_source}
   */
   readonly eventSource: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#ocsf_version CloudwatchLogTransformer#ocsf_version}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#ocsf_version CloudwatchLogTransformer#ocsf_version}
   */
   readonly ocsfVersion: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
   */
   readonly source?: string;
 }
@@ -3067,7 +2406,7 @@ export class CloudwatchLogTransformerTransformerConfigParseToOcsfList extends cd
 }
 export interface CloudwatchLogTransformerTransformerConfigParseVpc {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
   */
   readonly source?: string;
 }
@@ -3183,131 +2522,29 @@ export class CloudwatchLogTransformerTransformerConfigParseVpcList extends cdktn
 }
 export interface CloudwatchLogTransformerTransformerConfigParseWaf {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
   */
   readonly source?: string;
 }
 
 export function cloudwatchLogTransformerTransformerConfigParseWafToTerraform(struct?: CloudwatchLogTransformerTransformerConfigParseWaf | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    source: cdktn.stringToTerraform(struct!.source),
-  }
+  return cloudwatchLogTransformerTransformerConfigParseVpcToTerraform(struct);
 }
-
 
 export function cloudwatchLogTransformerTransformerConfigParseWafToHclTerraform(struct?: CloudwatchLogTransformerTransformerConfigParseWaf | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    source: {
-      value: cdktn.stringToHclTerraform(struct!.source),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudwatchLogTransformerTransformerConfigParseWafOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CloudwatchLogTransformerTransformerConfigParseWaf | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._source !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.source = this._source;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudwatchLogTransformerTransformerConfigParseWaf | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._source = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._source = value.source;
-    }
-  }
-
-  // source - computed: true, optional: true, required: false
-  private _source?: string; 
-  public get source() {
-    return this.getStringAttribute('source');
-  }
-  public set source(value: string) {
-    this._source = value;
-  }
-  public resetSource() {
-    this._source = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceInput() {
-    return this._source;
-  }
-}
-
-export class CloudwatchLogTransformerTransformerConfigParseWafList extends cdktn.ComplexList {
-  public internalValue? : CloudwatchLogTransformerTransformerConfigParseWaf[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CloudwatchLogTransformerTransformerConfigParseWafOutputReference {
-    return new CloudwatchLogTransformerTransformerConfigParseWafOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cloudwatchLogTransformerTransformerConfigParseVpcToHclTerraform(struct);
 }
 export interface CloudwatchLogTransformerTransformerConfigRenameKeysEntry {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#key CloudwatchLogTransformer#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#key CloudwatchLogTransformer#key}
   */
   readonly key: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#overwrite_if_exists CloudwatchLogTransformer#overwrite_if_exists}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#overwrite_if_exists CloudwatchLogTransformer#overwrite_if_exists}
   */
   readonly overwriteIfExists?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#rename_to CloudwatchLogTransformer#rename_to}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#rename_to CloudwatchLogTransformer#rename_to}
   */
   readonly renameTo: string;
 }
@@ -3477,7 +2714,7 @@ export interface CloudwatchLogTransformerTransformerConfigRenameKeys {
   /**
   * entry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#entry CloudwatchLogTransformer#entry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#entry CloudwatchLogTransformer#entry}
   */
   readonly entry?: CloudwatchLogTransformerTransformerConfigRenameKeysEntry[] | cdktn.IResolvable;
 }
@@ -3593,11 +2830,11 @@ export class CloudwatchLogTransformerTransformerConfigRenameKeysList extends cdk
 }
 export interface CloudwatchLogTransformerTransformerConfigSplitStringEntry {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#delimiter CloudwatchLogTransformer#delimiter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#delimiter CloudwatchLogTransformer#delimiter}
   */
   readonly delimiter: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
   */
   readonly source: string;
 }
@@ -3738,7 +2975,7 @@ export interface CloudwatchLogTransformerTransformerConfigSplitString {
   /**
   * entry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#entry CloudwatchLogTransformer#entry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#entry CloudwatchLogTransformer#entry}
   */
   readonly entry?: CloudwatchLogTransformerTransformerConfigSplitStringEntry[] | cdktn.IResolvable;
 }
@@ -3854,15 +3091,15 @@ export class CloudwatchLogTransformerTransformerConfigSplitStringList extends cd
 }
 export interface CloudwatchLogTransformerTransformerConfigSubstituteStringEntry {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#from CloudwatchLogTransformer#from}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#from CloudwatchLogTransformer#from}
   */
   readonly from: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#source CloudwatchLogTransformer#source}
   */
   readonly source: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#to CloudwatchLogTransformer#to}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#to CloudwatchLogTransformer#to}
   */
   readonly to: string;
 }
@@ -4029,7 +3266,7 @@ export interface CloudwatchLogTransformerTransformerConfigSubstituteString {
   /**
   * entry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#entry CloudwatchLogTransformer#entry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#entry CloudwatchLogTransformer#entry}
   */
   readonly entry?: CloudwatchLogTransformerTransformerConfigSubstituteStringEntry[] | cdktn.IResolvable;
 }
@@ -4145,124 +3382,25 @@ export class CloudwatchLogTransformerTransformerConfigSubstituteStringList exten
 }
 export interface CloudwatchLogTransformerTransformerConfigTrimString {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#with_keys CloudwatchLogTransformer#with_keys}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#with_keys CloudwatchLogTransformer#with_keys}
   */
   readonly withKeys: string[];
 }
 
 export function cloudwatchLogTransformerTransformerConfigTrimStringToTerraform(struct?: CloudwatchLogTransformerTransformerConfigTrimString | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    with_keys: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.withKeys),
-  }
+  return cloudwatchLogTransformerTransformerConfigDeleteKeysToTerraform(struct);
 }
-
 
 export function cloudwatchLogTransformerTransformerConfigTrimStringToHclTerraform(struct?: CloudwatchLogTransformerTransformerConfigTrimString | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    with_keys: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.withKeys),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudwatchLogTransformerTransformerConfigTrimStringOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CloudwatchLogTransformerTransformerConfigTrimString | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._withKeys !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.withKeys = this._withKeys;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudwatchLogTransformerTransformerConfigTrimString | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._withKeys = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._withKeys = value.withKeys;
-    }
-  }
-
-  // with_keys - computed: false, optional: false, required: true
-  private _withKeys?: string[]; 
-  public get withKeys() {
-    return this.getListAttribute('with_keys');
-  }
-  public set withKeys(value: string[]) {
-    this._withKeys = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get withKeysInput() {
-    return this._withKeys;
-  }
-}
-
-export class CloudwatchLogTransformerTransformerConfigTrimStringList extends cdktn.ComplexList {
-  public internalValue? : CloudwatchLogTransformerTransformerConfigTrimString[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CloudwatchLogTransformerTransformerConfigTrimStringOutputReference {
-    return new CloudwatchLogTransformerTransformerConfigTrimStringOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cloudwatchLogTransformerTransformerConfigDeleteKeysToHclTerraform(struct);
 }
 export interface CloudwatchLogTransformerTransformerConfigTypeConverterEntry {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#key CloudwatchLogTransformer#key}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#key CloudwatchLogTransformer#key}
   */
   readonly key: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#type CloudwatchLogTransformer#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#type CloudwatchLogTransformer#type}
   */
   readonly type: string;
 }
@@ -4403,7 +3541,7 @@ export interface CloudwatchLogTransformerTransformerConfigTypeConverter {
   /**
   * entry block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#entry CloudwatchLogTransformer#entry}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#entry CloudwatchLogTransformer#entry}
   */
   readonly entry?: CloudwatchLogTransformerTransformerConfigTypeConverterEntry[] | cdktn.IResolvable;
 }
@@ -4519,254 +3657,155 @@ export class CloudwatchLogTransformerTransformerConfigTypeConverterList extends 
 }
 export interface CloudwatchLogTransformerTransformerConfigUpperCaseString {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#with_keys CloudwatchLogTransformer#with_keys}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#with_keys CloudwatchLogTransformer#with_keys}
   */
   readonly withKeys: string[];
 }
 
 export function cloudwatchLogTransformerTransformerConfigUpperCaseStringToTerraform(struct?: CloudwatchLogTransformerTransformerConfigUpperCaseString | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    with_keys: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.withKeys),
-  }
+  return cloudwatchLogTransformerTransformerConfigDeleteKeysToTerraform(struct);
 }
-
 
 export function cloudwatchLogTransformerTransformerConfigUpperCaseStringToHclTerraform(struct?: CloudwatchLogTransformerTransformerConfigUpperCaseString | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    with_keys: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.withKeys),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class CloudwatchLogTransformerTransformerConfigUpperCaseStringOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): CloudwatchLogTransformerTransformerConfigUpperCaseString | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._withKeys !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.withKeys = this._withKeys;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: CloudwatchLogTransformerTransformerConfigUpperCaseString | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._withKeys = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._withKeys = value.withKeys;
-    }
-  }
-
-  // with_keys - computed: false, optional: false, required: true
-  private _withKeys?: string[]; 
-  public get withKeys() {
-    return this.getListAttribute('with_keys');
-  }
-  public set withKeys(value: string[]) {
-    this._withKeys = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get withKeysInput() {
-    return this._withKeys;
-  }
-}
-
-export class CloudwatchLogTransformerTransformerConfigUpperCaseStringList extends cdktn.ComplexList {
-  public internalValue? : CloudwatchLogTransformerTransformerConfigUpperCaseString[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): CloudwatchLogTransformerTransformerConfigUpperCaseStringOutputReference {
-    return new CloudwatchLogTransformerTransformerConfigUpperCaseStringOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return cloudwatchLogTransformerTransformerConfigDeleteKeysToHclTerraform(struct);
 }
 export interface CloudwatchLogTransformerTransformerConfig {
   /**
   * add_keys block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#add_keys CloudwatchLogTransformer#add_keys}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#add_keys CloudwatchLogTransformer#add_keys}
   */
   readonly addKeys?: CloudwatchLogTransformerTransformerConfigAddKeys[] | cdktn.IResolvable;
   /**
   * copy_value block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#copy_value CloudwatchLogTransformer#copy_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#copy_value CloudwatchLogTransformer#copy_value}
   */
   readonly copyValue?: CloudwatchLogTransformerTransformerConfigCopyValue[] | cdktn.IResolvable;
   /**
   * csv block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#csv CloudwatchLogTransformer#csv}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#csv CloudwatchLogTransformer#csv}
   */
   readonly csv?: CloudwatchLogTransformerTransformerConfigCsv[] | cdktn.IResolvable;
   /**
   * date_time_converter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#date_time_converter CloudwatchLogTransformer#date_time_converter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#date_time_converter CloudwatchLogTransformer#date_time_converter}
   */
   readonly dateTimeConverter?: CloudwatchLogTransformerTransformerConfigDateTimeConverter[] | cdktn.IResolvable;
   /**
   * delete_keys block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#delete_keys CloudwatchLogTransformer#delete_keys}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#delete_keys CloudwatchLogTransformer#delete_keys}
   */
   readonly deleteKeys?: CloudwatchLogTransformerTransformerConfigDeleteKeys[] | cdktn.IResolvable;
   /**
   * grok block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#grok CloudwatchLogTransformer#grok}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#grok CloudwatchLogTransformer#grok}
   */
   readonly grok?: CloudwatchLogTransformerTransformerConfigGrok[] | cdktn.IResolvable;
   /**
   * list_to_map block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#list_to_map CloudwatchLogTransformer#list_to_map}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#list_to_map CloudwatchLogTransformer#list_to_map}
   */
   readonly listToMap?: CloudwatchLogTransformerTransformerConfigListToMap[] | cdktn.IResolvable;
   /**
   * lower_case_string block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#lower_case_string CloudwatchLogTransformer#lower_case_string}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#lower_case_string CloudwatchLogTransformer#lower_case_string}
   */
   readonly lowerCaseString?: CloudwatchLogTransformerTransformerConfigLowerCaseString[] | cdktn.IResolvable;
   /**
   * move_keys block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#move_keys CloudwatchLogTransformer#move_keys}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#move_keys CloudwatchLogTransformer#move_keys}
   */
   readonly moveKeys?: CloudwatchLogTransformerTransformerConfigMoveKeys[] | cdktn.IResolvable;
   /**
   * parse_cloudfront block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#parse_cloudfront CloudwatchLogTransformer#parse_cloudfront}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#parse_cloudfront CloudwatchLogTransformer#parse_cloudfront}
   */
   readonly parseCloudfront?: CloudwatchLogTransformerTransformerConfigParseCloudfront[] | cdktn.IResolvable;
   /**
   * parse_json block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#parse_json CloudwatchLogTransformer#parse_json}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#parse_json CloudwatchLogTransformer#parse_json}
   */
   readonly parseJson?: CloudwatchLogTransformerTransformerConfigParseJson[] | cdktn.IResolvable;
   /**
   * parse_key_value block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#parse_key_value CloudwatchLogTransformer#parse_key_value}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#parse_key_value CloudwatchLogTransformer#parse_key_value}
   */
   readonly parseKeyValue?: CloudwatchLogTransformerTransformerConfigParseKeyValue[] | cdktn.IResolvable;
   /**
   * parse_postgres block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#parse_postgres CloudwatchLogTransformer#parse_postgres}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#parse_postgres CloudwatchLogTransformer#parse_postgres}
   */
   readonly parsePostgres?: CloudwatchLogTransformerTransformerConfigParsePostgres[] | cdktn.IResolvable;
   /**
   * parse_route53 block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#parse_route53 CloudwatchLogTransformer#parse_route53}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#parse_route53 CloudwatchLogTransformer#parse_route53}
   */
   readonly parseRoute53?: CloudwatchLogTransformerTransformerConfigParseRoute53[] | cdktn.IResolvable;
   /**
   * parse_to_ocsf block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#parse_to_ocsf CloudwatchLogTransformer#parse_to_ocsf}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#parse_to_ocsf CloudwatchLogTransformer#parse_to_ocsf}
   */
   readonly parseToOcsf?: CloudwatchLogTransformerTransformerConfigParseToOcsf[] | cdktn.IResolvable;
   /**
   * parse_vpc block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#parse_vpc CloudwatchLogTransformer#parse_vpc}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#parse_vpc CloudwatchLogTransformer#parse_vpc}
   */
   readonly parseVpc?: CloudwatchLogTransformerTransformerConfigParseVpc[] | cdktn.IResolvable;
   /**
   * parse_waf block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#parse_waf CloudwatchLogTransformer#parse_waf}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#parse_waf CloudwatchLogTransformer#parse_waf}
   */
   readonly parseWaf?: CloudwatchLogTransformerTransformerConfigParseWaf[] | cdktn.IResolvable;
   /**
   * rename_keys block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#rename_keys CloudwatchLogTransformer#rename_keys}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#rename_keys CloudwatchLogTransformer#rename_keys}
   */
   readonly renameKeys?: CloudwatchLogTransformerTransformerConfigRenameKeys[] | cdktn.IResolvable;
   /**
   * split_string block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#split_string CloudwatchLogTransformer#split_string}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#split_string CloudwatchLogTransformer#split_string}
   */
   readonly splitString?: CloudwatchLogTransformerTransformerConfigSplitString[] | cdktn.IResolvable;
   /**
   * substitute_string block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#substitute_string CloudwatchLogTransformer#substitute_string}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#substitute_string CloudwatchLogTransformer#substitute_string}
   */
   readonly substituteString?: CloudwatchLogTransformerTransformerConfigSubstituteString[] | cdktn.IResolvable;
   /**
   * trim_string block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#trim_string CloudwatchLogTransformer#trim_string}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#trim_string CloudwatchLogTransformer#trim_string}
   */
   readonly trimString?: CloudwatchLogTransformerTransformerConfigTrimString[] | cdktn.IResolvable;
   /**
   * type_converter block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#type_converter CloudwatchLogTransformer#type_converter}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#type_converter CloudwatchLogTransformer#type_converter}
   */
   readonly typeConverter?: CloudwatchLogTransformerTransformerConfigTypeConverter[] | cdktn.IResolvable;
   /**
   * upper_case_string block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#upper_case_string CloudwatchLogTransformer#upper_case_string}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#upper_case_string CloudwatchLogTransformer#upper_case_string}
   */
   readonly upperCaseString?: CloudwatchLogTransformerTransformerConfigUpperCaseString[] | cdktn.IResolvable;
 }
@@ -4778,28 +3817,28 @@ export function cloudwatchLogTransformerTransformerConfigToTerraform(struct?: Cl
   }
   return {
     add_keys: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigAddKeysToTerraform, true)(struct!.addKeys),
-    copy_value: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigCopyValueToTerraform, true)(struct!.copyValue),
+    copy_value: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigMoveKeysToTerraform, true)(struct!.copyValue),
     csv: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigCsvToTerraform, true)(struct!.csv),
     date_time_converter: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigDateTimeConverterToTerraform, true)(struct!.dateTimeConverter),
     delete_keys: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigDeleteKeysToTerraform, true)(struct!.deleteKeys),
     grok: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigGrokToTerraform, true)(struct!.grok),
     list_to_map: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigListToMapToTerraform, true)(struct!.listToMap),
-    lower_case_string: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigLowerCaseStringToTerraform, true)(struct!.lowerCaseString),
+    lower_case_string: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigDeleteKeysToTerraform, true)(struct!.lowerCaseString),
     move_keys: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigMoveKeysToTerraform, true)(struct!.moveKeys),
-    parse_cloudfront: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigParseCloudfrontToTerraform, true)(struct!.parseCloudfront),
+    parse_cloudfront: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigParseVpcToTerraform, true)(struct!.parseCloudfront),
     parse_json: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigParseJsonToTerraform, true)(struct!.parseJson),
     parse_key_value: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigParseKeyValueToTerraform, true)(struct!.parseKeyValue),
-    parse_postgres: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigParsePostgresToTerraform, true)(struct!.parsePostgres),
-    parse_route53: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigParseRoute53ToTerraform, true)(struct!.parseRoute53),
+    parse_postgres: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigParseVpcToTerraform, true)(struct!.parsePostgres),
+    parse_route53: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigParseVpcToTerraform, true)(struct!.parseRoute53),
     parse_to_ocsf: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigParseToOcsfToTerraform, true)(struct!.parseToOcsf),
     parse_vpc: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigParseVpcToTerraform, true)(struct!.parseVpc),
-    parse_waf: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigParseWafToTerraform, true)(struct!.parseWaf),
+    parse_waf: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigParseVpcToTerraform, true)(struct!.parseWaf),
     rename_keys: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigRenameKeysToTerraform, true)(struct!.renameKeys),
     split_string: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigSplitStringToTerraform, true)(struct!.splitString),
     substitute_string: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigSubstituteStringToTerraform, true)(struct!.substituteString),
-    trim_string: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigTrimStringToTerraform, true)(struct!.trimString),
+    trim_string: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigDeleteKeysToTerraform, true)(struct!.trimString),
     type_converter: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigTypeConverterToTerraform, true)(struct!.typeConverter),
-    upper_case_string: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigUpperCaseStringToTerraform, true)(struct!.upperCaseString),
+    upper_case_string: cdktn.listMapper(cloudwatchLogTransformerTransformerConfigDeleteKeysToTerraform, true)(struct!.upperCaseString),
   }
 }
 
@@ -4817,10 +3856,10 @@ export function cloudwatchLogTransformerTransformerConfigToHclTerraform(struct?:
       storageClassType: "CloudwatchLogTransformerTransformerConfigAddKeysList",
     },
     copy_value: {
-      value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigCopyValueToHclTerraform, true)(struct!.copyValue),
+      value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigMoveKeysToHclTerraform, true)(struct!.copyValue),
       isBlock: true,
       type: "list",
-      storageClassType: "CloudwatchLogTransformerTransformerConfigCopyValueList",
+      storageClassType: "CloudwatchLogTransformerTransformerConfigMoveKeysList",
     },
     csv: {
       value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigCsvToHclTerraform, true)(struct!.csv),
@@ -4853,10 +3892,10 @@ export function cloudwatchLogTransformerTransformerConfigToHclTerraform(struct?:
       storageClassType: "CloudwatchLogTransformerTransformerConfigListToMapList",
     },
     lower_case_string: {
-      value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigLowerCaseStringToHclTerraform, true)(struct!.lowerCaseString),
+      value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigDeleteKeysToHclTerraform, true)(struct!.lowerCaseString),
       isBlock: true,
       type: "list",
-      storageClassType: "CloudwatchLogTransformerTransformerConfigLowerCaseStringList",
+      storageClassType: "CloudwatchLogTransformerTransformerConfigDeleteKeysList",
     },
     move_keys: {
       value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigMoveKeysToHclTerraform, true)(struct!.moveKeys),
@@ -4865,10 +3904,10 @@ export function cloudwatchLogTransformerTransformerConfigToHclTerraform(struct?:
       storageClassType: "CloudwatchLogTransformerTransformerConfigMoveKeysList",
     },
     parse_cloudfront: {
-      value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigParseCloudfrontToHclTerraform, true)(struct!.parseCloudfront),
+      value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigParseVpcToHclTerraform, true)(struct!.parseCloudfront),
       isBlock: true,
       type: "list",
-      storageClassType: "CloudwatchLogTransformerTransformerConfigParseCloudfrontList",
+      storageClassType: "CloudwatchLogTransformerTransformerConfigParseVpcList",
     },
     parse_json: {
       value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigParseJsonToHclTerraform, true)(struct!.parseJson),
@@ -4883,16 +3922,16 @@ export function cloudwatchLogTransformerTransformerConfigToHclTerraform(struct?:
       storageClassType: "CloudwatchLogTransformerTransformerConfigParseKeyValueList",
     },
     parse_postgres: {
-      value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigParsePostgresToHclTerraform, true)(struct!.parsePostgres),
+      value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigParseVpcToHclTerraform, true)(struct!.parsePostgres),
       isBlock: true,
       type: "list",
-      storageClassType: "CloudwatchLogTransformerTransformerConfigParsePostgresList",
+      storageClassType: "CloudwatchLogTransformerTransformerConfigParseVpcList",
     },
     parse_route53: {
-      value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigParseRoute53ToHclTerraform, true)(struct!.parseRoute53),
+      value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigParseVpcToHclTerraform, true)(struct!.parseRoute53),
       isBlock: true,
       type: "list",
-      storageClassType: "CloudwatchLogTransformerTransformerConfigParseRoute53List",
+      storageClassType: "CloudwatchLogTransformerTransformerConfigParseVpcList",
     },
     parse_to_ocsf: {
       value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigParseToOcsfToHclTerraform, true)(struct!.parseToOcsf),
@@ -4907,10 +3946,10 @@ export function cloudwatchLogTransformerTransformerConfigToHclTerraform(struct?:
       storageClassType: "CloudwatchLogTransformerTransformerConfigParseVpcList",
     },
     parse_waf: {
-      value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigParseWafToHclTerraform, true)(struct!.parseWaf),
+      value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigParseVpcToHclTerraform, true)(struct!.parseWaf),
       isBlock: true,
       type: "list",
-      storageClassType: "CloudwatchLogTransformerTransformerConfigParseWafList",
+      storageClassType: "CloudwatchLogTransformerTransformerConfigParseVpcList",
     },
     rename_keys: {
       value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigRenameKeysToHclTerraform, true)(struct!.renameKeys),
@@ -4931,10 +3970,10 @@ export function cloudwatchLogTransformerTransformerConfigToHclTerraform(struct?:
       storageClassType: "CloudwatchLogTransformerTransformerConfigSubstituteStringList",
     },
     trim_string: {
-      value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigTrimStringToHclTerraform, true)(struct!.trimString),
+      value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigDeleteKeysToHclTerraform, true)(struct!.trimString),
       isBlock: true,
       type: "list",
-      storageClassType: "CloudwatchLogTransformerTransformerConfigTrimStringList",
+      storageClassType: "CloudwatchLogTransformerTransformerConfigDeleteKeysList",
     },
     type_converter: {
       value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigTypeConverterToHclTerraform, true)(struct!.typeConverter),
@@ -4943,10 +3982,10 @@ export function cloudwatchLogTransformerTransformerConfigToHclTerraform(struct?:
       storageClassType: "CloudwatchLogTransformerTransformerConfigTypeConverterList",
     },
     upper_case_string: {
-      value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigUpperCaseStringToHclTerraform, true)(struct!.upperCaseString),
+      value: cdktn.listMapperHcl(cloudwatchLogTransformerTransformerConfigDeleteKeysToHclTerraform, true)(struct!.upperCaseString),
       isBlock: true,
       type: "list",
-      storageClassType: "CloudwatchLogTransformerTransformerConfigUpperCaseStringList",
+      storageClassType: "CloudwatchLogTransformerTransformerConfigDeleteKeysList",
     },
   };
 
@@ -5147,7 +4186,7 @@ export class CloudwatchLogTransformerTransformerConfigOutputReference extends cd
   }
 
   // copy_value - computed: false, optional: true, required: false
-  private _copyValue = new CloudwatchLogTransformerTransformerConfigCopyValueList(this, "copy_value", false);
+  private _copyValue = new CloudwatchLogTransformerTransformerConfigMoveKeysList(this, "copy_value", false);
   public get copyValue() {
     return this._copyValue;
   }
@@ -5158,7 +4197,7 @@ export class CloudwatchLogTransformerTransformerConfigOutputReference extends cd
     this._copyValue.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get copyValueInput() {
+  public get copyValueInput(): CloudwatchLogTransformerTransformerConfigCopyValue[] | cdktn.IResolvable | undefined {
     return this._copyValue.internalValue;
   }
 
@@ -5243,7 +4282,7 @@ export class CloudwatchLogTransformerTransformerConfigOutputReference extends cd
   }
 
   // lower_case_string - computed: false, optional: true, required: false
-  private _lowerCaseString = new CloudwatchLogTransformerTransformerConfigLowerCaseStringList(this, "lower_case_string", false);
+  private _lowerCaseString = new CloudwatchLogTransformerTransformerConfigDeleteKeysList(this, "lower_case_string", false);
   public get lowerCaseString() {
     return this._lowerCaseString;
   }
@@ -5254,7 +4293,7 @@ export class CloudwatchLogTransformerTransformerConfigOutputReference extends cd
     this._lowerCaseString.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get lowerCaseStringInput() {
+  public get lowerCaseStringInput(): CloudwatchLogTransformerTransformerConfigLowerCaseString[] | cdktn.IResolvable | undefined {
     return this._lowerCaseString.internalValue;
   }
 
@@ -5275,7 +4314,7 @@ export class CloudwatchLogTransformerTransformerConfigOutputReference extends cd
   }
 
   // parse_cloudfront - computed: false, optional: true, required: false
-  private _parseCloudfront = new CloudwatchLogTransformerTransformerConfigParseCloudfrontList(this, "parse_cloudfront", false);
+  private _parseCloudfront = new CloudwatchLogTransformerTransformerConfigParseVpcList(this, "parse_cloudfront", false);
   public get parseCloudfront() {
     return this._parseCloudfront;
   }
@@ -5286,7 +4325,7 @@ export class CloudwatchLogTransformerTransformerConfigOutputReference extends cd
     this._parseCloudfront.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get parseCloudfrontInput() {
+  public get parseCloudfrontInput(): CloudwatchLogTransformerTransformerConfigParseCloudfront[] | cdktn.IResolvable | undefined {
     return this._parseCloudfront.internalValue;
   }
 
@@ -5323,7 +4362,7 @@ export class CloudwatchLogTransformerTransformerConfigOutputReference extends cd
   }
 
   // parse_postgres - computed: false, optional: true, required: false
-  private _parsePostgres = new CloudwatchLogTransformerTransformerConfigParsePostgresList(this, "parse_postgres", false);
+  private _parsePostgres = new CloudwatchLogTransformerTransformerConfigParseVpcList(this, "parse_postgres", false);
   public get parsePostgres() {
     return this._parsePostgres;
   }
@@ -5334,12 +4373,12 @@ export class CloudwatchLogTransformerTransformerConfigOutputReference extends cd
     this._parsePostgres.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get parsePostgresInput() {
+  public get parsePostgresInput(): CloudwatchLogTransformerTransformerConfigParsePostgres[] | cdktn.IResolvable | undefined {
     return this._parsePostgres.internalValue;
   }
 
   // parse_route53 - computed: false, optional: true, required: false
-  private _parseRoute53 = new CloudwatchLogTransformerTransformerConfigParseRoute53List(this, "parse_route53", false);
+  private _parseRoute53 = new CloudwatchLogTransformerTransformerConfigParseVpcList(this, "parse_route53", false);
   public get parseRoute53() {
     return this._parseRoute53;
   }
@@ -5350,7 +4389,7 @@ export class CloudwatchLogTransformerTransformerConfigOutputReference extends cd
     this._parseRoute53.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get parseRoute53Input() {
+  public get parseRoute53Input(): CloudwatchLogTransformerTransformerConfigParseRoute53[] | cdktn.IResolvable | undefined {
     return this._parseRoute53.internalValue;
   }
 
@@ -5387,7 +4426,7 @@ export class CloudwatchLogTransformerTransformerConfigOutputReference extends cd
   }
 
   // parse_waf - computed: false, optional: true, required: false
-  private _parseWaf = new CloudwatchLogTransformerTransformerConfigParseWafList(this, "parse_waf", false);
+  private _parseWaf = new CloudwatchLogTransformerTransformerConfigParseVpcList(this, "parse_waf", false);
   public get parseWaf() {
     return this._parseWaf;
   }
@@ -5398,7 +4437,7 @@ export class CloudwatchLogTransformerTransformerConfigOutputReference extends cd
     this._parseWaf.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get parseWafInput() {
+  public get parseWafInput(): CloudwatchLogTransformerTransformerConfigParseWaf[] | cdktn.IResolvable | undefined {
     return this._parseWaf.internalValue;
   }
 
@@ -5451,7 +4490,7 @@ export class CloudwatchLogTransformerTransformerConfigOutputReference extends cd
   }
 
   // trim_string - computed: false, optional: true, required: false
-  private _trimString = new CloudwatchLogTransformerTransformerConfigTrimStringList(this, "trim_string", false);
+  private _trimString = new CloudwatchLogTransformerTransformerConfigDeleteKeysList(this, "trim_string", false);
   public get trimString() {
     return this._trimString;
   }
@@ -5462,7 +4501,7 @@ export class CloudwatchLogTransformerTransformerConfigOutputReference extends cd
     this._trimString.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get trimStringInput() {
+  public get trimStringInput(): CloudwatchLogTransformerTransformerConfigTrimString[] | cdktn.IResolvable | undefined {
     return this._trimString.internalValue;
   }
 
@@ -5483,7 +4522,7 @@ export class CloudwatchLogTransformerTransformerConfigOutputReference extends cd
   }
 
   // upper_case_string - computed: false, optional: true, required: false
-  private _upperCaseString = new CloudwatchLogTransformerTransformerConfigUpperCaseStringList(this, "upper_case_string", false);
+  private _upperCaseString = new CloudwatchLogTransformerTransformerConfigDeleteKeysList(this, "upper_case_string", false);
   public get upperCaseString() {
     return this._upperCaseString;
   }
@@ -5494,7 +4533,7 @@ export class CloudwatchLogTransformerTransformerConfigOutputReference extends cd
     this._upperCaseString.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get upperCaseStringInput() {
+  public get upperCaseStringInput(): CloudwatchLogTransformerTransformerConfigUpperCaseString[] | cdktn.IResolvable | undefined {
     return this._upperCaseString.internalValue;
   }
 }
@@ -5520,7 +4559,7 @@ export class CloudwatchLogTransformerTransformerConfigList extends cdktn.Complex
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer aws_cloudwatch_log_transformer}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer aws_cloudwatch_log_transformer}
 */
 export class CloudwatchLogTransformer extends cdktn.TerraformResource {
 
@@ -5536,7 +4575,7 @@ export class CloudwatchLogTransformer extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a CloudwatchLogTransformer resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the CloudwatchLogTransformer to import
-  * @param importFromId The id of the existing CloudwatchLogTransformer that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing CloudwatchLogTransformer that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the CloudwatchLogTransformer to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -5548,7 +4587,7 @@ export class CloudwatchLogTransformer extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/cloudwatch_log_transformer aws_cloudwatch_log_transformer} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/cloudwatch_log_transformer aws_cloudwatch_log_transformer} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -5559,7 +4598,7 @@ export class CloudwatchLogTransformer extends cdktn.TerraformResource {
       terraformResourceType: 'aws_cloudwatch_log_transformer',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,

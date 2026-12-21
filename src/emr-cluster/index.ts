@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: MPL-2.0
  */
 
-// https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster
+// https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster
 // generated from terraform resource schema
 
 import { Construct } from 'constructs';
@@ -13,174 +13,174 @@ import * as cdktn from 'cdktn';
 
 export interface EmrClusterConfig extends cdktn.TerraformMetaArguments {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#additional_info EmrCluster#additional_info}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#additional_info EmrCluster#additional_info}
   */
   readonly additionalInfo?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#applications EmrCluster#applications}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#applications EmrCluster#applications}
   */
   readonly applications?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#autoscaling_role EmrCluster#autoscaling_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#autoscaling_role EmrCluster#autoscaling_role}
   */
   readonly autoscalingRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#configurations EmrCluster#configurations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#configurations EmrCluster#configurations}
   */
   readonly configurations?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#configurations_json EmrCluster#configurations_json}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#configurations_json EmrCluster#configurations_json}
   */
   readonly configurationsJson?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#custom_ami_id EmrCluster#custom_ami_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#custom_ami_id EmrCluster#custom_ami_id}
   */
   readonly customAmiId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#ebs_root_volume_size EmrCluster#ebs_root_volume_size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#ebs_root_volume_size EmrCluster#ebs_root_volume_size}
   */
   readonly ebsRootVolumeSize?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#id EmrCluster#id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#id EmrCluster#id}
   *
   * Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
   * If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
   */
   readonly id?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#keep_job_flow_alive_when_no_steps EmrCluster#keep_job_flow_alive_when_no_steps}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#keep_job_flow_alive_when_no_steps EmrCluster#keep_job_flow_alive_when_no_steps}
   */
   readonly keepJobFlowAliveWhenNoSteps?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#list_steps_states EmrCluster#list_steps_states}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#list_steps_states EmrCluster#list_steps_states}
   */
   readonly listStepsStates?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#log_encryption_kms_key_id EmrCluster#log_encryption_kms_key_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#log_encryption_kms_key_id EmrCluster#log_encryption_kms_key_id}
   */
   readonly logEncryptionKmsKeyId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#log_uri EmrCluster#log_uri}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#log_uri EmrCluster#log_uri}
   */
   readonly logUri?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#name EmrCluster#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#name EmrCluster#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#os_release_label EmrCluster#os_release_label}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#os_release_label EmrCluster#os_release_label}
   */
   readonly osReleaseLabel?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#placement_group_config EmrCluster#placement_group_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#placement_group_config EmrCluster#placement_group_config}
   */
   readonly placementGroupConfig?: EmrClusterPlacementGroupConfig[] | cdktn.IResolvable;
   /**
   * Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#region EmrCluster#region}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#region EmrCluster#region}
   */
   readonly region?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#release_label EmrCluster#release_label}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#release_label EmrCluster#release_label}
   */
   readonly releaseLabel: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#scale_down_behavior EmrCluster#scale_down_behavior}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#scale_down_behavior EmrCluster#scale_down_behavior}
   */
   readonly scaleDownBehavior?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#security_configuration EmrCluster#security_configuration}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#security_configuration EmrCluster#security_configuration}
   */
   readonly securityConfiguration?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#service_role EmrCluster#service_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#service_role EmrCluster#service_role}
   */
   readonly serviceRole: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#step EmrCluster#step}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#step EmrCluster#step}
   */
   readonly step?: EmrClusterStep[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#step_concurrency_level EmrCluster#step_concurrency_level}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#step_concurrency_level EmrCluster#step_concurrency_level}
   */
   readonly stepConcurrencyLevel?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#tags EmrCluster#tags}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#tags EmrCluster#tags}
   */
   readonly tags?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#tags_all EmrCluster#tags_all}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#tags_all EmrCluster#tags_all}
   */
   readonly tagsAll?: { [key: string]: string };
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#termination_protection EmrCluster#termination_protection}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#termination_protection EmrCluster#termination_protection}
   */
   readonly terminationProtection?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#unhealthy_node_replacement EmrCluster#unhealthy_node_replacement}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#unhealthy_node_replacement EmrCluster#unhealthy_node_replacement}
   */
   readonly unhealthyNodeReplacement?: boolean | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#visible_to_all_users EmrCluster#visible_to_all_users}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#visible_to_all_users EmrCluster#visible_to_all_users}
   */
   readonly visibleToAllUsers?: boolean | cdktn.IResolvable;
   /**
   * auto_termination_policy block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#auto_termination_policy EmrCluster#auto_termination_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#auto_termination_policy EmrCluster#auto_termination_policy}
   */
   readonly autoTerminationPolicy?: EmrClusterAutoTerminationPolicy;
   /**
   * bootstrap_action block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#bootstrap_action EmrCluster#bootstrap_action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#bootstrap_action EmrCluster#bootstrap_action}
   */
   readonly bootstrapAction?: EmrClusterBootstrapAction[] | cdktn.IResolvable;
   /**
   * core_instance_fleet block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#core_instance_fleet EmrCluster#core_instance_fleet}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#core_instance_fleet EmrCluster#core_instance_fleet}
   */
   readonly coreInstanceFleet?: EmrClusterCoreInstanceFleet;
   /**
   * core_instance_group block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#core_instance_group EmrCluster#core_instance_group}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#core_instance_group EmrCluster#core_instance_group}
   */
   readonly coreInstanceGroup?: EmrClusterCoreInstanceGroup;
   /**
   * ec2_attributes block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#ec2_attributes EmrCluster#ec2_attributes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#ec2_attributes EmrCluster#ec2_attributes}
   */
   readonly ec2Attributes?: EmrClusterEc2Attributes;
   /**
   * kerberos_attributes block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#kerberos_attributes EmrCluster#kerberos_attributes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#kerberos_attributes EmrCluster#kerberos_attributes}
   */
   readonly kerberosAttributes?: EmrClusterKerberosAttributes;
   /**
   * master_instance_fleet block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#master_instance_fleet EmrCluster#master_instance_fleet}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#master_instance_fleet EmrCluster#master_instance_fleet}
   */
   readonly masterInstanceFleet?: EmrClusterMasterInstanceFleet;
   /**
   * master_instance_group block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#master_instance_group EmrCluster#master_instance_group}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#master_instance_group EmrCluster#master_instance_group}
   */
   readonly masterInstanceGroup?: EmrClusterMasterInstanceGroup;
 }
 export interface EmrClusterPlacementGroupConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#instance_role EmrCluster#instance_role}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#instance_role EmrCluster#instance_role}
   */
   readonly instanceRole?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#placement_strategy EmrCluster#placement_strategy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#placement_strategy EmrCluster#placement_strategy}
   */
   readonly placementStrategy?: string;
 }
@@ -325,19 +325,19 @@ export class EmrClusterPlacementGroupConfigList extends cdktn.ComplexList {
 }
 export interface EmrClusterStepHadoopJarStep {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#args EmrCluster#args}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#args EmrCluster#args}
   */
   readonly args?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#jar EmrCluster#jar}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#jar EmrCluster#jar}
   */
   readonly jar?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#main_class EmrCluster#main_class}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#main_class EmrCluster#main_class}
   */
   readonly mainClass?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#properties EmrCluster#properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#properties EmrCluster#properties}
   */
   readonly properties?: { [key: string]: string };
 }
@@ -540,15 +540,15 @@ export class EmrClusterStepHadoopJarStepList extends cdktn.ComplexList {
 }
 export interface EmrClusterStep {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#action_on_failure EmrCluster#action_on_failure}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#action_on_failure EmrCluster#action_on_failure}
   */
   readonly actionOnFailure?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#hadoop_jar_step EmrCluster#hadoop_jar_step}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#hadoop_jar_step EmrCluster#hadoop_jar_step}
   */
   readonly hadoopJarStep?: EmrClusterStepHadoopJarStep[] | cdktn.IResolvable;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#name EmrCluster#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#name EmrCluster#name}
   */
   readonly name?: string;
 }
@@ -722,7 +722,7 @@ export class EmrClusterStepList extends cdktn.ComplexList {
 }
 export interface EmrClusterAutoTerminationPolicy {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#idle_timeout EmrCluster#idle_timeout}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#idle_timeout EmrCluster#idle_timeout}
   */
   readonly idleTimeout?: number;
 }
@@ -806,15 +806,15 @@ export class EmrClusterAutoTerminationPolicyOutputReference extends cdktn.Comple
 }
 export interface EmrClusterBootstrapAction {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#args EmrCluster#args}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#args EmrCluster#args}
   */
   readonly args?: string[];
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#name EmrCluster#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#name EmrCluster#name}
   */
   readonly name: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#path EmrCluster#path}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#path EmrCluster#path}
   */
   readonly path: string;
 }
@@ -982,11 +982,11 @@ export class EmrClusterBootstrapActionList extends cdktn.ComplexList {
 }
 export interface EmrClusterCoreInstanceFleetInstanceTypeConfigsConfigurations {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#classification EmrCluster#classification}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#classification EmrCluster#classification}
   */
   readonly classification?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#properties EmrCluster#properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#properties EmrCluster#properties}
   */
   readonly properties?: { [key: string]: string };
 }
@@ -1131,19 +1131,19 @@ export class EmrClusterCoreInstanceFleetInstanceTypeConfigsConfigurationsList ex
 }
 export interface EmrClusterCoreInstanceFleetInstanceTypeConfigsEbsConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#iops EmrCluster#iops}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#iops EmrCluster#iops}
   */
   readonly iops?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#size EmrCluster#size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#size EmrCluster#size}
   */
   readonly size: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#type EmrCluster#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#type EmrCluster#type}
   */
   readonly type: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#volumes_per_instance EmrCluster#volumes_per_instance}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#volumes_per_instance EmrCluster#volumes_per_instance}
   */
   readonly volumesPerInstance?: number;
 }
@@ -1340,31 +1340,31 @@ export class EmrClusterCoreInstanceFleetInstanceTypeConfigsEbsConfigList extends
 }
 export interface EmrClusterCoreInstanceFleetInstanceTypeConfigs {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#bid_price EmrCluster#bid_price}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#bid_price EmrCluster#bid_price}
   */
   readonly bidPrice?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#bid_price_as_percentage_of_on_demand_price EmrCluster#bid_price_as_percentage_of_on_demand_price}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#bid_price_as_percentage_of_on_demand_price EmrCluster#bid_price_as_percentage_of_on_demand_price}
   */
   readonly bidPriceAsPercentageOfOnDemandPrice?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#instance_type EmrCluster#instance_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#instance_type EmrCluster#instance_type}
   */
   readonly instanceType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#weighted_capacity EmrCluster#weighted_capacity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#weighted_capacity EmrCluster#weighted_capacity}
   */
   readonly weightedCapacity?: number;
   /**
   * configurations block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#configurations EmrCluster#configurations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#configurations EmrCluster#configurations}
   */
   readonly configurations?: EmrClusterCoreInstanceFleetInstanceTypeConfigsConfigurations[] | cdktn.IResolvable;
   /**
   * ebs_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#ebs_config EmrCluster#ebs_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#ebs_config EmrCluster#ebs_config}
   */
   readonly ebsConfig?: EmrClusterCoreInstanceFleetInstanceTypeConfigsEbsConfig[] | cdktn.IResolvable;
 }
@@ -1622,7 +1622,7 @@ export class EmrClusterCoreInstanceFleetInstanceTypeConfigsList extends cdktn.Co
 }
 export interface EmrClusterCoreInstanceFleetLaunchSpecificationsOnDemandSpecification {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#allocation_strategy EmrCluster#allocation_strategy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#allocation_strategy EmrCluster#allocation_strategy}
   */
   readonly allocationStrategy: string;
 }
@@ -1735,19 +1735,19 @@ export class EmrClusterCoreInstanceFleetLaunchSpecificationsOnDemandSpecificatio
 }
 export interface EmrClusterCoreInstanceFleetLaunchSpecificationsSpotSpecification {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#allocation_strategy EmrCluster#allocation_strategy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#allocation_strategy EmrCluster#allocation_strategy}
   */
   readonly allocationStrategy: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#block_duration_minutes EmrCluster#block_duration_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#block_duration_minutes EmrCluster#block_duration_minutes}
   */
   readonly blockDurationMinutes?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#timeout_action EmrCluster#timeout_action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#timeout_action EmrCluster#timeout_action}
   */
   readonly timeoutAction: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#timeout_duration_minutes EmrCluster#timeout_duration_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#timeout_duration_minutes EmrCluster#timeout_duration_minutes}
   */
   readonly timeoutDurationMinutes: number;
 }
@@ -1943,13 +1943,13 @@ export interface EmrClusterCoreInstanceFleetLaunchSpecifications {
   /**
   * on_demand_specification block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#on_demand_specification EmrCluster#on_demand_specification}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#on_demand_specification EmrCluster#on_demand_specification}
   */
   readonly onDemandSpecification?: EmrClusterCoreInstanceFleetLaunchSpecificationsOnDemandSpecification[] | cdktn.IResolvable;
   /**
   * spot_specification block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#spot_specification EmrCluster#spot_specification}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#spot_specification EmrCluster#spot_specification}
   */
   readonly spotSpecification?: EmrClusterCoreInstanceFleetLaunchSpecificationsSpotSpecification[] | cdktn.IResolvable;
 }
@@ -2062,27 +2062,27 @@ export class EmrClusterCoreInstanceFleetLaunchSpecificationsOutputReference exte
 }
 export interface EmrClusterCoreInstanceFleet {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#name EmrCluster#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#name EmrCluster#name}
   */
   readonly name?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#target_on_demand_capacity EmrCluster#target_on_demand_capacity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#target_on_demand_capacity EmrCluster#target_on_demand_capacity}
   */
   readonly targetOnDemandCapacity?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#target_spot_capacity EmrCluster#target_spot_capacity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#target_spot_capacity EmrCluster#target_spot_capacity}
   */
   readonly targetSpotCapacity?: number;
   /**
   * instance_type_configs block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#instance_type_configs EmrCluster#instance_type_configs}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#instance_type_configs EmrCluster#instance_type_configs}
   */
   readonly instanceTypeConfigs?: EmrClusterCoreInstanceFleetInstanceTypeConfigs[] | cdktn.IResolvable;
   /**
   * launch_specifications block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#launch_specifications EmrCluster#launch_specifications}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#launch_specifications EmrCluster#launch_specifications}
   */
   readonly launchSpecifications?: EmrClusterCoreInstanceFleetLaunchSpecifications;
 }
@@ -2297,23 +2297,23 @@ export class EmrClusterCoreInstanceFleetOutputReference extends cdktn.ComplexObj
 }
 export interface EmrClusterCoreInstanceGroupEbsConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#iops EmrCluster#iops}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#iops EmrCluster#iops}
   */
   readonly iops?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#size EmrCluster#size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#size EmrCluster#size}
   */
   readonly size: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#throughput EmrCluster#throughput}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#throughput EmrCluster#throughput}
   */
   readonly throughput?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#type EmrCluster#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#type EmrCluster#type}
   */
   readonly type: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#volumes_per_instance EmrCluster#volumes_per_instance}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#volumes_per_instance EmrCluster#volumes_per_instance}
   */
   readonly volumesPerInstance?: number;
 }
@@ -2539,29 +2539,29 @@ export class EmrClusterCoreInstanceGroupEbsConfigList extends cdktn.ComplexList 
 }
 export interface EmrClusterCoreInstanceGroup {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#autoscaling_policy EmrCluster#autoscaling_policy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#autoscaling_policy EmrCluster#autoscaling_policy}
   */
   readonly autoscalingPolicy?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#bid_price EmrCluster#bid_price}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#bid_price EmrCluster#bid_price}
   */
   readonly bidPrice?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#instance_count EmrCluster#instance_count}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#instance_count EmrCluster#instance_count}
   */
   readonly instanceCount?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#instance_type EmrCluster#instance_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#instance_type EmrCluster#instance_type}
   */
   readonly instanceType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#name EmrCluster#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#name EmrCluster#name}
   */
   readonly name?: string;
   /**
   * ebs_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#ebs_config EmrCluster#ebs_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#ebs_config EmrCluster#ebs_config}
   */
   readonly ebsConfig?: EmrClusterCoreInstanceGroupEbsConfig[] | cdktn.IResolvable;
 }
@@ -2792,39 +2792,39 @@ export class EmrClusterCoreInstanceGroupOutputReference extends cdktn.ComplexObj
 }
 export interface EmrClusterEc2Attributes {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#additional_master_security_groups EmrCluster#additional_master_security_groups}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#additional_master_security_groups EmrCluster#additional_master_security_groups}
   */
   readonly additionalMasterSecurityGroups?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#additional_slave_security_groups EmrCluster#additional_slave_security_groups}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#additional_slave_security_groups EmrCluster#additional_slave_security_groups}
   */
   readonly additionalSlaveSecurityGroups?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#emr_managed_master_security_group EmrCluster#emr_managed_master_security_group}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#emr_managed_master_security_group EmrCluster#emr_managed_master_security_group}
   */
   readonly emrManagedMasterSecurityGroup?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#emr_managed_slave_security_group EmrCluster#emr_managed_slave_security_group}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#emr_managed_slave_security_group EmrCluster#emr_managed_slave_security_group}
   */
   readonly emrManagedSlaveSecurityGroup?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#instance_profile EmrCluster#instance_profile}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#instance_profile EmrCluster#instance_profile}
   */
   readonly instanceProfile: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#key_name EmrCluster#key_name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#key_name EmrCluster#key_name}
   */
   readonly keyName?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#service_access_security_group EmrCluster#service_access_security_group}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#service_access_security_group EmrCluster#service_access_security_group}
   */
   readonly serviceAccessSecurityGroup?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#subnet_id EmrCluster#subnet_id}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#subnet_id EmrCluster#subnet_id}
   */
   readonly subnetId?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#subnet_ids EmrCluster#subnet_ids}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#subnet_ids EmrCluster#subnet_ids}
   */
   readonly subnetIds?: string[];
 }
@@ -3137,23 +3137,23 @@ export class EmrClusterEc2AttributesOutputReference extends cdktn.ComplexObject 
 }
 export interface EmrClusterKerberosAttributes {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#ad_domain_join_password EmrCluster#ad_domain_join_password}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#ad_domain_join_password EmrCluster#ad_domain_join_password}
   */
   readonly adDomainJoinPassword?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#ad_domain_join_user EmrCluster#ad_domain_join_user}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#ad_domain_join_user EmrCluster#ad_domain_join_user}
   */
   readonly adDomainJoinUser?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#cross_realm_trust_principal_password EmrCluster#cross_realm_trust_principal_password}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#cross_realm_trust_principal_password EmrCluster#cross_realm_trust_principal_password}
   */
   readonly crossRealmTrustPrincipalPassword?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#kdc_admin_password EmrCluster#kdc_admin_password}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#kdc_admin_password EmrCluster#kdc_admin_password}
   */
   readonly kdcAdminPassword: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#realm EmrCluster#realm}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#realm EmrCluster#realm}
   */
   readonly realm: string;
 }
@@ -3347,1582 +3347,233 @@ export class EmrClusterKerberosAttributesOutputReference extends cdktn.ComplexOb
 }
 export interface EmrClusterMasterInstanceFleetInstanceTypeConfigsConfigurations {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#classification EmrCluster#classification}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#classification EmrCluster#classification}
   */
   readonly classification?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#properties EmrCluster#properties}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#properties EmrCluster#properties}
   */
   readonly properties?: { [key: string]: string };
 }
 
 export function emrClusterMasterInstanceFleetInstanceTypeConfigsConfigurationsToTerraform(struct?: EmrClusterMasterInstanceFleetInstanceTypeConfigsConfigurations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    classification: cdktn.stringToTerraform(struct!.classification),
-    properties: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.properties),
-  }
+  return emrClusterCoreInstanceFleetInstanceTypeConfigsConfigurationsToTerraform(struct);
 }
-
 
 export function emrClusterMasterInstanceFleetInstanceTypeConfigsConfigurationsToHclTerraform(struct?: EmrClusterMasterInstanceFleetInstanceTypeConfigsConfigurations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    classification: {
-      value: cdktn.stringToHclTerraform(struct!.classification),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    properties: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.properties),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EmrClusterMasterInstanceFleetInstanceTypeConfigsConfigurationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): EmrClusterMasterInstanceFleetInstanceTypeConfigsConfigurations | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._classification !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.classification = this._classification;
-    }
-    if (this._properties !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.properties = this._properties;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EmrClusterMasterInstanceFleetInstanceTypeConfigsConfigurations | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._classification = undefined;
-      this._properties = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._classification = value.classification;
-      this._properties = value.properties;
-    }
-  }
-
-  // classification - computed: false, optional: true, required: false
-  private _classification?: string; 
-  public get classification() {
-    return this.getStringAttribute('classification');
-  }
-  public set classification(value: string) {
-    this._classification = value;
-  }
-  public resetClassification() {
-    this._classification = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get classificationInput() {
-    return this._classification;
-  }
-
-  // properties - computed: false, optional: true, required: false
-  private _properties?: { [key: string]: string }; 
-  public get properties() {
-    return this.getStringMapAttribute('properties');
-  }
-  public set properties(value: { [key: string]: string }) {
-    this._properties = value;
-  }
-  public resetProperties() {
-    this._properties = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get propertiesInput() {
-    return this._properties;
-  }
-}
-
-export class EmrClusterMasterInstanceFleetInstanceTypeConfigsConfigurationsList extends cdktn.ComplexList {
-  public internalValue? : EmrClusterMasterInstanceFleetInstanceTypeConfigsConfigurations[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): EmrClusterMasterInstanceFleetInstanceTypeConfigsConfigurationsOutputReference {
-    return new EmrClusterMasterInstanceFleetInstanceTypeConfigsConfigurationsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return emrClusterCoreInstanceFleetInstanceTypeConfigsConfigurationsToHclTerraform(struct);
 }
 export interface EmrClusterMasterInstanceFleetInstanceTypeConfigsEbsConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#iops EmrCluster#iops}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#iops EmrCluster#iops}
   */
   readonly iops?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#size EmrCluster#size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#size EmrCluster#size}
   */
   readonly size: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#type EmrCluster#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#type EmrCluster#type}
   */
   readonly type: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#volumes_per_instance EmrCluster#volumes_per_instance}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#volumes_per_instance EmrCluster#volumes_per_instance}
   */
   readonly volumesPerInstance?: number;
 }
 
 export function emrClusterMasterInstanceFleetInstanceTypeConfigsEbsConfigToTerraform(struct?: EmrClusterMasterInstanceFleetInstanceTypeConfigsEbsConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    iops: cdktn.numberToTerraform(struct!.iops),
-    size: cdktn.numberToTerraform(struct!.size),
-    type: cdktn.stringToTerraform(struct!.type),
-    volumes_per_instance: cdktn.numberToTerraform(struct!.volumesPerInstance),
-  }
+  return emrClusterCoreInstanceFleetInstanceTypeConfigsEbsConfigToTerraform(struct);
 }
-
 
 export function emrClusterMasterInstanceFleetInstanceTypeConfigsEbsConfigToHclTerraform(struct?: EmrClusterMasterInstanceFleetInstanceTypeConfigsEbsConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    iops: {
-      value: cdktn.numberToHclTerraform(struct!.iops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    size: {
-      value: cdktn.numberToHclTerraform(struct!.size),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    volumes_per_instance: {
-      value: cdktn.numberToHclTerraform(struct!.volumesPerInstance),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EmrClusterMasterInstanceFleetInstanceTypeConfigsEbsConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): EmrClusterMasterInstanceFleetInstanceTypeConfigsEbsConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._iops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.iops = this._iops;
-    }
-    if (this._size !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.size = this._size;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._volumesPerInstance !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.volumesPerInstance = this._volumesPerInstance;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EmrClusterMasterInstanceFleetInstanceTypeConfigsEbsConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._iops = undefined;
-      this._size = undefined;
-      this._type = undefined;
-      this._volumesPerInstance = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._iops = value.iops;
-      this._size = value.size;
-      this._type = value.type;
-      this._volumesPerInstance = value.volumesPerInstance;
-    }
-  }
-
-  // iops - computed: false, optional: true, required: false
-  private _iops?: number; 
-  public get iops() {
-    return this.getNumberAttribute('iops');
-  }
-  public set iops(value: number) {
-    this._iops = value;
-  }
-  public resetIops() {
-    this._iops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get iopsInput() {
-    return this._iops;
-  }
-
-  // size - computed: false, optional: false, required: true
-  private _size?: number; 
-  public get size() {
-    return this.getNumberAttribute('size');
-  }
-  public set size(value: number) {
-    this._size = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInput() {
-    return this._size;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // volumes_per_instance - computed: false, optional: true, required: false
-  private _volumesPerInstance?: number; 
-  public get volumesPerInstance() {
-    return this.getNumberAttribute('volumes_per_instance');
-  }
-  public set volumesPerInstance(value: number) {
-    this._volumesPerInstance = value;
-  }
-  public resetVolumesPerInstance() {
-    this._volumesPerInstance = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get volumesPerInstanceInput() {
-    return this._volumesPerInstance;
-  }
-}
-
-export class EmrClusterMasterInstanceFleetInstanceTypeConfigsEbsConfigList extends cdktn.ComplexList {
-  public internalValue? : EmrClusterMasterInstanceFleetInstanceTypeConfigsEbsConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): EmrClusterMasterInstanceFleetInstanceTypeConfigsEbsConfigOutputReference {
-    return new EmrClusterMasterInstanceFleetInstanceTypeConfigsEbsConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return emrClusterCoreInstanceFleetInstanceTypeConfigsEbsConfigToHclTerraform(struct);
 }
 export interface EmrClusterMasterInstanceFleetInstanceTypeConfigs {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#bid_price EmrCluster#bid_price}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#bid_price EmrCluster#bid_price}
   */
   readonly bidPrice?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#bid_price_as_percentage_of_on_demand_price EmrCluster#bid_price_as_percentage_of_on_demand_price}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#bid_price_as_percentage_of_on_demand_price EmrCluster#bid_price_as_percentage_of_on_demand_price}
   */
   readonly bidPriceAsPercentageOfOnDemandPrice?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#instance_type EmrCluster#instance_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#instance_type EmrCluster#instance_type}
   */
   readonly instanceType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#weighted_capacity EmrCluster#weighted_capacity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#weighted_capacity EmrCluster#weighted_capacity}
   */
   readonly weightedCapacity?: number;
   /**
   * configurations block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#configurations EmrCluster#configurations}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#configurations EmrCluster#configurations}
   */
   readonly configurations?: EmrClusterMasterInstanceFleetInstanceTypeConfigsConfigurations[] | cdktn.IResolvable;
   /**
   * ebs_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#ebs_config EmrCluster#ebs_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#ebs_config EmrCluster#ebs_config}
   */
   readonly ebsConfig?: EmrClusterMasterInstanceFleetInstanceTypeConfigsEbsConfig[] | cdktn.IResolvable;
 }
 
 export function emrClusterMasterInstanceFleetInstanceTypeConfigsToTerraform(struct?: EmrClusterMasterInstanceFleetInstanceTypeConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bid_price: cdktn.stringToTerraform(struct!.bidPrice),
-    bid_price_as_percentage_of_on_demand_price: cdktn.numberToTerraform(struct!.bidPriceAsPercentageOfOnDemandPrice),
-    instance_type: cdktn.stringToTerraform(struct!.instanceType),
-    weighted_capacity: cdktn.numberToTerraform(struct!.weightedCapacity),
-    configurations: cdktn.listMapper(emrClusterMasterInstanceFleetInstanceTypeConfigsConfigurationsToTerraform, true)(struct!.configurations),
-    ebs_config: cdktn.listMapper(emrClusterMasterInstanceFleetInstanceTypeConfigsEbsConfigToTerraform, true)(struct!.ebsConfig),
-  }
+  return emrClusterCoreInstanceFleetInstanceTypeConfigsToTerraform(struct);
 }
-
 
 export function emrClusterMasterInstanceFleetInstanceTypeConfigsToHclTerraform(struct?: EmrClusterMasterInstanceFleetInstanceTypeConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bid_price: {
-      value: cdktn.stringToHclTerraform(struct!.bidPrice),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    bid_price_as_percentage_of_on_demand_price: {
-      value: cdktn.numberToHclTerraform(struct!.bidPriceAsPercentageOfOnDemandPrice),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    instance_type: {
-      value: cdktn.stringToHclTerraform(struct!.instanceType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    weighted_capacity: {
-      value: cdktn.numberToHclTerraform(struct!.weightedCapacity),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    configurations: {
-      value: cdktn.listMapperHcl(emrClusterMasterInstanceFleetInstanceTypeConfigsConfigurationsToHclTerraform, true)(struct!.configurations),
-      isBlock: true,
-      type: "set",
-      storageClassType: "EmrClusterMasterInstanceFleetInstanceTypeConfigsConfigurationsList",
-    },
-    ebs_config: {
-      value: cdktn.listMapperHcl(emrClusterMasterInstanceFleetInstanceTypeConfigsEbsConfigToHclTerraform, true)(struct!.ebsConfig),
-      isBlock: true,
-      type: "set",
-      storageClassType: "EmrClusterMasterInstanceFleetInstanceTypeConfigsEbsConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EmrClusterMasterInstanceFleetInstanceTypeConfigsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): EmrClusterMasterInstanceFleetInstanceTypeConfigs | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bidPrice !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bidPrice = this._bidPrice;
-    }
-    if (this._bidPriceAsPercentageOfOnDemandPrice !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bidPriceAsPercentageOfOnDemandPrice = this._bidPriceAsPercentageOfOnDemandPrice;
-    }
-    if (this._instanceType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceType = this._instanceType;
-    }
-    if (this._weightedCapacity !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.weightedCapacity = this._weightedCapacity;
-    }
-    if (this._configurations?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.configurations = this._configurations?.internalValue;
-    }
-    if (this._ebsConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ebsConfig = this._ebsConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EmrClusterMasterInstanceFleetInstanceTypeConfigs | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._bidPrice = undefined;
-      this._bidPriceAsPercentageOfOnDemandPrice = undefined;
-      this._instanceType = undefined;
-      this._weightedCapacity = undefined;
-      this._configurations.internalValue = undefined;
-      this._ebsConfig.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._bidPrice = value.bidPrice;
-      this._bidPriceAsPercentageOfOnDemandPrice = value.bidPriceAsPercentageOfOnDemandPrice;
-      this._instanceType = value.instanceType;
-      this._weightedCapacity = value.weightedCapacity;
-      this._configurations.internalValue = value.configurations;
-      this._ebsConfig.internalValue = value.ebsConfig;
-    }
-  }
-
-  // bid_price - computed: false, optional: true, required: false
-  private _bidPrice?: string; 
-  public get bidPrice() {
-    return this.getStringAttribute('bid_price');
-  }
-  public set bidPrice(value: string) {
-    this._bidPrice = value;
-  }
-  public resetBidPrice() {
-    this._bidPrice = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bidPriceInput() {
-    return this._bidPrice;
-  }
-
-  // bid_price_as_percentage_of_on_demand_price - computed: false, optional: true, required: false
-  private _bidPriceAsPercentageOfOnDemandPrice?: number; 
-  public get bidPriceAsPercentageOfOnDemandPrice() {
-    return this.getNumberAttribute('bid_price_as_percentage_of_on_demand_price');
-  }
-  public set bidPriceAsPercentageOfOnDemandPrice(value: number) {
-    this._bidPriceAsPercentageOfOnDemandPrice = value;
-  }
-  public resetBidPriceAsPercentageOfOnDemandPrice() {
-    this._bidPriceAsPercentageOfOnDemandPrice = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bidPriceAsPercentageOfOnDemandPriceInput() {
-    return this._bidPriceAsPercentageOfOnDemandPrice;
-  }
-
-  // instance_type - computed: false, optional: false, required: true
-  private _instanceType?: string; 
-  public get instanceType() {
-    return this.getStringAttribute('instance_type');
-  }
-  public set instanceType(value: string) {
-    this._instanceType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceTypeInput() {
-    return this._instanceType;
-  }
-
-  // weighted_capacity - computed: false, optional: true, required: false
-  private _weightedCapacity?: number; 
-  public get weightedCapacity() {
-    return this.getNumberAttribute('weighted_capacity');
-  }
-  public set weightedCapacity(value: number) {
-    this._weightedCapacity = value;
-  }
-  public resetWeightedCapacity() {
-    this._weightedCapacity = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get weightedCapacityInput() {
-    return this._weightedCapacity;
-  }
-
-  // configurations - computed: false, optional: true, required: false
-  private _configurations = new EmrClusterMasterInstanceFleetInstanceTypeConfigsConfigurationsList(this, "configurations", true);
-  public get configurations() {
-    return this._configurations;
-  }
-  public putConfigurations(value: EmrClusterMasterInstanceFleetInstanceTypeConfigsConfigurations[] | cdktn.IResolvable) {
-    this._configurations.internalValue = value;
-  }
-  public resetConfigurations() {
-    this._configurations.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get configurationsInput() {
-    return this._configurations.internalValue;
-  }
-
-  // ebs_config - computed: false, optional: true, required: false
-  private _ebsConfig = new EmrClusterMasterInstanceFleetInstanceTypeConfigsEbsConfigList(this, "ebs_config", true);
-  public get ebsConfig() {
-    return this._ebsConfig;
-  }
-  public putEbsConfig(value: EmrClusterMasterInstanceFleetInstanceTypeConfigsEbsConfig[] | cdktn.IResolvable) {
-    this._ebsConfig.internalValue = value;
-  }
-  public resetEbsConfig() {
-    this._ebsConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ebsConfigInput() {
-    return this._ebsConfig.internalValue;
-  }
-}
-
-export class EmrClusterMasterInstanceFleetInstanceTypeConfigsList extends cdktn.ComplexList {
-  public internalValue? : EmrClusterMasterInstanceFleetInstanceTypeConfigs[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): EmrClusterMasterInstanceFleetInstanceTypeConfigsOutputReference {
-    return new EmrClusterMasterInstanceFleetInstanceTypeConfigsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return emrClusterCoreInstanceFleetInstanceTypeConfigsToHclTerraform(struct);
 }
 export interface EmrClusterMasterInstanceFleetLaunchSpecificationsOnDemandSpecification {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#allocation_strategy EmrCluster#allocation_strategy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#allocation_strategy EmrCluster#allocation_strategy}
   */
   readonly allocationStrategy: string;
 }
 
 export function emrClusterMasterInstanceFleetLaunchSpecificationsOnDemandSpecificationToTerraform(struct?: EmrClusterMasterInstanceFleetLaunchSpecificationsOnDemandSpecification | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allocation_strategy: cdktn.stringToTerraform(struct!.allocationStrategy),
-  }
+  return emrClusterCoreInstanceFleetLaunchSpecificationsOnDemandSpecificationToTerraform(struct);
 }
-
 
 export function emrClusterMasterInstanceFleetLaunchSpecificationsOnDemandSpecificationToHclTerraform(struct?: EmrClusterMasterInstanceFleetLaunchSpecificationsOnDemandSpecification | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allocation_strategy: {
-      value: cdktn.stringToHclTerraform(struct!.allocationStrategy),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EmrClusterMasterInstanceFleetLaunchSpecificationsOnDemandSpecificationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): EmrClusterMasterInstanceFleetLaunchSpecificationsOnDemandSpecification | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allocationStrategy !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allocationStrategy = this._allocationStrategy;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EmrClusterMasterInstanceFleetLaunchSpecificationsOnDemandSpecification | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allocationStrategy = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allocationStrategy = value.allocationStrategy;
-    }
-  }
-
-  // allocation_strategy - computed: false, optional: false, required: true
-  private _allocationStrategy?: string; 
-  public get allocationStrategy() {
-    return this.getStringAttribute('allocation_strategy');
-  }
-  public set allocationStrategy(value: string) {
-    this._allocationStrategy = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allocationStrategyInput() {
-    return this._allocationStrategy;
-  }
-}
-
-export class EmrClusterMasterInstanceFleetLaunchSpecificationsOnDemandSpecificationList extends cdktn.ComplexList {
-  public internalValue? : EmrClusterMasterInstanceFleetLaunchSpecificationsOnDemandSpecification[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): EmrClusterMasterInstanceFleetLaunchSpecificationsOnDemandSpecificationOutputReference {
-    return new EmrClusterMasterInstanceFleetLaunchSpecificationsOnDemandSpecificationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return emrClusterCoreInstanceFleetLaunchSpecificationsOnDemandSpecificationToHclTerraform(struct);
 }
 export interface EmrClusterMasterInstanceFleetLaunchSpecificationsSpotSpecification {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#allocation_strategy EmrCluster#allocation_strategy}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#allocation_strategy EmrCluster#allocation_strategy}
   */
   readonly allocationStrategy: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#block_duration_minutes EmrCluster#block_duration_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#block_duration_minutes EmrCluster#block_duration_minutes}
   */
   readonly blockDurationMinutes?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#timeout_action EmrCluster#timeout_action}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#timeout_action EmrCluster#timeout_action}
   */
   readonly timeoutAction: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#timeout_duration_minutes EmrCluster#timeout_duration_minutes}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#timeout_duration_minutes EmrCluster#timeout_duration_minutes}
   */
   readonly timeoutDurationMinutes: number;
 }
 
 export function emrClusterMasterInstanceFleetLaunchSpecificationsSpotSpecificationToTerraform(struct?: EmrClusterMasterInstanceFleetLaunchSpecificationsSpotSpecification | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allocation_strategy: cdktn.stringToTerraform(struct!.allocationStrategy),
-    block_duration_minutes: cdktn.numberToTerraform(struct!.blockDurationMinutes),
-    timeout_action: cdktn.stringToTerraform(struct!.timeoutAction),
-    timeout_duration_minutes: cdktn.numberToTerraform(struct!.timeoutDurationMinutes),
-  }
+  return emrClusterCoreInstanceFleetLaunchSpecificationsSpotSpecificationToTerraform(struct);
 }
-
 
 export function emrClusterMasterInstanceFleetLaunchSpecificationsSpotSpecificationToHclTerraform(struct?: EmrClusterMasterInstanceFleetLaunchSpecificationsSpotSpecification | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allocation_strategy: {
-      value: cdktn.stringToHclTerraform(struct!.allocationStrategy),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    block_duration_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.blockDurationMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    timeout_action: {
-      value: cdktn.stringToHclTerraform(struct!.timeoutAction),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    timeout_duration_minutes: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutDurationMinutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EmrClusterMasterInstanceFleetLaunchSpecificationsSpotSpecificationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): EmrClusterMasterInstanceFleetLaunchSpecificationsSpotSpecification | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allocationStrategy !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allocationStrategy = this._allocationStrategy;
-    }
-    if (this._blockDurationMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.blockDurationMinutes = this._blockDurationMinutes;
-    }
-    if (this._timeoutAction !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutAction = this._timeoutAction;
-    }
-    if (this._timeoutDurationMinutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutDurationMinutes = this._timeoutDurationMinutes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EmrClusterMasterInstanceFleetLaunchSpecificationsSpotSpecification | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._allocationStrategy = undefined;
-      this._blockDurationMinutes = undefined;
-      this._timeoutAction = undefined;
-      this._timeoutDurationMinutes = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._allocationStrategy = value.allocationStrategy;
-      this._blockDurationMinutes = value.blockDurationMinutes;
-      this._timeoutAction = value.timeoutAction;
-      this._timeoutDurationMinutes = value.timeoutDurationMinutes;
-    }
-  }
-
-  // allocation_strategy - computed: false, optional: false, required: true
-  private _allocationStrategy?: string; 
-  public get allocationStrategy() {
-    return this.getStringAttribute('allocation_strategy');
-  }
-  public set allocationStrategy(value: string) {
-    this._allocationStrategy = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allocationStrategyInput() {
-    return this._allocationStrategy;
-  }
-
-  // block_duration_minutes - computed: false, optional: true, required: false
-  private _blockDurationMinutes?: number; 
-  public get blockDurationMinutes() {
-    return this.getNumberAttribute('block_duration_minutes');
-  }
-  public set blockDurationMinutes(value: number) {
-    this._blockDurationMinutes = value;
-  }
-  public resetBlockDurationMinutes() {
-    this._blockDurationMinutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get blockDurationMinutesInput() {
-    return this._blockDurationMinutes;
-  }
-
-  // timeout_action - computed: false, optional: false, required: true
-  private _timeoutAction?: string; 
-  public get timeoutAction() {
-    return this.getStringAttribute('timeout_action');
-  }
-  public set timeoutAction(value: string) {
-    this._timeoutAction = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutActionInput() {
-    return this._timeoutAction;
-  }
-
-  // timeout_duration_minutes - computed: false, optional: false, required: true
-  private _timeoutDurationMinutes?: number; 
-  public get timeoutDurationMinutes() {
-    return this.getNumberAttribute('timeout_duration_minutes');
-  }
-  public set timeoutDurationMinutes(value: number) {
-    this._timeoutDurationMinutes = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutDurationMinutesInput() {
-    return this._timeoutDurationMinutes;
-  }
-}
-
-export class EmrClusterMasterInstanceFleetLaunchSpecificationsSpotSpecificationList extends cdktn.ComplexList {
-  public internalValue? : EmrClusterMasterInstanceFleetLaunchSpecificationsSpotSpecification[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): EmrClusterMasterInstanceFleetLaunchSpecificationsSpotSpecificationOutputReference {
-    return new EmrClusterMasterInstanceFleetLaunchSpecificationsSpotSpecificationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return emrClusterCoreInstanceFleetLaunchSpecificationsSpotSpecificationToHclTerraform(struct);
 }
 export interface EmrClusterMasterInstanceFleetLaunchSpecifications {
   /**
   * on_demand_specification block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#on_demand_specification EmrCluster#on_demand_specification}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#on_demand_specification EmrCluster#on_demand_specification}
   */
   readonly onDemandSpecification?: EmrClusterMasterInstanceFleetLaunchSpecificationsOnDemandSpecification[] | cdktn.IResolvable;
   /**
   * spot_specification block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#spot_specification EmrCluster#spot_specification}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#spot_specification EmrCluster#spot_specification}
   */
   readonly spotSpecification?: EmrClusterMasterInstanceFleetLaunchSpecificationsSpotSpecification[] | cdktn.IResolvable;
 }
 
-export function emrClusterMasterInstanceFleetLaunchSpecificationsToTerraform(struct?: EmrClusterMasterInstanceFleetLaunchSpecificationsOutputReference | EmrClusterMasterInstanceFleetLaunchSpecifications): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    on_demand_specification: cdktn.listMapper(emrClusterMasterInstanceFleetLaunchSpecificationsOnDemandSpecificationToTerraform, true)(struct!.onDemandSpecification),
-    spot_specification: cdktn.listMapper(emrClusterMasterInstanceFleetLaunchSpecificationsSpotSpecificationToTerraform, true)(struct!.spotSpecification),
-  }
+export function emrClusterMasterInstanceFleetLaunchSpecificationsToTerraform(struct?: EmrClusterCoreInstanceFleetLaunchSpecificationsOutputReference | EmrClusterMasterInstanceFleetLaunchSpecifications): any {
+  return emrClusterCoreInstanceFleetLaunchSpecificationsToTerraform(struct);
 }
 
-
-export function emrClusterMasterInstanceFleetLaunchSpecificationsToHclTerraform(struct?: EmrClusterMasterInstanceFleetLaunchSpecificationsOutputReference | EmrClusterMasterInstanceFleetLaunchSpecifications): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    on_demand_specification: {
-      value: cdktn.listMapperHcl(emrClusterMasterInstanceFleetLaunchSpecificationsOnDemandSpecificationToHclTerraform, true)(struct!.onDemandSpecification),
-      isBlock: true,
-      type: "list",
-      storageClassType: "EmrClusterMasterInstanceFleetLaunchSpecificationsOnDemandSpecificationList",
-    },
-    spot_specification: {
-      value: cdktn.listMapperHcl(emrClusterMasterInstanceFleetLaunchSpecificationsSpotSpecificationToHclTerraform, true)(struct!.spotSpecification),
-      isBlock: true,
-      type: "list",
-      storageClassType: "EmrClusterMasterInstanceFleetLaunchSpecificationsSpotSpecificationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EmrClusterMasterInstanceFleetLaunchSpecificationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): EmrClusterMasterInstanceFleetLaunchSpecifications | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._onDemandSpecification?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.onDemandSpecification = this._onDemandSpecification?.internalValue;
-    }
-    if (this._spotSpecification?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.spotSpecification = this._spotSpecification?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EmrClusterMasterInstanceFleetLaunchSpecifications | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._onDemandSpecification.internalValue = undefined;
-      this._spotSpecification.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._onDemandSpecification.internalValue = value.onDemandSpecification;
-      this._spotSpecification.internalValue = value.spotSpecification;
-    }
-  }
-
-  // on_demand_specification - computed: false, optional: true, required: false
-  private _onDemandSpecification = new EmrClusterMasterInstanceFleetLaunchSpecificationsOnDemandSpecificationList(this, "on_demand_specification", false);
-  public get onDemandSpecification() {
-    return this._onDemandSpecification;
-  }
-  public putOnDemandSpecification(value: EmrClusterMasterInstanceFleetLaunchSpecificationsOnDemandSpecification[] | cdktn.IResolvable) {
-    this._onDemandSpecification.internalValue = value;
-  }
-  public resetOnDemandSpecification() {
-    this._onDemandSpecification.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get onDemandSpecificationInput() {
-    return this._onDemandSpecification.internalValue;
-  }
-
-  // spot_specification - computed: false, optional: true, required: false
-  private _spotSpecification = new EmrClusterMasterInstanceFleetLaunchSpecificationsSpotSpecificationList(this, "spot_specification", false);
-  public get spotSpecification() {
-    return this._spotSpecification;
-  }
-  public putSpotSpecification(value: EmrClusterMasterInstanceFleetLaunchSpecificationsSpotSpecification[] | cdktn.IResolvable) {
-    this._spotSpecification.internalValue = value;
-  }
-  public resetSpotSpecification() {
-    this._spotSpecification.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get spotSpecificationInput() {
-    return this._spotSpecification.internalValue;
-  }
+export function emrClusterMasterInstanceFleetLaunchSpecificationsToHclTerraform(struct?: EmrClusterCoreInstanceFleetLaunchSpecificationsOutputReference | EmrClusterMasterInstanceFleetLaunchSpecifications): any {
+  return emrClusterCoreInstanceFleetLaunchSpecificationsToHclTerraform(struct);
 }
 export interface EmrClusterMasterInstanceFleet {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#name EmrCluster#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#name EmrCluster#name}
   */
   readonly name?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#target_on_demand_capacity EmrCluster#target_on_demand_capacity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#target_on_demand_capacity EmrCluster#target_on_demand_capacity}
   */
   readonly targetOnDemandCapacity?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#target_spot_capacity EmrCluster#target_spot_capacity}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#target_spot_capacity EmrCluster#target_spot_capacity}
   */
   readonly targetSpotCapacity?: number;
   /**
   * instance_type_configs block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#instance_type_configs EmrCluster#instance_type_configs}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#instance_type_configs EmrCluster#instance_type_configs}
   */
   readonly instanceTypeConfigs?: EmrClusterMasterInstanceFleetInstanceTypeConfigs[] | cdktn.IResolvable;
   /**
   * launch_specifications block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#launch_specifications EmrCluster#launch_specifications}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#launch_specifications EmrCluster#launch_specifications}
   */
   readonly launchSpecifications?: EmrClusterMasterInstanceFleetLaunchSpecifications;
 }
 
-export function emrClusterMasterInstanceFleetToTerraform(struct?: EmrClusterMasterInstanceFleetOutputReference | EmrClusterMasterInstanceFleet): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    target_on_demand_capacity: cdktn.numberToTerraform(struct!.targetOnDemandCapacity),
-    target_spot_capacity: cdktn.numberToTerraform(struct!.targetSpotCapacity),
-    instance_type_configs: cdktn.listMapper(emrClusterMasterInstanceFleetInstanceTypeConfigsToTerraform, true)(struct!.instanceTypeConfigs),
-    launch_specifications: emrClusterMasterInstanceFleetLaunchSpecificationsToTerraform(struct!.launchSpecifications),
-  }
+export function emrClusterMasterInstanceFleetToTerraform(struct?: EmrClusterCoreInstanceFleetOutputReference | EmrClusterMasterInstanceFleet): any {
+  return emrClusterCoreInstanceFleetToTerraform(struct);
 }
 
-
-export function emrClusterMasterInstanceFleetToHclTerraform(struct?: EmrClusterMasterInstanceFleetOutputReference | EmrClusterMasterInstanceFleet): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    target_on_demand_capacity: {
-      value: cdktn.numberToHclTerraform(struct!.targetOnDemandCapacity),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    target_spot_capacity: {
-      value: cdktn.numberToHclTerraform(struct!.targetSpotCapacity),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    instance_type_configs: {
-      value: cdktn.listMapperHcl(emrClusterMasterInstanceFleetInstanceTypeConfigsToHclTerraform, true)(struct!.instanceTypeConfigs),
-      isBlock: true,
-      type: "set",
-      storageClassType: "EmrClusterMasterInstanceFleetInstanceTypeConfigsList",
-    },
-    launch_specifications: {
-      value: emrClusterMasterInstanceFleetLaunchSpecificationsToHclTerraform(struct!.launchSpecifications),
-      isBlock: true,
-      type: "list",
-      storageClassType: "EmrClusterMasterInstanceFleetLaunchSpecificationsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EmrClusterMasterInstanceFleetOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): EmrClusterMasterInstanceFleet | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._targetOnDemandCapacity !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetOnDemandCapacity = this._targetOnDemandCapacity;
-    }
-    if (this._targetSpotCapacity !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetSpotCapacity = this._targetSpotCapacity;
-    }
-    if (this._instanceTypeConfigs?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceTypeConfigs = this._instanceTypeConfigs?.internalValue;
-    }
-    if (this._launchSpecifications?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.launchSpecifications = this._launchSpecifications?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EmrClusterMasterInstanceFleet | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._name = undefined;
-      this._targetOnDemandCapacity = undefined;
-      this._targetSpotCapacity = undefined;
-      this._instanceTypeConfigs.internalValue = undefined;
-      this._launchSpecifications.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._name = value.name;
-      this._targetOnDemandCapacity = value.targetOnDemandCapacity;
-      this._targetSpotCapacity = value.targetSpotCapacity;
-      this._instanceTypeConfigs.internalValue = value.instanceTypeConfigs;
-      this._launchSpecifications.internalValue = value.launchSpecifications;
-    }
-  }
-
-  // id - computed: true, optional: false, required: false
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // provisioned_on_demand_capacity - computed: true, optional: false, required: false
-  public get provisionedOnDemandCapacity() {
-    return this.getNumberAttribute('provisioned_on_demand_capacity');
-  }
-
-  // provisioned_spot_capacity - computed: true, optional: false, required: false
-  public get provisionedSpotCapacity() {
-    return this.getNumberAttribute('provisioned_spot_capacity');
-  }
-
-  // target_on_demand_capacity - computed: false, optional: true, required: false
-  private _targetOnDemandCapacity?: number; 
-  public get targetOnDemandCapacity() {
-    return this.getNumberAttribute('target_on_demand_capacity');
-  }
-  public set targetOnDemandCapacity(value: number) {
-    this._targetOnDemandCapacity = value;
-  }
-  public resetTargetOnDemandCapacity() {
-    this._targetOnDemandCapacity = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetOnDemandCapacityInput() {
-    return this._targetOnDemandCapacity;
-  }
-
-  // target_spot_capacity - computed: false, optional: true, required: false
-  private _targetSpotCapacity?: number; 
-  public get targetSpotCapacity() {
-    return this.getNumberAttribute('target_spot_capacity');
-  }
-  public set targetSpotCapacity(value: number) {
-    this._targetSpotCapacity = value;
-  }
-  public resetTargetSpotCapacity() {
-    this._targetSpotCapacity = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetSpotCapacityInput() {
-    return this._targetSpotCapacity;
-  }
-
-  // instance_type_configs - computed: false, optional: true, required: false
-  private _instanceTypeConfigs = new EmrClusterMasterInstanceFleetInstanceTypeConfigsList(this, "instance_type_configs", true);
-  public get instanceTypeConfigs() {
-    return this._instanceTypeConfigs;
-  }
-  public putInstanceTypeConfigs(value: EmrClusterMasterInstanceFleetInstanceTypeConfigs[] | cdktn.IResolvable) {
-    this._instanceTypeConfigs.internalValue = value;
-  }
-  public resetInstanceTypeConfigs() {
-    this._instanceTypeConfigs.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceTypeConfigsInput() {
-    return this._instanceTypeConfigs.internalValue;
-  }
-
-  // launch_specifications - computed: false, optional: true, required: false
-  private _launchSpecifications = new EmrClusterMasterInstanceFleetLaunchSpecificationsOutputReference(this, "launch_specifications");
-  public get launchSpecifications() {
-    return this._launchSpecifications;
-  }
-  public putLaunchSpecifications(value: EmrClusterMasterInstanceFleetLaunchSpecifications) {
-    this._launchSpecifications.internalValue = value;
-  }
-  public resetLaunchSpecifications() {
-    this._launchSpecifications.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get launchSpecificationsInput() {
-    return this._launchSpecifications.internalValue;
-  }
+export function emrClusterMasterInstanceFleetToHclTerraform(struct?: EmrClusterCoreInstanceFleetOutputReference | EmrClusterMasterInstanceFleet): any {
+  return emrClusterCoreInstanceFleetToHclTerraform(struct);
 }
 export interface EmrClusterMasterInstanceGroupEbsConfig {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#iops EmrCluster#iops}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#iops EmrCluster#iops}
   */
   readonly iops?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#size EmrCluster#size}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#size EmrCluster#size}
   */
   readonly size: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#throughput EmrCluster#throughput}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#throughput EmrCluster#throughput}
   */
   readonly throughput?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#type EmrCluster#type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#type EmrCluster#type}
   */
   readonly type: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#volumes_per_instance EmrCluster#volumes_per_instance}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#volumes_per_instance EmrCluster#volumes_per_instance}
   */
   readonly volumesPerInstance?: number;
 }
 
 export function emrClusterMasterInstanceGroupEbsConfigToTerraform(struct?: EmrClusterMasterInstanceGroupEbsConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    iops: cdktn.numberToTerraform(struct!.iops),
-    size: cdktn.numberToTerraform(struct!.size),
-    throughput: cdktn.numberToTerraform(struct!.throughput),
-    type: cdktn.stringToTerraform(struct!.type),
-    volumes_per_instance: cdktn.numberToTerraform(struct!.volumesPerInstance),
-  }
+  return emrClusterCoreInstanceGroupEbsConfigToTerraform(struct);
 }
-
 
 export function emrClusterMasterInstanceGroupEbsConfigToHclTerraform(struct?: EmrClusterMasterInstanceGroupEbsConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    iops: {
-      value: cdktn.numberToHclTerraform(struct!.iops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    size: {
-      value: cdktn.numberToHclTerraform(struct!.size),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    throughput: {
-      value: cdktn.numberToHclTerraform(struct!.throughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    volumes_per_instance: {
-      value: cdktn.numberToHclTerraform(struct!.volumesPerInstance),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class EmrClusterMasterInstanceGroupEbsConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): EmrClusterMasterInstanceGroupEbsConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._iops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.iops = this._iops;
-    }
-    if (this._size !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.size = this._size;
-    }
-    if (this._throughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.throughput = this._throughput;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    if (this._volumesPerInstance !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.volumesPerInstance = this._volumesPerInstance;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: EmrClusterMasterInstanceGroupEbsConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._iops = undefined;
-      this._size = undefined;
-      this._throughput = undefined;
-      this._type = undefined;
-      this._volumesPerInstance = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._iops = value.iops;
-      this._size = value.size;
-      this._throughput = value.throughput;
-      this._type = value.type;
-      this._volumesPerInstance = value.volumesPerInstance;
-    }
-  }
-
-  // iops - computed: false, optional: true, required: false
-  private _iops?: number; 
-  public get iops() {
-    return this.getNumberAttribute('iops');
-  }
-  public set iops(value: number) {
-    this._iops = value;
-  }
-  public resetIops() {
-    this._iops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get iopsInput() {
-    return this._iops;
-  }
-
-  // size - computed: false, optional: false, required: true
-  private _size?: number; 
-  public get size() {
-    return this.getNumberAttribute('size');
-  }
-  public set size(value: number) {
-    this._size = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sizeInput() {
-    return this._size;
-  }
-
-  // throughput - computed: false, optional: true, required: false
-  private _throughput?: number; 
-  public get throughput() {
-    return this.getNumberAttribute('throughput');
-  }
-  public set throughput(value: number) {
-    this._throughput = value;
-  }
-  public resetThroughput() {
-    this._throughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get throughputInput() {
-    return this._throughput;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-
-  // volumes_per_instance - computed: false, optional: true, required: false
-  private _volumesPerInstance?: number; 
-  public get volumesPerInstance() {
-    return this.getNumberAttribute('volumes_per_instance');
-  }
-  public set volumesPerInstance(value: number) {
-    this._volumesPerInstance = value;
-  }
-  public resetVolumesPerInstance() {
-    this._volumesPerInstance = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get volumesPerInstanceInput() {
-    return this._volumesPerInstance;
-  }
-}
-
-export class EmrClusterMasterInstanceGroupEbsConfigList extends cdktn.ComplexList {
-  public internalValue? : EmrClusterMasterInstanceGroupEbsConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): EmrClusterMasterInstanceGroupEbsConfigOutputReference {
-    return new EmrClusterMasterInstanceGroupEbsConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return emrClusterCoreInstanceGroupEbsConfigToHclTerraform(struct);
 }
 export interface EmrClusterMasterInstanceGroup {
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#bid_price EmrCluster#bid_price}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#bid_price EmrCluster#bid_price}
   */
   readonly bidPrice?: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#instance_count EmrCluster#instance_count}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#instance_count EmrCluster#instance_count}
   */
   readonly instanceCount?: number;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#instance_type EmrCluster#instance_type}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#instance_type EmrCluster#instance_type}
   */
   readonly instanceType: string;
   /**
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#name EmrCluster#name}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#name EmrCluster#name}
   */
   readonly name?: string;
   /**
   * ebs_config block
   *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#ebs_config EmrCluster#ebs_config}
+  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#ebs_config EmrCluster#ebs_config}
   */
   readonly ebsConfig?: EmrClusterMasterInstanceGroupEbsConfig[] | cdktn.IResolvable;
 }
@@ -4937,7 +3588,7 @@ export function emrClusterMasterInstanceGroupToTerraform(struct?: EmrClusterMast
     instance_count: cdktn.numberToTerraform(struct!.instanceCount),
     instance_type: cdktn.stringToTerraform(struct!.instanceType),
     name: cdktn.stringToTerraform(struct!.name),
-    ebs_config: cdktn.listMapper(emrClusterMasterInstanceGroupEbsConfigToTerraform, true)(struct!.ebsConfig),
+    ebs_config: cdktn.listMapper(emrClusterCoreInstanceGroupEbsConfigToTerraform, true)(struct!.ebsConfig),
   }
 }
 
@@ -4973,10 +3624,10 @@ export function emrClusterMasterInstanceGroupToHclTerraform(struct?: EmrClusterM
       storageClassType: "string",
     },
     ebs_config: {
-      value: cdktn.listMapperHcl(emrClusterMasterInstanceGroupEbsConfigToHclTerraform, true)(struct!.ebsConfig),
+      value: cdktn.listMapperHcl(emrClusterCoreInstanceGroupEbsConfigToHclTerraform, true)(struct!.ebsConfig),
       isBlock: true,
       type: "set",
-      storageClassType: "EmrClusterMasterInstanceGroupEbsConfigList",
+      storageClassType: "EmrClusterCoreInstanceGroupEbsConfigList",
     },
   };
 
@@ -5107,7 +3758,7 @@ export class EmrClusterMasterInstanceGroupOutputReference extends cdktn.ComplexO
   }
 
   // ebs_config - computed: false, optional: true, required: false
-  private _ebsConfig = new EmrClusterMasterInstanceGroupEbsConfigList(this, "ebs_config", true);
+  private _ebsConfig = new EmrClusterCoreInstanceGroupEbsConfigList(this, "ebs_config", true);
   public get ebsConfig() {
     return this._ebsConfig;
   }
@@ -5118,13 +3769,13 @@ export class EmrClusterMasterInstanceGroupOutputReference extends cdktn.ComplexO
     this._ebsConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ebsConfigInput() {
+  public get ebsConfigInput(): EmrClusterMasterInstanceGroupEbsConfig[] | cdktn.IResolvable | undefined {
     return this._ebsConfig.internalValue;
   }
 }
 
 /**
-* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster aws_emr_cluster}
+* Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster aws_emr_cluster}
 */
 export class EmrCluster extends cdktn.TerraformResource {
 
@@ -5140,7 +3791,7 @@ export class EmrCluster extends cdktn.TerraformResource {
   * Generates CDKTN code for importing a EmrCluster resource upon running "cdktn plan <stack-name>"
   * @param scope The scope in which to define this construct
   * @param importToId The construct id used in the generated config for the EmrCluster to import
-  * @param importFromId The id of the existing EmrCluster that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster#import import section} in the documentation of this resource for the id to use
+  * @param importFromId The id of the existing EmrCluster that should be imported. Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster#import import section} in the documentation of this resource for the id to use
   * @param provider? Optional instance of the provider where the EmrCluster to import is found
   */
   public static generateConfigForImport(scope: Construct, importToId: string, importFromId: string, provider?: cdktn.TerraformProvider) {
@@ -5152,7 +3803,7 @@ export class EmrCluster extends cdktn.TerraformResource {
   // ===========
 
   /**
-  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.74.0/docs/resources/emr_cluster aws_emr_cluster} Resource
+  * Create a new {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/emr_cluster aws_emr_cluster} Resource
   *
   * @param scope The scope in which to define this construct
   * @param id The scoped construct ID. Must be unique amongst siblings in the same scope
@@ -5163,7 +3814,7 @@ export class EmrCluster extends cdktn.TerraformResource {
       terraformResourceType: 'aws_emr_cluster',
       terraformGeneratorMetadata: {
         providerName: 'aws',
-        providerVersion: '6.74.0',
+        providerVersion: '6.75.0',
         providerVersionConstraint: '~> 6.0'
       },
       provider: config.provider,
@@ -5750,7 +4401,7 @@ export class EmrCluster extends cdktn.TerraformResource {
   }
 
   // master_instance_fleet - computed: false, optional: true, required: false
-  private _masterInstanceFleet = new EmrClusterMasterInstanceFleetOutputReference(this, "master_instance_fleet");
+  private _masterInstanceFleet = new EmrClusterCoreInstanceFleetOutputReference(this, "master_instance_fleet");
   public get masterInstanceFleet() {
     return this._masterInstanceFleet;
   }
@@ -5761,7 +4412,7 @@ export class EmrCluster extends cdktn.TerraformResource {
     this._masterInstanceFleet.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get masterInstanceFleetInput() {
+  public get masterInstanceFleetInput(): EmrClusterMasterInstanceFleet | undefined {
     return this._masterInstanceFleet.internalValue;
   }
 
@@ -5820,7 +4471,7 @@ export class EmrCluster extends cdktn.TerraformResource {
       core_instance_group: emrClusterCoreInstanceGroupToTerraform(this._coreInstanceGroup.internalValue),
       ec2_attributes: emrClusterEc2AttributesToTerraform(this._ec2Attributes.internalValue),
       kerberos_attributes: emrClusterKerberosAttributesToTerraform(this._kerberosAttributes.internalValue),
-      master_instance_fleet: emrClusterMasterInstanceFleetToTerraform(this._masterInstanceFleet.internalValue),
+      master_instance_fleet: emrClusterCoreInstanceFleetToTerraform(this._masterInstanceFleet.internalValue),
       master_instance_group: emrClusterMasterInstanceGroupToTerraform(this._masterInstanceGroup.internalValue),
     };
   }
@@ -6026,10 +4677,10 @@ export class EmrCluster extends cdktn.TerraformResource {
         storageClassType: "EmrClusterKerberosAttributesList",
       },
       master_instance_fleet: {
-        value: emrClusterMasterInstanceFleetToHclTerraform(this._masterInstanceFleet.internalValue),
+        value: emrClusterCoreInstanceFleetToHclTerraform(this._masterInstanceFleet.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "EmrClusterMasterInstanceFleetList",
+        storageClassType: "EmrClusterCoreInstanceFleetList",
       },
       master_instance_group: {
         value: emrClusterMasterInstanceGroupToHclTerraform(this._masterInstanceGroup.internalValue),
