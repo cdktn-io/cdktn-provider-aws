@@ -4,7 +4,9 @@
 
 ### BackupSelection <a name="BackupSelection" id="@cdktn/provider-aws.backupSelection.BackupSelection"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection aws_backup_selection}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection | aws_backup_selection}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.backupSelection.BackupSelection.Initializer"></a>
 
@@ -592,7 +594,7 @@ The construct id used in the generated config for the BackupSelection to import.
 
 The id of the existing BackupSelection that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1016,7 +1018,7 @@ public readonly stringEquals: IResolvable | BackupSelectionConditionStringEquals
 
 string_equals block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#string_equals BackupSelection#string_equals}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#string_equals | BackupSelection#string_equals}
 
 ---
 
@@ -1030,7 +1032,7 @@ public readonly stringLike: IResolvable | BackupSelectionConditionStringLike[];
 
 string_like block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#string_like BackupSelection#string_like}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#string_like | BackupSelection#string_like}
 
 ---
 
@@ -1044,7 +1046,7 @@ public readonly stringNotEquals: IResolvable | BackupSelectionConditionStringNot
 
 string_not_equals block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#string_not_equals BackupSelection#string_not_equals}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#string_not_equals | BackupSelection#string_not_equals}
 
 ---
 
@@ -1058,7 +1060,7 @@ public readonly stringNotLike: IResolvable | BackupSelectionConditionStringNotLi
 
 string_not_like block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#string_not_like BackupSelection#string_not_like}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#string_not_like | BackupSelection#string_not_like}
 
 ---
 
@@ -1076,8 +1078,8 @@ const backupSelectionConditionStringEquals: backupSelection.BackupSelectionCondi
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConditionStringEquals.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#key BackupSelection#key}. |
-| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConditionStringEquals.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#value BackupSelection#value}. |
+| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConditionStringEquals.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#key \| BackupSelection#key}. |
+| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConditionStringEquals.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#value \| BackupSelection#value}. |
 
 ---
 
@@ -1089,7 +1091,7 @@ public readonly key: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#key BackupSelection#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#key | BackupSelection#key}.
 
 ---
 
@@ -1101,7 +1103,7 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#value BackupSelection#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#value | BackupSelection#value}.
 
 ---
 
@@ -1119,8 +1121,8 @@ const backupSelectionConditionStringLike: backupSelection.BackupSelectionConditi
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConditionStringLike.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#key BackupSelection#key}. |
-| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConditionStringLike.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#value BackupSelection#value}. |
+| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConditionStringLike.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#key \| BackupSelection#key}. |
+| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConditionStringLike.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#value \| BackupSelection#value}. |
 
 ---
 
@@ -1132,7 +1134,7 @@ public readonly key: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#key BackupSelection#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#key | BackupSelection#key}.
 
 ---
 
@@ -1144,7 +1146,7 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#value BackupSelection#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#value | BackupSelection#value}.
 
 ---
 
@@ -1162,8 +1164,8 @@ const backupSelectionConditionStringNotEquals: backupSelection.BackupSelectionCo
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConditionStringNotEquals.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#key BackupSelection#key}. |
-| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConditionStringNotEquals.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#value BackupSelection#value}. |
+| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConditionStringNotEquals.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#key \| BackupSelection#key}. |
+| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConditionStringNotEquals.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#value \| BackupSelection#value}. |
 
 ---
 
@@ -1175,7 +1177,7 @@ public readonly key: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#key BackupSelection#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#key | BackupSelection#key}.
 
 ---
 
@@ -1187,7 +1189,7 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#value BackupSelection#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#value | BackupSelection#value}.
 
 ---
 
@@ -1205,8 +1207,8 @@ const backupSelectionConditionStringNotLike: backupSelection.BackupSelectionCond
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConditionStringNotLike.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#key BackupSelection#key}. |
-| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConditionStringNotLike.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#value BackupSelection#value}. |
+| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConditionStringNotLike.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#key \| BackupSelection#key}. |
+| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConditionStringNotLike.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#value \| BackupSelection#value}. |
 
 ---
 
@@ -1218,7 +1220,7 @@ public readonly key: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#key BackupSelection#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#key | BackupSelection#key}.
 
 ---
 
@@ -1230,7 +1232,7 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#value BackupSelection#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#value | BackupSelection#value}.
 
 ---
 
@@ -1255,14 +1257,14 @@ const backupSelectionConfig: backupSelection.BackupSelectionConfig = { ... }
 | <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConfig.property.iamRoleArn">iamRoleArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#iam_role_arn BackupSelection#iam_role_arn}. |
-| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#name BackupSelection#name}. |
-| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConfig.property.planId">planId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#plan_id BackupSelection#plan_id}. |
+| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConfig.property.iamRoleArn">iamRoleArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#iam_role_arn \| BackupSelection#iam_role_arn}. |
+| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConfig.property.name">name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#name \| BackupSelection#name}. |
+| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConfig.property.planId">planId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#plan_id \| BackupSelection#plan_id}. |
 | <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConfig.property.condition">condition</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.backupSelection.BackupSelectionCondition">BackupSelectionCondition</a>[]</code> | condition block. |
-| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#id BackupSelection#id}. |
-| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConfig.property.notResources">notResources</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#not_resources BackupSelection#not_resources}. |
+| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#id \| BackupSelection#id}. |
+| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConfig.property.notResources">notResources</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#not_resources \| BackupSelection#not_resources}. |
 | <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConfig.property.region">region</a></code> | <code>string</code> | Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference). |
-| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConfig.property.resources">resources</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#resources BackupSelection#resources}. |
+| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConfig.property.resources">resources</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#resources \| BackupSelection#resources}. |
 | <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionConfig.property.selectionTag">selectionTag</a></code> | <code>cdktn.IResolvable \| <a href="#@cdktn/provider-aws.backupSelection.BackupSelectionSelectionTag">BackupSelectionSelectionTag</a>[]</code> | selection_tag block. |
 
 ---
@@ -1345,7 +1347,7 @@ public readonly iamRoleArn: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#iam_role_arn BackupSelection#iam_role_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#iam_role_arn | BackupSelection#iam_role_arn}.
 
 ---
 
@@ -1357,7 +1359,7 @@ public readonly name: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#name BackupSelection#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#name | BackupSelection#name}.
 
 ---
 
@@ -1369,7 +1371,7 @@ public readonly planId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#plan_id BackupSelection#plan_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#plan_id | BackupSelection#plan_id}.
 
 ---
 
@@ -1383,7 +1385,7 @@ public readonly condition: IResolvable | BackupSelectionCondition[];
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#condition BackupSelection#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#condition | BackupSelection#condition}
 
 ---
 
@@ -1395,7 +1397,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#id BackupSelection#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#id | BackupSelection#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1410,7 +1412,7 @@ public readonly notResources: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#not_resources BackupSelection#not_resources}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#not_resources | BackupSelection#not_resources}.
 
 ---
 
@@ -1424,7 +1426,7 @@ public readonly region: string;
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#region BackupSelection#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#region | BackupSelection#region}
 
 ---
 
@@ -1436,7 +1438,7 @@ public readonly resources: string[];
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#resources BackupSelection#resources}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#resources | BackupSelection#resources}.
 
 ---
 
@@ -1450,7 +1452,7 @@ public readonly selectionTag: IResolvable | BackupSelectionSelectionTag[];
 
 selection_tag block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#selection_tag BackupSelection#selection_tag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#selection_tag | BackupSelection#selection_tag}
 
 ---
 
@@ -1468,9 +1470,9 @@ const backupSelectionSelectionTag: backupSelection.BackupSelectionSelectionTag =
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionSelectionTag.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#key BackupSelection#key}. |
-| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionSelectionTag.property.type">type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#type BackupSelection#type}. |
-| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionSelectionTag.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#value BackupSelection#value}. |
+| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionSelectionTag.property.key">key</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#key \| BackupSelection#key}. |
+| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionSelectionTag.property.type">type</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#type \| BackupSelection#type}. |
+| <code><a href="#@cdktn/provider-aws.backupSelection.BackupSelectionSelectionTag.property.value">value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#value \| BackupSelection#value}. |
 
 ---
 
@@ -1482,7 +1484,7 @@ public readonly key: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#key BackupSelection#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#key | BackupSelection#key}.
 
 ---
 
@@ -1494,7 +1496,7 @@ public readonly type: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#type BackupSelection#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#type | BackupSelection#type}.
 
 ---
 
@@ -1506,13 +1508,15 @@ public readonly value: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#value BackupSelection#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_selection#value | BackupSelection#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### BackupSelectionConditionList <a name="BackupSelectionConditionList" id="@cdktn/provider-aws.backupSelection.BackupSelectionConditionList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.backupSelection.BackupSelectionConditionList.Initializer"></a>
 
@@ -1673,6 +1677,8 @@ public readonly internalValue: IResolvable | BackupSelectionCondition[];
 
 
 ### BackupSelectionConditionOutputReference <a name="BackupSelectionConditionOutputReference" id="@cdktn/provider-aws.backupSelection.BackupSelectionConditionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.backupSelection.BackupSelectionConditionOutputReference.Initializer"></a>
 
@@ -2109,6 +2115,8 @@ public readonly internalValue: IResolvable | BackupSelectionCondition;
 
 ### BackupSelectionConditionStringLikeList <a name="BackupSelectionConditionStringLikeList" id="@cdktn/provider-aws.backupSelection.BackupSelectionConditionStringLikeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.backupSelection.BackupSelectionConditionStringLikeList.Initializer"></a>
 
 ```typescript
@@ -2268,6 +2276,8 @@ public readonly internalValue: IResolvable | BackupSelectionConditionStringLike[
 
 
 ### BackupSelectionConditionStringLikeOutputReference <a name="BackupSelectionConditionStringLikeOutputReference" id="@cdktn/provider-aws.backupSelection.BackupSelectionConditionStringLikeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.backupSelection.BackupSelectionConditionStringLikeOutputReference.Initializer"></a>
 
@@ -2580,6 +2590,8 @@ public readonly internalValue: IResolvable | BackupSelectionConditionStringLike;
 
 ### BackupSelectionSelectionTagList <a name="BackupSelectionSelectionTagList" id="@cdktn/provider-aws.backupSelection.BackupSelectionSelectionTagList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.backupSelection.BackupSelectionSelectionTagList.Initializer"></a>
 
 ```typescript
@@ -2739,6 +2751,8 @@ public readonly internalValue: IResolvable | BackupSelectionSelectionTag[];
 
 
 ### BackupSelectionSelectionTagOutputReference <a name="BackupSelectionSelectionTagOutputReference" id="@cdktn/provider-aws.backupSelection.BackupSelectionSelectionTagOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.backupSelection.BackupSelectionSelectionTagOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsAppmeshVirtualNode <a name="DataAwsAppmeshVirtualNode" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNode"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node aws_appmesh_virtual_node}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node | aws_appmesh_virtual_node}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNode.Initializer"></a>
 
@@ -39,12 +41,12 @@ DataAwsAppmeshVirtualNode.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNode.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNode.Initializer.parameter.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNode.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNode.Initializer.parameter.meshName">meshName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#mesh_name DataAwsAppmeshVirtualNode#mesh_name}. |
-| <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNode.Initializer.parameter.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#name DataAwsAppmeshVirtualNode#name}. |
-| <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNode.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#id DataAwsAppmeshVirtualNode#id}. |
-| <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNode.Initializer.parameter.meshOwner">meshOwner</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#mesh_owner DataAwsAppmeshVirtualNode#mesh_owner}. |
+| <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNode.Initializer.parameter.meshName">meshName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#mesh_name \| DataAwsAppmeshVirtualNode#mesh_name}. |
+| <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNode.Initializer.parameter.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#name \| DataAwsAppmeshVirtualNode#name}. |
+| <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNode.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#id \| DataAwsAppmeshVirtualNode#id}. |
+| <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNode.Initializer.parameter.meshOwner">meshOwner</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#mesh_owner \| DataAwsAppmeshVirtualNode#mesh_owner}. |
 | <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNode.Initializer.parameter.region">region</a></code> | <code>java.lang.String</code> | Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference). |
-| <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNode.Initializer.parameter.tags">tags</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#tags DataAwsAppmeshVirtualNode#tags}. |
+| <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNode.Initializer.parameter.tags">tags</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#tags \| DataAwsAppmeshVirtualNode#tags}. |
 
 ---
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#mesh_name DataAwsAppmeshVirtualNode#mesh_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#mesh_name | DataAwsAppmeshVirtualNode#mesh_name}.
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#name DataAwsAppmeshVirtualNode#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#name | DataAwsAppmeshVirtualNode#name}.
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#id DataAwsAppmeshVirtualNode#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#id | DataAwsAppmeshVirtualNode#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -139,7 +141,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#mesh_owner DataAwsAppmeshVirtualNode#mesh_owner}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#mesh_owner | DataAwsAppmeshVirtualNode#mesh_owner}.
 
 ---
 
@@ -149,7 +151,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#region DataAwsAppmeshVirtualNode#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#region | DataAwsAppmeshVirtualNode#region}
 
 ---
 
@@ -157,7 +159,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.util.Map<java.lang.String, java.lang.String>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#tags DataAwsAppmeshVirtualNode#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#tags | DataAwsAppmeshVirtualNode#tags}.
 
 ---
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the DataAwsAppmeshVirtualNode 
 
 The id of the existing DataAwsAppmeshVirtualNode that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -960,12 +962,12 @@ DataAwsAppmeshVirtualNodeConfig.builder()
 | <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeConfig.property.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeConfig.property.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeConfig.property.meshName">meshName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#mesh_name DataAwsAppmeshVirtualNode#mesh_name}. |
-| <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeConfig.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#name DataAwsAppmeshVirtualNode#name}. |
-| <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#id DataAwsAppmeshVirtualNode#id}. |
-| <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeConfig.property.meshOwner">meshOwner</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#mesh_owner DataAwsAppmeshVirtualNode#mesh_owner}. |
+| <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeConfig.property.meshName">meshName</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#mesh_name \| DataAwsAppmeshVirtualNode#mesh_name}. |
+| <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeConfig.property.name">name</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#name \| DataAwsAppmeshVirtualNode#name}. |
+| <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#id \| DataAwsAppmeshVirtualNode#id}. |
+| <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeConfig.property.meshOwner">meshOwner</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#mesh_owner \| DataAwsAppmeshVirtualNode#mesh_owner}. |
 | <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeConfig.property.region">region</a></code> | <code>java.lang.String</code> | Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference). |
-| <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeConfig.property.tags">tags</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#tags DataAwsAppmeshVirtualNode#tags}. |
+| <code><a href="#@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeConfig.property.tags">tags</a></code> | <code>java.util.Map<java.lang.String, java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#tags \| DataAwsAppmeshVirtualNode#tags}. |
 
 ---
 
@@ -1047,7 +1049,7 @@ public java.lang.String getMeshName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#mesh_name DataAwsAppmeshVirtualNode#mesh_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#mesh_name | DataAwsAppmeshVirtualNode#mesh_name}.
 
 ---
 
@@ -1059,7 +1061,7 @@ public java.lang.String getName();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#name DataAwsAppmeshVirtualNode#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#name | DataAwsAppmeshVirtualNode#name}.
 
 ---
 
@@ -1071,7 +1073,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#id DataAwsAppmeshVirtualNode#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#id | DataAwsAppmeshVirtualNode#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1086,7 +1088,7 @@ public java.lang.String getMeshOwner();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#mesh_owner DataAwsAppmeshVirtualNode#mesh_owner}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#mesh_owner | DataAwsAppmeshVirtualNode#mesh_owner}.
 
 ---
 
@@ -1100,7 +1102,7 @@ public java.lang.String getRegion();
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#region DataAwsAppmeshVirtualNode#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#region | DataAwsAppmeshVirtualNode#region}
 
 ---
 
@@ -1112,7 +1114,7 @@ public java.util.Map<java.lang.String, java.lang.String> getTags();
 
 - *Type:* java.util.Map<java.lang.String, java.lang.String>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#tags DataAwsAppmeshVirtualNode#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/appmesh_virtual_node#tags | DataAwsAppmeshVirtualNode#tags}.
 
 ---
 
@@ -1960,6 +1962,8 @@ DataAwsAppmeshVirtualNodeSpecServiceDiscoveryDns.builder()
 
 ### DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyList <a name="DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyList.Initializer"></a>
 
 ```java
@@ -2108,6 +2112,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyOutputReference <a name="DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyOutputReference.Initializer"></a>
 
@@ -2387,6 +2393,8 @@ public DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicy getInternalValue
 
 ### DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsCertificateList <a name="DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsCertificateList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsCertificateList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsCertificateList.Initializer"></a>
 
 ```java
@@ -2535,6 +2543,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsCertificateOutputReference <a name="DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsCertificateOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsCertificateOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsCertificateOutputReference.Initializer"></a>
 
@@ -2825,6 +2835,8 @@ public DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsCertificate ge
 
 ### DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsList <a name="DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsList.Initializer"></a>
 
 ```java
@@ -2973,6 +2985,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsOutputReference <a name="DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsOutputReference.Initializer"></a>
 
@@ -3285,6 +3299,8 @@ public DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTls getInternalVa
 
 ### DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationList <a name="DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationList.Initializer"></a>
 
 ```java
@@ -3433,6 +3449,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationOutputReference <a name="DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationOutputReference.Initializer"></a>
 
@@ -3723,6 +3741,8 @@ public DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidation get
 
 ### DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationTrustAcmList <a name="DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationTrustAcmList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationTrustAcmList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationTrustAcmList.Initializer"></a>
 
 ```java
@@ -3871,6 +3891,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationTrustAcmOutputReference <a name="DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationTrustAcmOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationTrustAcmOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationTrustAcmOutputReference.Initializer"></a>
 
@@ -4150,6 +4172,8 @@ public DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationTrus
 
 ### DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationTrustList <a name="DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationTrustList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationTrustList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationTrustList.Initializer"></a>
 
 ```java
@@ -4298,6 +4322,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationTrustOutputReference <a name="DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationTrustOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationTrustOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationTrustOutputReference.Initializer"></a>
 
@@ -4599,6 +4625,8 @@ public DataAwsAppmeshVirtualNodeSpecBackendDefaultsClientPolicyTlsValidationTrus
 
 ### DataAwsAppmeshVirtualNodeSpecBackendDefaultsList <a name="DataAwsAppmeshVirtualNodeSpecBackendDefaultsList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsList.Initializer"></a>
 
 ```java
@@ -4747,6 +4775,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecBackendDefaultsOutputReference <a name="DataAwsAppmeshVirtualNodeSpecBackendDefaultsOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendDefaultsOutputReference.Initializer"></a>
 
@@ -5026,6 +5056,8 @@ public DataAwsAppmeshVirtualNodeSpecBackendDefaults getInternalValue();
 
 ### DataAwsAppmeshVirtualNodeSpecBackendList <a name="DataAwsAppmeshVirtualNodeSpecBackendList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendList.Initializer"></a>
 
 ```java
@@ -5174,6 +5206,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecBackendOutputReference <a name="DataAwsAppmeshVirtualNodeSpecBackendOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendOutputReference.Initializer"></a>
 
@@ -5453,6 +5487,8 @@ public DataAwsAppmeshVirtualNodeSpecBackend getInternalValue();
 
 ### DataAwsAppmeshVirtualNodeSpecBackendVirtualServiceList <a name="DataAwsAppmeshVirtualNodeSpecBackendVirtualServiceList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendVirtualServiceList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendVirtualServiceList.Initializer"></a>
 
 ```java
@@ -5601,6 +5637,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecBackendVirtualServiceOutputReference <a name="DataAwsAppmeshVirtualNodeSpecBackendVirtualServiceOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendVirtualServiceOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecBackendVirtualServiceOutputReference.Initializer"></a>
 
@@ -5891,6 +5929,8 @@ public DataAwsAppmeshVirtualNodeSpecBackendVirtualService getInternalValue();
 
 ### DataAwsAppmeshVirtualNodeSpecList <a name="DataAwsAppmeshVirtualNodeSpecList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecList.Initializer"></a>
 
 ```java
@@ -6040,6 +6080,8 @@ public java.lang.String getFqn();
 
 ### DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolGrpcList <a name="DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolGrpcList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolGrpcList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolGrpcList.Initializer"></a>
 
 ```java
@@ -6188,6 +6230,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolGrpcOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolGrpcOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolGrpcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolGrpcOutputReference.Initializer"></a>
 
@@ -6467,6 +6511,8 @@ public DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolGrpc getInternalValue(
 
 ### DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolHttpList <a name="DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolHttpList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolHttpList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolHttpList.Initializer"></a>
 
 ```java
@@ -6615,6 +6661,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolHttpOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolHttpOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolHttpOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolHttpOutputReference.Initializer"></a>
 
@@ -6905,6 +6953,8 @@ public DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolHttp getInternalValue(
 
 ### DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolList <a name="DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolList.Initializer"></a>
 
 ```java
@@ -7053,6 +7103,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolOutputReference.Initializer"></a>
 
@@ -7365,6 +7417,8 @@ public DataAwsAppmeshVirtualNodeSpecListenerConnectionPool getInternalValue();
 
 ### DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolTcpList <a name="DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolTcpList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolTcpList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolTcpList.Initializer"></a>
 
 ```java
@@ -7513,6 +7567,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolTcpOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolTcpOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolTcpOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolTcpOutputReference.Initializer"></a>
 
@@ -7792,6 +7848,8 @@ public DataAwsAppmeshVirtualNodeSpecListenerConnectionPoolTcp getInternalValue()
 
 ### DataAwsAppmeshVirtualNodeSpecListenerHealthCheckList <a name="DataAwsAppmeshVirtualNodeSpecListenerHealthCheckList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerHealthCheckList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerHealthCheckList.Initializer"></a>
 
 ```java
@@ -7940,6 +7998,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecListenerHealthCheckOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerHealthCheckOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerHealthCheckOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerHealthCheckOutputReference.Initializer"></a>
 
@@ -8285,6 +8345,8 @@ public DataAwsAppmeshVirtualNodeSpecListenerHealthCheck getInternalValue();
 
 ### DataAwsAppmeshVirtualNodeSpecListenerList <a name="DataAwsAppmeshVirtualNodeSpecListenerList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerList.Initializer"></a>
 
 ```java
@@ -8434,6 +8496,8 @@ public java.lang.String getFqn();
 
 ### DataAwsAppmeshVirtualNodeSpecListenerOutlierDetectionList <a name="DataAwsAppmeshVirtualNodeSpecListenerOutlierDetectionList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerOutlierDetectionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerOutlierDetectionList.Initializer"></a>
 
 ```java
@@ -8582,6 +8646,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecListenerOutlierDetectionOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerOutlierDetectionOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerOutlierDetectionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerOutlierDetectionOutputReference.Initializer"></a>
 
@@ -8893,6 +8959,8 @@ public DataAwsAppmeshVirtualNodeSpecListenerOutlierDetection getInternalValue();
 
 
 ### DataAwsAppmeshVirtualNodeSpecListenerOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerOutputReference.Initializer"></a>
 
@@ -9227,6 +9295,8 @@ public DataAwsAppmeshVirtualNodeSpecListener getInternalValue();
 
 ### DataAwsAppmeshVirtualNodeSpecListenerPortMappingList <a name="DataAwsAppmeshVirtualNodeSpecListenerPortMappingList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerPortMappingList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerPortMappingList.Initializer"></a>
 
 ```java
@@ -9375,6 +9445,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecListenerPortMappingOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerPortMappingOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerPortMappingOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerPortMappingOutputReference.Initializer"></a>
 
@@ -9665,6 +9737,8 @@ public DataAwsAppmeshVirtualNodeSpecListenerPortMapping getInternalValue();
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTimeoutGrpcList <a name="DataAwsAppmeshVirtualNodeSpecListenerTimeoutGrpcList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTimeoutGrpcList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTimeoutGrpcList.Initializer"></a>
 
 ```java
@@ -9813,6 +9887,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTimeoutGrpcOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerTimeoutGrpcOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTimeoutGrpcOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTimeoutGrpcOutputReference.Initializer"></a>
 
@@ -10103,6 +10179,8 @@ public DataAwsAppmeshVirtualNodeSpecListenerTimeoutGrpc getInternalValue();
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTimeoutList <a name="DataAwsAppmeshVirtualNodeSpecListenerTimeoutList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTimeoutList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTimeoutList.Initializer"></a>
 
 ```java
@@ -10251,6 +10329,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTimeoutOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerTimeoutOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTimeoutOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTimeoutOutputReference.Initializer"></a>
 
@@ -10563,6 +10643,8 @@ public DataAwsAppmeshVirtualNodeSpecListenerTimeout getInternalValue();
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTimeoutTcpIdleList <a name="DataAwsAppmeshVirtualNodeSpecListenerTimeoutTcpIdleList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTimeoutTcpIdleList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTimeoutTcpIdleList.Initializer"></a>
 
 ```java
@@ -10711,6 +10793,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTimeoutTcpIdleOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerTimeoutTcpIdleOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTimeoutTcpIdleOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTimeoutTcpIdleOutputReference.Initializer"></a>
 
@@ -11001,6 +11085,8 @@ public DataAwsAppmeshVirtualNodeSpecListenerTimeoutTcpIdle getInternalValue();
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTimeoutTcpList <a name="DataAwsAppmeshVirtualNodeSpecListenerTimeoutTcpList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTimeoutTcpList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTimeoutTcpList.Initializer"></a>
 
 ```java
@@ -11149,6 +11235,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTimeoutTcpOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerTimeoutTcpOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTimeoutTcpOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTimeoutTcpOutputReference.Initializer"></a>
 
@@ -11428,6 +11516,8 @@ public DataAwsAppmeshVirtualNodeSpecListenerTimeoutTcp getInternalValue();
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateAcmList <a name="DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateAcmList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateAcmList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateAcmList.Initializer"></a>
 
 ```java
@@ -11576,6 +11666,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateAcmOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateAcmOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateAcmOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateAcmOutputReference.Initializer"></a>
 
@@ -11855,6 +11947,8 @@ public DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateAcm getInternalValue()
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateFileList <a name="DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateFileList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateFileList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateFileList.Initializer"></a>
 
 ```java
@@ -12003,6 +12097,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateFileOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateFileOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateFileOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateFileOutputReference.Initializer"></a>
 
@@ -12293,6 +12389,8 @@ public DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateFile getInternalValue(
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateList <a name="DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateList.Initializer"></a>
 
 ```java
@@ -12441,6 +12539,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateOutputReference.Initializer"></a>
 
@@ -12742,6 +12842,8 @@ public DataAwsAppmeshVirtualNodeSpecListenerTlsCertificate getInternalValue();
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateSdsList <a name="DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateSdsList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateSdsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateSdsList.Initializer"></a>
 
 ```java
@@ -12890,6 +12992,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateSdsOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateSdsOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateSdsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateSdsOutputReference.Initializer"></a>
 
@@ -13169,6 +13273,8 @@ public DataAwsAppmeshVirtualNodeSpecListenerTlsCertificateSds getInternalValue()
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTlsList <a name="DataAwsAppmeshVirtualNodeSpecListenerTlsList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsList.Initializer"></a>
 
 ```java
@@ -13317,6 +13423,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTlsOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerTlsOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsOutputReference.Initializer"></a>
 
@@ -13618,6 +13726,8 @@ public DataAwsAppmeshVirtualNodeSpecListenerTls getInternalValue();
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTlsValidationList <a name="DataAwsAppmeshVirtualNodeSpecListenerTlsValidationList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsValidationList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsValidationList.Initializer"></a>
 
 ```java
@@ -13766,6 +13876,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTlsValidationOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerTlsValidationOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsValidationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsValidationOutputReference.Initializer"></a>
 
@@ -14056,6 +14168,8 @@ public DataAwsAppmeshVirtualNodeSpecListenerTlsValidation getInternalValue();
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTlsValidationSubjectAlternativeNamesList <a name="DataAwsAppmeshVirtualNodeSpecListenerTlsValidationSubjectAlternativeNamesList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsValidationSubjectAlternativeNamesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsValidationSubjectAlternativeNamesList.Initializer"></a>
 
 ```java
@@ -14205,6 +14319,8 @@ public java.lang.String getFqn();
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTlsValidationSubjectAlternativeNamesMatchList <a name="DataAwsAppmeshVirtualNodeSpecListenerTlsValidationSubjectAlternativeNamesMatchList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsValidationSubjectAlternativeNamesMatchList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsValidationSubjectAlternativeNamesMatchList.Initializer"></a>
 
 ```java
@@ -14353,6 +14469,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTlsValidationSubjectAlternativeNamesMatchOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerTlsValidationSubjectAlternativeNamesMatchOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsValidationSubjectAlternativeNamesMatchOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsValidationSubjectAlternativeNamesMatchOutputReference.Initializer"></a>
 
@@ -14632,6 +14750,8 @@ public DataAwsAppmeshVirtualNodeSpecListenerTlsValidationSubjectAlternativeNames
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTlsValidationSubjectAlternativeNamesOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerTlsValidationSubjectAlternativeNamesOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsValidationSubjectAlternativeNamesOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsValidationSubjectAlternativeNamesOutputReference.Initializer"></a>
 
 ```java
@@ -14910,6 +15030,8 @@ public DataAwsAppmeshVirtualNodeSpecListenerTlsValidationSubjectAlternativeNames
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTlsValidationTrustFileList <a name="DataAwsAppmeshVirtualNodeSpecListenerTlsValidationTrustFileList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsValidationTrustFileList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsValidationTrustFileList.Initializer"></a>
 
 ```java
@@ -15058,6 +15180,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTlsValidationTrustFileOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerTlsValidationTrustFileOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsValidationTrustFileOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsValidationTrustFileOutputReference.Initializer"></a>
 
@@ -15337,6 +15461,8 @@ public DataAwsAppmeshVirtualNodeSpecListenerTlsValidationTrustFile getInternalVa
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTlsValidationTrustList <a name="DataAwsAppmeshVirtualNodeSpecListenerTlsValidationTrustList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsValidationTrustList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsValidationTrustList.Initializer"></a>
 
 ```java
@@ -15485,6 +15611,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecListenerTlsValidationTrustOutputReference <a name="DataAwsAppmeshVirtualNodeSpecListenerTlsValidationTrustOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsValidationTrustOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecListenerTlsValidationTrustOutputReference.Initializer"></a>
 
@@ -15775,6 +15903,8 @@ public DataAwsAppmeshVirtualNodeSpecListenerTlsValidationTrust getInternalValue(
 
 ### DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileFormatJsonList <a name="DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileFormatJsonList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileFormatJsonList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileFormatJsonList.Initializer"></a>
 
 ```java
@@ -15923,6 +16053,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileFormatJsonOutputReference <a name="DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileFormatJsonOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileFormatJsonOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileFormatJsonOutputReference.Initializer"></a>
 
@@ -16213,6 +16345,8 @@ public DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileFormatJson getInternalVa
 
 ### DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileFormatList <a name="DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileFormatList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileFormatList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileFormatList.Initializer"></a>
 
 ```java
@@ -16361,6 +16495,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileFormatOutputReference <a name="DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileFormatOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileFormatOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileFormatOutputReference.Initializer"></a>
 
@@ -16651,6 +16787,8 @@ public DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileFormat getInternalValue(
 
 ### DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileList <a name="DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileList.Initializer"></a>
 
 ```java
@@ -16799,6 +16937,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileOutputReference <a name="DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFileOutputReference.Initializer"></a>
 
@@ -17089,6 +17229,8 @@ public DataAwsAppmeshVirtualNodeSpecLoggingAccessLogFile getInternalValue();
 
 ### DataAwsAppmeshVirtualNodeSpecLoggingAccessLogList <a name="DataAwsAppmeshVirtualNodeSpecLoggingAccessLogList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecLoggingAccessLogList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecLoggingAccessLogList.Initializer"></a>
 
 ```java
@@ -17237,6 +17379,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecLoggingAccessLogOutputReference <a name="DataAwsAppmeshVirtualNodeSpecLoggingAccessLogOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecLoggingAccessLogOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecLoggingAccessLogOutputReference.Initializer"></a>
 
@@ -17516,6 +17660,8 @@ public DataAwsAppmeshVirtualNodeSpecLoggingAccessLog getInternalValue();
 
 ### DataAwsAppmeshVirtualNodeSpecLoggingList <a name="DataAwsAppmeshVirtualNodeSpecLoggingList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecLoggingList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecLoggingList.Initializer"></a>
 
 ```java
@@ -17664,6 +17810,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecLoggingOutputReference <a name="DataAwsAppmeshVirtualNodeSpecLoggingOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecLoggingOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecLoggingOutputReference.Initializer"></a>
 
@@ -17942,6 +18090,8 @@ public DataAwsAppmeshVirtualNodeSpecLogging getInternalValue();
 
 
 ### DataAwsAppmeshVirtualNodeSpecOutputReference <a name="DataAwsAppmeshVirtualNodeSpecOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecOutputReference.Initializer"></a>
 
@@ -18265,6 +18415,8 @@ public DataAwsAppmeshVirtualNodeSpec getInternalValue();
 
 ### DataAwsAppmeshVirtualNodeSpecServiceDiscoveryAwsCloudMapList <a name="DataAwsAppmeshVirtualNodeSpecServiceDiscoveryAwsCloudMapList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecServiceDiscoveryAwsCloudMapList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecServiceDiscoveryAwsCloudMapList.Initializer"></a>
 
 ```java
@@ -18413,6 +18565,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecServiceDiscoveryAwsCloudMapOutputReference <a name="DataAwsAppmeshVirtualNodeSpecServiceDiscoveryAwsCloudMapOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecServiceDiscoveryAwsCloudMapOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecServiceDiscoveryAwsCloudMapOutputReference.Initializer"></a>
 
@@ -18714,6 +18868,8 @@ public DataAwsAppmeshVirtualNodeSpecServiceDiscoveryAwsCloudMap getInternalValue
 
 ### DataAwsAppmeshVirtualNodeSpecServiceDiscoveryDnsList <a name="DataAwsAppmeshVirtualNodeSpecServiceDiscoveryDnsList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecServiceDiscoveryDnsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecServiceDiscoveryDnsList.Initializer"></a>
 
 ```java
@@ -18862,6 +19018,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecServiceDiscoveryDnsOutputReference <a name="DataAwsAppmeshVirtualNodeSpecServiceDiscoveryDnsOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecServiceDiscoveryDnsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecServiceDiscoveryDnsOutputReference.Initializer"></a>
 
@@ -19163,6 +19321,8 @@ public DataAwsAppmeshVirtualNodeSpecServiceDiscoveryDns getInternalValue();
 
 ### DataAwsAppmeshVirtualNodeSpecServiceDiscoveryList <a name="DataAwsAppmeshVirtualNodeSpecServiceDiscoveryList" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecServiceDiscoveryList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecServiceDiscoveryList.Initializer"></a>
 
 ```java
@@ -19311,6 +19471,8 @@ public java.lang.String getFqn();
 
 
 ### DataAwsAppmeshVirtualNodeSpecServiceDiscoveryOutputReference <a name="DataAwsAppmeshVirtualNodeSpecServiceDiscoveryOutputReference" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecServiceDiscoveryOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsAppmeshVirtualNode.DataAwsAppmeshVirtualNodeSpecServiceDiscoveryOutputReference.Initializer"></a>
 

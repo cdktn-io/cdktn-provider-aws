@@ -4,7 +4,9 @@
 
 ### OamSinkPolicy <a name="OamSinkPolicy" id="@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy aws_oam_sink_policy}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy | aws_oam_sink_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicy.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the OamSinkPolicy to import.
 
 The id of the existing OamSinkPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -919,9 +921,9 @@ new OamSinkPolicyConfig {
 | <code><a href="#@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicyConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicyConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicyConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicyConfig.property.policy">Policy</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#policy OamSinkPolicy#policy}. |
-| <code><a href="#@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicyConfig.property.sinkIdentifier">SinkIdentifier</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#sink_identifier OamSinkPolicy#sink_identifier}. |
-| <code><a href="#@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicyConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#id OamSinkPolicy#id}. |
+| <code><a href="#@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicyConfig.property.policy">Policy</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#policy \| OamSinkPolicy#policy}. |
+| <code><a href="#@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicyConfig.property.sinkIdentifier">SinkIdentifier</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#sink_identifier \| OamSinkPolicy#sink_identifier}. |
+| <code><a href="#@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicyConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#id \| OamSinkPolicy#id}. |
 | <code><a href="#@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicyConfig.property.region">Region</a></code> | <code>string</code> | Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference). |
 | <code><a href="#@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicyConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicyTimeouts">OamSinkPolicyTimeouts</a></code> | timeouts block. |
 
@@ -1005,7 +1007,7 @@ public string Policy { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#policy OamSinkPolicy#policy}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#policy | OamSinkPolicy#policy}.
 
 ---
 
@@ -1017,7 +1019,7 @@ public string SinkIdentifier { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#sink_identifier OamSinkPolicy#sink_identifier}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#sink_identifier | OamSinkPolicy#sink_identifier}.
 
 ---
 
@@ -1029,7 +1031,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#id OamSinkPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#id | OamSinkPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1046,7 +1048,7 @@ public string Region { get; set; }
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#region OamSinkPolicy#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#region | OamSinkPolicy#region}
 
 ---
 
@@ -1060,7 +1062,7 @@ public OamSinkPolicyTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#timeouts OamSinkPolicy#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#timeouts | OamSinkPolicy#timeouts}
 
 ---
 
@@ -1082,9 +1084,9 @@ new OamSinkPolicyTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicyTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#create OamSinkPolicy#create}. |
-| <code><a href="#@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicyTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#delete OamSinkPolicy#delete}. |
-| <code><a href="#@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicyTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#update OamSinkPolicy#update}. |
+| <code><a href="#@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicyTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#create \| OamSinkPolicy#create}. |
+| <code><a href="#@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicyTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#delete \| OamSinkPolicy#delete}. |
+| <code><a href="#@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicyTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#update \| OamSinkPolicy#update}. |
 
 ---
 
@@ -1096,7 +1098,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#create OamSinkPolicy#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#create | OamSinkPolicy#create}.
 
 ---
 
@@ -1108,7 +1110,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#delete OamSinkPolicy#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#delete | OamSinkPolicy#delete}.
 
 ---
 
@@ -1120,13 +1122,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#update OamSinkPolicy#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/oam_sink_policy#update | OamSinkPolicy#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### OamSinkPolicyTimeoutsOutputReference <a name="OamSinkPolicyTimeoutsOutputReference" id="@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicyTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.oamSinkPolicy.OamSinkPolicyTimeoutsOutputReference.Initializer"></a>
 

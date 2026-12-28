@@ -4,7 +4,9 @@
 
 ### DataAwsConnectPrompt <a name="DataAwsConnectPrompt" id="@cdktn/provider-aws.dataAwsConnectPrompt.DataAwsConnectPrompt"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_prompt aws_connect_prompt}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_prompt | aws_connect_prompt}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsConnectPrompt.DataAwsConnectPrompt.Initializer"></a>
 
@@ -436,7 +438,7 @@ The construct id used in the generated config for the DataAwsConnectPrompt to im
 
 The id of the existing DataAwsConnectPrompt that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_prompt#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_prompt#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -752,9 +754,9 @@ new DataAwsConnectPromptConfig {
 | <code><a href="#@cdktn/provider-aws.dataAwsConnectPrompt.DataAwsConnectPromptConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsConnectPrompt.DataAwsConnectPromptConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.dataAwsConnectPrompt.DataAwsConnectPromptConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.dataAwsConnectPrompt.DataAwsConnectPromptConfig.property.instanceId">InstanceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_prompt#instance_id DataAwsConnectPrompt#instance_id}. |
-| <code><a href="#@cdktn/provider-aws.dataAwsConnectPrompt.DataAwsConnectPromptConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_prompt#name DataAwsConnectPrompt#name}. |
-| <code><a href="#@cdktn/provider-aws.dataAwsConnectPrompt.DataAwsConnectPromptConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_prompt#id DataAwsConnectPrompt#id}. |
+| <code><a href="#@cdktn/provider-aws.dataAwsConnectPrompt.DataAwsConnectPromptConfig.property.instanceId">InstanceId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_prompt#instance_id \| DataAwsConnectPrompt#instance_id}. |
+| <code><a href="#@cdktn/provider-aws.dataAwsConnectPrompt.DataAwsConnectPromptConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_prompt#name \| DataAwsConnectPrompt#name}. |
+| <code><a href="#@cdktn/provider-aws.dataAwsConnectPrompt.DataAwsConnectPromptConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_prompt#id \| DataAwsConnectPrompt#id}. |
 | <code><a href="#@cdktn/provider-aws.dataAwsConnectPrompt.DataAwsConnectPromptConfig.property.region">Region</a></code> | <code>string</code> | Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference). |
 
 ---
@@ -837,7 +839,7 @@ public string InstanceId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_prompt#instance_id DataAwsConnectPrompt#instance_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_prompt#instance_id | DataAwsConnectPrompt#instance_id}.
 
 ---
 
@@ -849,7 +851,7 @@ public string Name { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_prompt#name DataAwsConnectPrompt#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_prompt#name | DataAwsConnectPrompt#name}.
 
 ---
 
@@ -861,7 +863,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_prompt#id DataAwsConnectPrompt#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_prompt#id | DataAwsConnectPrompt#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -878,7 +880,7 @@ public string Region { get; set; }
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_prompt#region DataAwsConnectPrompt#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/connect_prompt#region | DataAwsConnectPrompt#region}
 
 ---
 

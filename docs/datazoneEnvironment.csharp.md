@@ -4,7 +4,9 @@
 
 ### DatazoneEnvironment <a name="DatazoneEnvironment" id="@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironment"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment aws_datazone_environment}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment | aws_datazone_environment}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironment.Initializer"></a>
 
@@ -606,7 +608,7 @@ The construct id used in the generated config for the DatazoneEnvironment to imp
 
 The id of the existing DatazoneEnvironment that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1172,15 +1174,15 @@ new DatazoneEnvironmentConfig {
 | <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.domainIdentifier">DomainIdentifier</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#domain_identifier DatazoneEnvironment#domain_identifier}. |
-| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#name DatazoneEnvironment#name}. |
-| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.profileIdentifier">ProfileIdentifier</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#profile_identifier DatazoneEnvironment#profile_identifier}. |
-| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.projectIdentifier">ProjectIdentifier</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#project_identifier DatazoneEnvironment#project_identifier}. |
-| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.accountIdentifier">AccountIdentifier</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#account_identifier DatazoneEnvironment#account_identifier}. |
-| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.accountRegion">AccountRegion</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#account_region DatazoneEnvironment#account_region}. |
-| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.blueprintIdentifier">BlueprintIdentifier</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#blueprint_identifier DatazoneEnvironment#blueprint_identifier}. |
-| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#description DatazoneEnvironment#description}. |
-| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.glossaryTerms">GlossaryTerms</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#glossary_terms DatazoneEnvironment#glossary_terms}. |
+| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.domainIdentifier">DomainIdentifier</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#domain_identifier \| DatazoneEnvironment#domain_identifier}. |
+| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#name \| DatazoneEnvironment#name}. |
+| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.profileIdentifier">ProfileIdentifier</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#profile_identifier \| DatazoneEnvironment#profile_identifier}. |
+| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.projectIdentifier">ProjectIdentifier</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#project_identifier \| DatazoneEnvironment#project_identifier}. |
+| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.accountIdentifier">AccountIdentifier</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#account_identifier \| DatazoneEnvironment#account_identifier}. |
+| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.accountRegion">AccountRegion</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#account_region \| DatazoneEnvironment#account_region}. |
+| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.blueprintIdentifier">BlueprintIdentifier</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#blueprint_identifier \| DatazoneEnvironment#blueprint_identifier}. |
+| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#description \| DatazoneEnvironment#description}. |
+| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.glossaryTerms">GlossaryTerms</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#glossary_terms \| DatazoneEnvironment#glossary_terms}. |
 | <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.region">Region</a></code> | <code>string</code> | Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference). |
 | <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentTimeouts">DatazoneEnvironmentTimeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentConfig.property.userParameters">UserParameters</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentUserParameters">DatazoneEnvironmentUserParameters</a>[]</code> | user_parameters block. |
@@ -1265,7 +1267,7 @@ public string DomainIdentifier { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#domain_identifier DatazoneEnvironment#domain_identifier}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#domain_identifier | DatazoneEnvironment#domain_identifier}.
 
 ---
 
@@ -1277,7 +1279,7 @@ public string Name { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#name DatazoneEnvironment#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#name | DatazoneEnvironment#name}.
 
 ---
 
@@ -1289,7 +1291,7 @@ public string ProfileIdentifier { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#profile_identifier DatazoneEnvironment#profile_identifier}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#profile_identifier | DatazoneEnvironment#profile_identifier}.
 
 ---
 
@@ -1301,7 +1303,7 @@ public string ProjectIdentifier { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#project_identifier DatazoneEnvironment#project_identifier}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#project_identifier | DatazoneEnvironment#project_identifier}.
 
 ---
 
@@ -1313,7 +1315,7 @@ public string AccountIdentifier { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#account_identifier DatazoneEnvironment#account_identifier}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#account_identifier | DatazoneEnvironment#account_identifier}.
 
 ---
 
@@ -1325,7 +1327,7 @@ public string AccountRegion { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#account_region DatazoneEnvironment#account_region}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#account_region | DatazoneEnvironment#account_region}.
 
 ---
 
@@ -1337,7 +1339,7 @@ public string BlueprintIdentifier { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#blueprint_identifier DatazoneEnvironment#blueprint_identifier}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#blueprint_identifier | DatazoneEnvironment#blueprint_identifier}.
 
 ---
 
@@ -1349,7 +1351,7 @@ public string Description { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#description DatazoneEnvironment#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#description | DatazoneEnvironment#description}.
 
 ---
 
@@ -1361,7 +1363,7 @@ public string[] GlossaryTerms { get; set; }
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#glossary_terms DatazoneEnvironment#glossary_terms}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#glossary_terms | DatazoneEnvironment#glossary_terms}.
 
 ---
 
@@ -1375,7 +1377,7 @@ public string Region { get; set; }
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#region DatazoneEnvironment#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#region | DatazoneEnvironment#region}
 
 ---
 
@@ -1389,7 +1391,7 @@ public DatazoneEnvironmentTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#timeouts DatazoneEnvironment#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#timeouts | DatazoneEnvironment#timeouts}
 
 ---
 
@@ -1403,7 +1405,7 @@ public IResolvable|DatazoneEnvironmentUserParameters[] UserParameters { get; set
 
 user_parameters block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#user_parameters DatazoneEnvironment#user_parameters}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#user_parameters | DatazoneEnvironment#user_parameters}
 
 ---
 
@@ -1480,7 +1482,7 @@ public string Create { get; set; }
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#create DatazoneEnvironment#create}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#create | DatazoneEnvironment#create}
 
 ---
 
@@ -1494,7 +1496,7 @@ public string Delete { get; set; }
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Setting a timeout for a Delete operation is only applicable if changes are saved into state before the destroy operation occurs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#delete DatazoneEnvironment#delete}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#delete | DatazoneEnvironment#delete}
 
 ---
 
@@ -1508,7 +1510,7 @@ public string Update { get; set; }
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#update DatazoneEnvironment#update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#update | DatazoneEnvironment#update}
 
 ---
 
@@ -1529,8 +1531,8 @@ new DatazoneEnvironmentUserParameters {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentUserParameters.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#name DatazoneEnvironment#name}. |
-| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentUserParameters.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#value DatazoneEnvironment#value}. |
+| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentUserParameters.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#name \| DatazoneEnvironment#name}. |
+| <code><a href="#@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentUserParameters.property.value">Value</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#value \| DatazoneEnvironment#value}. |
 
 ---
 
@@ -1542,7 +1544,7 @@ public string Name { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#name DatazoneEnvironment#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#name | DatazoneEnvironment#name}.
 
 ---
 
@@ -1554,13 +1556,15 @@ public string Value { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#value DatazoneEnvironment#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/datazone_environment#value | DatazoneEnvironment#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DatazoneEnvironmentLastDeploymentFailureReasonsList <a name="DatazoneEnvironmentLastDeploymentFailureReasonsList" id="@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentLastDeploymentFailureReasonsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentLastDeploymentFailureReasonsList.Initializer"></a>
 
@@ -1710,6 +1714,8 @@ public string Fqn { get; }
 
 
 ### DatazoneEnvironmentLastDeploymentFailureReasonsOutputReference <a name="DatazoneEnvironmentLastDeploymentFailureReasonsOutputReference" id="@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentLastDeploymentFailureReasonsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentLastDeploymentFailureReasonsOutputReference.Initializer"></a>
 
@@ -2000,6 +2006,8 @@ public DatazoneEnvironmentLastDeploymentFailureReasons InternalValue { get; }
 
 ### DatazoneEnvironmentLastDeploymentList <a name="DatazoneEnvironmentLastDeploymentList" id="@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentLastDeploymentList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentLastDeploymentList.Initializer"></a>
 
 ```csharp
@@ -2148,6 +2156,8 @@ public string Fqn { get; }
 
 
 ### DatazoneEnvironmentLastDeploymentOutputReference <a name="DatazoneEnvironmentLastDeploymentOutputReference" id="@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentLastDeploymentOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentLastDeploymentOutputReference.Initializer"></a>
 
@@ -2482,6 +2492,8 @@ public DatazoneEnvironmentLastDeployment InternalValue { get; }
 
 ### DatazoneEnvironmentProvisionedResourcesList <a name="DatazoneEnvironmentProvisionedResourcesList" id="@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentProvisionedResourcesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentProvisionedResourcesList.Initializer"></a>
 
 ```csharp
@@ -2630,6 +2642,8 @@ public string Fqn { get; }
 
 
 ### DatazoneEnvironmentProvisionedResourcesOutputReference <a name="DatazoneEnvironmentProvisionedResourcesOutputReference" id="@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentProvisionedResourcesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentProvisionedResourcesOutputReference.Initializer"></a>
 
@@ -2941,6 +2955,8 @@ public DatazoneEnvironmentProvisionedResources InternalValue { get; }
 
 
 ### DatazoneEnvironmentTimeoutsOutputReference <a name="DatazoneEnvironmentTimeoutsOutputReference" id="@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentTimeoutsOutputReference.Initializer"></a>
 
@@ -3278,6 +3294,8 @@ public IResolvable|DatazoneEnvironmentTimeouts InternalValue { get; }
 
 ### DatazoneEnvironmentUserParametersList <a name="DatazoneEnvironmentUserParametersList" id="@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentUserParametersList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentUserParametersList.Initializer"></a>
 
 ```csharp
@@ -3437,6 +3455,8 @@ public IResolvable|DatazoneEnvironmentUserParameters[] InternalValue { get; }
 
 
 ### DatazoneEnvironmentUserParametersOutputReference <a name="DatazoneEnvironmentUserParametersOutputReference" id="@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentUserParametersOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.datazoneEnvironment.DatazoneEnvironmentUserParametersOutputReference.Initializer"></a>
 

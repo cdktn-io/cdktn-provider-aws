@@ -4,7 +4,9 @@
 
 ### DevopsagentAssetFile <a name="DevopsagentAssetFile" id="@cdktn/provider-aws.devopsagentAssetFile.DevopsagentAssetFile"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsagent_asset_file aws_devopsagent_asset_file}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsagent_asset_file | aws_devopsagent_asset_file}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.devopsagentAssetFile.DevopsagentAssetFile.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the DevopsagentAssetFile to im
 
 The id of the existing DevopsagentAssetFile that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsagent_asset_file#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsagent_asset_file#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1053,7 +1055,7 @@ public string AgentSpaceId { get; set; }
 
 Identifier of the Agent Space containing the asset. Changing this value requires replacement.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsagent_asset_file#agent_space_id DevopsagentAssetFile#agent_space_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsagent_asset_file#agent_space_id | DevopsagentAssetFile#agent_space_id}
 
 ---
 
@@ -1067,7 +1069,7 @@ public string AssetId { get; set; }
 
 Identifier of the asset containing the file. Changing this value requires replacement.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsagent_asset_file#asset_id DevopsagentAssetFile#asset_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsagent_asset_file#asset_id | DevopsagentAssetFile#asset_id}
 
 ---
 
@@ -1081,7 +1083,7 @@ public string Path { get; set; }
 
 Path of the file within the asset. Changing this value requires replacement.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsagent_asset_file#path DevopsagentAssetFile#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsagent_asset_file#path | DevopsagentAssetFile#path}
 
 ---
 
@@ -1095,7 +1097,7 @@ public IResolvable|DevopsagentAssetFileContent[] Content { get; set; }
 
 content block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsagent_asset_file#content DevopsagentAssetFile#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsagent_asset_file#content | DevopsagentAssetFile#content}
 
 ---
 
@@ -1111,7 +1113,7 @@ JSON document describing the file.
 
 Updates replace supplied top-level fields and retain omitted fields in AWS; removing a field from this document does not delete it from AWS.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsagent_asset_file#metadata DevopsagentAssetFile#metadata}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsagent_asset_file#metadata | DevopsagentAssetFile#metadata}
 
 ---
 
@@ -1125,7 +1127,7 @@ public string Region { get; set; }
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsagent_asset_file#region DevopsagentAssetFile#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsagent_asset_file#region | DevopsagentAssetFile#region}
 
 ---
 
@@ -1161,7 +1163,7 @@ public string Bytes { get; set; }
 
 Base64-encoded binary file content.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsagent_asset_file#bytes DevopsagentAssetFile#bytes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsagent_asset_file#bytes | DevopsagentAssetFile#bytes}
 
 ---
 
@@ -1175,13 +1177,15 @@ public string Text { get; set; }
 
 Text file content.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsagent_asset_file#text DevopsagentAssetFile#text}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/devopsagent_asset_file#text | DevopsagentAssetFile#text}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DevopsagentAssetFileContentList <a name="DevopsagentAssetFileContentList" id="@cdktn/provider-aws.devopsagentAssetFile.DevopsagentAssetFileContentList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.devopsagentAssetFile.DevopsagentAssetFileContentList.Initializer"></a>
 
@@ -1342,6 +1346,8 @@ public IResolvable|DevopsagentAssetFileContent[] InternalValue { get; }
 
 
 ### DevopsagentAssetFileContentOutputReference <a name="DevopsagentAssetFileContentOutputReference" id="@cdktn/provider-aws.devopsagentAssetFile.DevopsagentAssetFileContentOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.devopsagentAssetFile.DevopsagentAssetFileContentOutputReference.Initializer"></a>
 

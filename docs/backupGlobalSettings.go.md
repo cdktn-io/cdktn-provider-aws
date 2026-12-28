@@ -4,7 +4,9 @@
 
 ### BackupGlobalSettings <a name="BackupGlobalSettings" id="@cdktn/provider-aws.backupGlobalSettings.BackupGlobalSettings"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_global_settings aws_backup_global_settings}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_global_settings | aws_backup_global_settings}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.backupGlobalSettings.BackupGlobalSettings.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the BackupGlobalSettings to im
 
 The id of the existing BackupGlobalSettings that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_global_settings#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_global_settings#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -801,8 +803,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/backup/v27/backupglobalsetting
 | <code><a href="#@cdktn/provider-aws.backupGlobalSettings.BackupGlobalSettingsConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.backupGlobalSettings.BackupGlobalSettingsConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.backupGlobalSettings.BackupGlobalSettingsConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.backupGlobalSettings.BackupGlobalSettingsConfig.property.globalSettings">GlobalSettings</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_global_settings#global_settings BackupGlobalSettings#global_settings}. |
-| <code><a href="#@cdktn/provider-aws.backupGlobalSettings.BackupGlobalSettingsConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_global_settings#id BackupGlobalSettings#id}. |
+| <code><a href="#@cdktn/provider-aws.backupGlobalSettings.BackupGlobalSettingsConfig.property.globalSettings">GlobalSettings</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_global_settings#global_settings \| BackupGlobalSettings#global_settings}. |
+| <code><a href="#@cdktn/provider-aws.backupGlobalSettings.BackupGlobalSettingsConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_global_settings#id \| BackupGlobalSettings#id}. |
 
 ---
 
@@ -884,7 +886,7 @@ GlobalSettings *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_global_settings#global_settings BackupGlobalSettings#global_settings}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_global_settings#global_settings | BackupGlobalSettings#global_settings}.
 
 ---
 
@@ -896,7 +898,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_global_settings#id BackupGlobalSettings#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/backup_global_settings#id | BackupGlobalSettings#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.

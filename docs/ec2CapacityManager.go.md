@@ -4,7 +4,9 @@
 
 ### Ec2CapacityManager <a name="Ec2CapacityManager" id="@cdktn/provider-aws.ec2CapacityManager.Ec2CapacityManager"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ec2_capacity_manager aws_ec2_capacity_manager}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ec2_capacity_manager | aws_ec2_capacity_manager}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.ec2CapacityManager.Ec2CapacityManager.Initializer"></a>
 
@@ -538,7 +540,7 @@ The construct id used in the generated config for the Ec2CapacityManager to impo
 
 The id of the existing Ec2CapacityManager that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ec2_capacity_manager#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ec2_capacity_manager#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -842,8 +844,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/ec2/v27/ec2capacitymanager"
 | <code><a href="#@cdktn/provider-aws.ec2CapacityManager.Ec2CapacityManagerConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.ec2CapacityManager.Ec2CapacityManagerConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.ec2CapacityManager.Ec2CapacityManagerConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.ec2CapacityManager.Ec2CapacityManagerConfig.property.enabled">Enabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ec2_capacity_manager#enabled Ec2CapacityManager#enabled}. |
-| <code><a href="#@cdktn/provider-aws.ec2CapacityManager.Ec2CapacityManagerConfig.property.organizationsAccess">OrganizationsAccess</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ec2_capacity_manager#organizations_access Ec2CapacityManager#organizations_access}. |
+| <code><a href="#@cdktn/provider-aws.ec2CapacityManager.Ec2CapacityManagerConfig.property.enabled">Enabled</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ec2_capacity_manager#enabled \| Ec2CapacityManager#enabled}. |
+| <code><a href="#@cdktn/provider-aws.ec2CapacityManager.Ec2CapacityManagerConfig.property.organizationsAccess">OrganizationsAccess</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ec2_capacity_manager#organizations_access \| Ec2CapacityManager#organizations_access}. |
 | <code><a href="#@cdktn/provider-aws.ec2CapacityManager.Ec2CapacityManagerConfig.property.region">Region</a></code> | <code>*string</code> | Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference). |
 
 ---
@@ -926,7 +928,7 @@ Enabled interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ec2_capacity_manager#enabled Ec2CapacityManager#enabled}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ec2_capacity_manager#enabled | Ec2CapacityManager#enabled}.
 
 ---
 
@@ -938,7 +940,7 @@ OrganizationsAccess interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ec2_capacity_manager#organizations_access Ec2CapacityManager#organizations_access}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ec2_capacity_manager#organizations_access | Ec2CapacityManager#organizations_access}.
 
 ---
 
@@ -952,7 +954,7 @@ Region *string
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ec2_capacity_manager#region Ec2CapacityManager#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/ec2_capacity_manager#region | Ec2CapacityManager#region}
 
 ---
 

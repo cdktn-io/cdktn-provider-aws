@@ -4,7 +4,9 @@
 
 ### DataAwsOdbNetworks <a name="DataAwsOdbNetworks" id="@cdktn/provider-aws.dataAwsOdbNetworks.DataAwsOdbNetworks"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/odb_networks aws_odb_networks}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/odb_networks | aws_odb_networks}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsOdbNetworks.DataAwsOdbNetworks.Initializer"></a>
 
@@ -429,7 +431,7 @@ The construct id used in the generated config for the DataAwsOdbNetworks to impo
 
 The id of the existing DataAwsOdbNetworks that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/odb_networks#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/odb_networks#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -740,7 +742,7 @@ public readonly region: string;
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/odb_networks#region DataAwsOdbNetworks#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/odb_networks#region | DataAwsOdbNetworks#region}
 
 ---
 
@@ -758,6 +760,8 @@ const dataAwsOdbNetworksOdbNetworks: dataAwsOdbNetworks.DataAwsOdbNetworksOdbNet
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsOdbNetworksOdbNetworksList <a name="DataAwsOdbNetworksOdbNetworksList" id="@cdktn/provider-aws.dataAwsOdbNetworks.DataAwsOdbNetworksOdbNetworksList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsOdbNetworks.DataAwsOdbNetworksOdbNetworksList.Initializer"></a>
 
@@ -907,6 +911,8 @@ public readonly fqn: string;
 
 
 ### DataAwsOdbNetworksOdbNetworksOutputReference <a name="DataAwsOdbNetworksOdbNetworksOutputReference" id="@cdktn/provider-aws.dataAwsOdbNetworks.DataAwsOdbNetworksOdbNetworksOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsOdbNetworks.DataAwsOdbNetworksOdbNetworksOutputReference.Initializer"></a>
 

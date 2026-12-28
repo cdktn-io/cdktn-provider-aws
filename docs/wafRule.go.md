@@ -4,7 +4,9 @@
 
 ### WafRule <a name="WafRule" id="@cdktn/provider-aws.wafRule.WafRule"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule aws_waf_rule}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule | aws_waf_rule}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.wafRule.WafRule.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the WafRule to import.
 
 The id of the existing WafRule that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -938,12 +940,12 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/waf/v27/wafrule"
 | <code><a href="#@cdktn/provider-aws.wafRule.WafRuleConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.wafRule.WafRuleConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.wafRule.WafRuleConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.wafRule.WafRuleConfig.property.metricName">MetricName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#metric_name WafRule#metric_name}. |
-| <code><a href="#@cdktn/provider-aws.wafRule.WafRuleConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#name WafRule#name}. |
-| <code><a href="#@cdktn/provider-aws.wafRule.WafRuleConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#id WafRule#id}. |
+| <code><a href="#@cdktn/provider-aws.wafRule.WafRuleConfig.property.metricName">MetricName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#metric_name \| WafRule#metric_name}. |
+| <code><a href="#@cdktn/provider-aws.wafRule.WafRuleConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#name \| WafRule#name}. |
+| <code><a href="#@cdktn/provider-aws.wafRule.WafRuleConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#id \| WafRule#id}. |
 | <code><a href="#@cdktn/provider-aws.wafRule.WafRuleConfig.property.predicates">Predicates</a></code> | <code>interface{}</code> | predicates block. |
-| <code><a href="#@cdktn/provider-aws.wafRule.WafRuleConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#tags WafRule#tags}. |
-| <code><a href="#@cdktn/provider-aws.wafRule.WafRuleConfig.property.tagsAll">TagsAll</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#tags_all WafRule#tags_all}. |
+| <code><a href="#@cdktn/provider-aws.wafRule.WafRuleConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#tags \| WafRule#tags}. |
+| <code><a href="#@cdktn/provider-aws.wafRule.WafRuleConfig.property.tagsAll">TagsAll</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#tags_all \| WafRule#tags_all}. |
 
 ---
 
@@ -1025,7 +1027,7 @@ MetricName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#metric_name WafRule#metric_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#metric_name | WafRule#metric_name}.
 
 ---
 
@@ -1037,7 +1039,7 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#name WafRule#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#name | WafRule#name}.
 
 ---
 
@@ -1049,7 +1051,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#id WafRule#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#id | WafRule#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1066,7 +1068,7 @@ Predicates interface{}
 
 predicates block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#predicates WafRule#predicates}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#predicates | WafRule#predicates}
 
 ---
 
@@ -1078,7 +1080,7 @@ Tags *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#tags WafRule#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#tags | WafRule#tags}.
 
 ---
 
@@ -1090,7 +1092,7 @@ TagsAll *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#tags_all WafRule#tags_all}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#tags_all | WafRule#tags_all}.
 
 ---
 
@@ -1112,9 +1114,9 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/waf/v27/wafrule"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.wafRule.WafRulePredicates.property.dataId">DataId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#data_id WafRule#data_id}. |
-| <code><a href="#@cdktn/provider-aws.wafRule.WafRulePredicates.property.negated">Negated</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#negated WafRule#negated}. |
-| <code><a href="#@cdktn/provider-aws.wafRule.WafRulePredicates.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#type WafRule#type}. |
+| <code><a href="#@cdktn/provider-aws.wafRule.WafRulePredicates.property.dataId">DataId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#data_id \| WafRule#data_id}. |
+| <code><a href="#@cdktn/provider-aws.wafRule.WafRulePredicates.property.negated">Negated</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#negated \| WafRule#negated}. |
+| <code><a href="#@cdktn/provider-aws.wafRule.WafRulePredicates.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#type \| WafRule#type}. |
 
 ---
 
@@ -1126,7 +1128,7 @@ DataId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#data_id WafRule#data_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#data_id | WafRule#data_id}.
 
 ---
 
@@ -1138,7 +1140,7 @@ Negated interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#negated WafRule#negated}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#negated | WafRule#negated}.
 
 ---
 
@@ -1150,13 +1152,15 @@ Type *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#type WafRule#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_rule#type | WafRule#type}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### WafRulePredicatesList <a name="WafRulePredicatesList" id="@cdktn/provider-aws.wafRule.WafRulePredicatesList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.wafRule.WafRulePredicatesList.Initializer"></a>
 
@@ -1317,6 +1321,8 @@ func InternalValue() interface{}
 
 
 ### WafRulePredicatesOutputReference <a name="WafRulePredicatesOutputReference" id="@cdktn/provider-aws.wafRule.WafRulePredicatesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.wafRule.WafRulePredicatesOutputReference.Initializer"></a>
 

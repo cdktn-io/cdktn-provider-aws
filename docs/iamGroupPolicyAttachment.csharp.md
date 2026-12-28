@@ -4,7 +4,9 @@
 
 ### IamGroupPolicyAttachment <a name="IamGroupPolicyAttachment" id="@cdktn/provider-aws.iamGroupPolicyAttachment.IamGroupPolicyAttachment"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_group_policy_attachment aws_iam_group_policy_attachment}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_group_policy_attachment | aws_iam_group_policy_attachment}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.iamGroupPolicyAttachment.IamGroupPolicyAttachment.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the IamGroupPolicyAttachment t
 
 The id of the existing IamGroupPolicyAttachment that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_group_policy_attachment#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_group_policy_attachment#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -824,9 +826,9 @@ new IamGroupPolicyAttachmentConfig {
 | <code><a href="#@cdktn/provider-aws.iamGroupPolicyAttachment.IamGroupPolicyAttachmentConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.iamGroupPolicyAttachment.IamGroupPolicyAttachmentConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.iamGroupPolicyAttachment.IamGroupPolicyAttachmentConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.iamGroupPolicyAttachment.IamGroupPolicyAttachmentConfig.property.group">Group</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_group_policy_attachment#group IamGroupPolicyAttachment#group}. |
-| <code><a href="#@cdktn/provider-aws.iamGroupPolicyAttachment.IamGroupPolicyAttachmentConfig.property.policyArn">PolicyArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_group_policy_attachment#policy_arn IamGroupPolicyAttachment#policy_arn}. |
-| <code><a href="#@cdktn/provider-aws.iamGroupPolicyAttachment.IamGroupPolicyAttachmentConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_group_policy_attachment#id IamGroupPolicyAttachment#id}. |
+| <code><a href="#@cdktn/provider-aws.iamGroupPolicyAttachment.IamGroupPolicyAttachmentConfig.property.group">Group</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_group_policy_attachment#group \| IamGroupPolicyAttachment#group}. |
+| <code><a href="#@cdktn/provider-aws.iamGroupPolicyAttachment.IamGroupPolicyAttachmentConfig.property.policyArn">PolicyArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_group_policy_attachment#policy_arn \| IamGroupPolicyAttachment#policy_arn}. |
+| <code><a href="#@cdktn/provider-aws.iamGroupPolicyAttachment.IamGroupPolicyAttachmentConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_group_policy_attachment#id \| IamGroupPolicyAttachment#id}. |
 
 ---
 
@@ -908,7 +910,7 @@ public string Group { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_group_policy_attachment#group IamGroupPolicyAttachment#group}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_group_policy_attachment#group | IamGroupPolicyAttachment#group}.
 
 ---
 
@@ -920,7 +922,7 @@ public string PolicyArn { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_group_policy_attachment#policy_arn IamGroupPolicyAttachment#policy_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_group_policy_attachment#policy_arn | IamGroupPolicyAttachment#policy_arn}.
 
 ---
 
@@ -932,7 +934,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_group_policy_attachment#id IamGroupPolicyAttachment#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_group_policy_attachment#id | IamGroupPolicyAttachment#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.

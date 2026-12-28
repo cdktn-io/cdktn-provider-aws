@@ -4,7 +4,9 @@
 
 ### WafIpset <a name="WafIpset" id="@cdktn/provider-aws.wafIpset.WafIpset"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset aws_waf_ipset}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset | aws_waf_ipset}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.wafIpset.WafIpset.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the WafIpset to import.
 
 The id of the existing WafIpset that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -855,8 +857,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/waf/v27/wafipset"
 | <code><a href="#@cdktn/provider-aws.wafIpset.WafIpsetConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.wafIpset.WafIpsetConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.wafIpset.WafIpsetConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.wafIpset.WafIpsetConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset#name WafIpset#name}. |
-| <code><a href="#@cdktn/provider-aws.wafIpset.WafIpsetConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset#id WafIpset#id}. |
+| <code><a href="#@cdktn/provider-aws.wafIpset.WafIpsetConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset#name \| WafIpset#name}. |
+| <code><a href="#@cdktn/provider-aws.wafIpset.WafIpsetConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset#id \| WafIpset#id}. |
 | <code><a href="#@cdktn/provider-aws.wafIpset.WafIpsetConfig.property.ipSetDescriptors">IpSetDescriptors</a></code> | <code>interface{}</code> | ip_set_descriptors block. |
 
 ---
@@ -939,7 +941,7 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset#name WafIpset#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset#name | WafIpset#name}.
 
 ---
 
@@ -951,7 +953,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset#id WafIpset#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset#id | WafIpset#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -968,7 +970,7 @@ IpSetDescriptors interface{}
 
 ip_set_descriptors block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset#ip_set_descriptors WafIpset#ip_set_descriptors}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset#ip_set_descriptors | WafIpset#ip_set_descriptors}
 
 ---
 
@@ -989,8 +991,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/waf/v27/wafipset"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.wafIpset.WafIpsetIpSetDescriptors.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset#type WafIpset#type}. |
-| <code><a href="#@cdktn/provider-aws.wafIpset.WafIpsetIpSetDescriptors.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset#value WafIpset#value}. |
+| <code><a href="#@cdktn/provider-aws.wafIpset.WafIpsetIpSetDescriptors.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset#type \| WafIpset#type}. |
+| <code><a href="#@cdktn/provider-aws.wafIpset.WafIpsetIpSetDescriptors.property.value">Value</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset#value \| WafIpset#value}. |
 
 ---
 
@@ -1002,7 +1004,7 @@ Type *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset#type WafIpset#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset#type | WafIpset#type}.
 
 ---
 
@@ -1014,13 +1016,15 @@ Value *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset#value WafIpset#value}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/waf_ipset#value | WafIpset#value}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### WafIpsetIpSetDescriptorsList <a name="WafIpsetIpSetDescriptorsList" id="@cdktn/provider-aws.wafIpset.WafIpsetIpSetDescriptorsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.wafIpset.WafIpsetIpSetDescriptorsList.Initializer"></a>
 
@@ -1181,6 +1185,8 @@ func InternalValue() interface{}
 
 
 ### WafIpsetIpSetDescriptorsOutputReference <a name="WafIpsetIpSetDescriptorsOutputReference" id="@cdktn/provider-aws.wafIpset.WafIpsetIpSetDescriptorsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.wafIpset.WafIpsetIpSetDescriptorsOutputReference.Initializer"></a>
 

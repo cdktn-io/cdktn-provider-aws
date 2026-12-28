@@ -4,7 +4,9 @@
 
 ### FmsAdminAccount <a name="FmsAdminAccount" id="@cdktn/provider-aws.fmsAdminAccount.FmsAdminAccount"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account aws_fms_admin_account}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account | aws_fms_admin_account}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.fmsAdminAccount.FmsAdminAccount.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the FmsAdminAccount to import.
 
 The id of the existing FmsAdminAccount that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -851,8 +853,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/fms/v27/fmsadminaccount"
 | <code><a href="#@cdktn/provider-aws.fmsAdminAccount.FmsAdminAccountConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.fmsAdminAccount.FmsAdminAccountConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.fmsAdminAccount.FmsAdminAccountConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.fmsAdminAccount.FmsAdminAccountConfig.property.accountId">AccountId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account#account_id FmsAdminAccount#account_id}. |
-| <code><a href="#@cdktn/provider-aws.fmsAdminAccount.FmsAdminAccountConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account#id FmsAdminAccount#id}. |
+| <code><a href="#@cdktn/provider-aws.fmsAdminAccount.FmsAdminAccountConfig.property.accountId">AccountId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account#account_id \| FmsAdminAccount#account_id}. |
+| <code><a href="#@cdktn/provider-aws.fmsAdminAccount.FmsAdminAccountConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account#id \| FmsAdminAccount#id}. |
 | <code><a href="#@cdktn/provider-aws.fmsAdminAccount.FmsAdminAccountConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-aws.fmsAdminAccount.FmsAdminAccountTimeouts">FmsAdminAccountTimeouts</a></code> | timeouts block. |
 
 ---
@@ -935,7 +937,7 @@ AccountId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account#account_id FmsAdminAccount#account_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account#account_id | FmsAdminAccount#account_id}.
 
 ---
 
@@ -947,7 +949,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account#id FmsAdminAccount#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account#id | FmsAdminAccount#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -964,7 +966,7 @@ Timeouts FmsAdminAccountTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account#timeouts FmsAdminAccount#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account#timeouts | FmsAdminAccount#timeouts}
 
 ---
 
@@ -985,8 +987,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/fms/v27/fmsadminaccount"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.fmsAdminAccount.FmsAdminAccountTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account#create FmsAdminAccount#create}. |
-| <code><a href="#@cdktn/provider-aws.fmsAdminAccount.FmsAdminAccountTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account#delete FmsAdminAccount#delete}. |
+| <code><a href="#@cdktn/provider-aws.fmsAdminAccount.FmsAdminAccountTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account#create \| FmsAdminAccount#create}. |
+| <code><a href="#@cdktn/provider-aws.fmsAdminAccount.FmsAdminAccountTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account#delete \| FmsAdminAccount#delete}. |
 
 ---
 
@@ -998,7 +1000,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account#create FmsAdminAccount#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account#create | FmsAdminAccount#create}.
 
 ---
 
@@ -1010,13 +1012,15 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account#delete FmsAdminAccount#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fms_admin_account#delete | FmsAdminAccount#delete}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### FmsAdminAccountTimeoutsOutputReference <a name="FmsAdminAccountTimeoutsOutputReference" id="@cdktn/provider-aws.fmsAdminAccount.FmsAdminAccountTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.fmsAdminAccount.FmsAdminAccountTimeoutsOutputReference.Initializer"></a>
 

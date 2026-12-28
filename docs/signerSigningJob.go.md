@@ -4,7 +4,9 @@
 
 ### SignerSigningJob <a name="SignerSigningJob" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJob"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job aws_signer_signing_job}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job | aws_signer_signing_job}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJob.Initializer"></a>
 
@@ -571,7 +573,7 @@ The construct id used in the generated config for the SignerSigningJob to import
 
 The id of the existing SignerSigningJob that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1088,10 +1090,10 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/signer/v27/signersigningjob"
 | <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobConfig.property.destination">Destination</a></code> | <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobDestination">SignerSigningJobDestination</a></code> | destination block. |
-| <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobConfig.property.profileName">ProfileName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#profile_name SignerSigningJob#profile_name}. |
+| <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobConfig.property.profileName">ProfileName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#profile_name \| SignerSigningJob#profile_name}. |
 | <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobConfig.property.source">Source</a></code> | <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobSource">SignerSigningJobSource</a></code> | source block. |
-| <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#id SignerSigningJob#id}. |
-| <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobConfig.property.ignoreSigningJobFailure">IgnoreSigningJobFailure</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#ignore_signing_job_failure SignerSigningJob#ignore_signing_job_failure}. |
+| <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#id \| SignerSigningJob#id}. |
+| <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobConfig.property.ignoreSigningJobFailure">IgnoreSigningJobFailure</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#ignore_signing_job_failure \| SignerSigningJob#ignore_signing_job_failure}. |
 | <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobConfig.property.region">Region</a></code> | <code>*string</code> | Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference). |
 
 ---
@@ -1176,7 +1178,7 @@ Destination SignerSigningJobDestination
 
 destination block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#destination SignerSigningJob#destination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#destination | SignerSigningJob#destination}
 
 ---
 
@@ -1188,7 +1190,7 @@ ProfileName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#profile_name SignerSigningJob#profile_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#profile_name | SignerSigningJob#profile_name}.
 
 ---
 
@@ -1202,7 +1204,7 @@ Source SignerSigningJobSource
 
 source block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#source SignerSigningJob#source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#source | SignerSigningJob#source}
 
 ---
 
@@ -1214,7 +1216,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#id SignerSigningJob#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#id | SignerSigningJob#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1229,7 +1231,7 @@ IgnoreSigningJobFailure interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#ignore_signing_job_failure SignerSigningJob#ignore_signing_job_failure}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#ignore_signing_job_failure | SignerSigningJob#ignore_signing_job_failure}.
 
 ---
 
@@ -1243,7 +1245,7 @@ Region *string
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#region SignerSigningJob#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#region | SignerSigningJob#region}
 
 ---
 
@@ -1277,7 +1279,7 @@ S3 SignerSigningJobDestinationS3
 
 s3 block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#s3 SignerSigningJob#s3}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#s3 | SignerSigningJob#s3}
 
 ---
 
@@ -1298,8 +1300,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/signer/v27/signersigningjob"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobDestinationS3.property.bucket">Bucket</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#bucket SignerSigningJob#bucket}. |
-| <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobDestinationS3.property.prefix">Prefix</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#prefix SignerSigningJob#prefix}. |
+| <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobDestinationS3.property.bucket">Bucket</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#bucket \| SignerSigningJob#bucket}. |
+| <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobDestinationS3.property.prefix">Prefix</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#prefix \| SignerSigningJob#prefix}. |
 
 ---
 
@@ -1311,7 +1313,7 @@ Bucket *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#bucket SignerSigningJob#bucket}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#bucket | SignerSigningJob#bucket}.
 
 ---
 
@@ -1323,7 +1325,7 @@ Prefix *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#prefix SignerSigningJob#prefix}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#prefix | SignerSigningJob#prefix}.
 
 ---
 
@@ -1396,7 +1398,7 @@ S3 SignerSigningJobSourceS3
 
 s3 block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#s3 SignerSigningJob#s3}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#s3 | SignerSigningJob#s3}
 
 ---
 
@@ -1418,9 +1420,9 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/signer/v27/signersigningjob"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobSourceS3.property.bucket">Bucket</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#bucket SignerSigningJob#bucket}. |
-| <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobSourceS3.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#key SignerSigningJob#key}. |
-| <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobSourceS3.property.version">Version</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#version SignerSigningJob#version}. |
+| <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobSourceS3.property.bucket">Bucket</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#bucket \| SignerSigningJob#bucket}. |
+| <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobSourceS3.property.key">Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#key \| SignerSigningJob#key}. |
+| <code><a href="#@cdktn/provider-aws.signerSigningJob.SignerSigningJobSourceS3.property.version">Version</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#version \| SignerSigningJob#version}. |
 
 ---
 
@@ -1432,7 +1434,7 @@ Bucket *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#bucket SignerSigningJob#bucket}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#bucket | SignerSigningJob#bucket}.
 
 ---
 
@@ -1444,7 +1446,7 @@ Key *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#key SignerSigningJob#key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#key | SignerSigningJob#key}.
 
 ---
 
@@ -1456,13 +1458,15 @@ Version *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#version SignerSigningJob#version}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/signer_signing_job#version | SignerSigningJob#version}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SignerSigningJobDestinationOutputReference <a name="SignerSigningJobDestinationOutputReference" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJobDestinationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJobDestinationOutputReference.Initializer"></a>
 
@@ -1747,6 +1751,8 @@ func InternalValue() SignerSigningJobDestination
 
 
 ### SignerSigningJobDestinationS3OutputReference <a name="SignerSigningJobDestinationS3OutputReference" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJobDestinationS3OutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJobDestinationS3OutputReference.Initializer"></a>
 
@@ -2048,6 +2054,8 @@ func InternalValue() SignerSigningJobDestinationS3
 
 ### SignerSigningJobRevocationRecordList <a name="SignerSigningJobRevocationRecordList" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJobRevocationRecordList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJobRevocationRecordList.Initializer"></a>
 
 ```go
@@ -2196,6 +2204,8 @@ func Fqn() *string
 
 
 ### SignerSigningJobRevocationRecordOutputReference <a name="SignerSigningJobRevocationRecordOutputReference" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJobRevocationRecordOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJobRevocationRecordOutputReference.Initializer"></a>
 
@@ -2497,6 +2507,8 @@ func InternalValue() SignerSigningJobRevocationRecord
 
 ### SignerSigningJobSignedObjectList <a name="SignerSigningJobSignedObjectList" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJobSignedObjectList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJobSignedObjectList.Initializer"></a>
 
 ```go
@@ -2645,6 +2657,8 @@ func Fqn() *string
 
 
 ### SignerSigningJobSignedObjectOutputReference <a name="SignerSigningJobSignedObjectOutputReference" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJobSignedObjectOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJobSignedObjectOutputReference.Initializer"></a>
 
@@ -2924,6 +2938,8 @@ func InternalValue() SignerSigningJobSignedObject
 
 ### SignerSigningJobSignedObjectS3List <a name="SignerSigningJobSignedObjectS3List" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJobSignedObjectS3List"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJobSignedObjectS3List.Initializer"></a>
 
 ```go
@@ -3072,6 +3088,8 @@ func Fqn() *string
 
 
 ### SignerSigningJobSignedObjectS3OutputReference <a name="SignerSigningJobSignedObjectS3OutputReference" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJobSignedObjectS3OutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJobSignedObjectS3OutputReference.Initializer"></a>
 
@@ -3362,6 +3380,8 @@ func InternalValue() SignerSigningJobSignedObjectS3
 
 ### SignerSigningJobSourceOutputReference <a name="SignerSigningJobSourceOutputReference" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJobSourceOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJobSourceOutputReference.Initializer"></a>
 
 ```go
@@ -3645,6 +3665,8 @@ func InternalValue() SignerSigningJobSource
 
 
 ### SignerSigningJobSourceS3OutputReference <a name="SignerSigningJobSourceS3OutputReference" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJobSourceS3OutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.signerSigningJob.SignerSigningJobSourceS3OutputReference.Initializer"></a>
 
