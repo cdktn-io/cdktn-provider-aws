@@ -4,7 +4,9 @@
 
 ### Pinpointsmsvoicev2ProtectConfigurationAssociation <a name="Pinpointsmsvoicev2ProtectConfigurationAssociation" id="@cdktn/provider-aws.pinpointsmsvoicev2ProtectConfigurationAssociation.Pinpointsmsvoicev2ProtectConfigurationAssociation"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pinpointsmsvoicev2_protect_configuration_association aws_pinpointsmsvoicev2_protect_configuration_association}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pinpointsmsvoicev2_protect_configuration_association | aws_pinpointsmsvoicev2_protect_configuration_association}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.pinpointsmsvoicev2ProtectConfigurationAssociation.Pinpointsmsvoicev2ProtectConfigurationAssociation.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the Pinpointsmsvoicev2ProtectC
 
 The id of the existing Pinpointsmsvoicev2ProtectConfigurationAssociation that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pinpointsmsvoicev2_protect_configuration_association#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pinpointsmsvoicev2_protect_configuration_association#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -824,8 +826,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/pinpointsmsvoicev2/v27/pinpoin
 | <code><a href="#@cdktn/provider-aws.pinpointsmsvoicev2ProtectConfigurationAssociation.Pinpointsmsvoicev2ProtectConfigurationAssociationConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.pinpointsmsvoicev2ProtectConfigurationAssociation.Pinpointsmsvoicev2ProtectConfigurationAssociationConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.pinpointsmsvoicev2ProtectConfigurationAssociation.Pinpointsmsvoicev2ProtectConfigurationAssociationConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.pinpointsmsvoicev2ProtectConfigurationAssociation.Pinpointsmsvoicev2ProtectConfigurationAssociationConfig.property.configurationSetName">ConfigurationSetName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pinpointsmsvoicev2_protect_configuration_association#configuration_set_name Pinpointsmsvoicev2ProtectConfigurationAssociation#configuration_set_name}. |
-| <code><a href="#@cdktn/provider-aws.pinpointsmsvoicev2ProtectConfigurationAssociation.Pinpointsmsvoicev2ProtectConfigurationAssociationConfig.property.protectConfigurationId">ProtectConfigurationId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pinpointsmsvoicev2_protect_configuration_association#protect_configuration_id Pinpointsmsvoicev2ProtectConfigurationAssociation#protect_configuration_id}. |
+| <code><a href="#@cdktn/provider-aws.pinpointsmsvoicev2ProtectConfigurationAssociation.Pinpointsmsvoicev2ProtectConfigurationAssociationConfig.property.configurationSetName">ConfigurationSetName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pinpointsmsvoicev2_protect_configuration_association#configuration_set_name \| Pinpointsmsvoicev2ProtectConfigurationAssociation#configuration_set_name}. |
+| <code><a href="#@cdktn/provider-aws.pinpointsmsvoicev2ProtectConfigurationAssociation.Pinpointsmsvoicev2ProtectConfigurationAssociationConfig.property.protectConfigurationId">ProtectConfigurationId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pinpointsmsvoicev2_protect_configuration_association#protect_configuration_id \| Pinpointsmsvoicev2ProtectConfigurationAssociation#protect_configuration_id}. |
 | <code><a href="#@cdktn/provider-aws.pinpointsmsvoicev2ProtectConfigurationAssociation.Pinpointsmsvoicev2ProtectConfigurationAssociationConfig.property.region">Region</a></code> | <code>*string</code> | Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference). |
 
 ---
@@ -908,7 +910,7 @@ ConfigurationSetName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pinpointsmsvoicev2_protect_configuration_association#configuration_set_name Pinpointsmsvoicev2ProtectConfigurationAssociation#configuration_set_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pinpointsmsvoicev2_protect_configuration_association#configuration_set_name | Pinpointsmsvoicev2ProtectConfigurationAssociation#configuration_set_name}.
 
 ---
 
@@ -920,7 +922,7 @@ ProtectConfigurationId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pinpointsmsvoicev2_protect_configuration_association#protect_configuration_id Pinpointsmsvoicev2ProtectConfigurationAssociation#protect_configuration_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pinpointsmsvoicev2_protect_configuration_association#protect_configuration_id | Pinpointsmsvoicev2ProtectConfigurationAssociation#protect_configuration_id}.
 
 ---
 
@@ -934,7 +936,7 @@ Region *string
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pinpointsmsvoicev2_protect_configuration_association#region Pinpointsmsvoicev2ProtectConfigurationAssociation#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/pinpointsmsvoicev2_protect_configuration_association#region | Pinpointsmsvoicev2ProtectConfigurationAssociation#region}
 
 ---
 

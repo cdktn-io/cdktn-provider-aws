@@ -4,7 +4,9 @@
 
 ### FisSafetyLeverState <a name="FisSafetyLeverState" id="@cdktn/provider-aws.fisSafetyLeverState.FisSafetyLeverState"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fis_safety_lever_state aws_fis_safety_lever_state}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fis_safety_lever_state | aws_fis_safety_lever_state}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.fisSafetyLeverState.FisSafetyLeverState.Initializer"></a>
 
@@ -571,7 +573,7 @@ The construct id used in the generated config for the FisSafetyLeverState to imp
 
 The id of the existing FisSafetyLeverState that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fis_safety_lever_state#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fis_safety_lever_state#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -961,7 +963,7 @@ public string Region { get; set; }
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fis_safety_lever_state#region FisSafetyLeverState#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fis_safety_lever_state#region | FisSafetyLeverState#region}
 
 ---
 
@@ -975,7 +977,7 @@ public IResolvable|FisSafetyLeverStateState[] State { get; set; }
 
 state block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fis_safety_lever_state#state FisSafetyLeverState#state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fis_safety_lever_state#state | FisSafetyLeverState#state}
 
 ---
 
@@ -989,7 +991,7 @@ public FisSafetyLeverStateTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fis_safety_lever_state#timeouts FisSafetyLeverState#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fis_safety_lever_state#timeouts | FisSafetyLeverState#timeouts}
 
 ---
 
@@ -1025,7 +1027,7 @@ public string Reason { get; set; }
 
 Reason for the current status of the safety lever.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fis_safety_lever_state#reason FisSafetyLeverState#reason}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fis_safety_lever_state#reason | FisSafetyLeverState#reason}
 
 ---
 
@@ -1039,7 +1041,7 @@ public string Status { get; set; }
 
 State of the safety lever. Valid values: engaged, disengaged.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fis_safety_lever_state#status FisSafetyLeverState#status}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fis_safety_lever_state#status | FisSafetyLeverState#status}
 
 ---
 
@@ -1075,7 +1077,7 @@ public string Create { get; set; }
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fis_safety_lever_state#create FisSafetyLeverState#create}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fis_safety_lever_state#create | FisSafetyLeverState#create}
 
 ---
 
@@ -1089,13 +1091,15 @@ public string Update { get; set; }
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fis_safety_lever_state#update FisSafetyLeverState#update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/fis_safety_lever_state#update | FisSafetyLeverState#update}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### FisSafetyLeverStateStateList <a name="FisSafetyLeverStateStateList" id="@cdktn/provider-aws.fisSafetyLeverState.FisSafetyLeverStateStateList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.fisSafetyLeverState.FisSafetyLeverStateStateList.Initializer"></a>
 
@@ -1256,6 +1260,8 @@ public IResolvable|FisSafetyLeverStateState[] InternalValue { get; }
 
 
 ### FisSafetyLeverStateStateOutputReference <a name="FisSafetyLeverStateStateOutputReference" id="@cdktn/provider-aws.fisSafetyLeverState.FisSafetyLeverStateStateOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.fisSafetyLeverState.FisSafetyLeverStateStateOutputReference.Initializer"></a>
 
@@ -1567,6 +1573,8 @@ public IResolvable|FisSafetyLeverStateState InternalValue { get; }
 
 
 ### FisSafetyLeverStateTimeoutsOutputReference <a name="FisSafetyLeverStateTimeoutsOutputReference" id="@cdktn/provider-aws.fisSafetyLeverState.FisSafetyLeverStateTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.fisSafetyLeverState.FisSafetyLeverStateTimeoutsOutputReference.Initializer"></a>
 

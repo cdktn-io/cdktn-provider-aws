@@ -4,7 +4,9 @@
 
 ### TimestreaminfluxdbDbBackup <a name="TimestreaminfluxdbDbBackup" id="@cdktn/provider-aws.timestreaminfluxdbDbBackup.TimestreaminfluxdbDbBackup"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup aws_timestreaminfluxdb_db_backup}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup | aws_timestreaminfluxdb_db_backup}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.timestreaminfluxdbDbBackup.TimestreaminfluxdbDbBackup.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the TimestreaminfluxdbDbBackup
 
 The id of the existing TimestreaminfluxdbDbBackup that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1148,7 +1150,7 @@ const timestreaminfluxdbDbBackupConfig: timestreaminfluxdbDbBackup.Timestreaminf
 | <code><a href="#@cdktn/provider-aws.timestreaminfluxdbDbBackup.TimestreaminfluxdbDbBackupConfig.property.name">name</a></code> | <code>string</code> | The name of the backup. Must be unique within the account and Region. |
 | <code><a href="#@cdktn/provider-aws.timestreaminfluxdbDbBackup.TimestreaminfluxdbDbBackupConfig.property.region">region</a></code> | <code>string</code> | Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference). |
 | <code><a href="#@cdktn/provider-aws.timestreaminfluxdbDbBackup.TimestreaminfluxdbDbBackupConfig.property.retentionDays">retentionDays</a></code> | <code>number</code> | The number of days to retain the backup. Valid values are 1 to 3650. |
-| <code><a href="#@cdktn/provider-aws.timestreaminfluxdbDbBackup.TimestreaminfluxdbDbBackupConfig.property.tags">tags</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup#tags TimestreaminfluxdbDbBackup#tags}. |
+| <code><a href="#@cdktn/provider-aws.timestreaminfluxdbDbBackup.TimestreaminfluxdbDbBackupConfig.property.tags">tags</a></code> | <code>{[ key: string ]: string}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup#tags \| TimestreaminfluxdbDbBackup#tags}. |
 | <code><a href="#@cdktn/provider-aws.timestreaminfluxdbDbBackup.TimestreaminfluxdbDbBackupConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-aws.timestreaminfluxdbDbBackup.TimestreaminfluxdbDbBackupTimeouts">TimestreaminfluxdbDbBackupTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1233,7 +1235,7 @@ public readonly dbResourceId: string;
 
 The id of the DB instance or DB cluster to back up.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup#db_resource_id TimestreaminfluxdbDbBackup#db_resource_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup#db_resource_id | TimestreaminfluxdbDbBackup#db_resource_id}
 
 ---
 
@@ -1247,7 +1249,7 @@ public readonly name: string;
 
 The name of the backup. Must be unique within the account and Region.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup#name TimestreaminfluxdbDbBackup#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup#name | TimestreaminfluxdbDbBackup#name}
 
 ---
 
@@ -1261,7 +1263,7 @@ public readonly region: string;
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup#region TimestreaminfluxdbDbBackup#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup#region | TimestreaminfluxdbDbBackup#region}
 
 ---
 
@@ -1275,7 +1277,7 @@ public readonly retentionDays: number;
 
 The number of days to retain the backup. Valid values are 1 to 3650.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup#retention_days TimestreaminfluxdbDbBackup#retention_days}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup#retention_days | TimestreaminfluxdbDbBackup#retention_days}
 
 ---
 
@@ -1287,7 +1289,7 @@ public readonly tags: {[ key: string ]: string};
 
 - *Type:* {[ key: string ]: string}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup#tags TimestreaminfluxdbDbBackup#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup#tags | TimestreaminfluxdbDbBackup#tags}.
 
 ---
 
@@ -1301,7 +1303,7 @@ public readonly timeouts: TimestreaminfluxdbDbBackupTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup#timeouts TimestreaminfluxdbDbBackup#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup#timeouts | TimestreaminfluxdbDbBackup#timeouts}
 
 ---
 
@@ -1334,7 +1336,7 @@ public readonly create: string;
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup#create TimestreaminfluxdbDbBackup#create}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup#create | TimestreaminfluxdbDbBackup#create}
 
 ---
 
@@ -1348,13 +1350,15 @@ public readonly delete: string;
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Setting a timeout for a Delete operation is only applicable if changes are saved into state before the destroy operation occurs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup#delete TimestreaminfluxdbDbBackup#delete}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/timestreaminfluxdb_db_backup#delete | TimestreaminfluxdbDbBackup#delete}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### TimestreaminfluxdbDbBackupTimeoutsOutputReference <a name="TimestreaminfluxdbDbBackupTimeoutsOutputReference" id="@cdktn/provider-aws.timestreaminfluxdbDbBackup.TimestreaminfluxdbDbBackupTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.timestreaminfluxdbDbBackup.TimestreaminfluxdbDbBackupTimeoutsOutputReference.Initializer"></a>
 

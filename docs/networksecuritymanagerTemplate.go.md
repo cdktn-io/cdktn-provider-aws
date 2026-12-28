@@ -4,7 +4,9 @@
 
 ### NetworksecuritymanagerTemplate <a name="NetworksecuritymanagerTemplate" id="@cdktn/provider-aws.networksecuritymanagerTemplate.NetworksecuritymanagerTemplate"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template aws_networksecuritymanager_template}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template | aws_networksecuritymanager_template}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.networksecuritymanagerTemplate.NetworksecuritymanagerTemplate.Initializer"></a>
 
@@ -552,7 +554,7 @@ The construct id used in the generated config for the NetworksecuritymanagerTemp
 
 The id of the existing NetworksecuritymanagerTemplate that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -959,13 +961,13 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/networksecuritymanager/v27/net
 | <code><a href="#@cdktn/provider-aws.networksecuritymanagerTemplate.NetworksecuritymanagerTemplateConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.networksecuritymanagerTemplate.NetworksecuritymanagerTemplateConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.networksecuritymanagerTemplate.NetworksecuritymanagerTemplateConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.networksecuritymanagerTemplate.NetworksecuritymanagerTemplateConfig.property.firewallType">FirewallType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#firewall_type NetworksecuritymanagerTemplate#firewall_type}. |
-| <code><a href="#@cdktn/provider-aws.networksecuritymanagerTemplate.NetworksecuritymanagerTemplateConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#name NetworksecuritymanagerTemplate#name}. |
-| <code><a href="#@cdktn/provider-aws.networksecuritymanagerTemplate.NetworksecuritymanagerTemplateConfig.property.ruleArns">RuleArns</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#rule_arns NetworksecuritymanagerTemplate#rule_arns}. |
-| <code><a href="#@cdktn/provider-aws.networksecuritymanagerTemplate.NetworksecuritymanagerTemplateConfig.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#description NetworksecuritymanagerTemplate#description}. |
-| <code><a href="#@cdktn/provider-aws.networksecuritymanagerTemplate.NetworksecuritymanagerTemplateConfig.property.isPublished">IsPublished</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#is_published NetworksecuritymanagerTemplate#is_published}. |
+| <code><a href="#@cdktn/provider-aws.networksecuritymanagerTemplate.NetworksecuritymanagerTemplateConfig.property.firewallType">FirewallType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#firewall_type \| NetworksecuritymanagerTemplate#firewall_type}. |
+| <code><a href="#@cdktn/provider-aws.networksecuritymanagerTemplate.NetworksecuritymanagerTemplateConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#name \| NetworksecuritymanagerTemplate#name}. |
+| <code><a href="#@cdktn/provider-aws.networksecuritymanagerTemplate.NetworksecuritymanagerTemplateConfig.property.ruleArns">RuleArns</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#rule_arns \| NetworksecuritymanagerTemplate#rule_arns}. |
+| <code><a href="#@cdktn/provider-aws.networksecuritymanagerTemplate.NetworksecuritymanagerTemplateConfig.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#description \| NetworksecuritymanagerTemplate#description}. |
+| <code><a href="#@cdktn/provider-aws.networksecuritymanagerTemplate.NetworksecuritymanagerTemplateConfig.property.isPublished">IsPublished</a></code> | <code>interface{}</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#is_published \| NetworksecuritymanagerTemplate#is_published}. |
 | <code><a href="#@cdktn/provider-aws.networksecuritymanagerTemplate.NetworksecuritymanagerTemplateConfig.property.region">Region</a></code> | <code>*string</code> | Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference). |
-| <code><a href="#@cdktn/provider-aws.networksecuritymanagerTemplate.NetworksecuritymanagerTemplateConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#tags NetworksecuritymanagerTemplate#tags}. |
+| <code><a href="#@cdktn/provider-aws.networksecuritymanagerTemplate.NetworksecuritymanagerTemplateConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#tags \| NetworksecuritymanagerTemplate#tags}. |
 
 ---
 
@@ -1047,7 +1049,7 @@ FirewallType *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#firewall_type NetworksecuritymanagerTemplate#firewall_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#firewall_type | NetworksecuritymanagerTemplate#firewall_type}.
 
 ---
 
@@ -1059,7 +1061,7 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#name NetworksecuritymanagerTemplate#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#name | NetworksecuritymanagerTemplate#name}.
 
 ---
 
@@ -1071,7 +1073,7 @@ RuleArns *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#rule_arns NetworksecuritymanagerTemplate#rule_arns}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#rule_arns | NetworksecuritymanagerTemplate#rule_arns}.
 
 ---
 
@@ -1083,7 +1085,7 @@ Description *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#description NetworksecuritymanagerTemplate#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#description | NetworksecuritymanagerTemplate#description}.
 
 ---
 
@@ -1095,7 +1097,7 @@ IsPublished interface{}
 
 - *Type:* interface{}
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#is_published NetworksecuritymanagerTemplate#is_published}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#is_published | NetworksecuritymanagerTemplate#is_published}.
 
 ---
 
@@ -1109,7 +1111,7 @@ Region *string
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#region NetworksecuritymanagerTemplate#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#region | NetworksecuritymanagerTemplate#region}
 
 ---
 
@@ -1121,7 +1123,7 @@ Tags *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#tags NetworksecuritymanagerTemplate#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/networksecuritymanager_template#tags | NetworksecuritymanagerTemplate#tags}.
 
 ---
 

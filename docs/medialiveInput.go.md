@@ -4,7 +4,9 @@
 
 ### MedialiveInput <a name="MedialiveInput" id="@cdktn/provider-aws.medialiveInput.MedialiveInput"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input aws_medialive_input}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input | aws_medialive_input}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.medialiveInput.MedialiveInput.Initializer"></a>
 
@@ -686,7 +688,7 @@ The construct id used in the generated config for the MedialiveInput to import.
 
 The id of the existing MedialiveInput that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1287,18 +1289,18 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/medialive/v27/medialiveinput"
 | <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#name MedialiveInput#name}. |
-| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#type MedialiveInput#type}. |
+| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#name \| MedialiveInput#name}. |
+| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.type">Type</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#type \| MedialiveInput#type}. |
 | <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.destinations">Destinations</a></code> | <code>interface{}</code> | destinations block. |
-| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#id MedialiveInput#id}. |
+| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#id \| MedialiveInput#id}. |
 | <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.inputDevices">InputDevices</a></code> | <code>interface{}</code> | input_devices block. |
-| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.inputSecurityGroups">InputSecurityGroups</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#input_security_groups MedialiveInput#input_security_groups}. |
+| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.inputSecurityGroups">InputSecurityGroups</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#input_security_groups \| MedialiveInput#input_security_groups}. |
 | <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.mediaConnectFlows">MediaConnectFlows</a></code> | <code>interface{}</code> | media_connect_flows block. |
 | <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.region">Region</a></code> | <code>*string</code> | Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference). |
-| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.roleArn">RoleArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#role_arn MedialiveInput#role_arn}. |
+| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.roleArn">RoleArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#role_arn \| MedialiveInput#role_arn}. |
 | <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.sources">Sources</a></code> | <code>interface{}</code> | sources block. |
-| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#tags MedialiveInput#tags}. |
-| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.tagsAll">TagsAll</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#tags_all MedialiveInput#tags_all}. |
+| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#tags \| MedialiveInput#tags}. |
+| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.tagsAll">TagsAll</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#tags_all \| MedialiveInput#tags_all}. |
 | <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputTimeouts">MedialiveInputTimeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputConfig.property.vpc">Vpc</a></code> | <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputVpc">MedialiveInputVpc</a></code> | vpc block. |
 
@@ -1382,7 +1384,7 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#name MedialiveInput#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#name | MedialiveInput#name}.
 
 ---
 
@@ -1394,7 +1396,7 @@ Type *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#type MedialiveInput#type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#type | MedialiveInput#type}.
 
 ---
 
@@ -1408,7 +1410,7 @@ Destinations interface{}
 
 destinations block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#destinations MedialiveInput#destinations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#destinations | MedialiveInput#destinations}
 
 ---
 
@@ -1420,7 +1422,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#id MedialiveInput#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#id | MedialiveInput#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1437,7 +1439,7 @@ InputDevices interface{}
 
 input_devices block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#input_devices MedialiveInput#input_devices}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#input_devices | MedialiveInput#input_devices}
 
 ---
 
@@ -1449,7 +1451,7 @@ InputSecurityGroups *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#input_security_groups MedialiveInput#input_security_groups}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#input_security_groups | MedialiveInput#input_security_groups}.
 
 ---
 
@@ -1463,7 +1465,7 @@ MediaConnectFlows interface{}
 
 media_connect_flows block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#media_connect_flows MedialiveInput#media_connect_flows}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#media_connect_flows | MedialiveInput#media_connect_flows}
 
 ---
 
@@ -1477,7 +1479,7 @@ Region *string
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#region MedialiveInput#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#region | MedialiveInput#region}
 
 ---
 
@@ -1489,7 +1491,7 @@ RoleArn *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#role_arn MedialiveInput#role_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#role_arn | MedialiveInput#role_arn}.
 
 ---
 
@@ -1503,7 +1505,7 @@ Sources interface{}
 
 sources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#sources MedialiveInput#sources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#sources | MedialiveInput#sources}
 
 ---
 
@@ -1515,7 +1517,7 @@ Tags *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#tags MedialiveInput#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#tags | MedialiveInput#tags}.
 
 ---
 
@@ -1527,7 +1529,7 @@ TagsAll *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#tags_all MedialiveInput#tags_all}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#tags_all | MedialiveInput#tags_all}.
 
 ---
 
@@ -1541,7 +1543,7 @@ Timeouts MedialiveInputTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#timeouts MedialiveInput#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#timeouts | MedialiveInput#timeouts}
 
 ---
 
@@ -1555,7 +1557,7 @@ Vpc MedialiveInputVpc
 
 vpc block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#vpc MedialiveInput#vpc}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#vpc | MedialiveInput#vpc}
 
 ---
 
@@ -1575,7 +1577,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/medialive/v27/medialiveinput"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputDestinations.property.streamName">StreamName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#stream_name MedialiveInput#stream_name}. |
+| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputDestinations.property.streamName">StreamName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#stream_name \| MedialiveInput#stream_name}. |
 
 ---
 
@@ -1587,7 +1589,7 @@ StreamName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#stream_name MedialiveInput#stream_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#stream_name | MedialiveInput#stream_name}.
 
 ---
 
@@ -1607,7 +1609,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/medialive/v27/medialiveinput"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputInputDevices.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#id MedialiveInput#id}. |
+| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputInputDevices.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#id \| MedialiveInput#id}. |
 
 ---
 
@@ -1619,7 +1621,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#id MedialiveInput#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#id | MedialiveInput#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1642,7 +1644,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/medialive/v27/medialiveinput"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputMediaConnectFlows.property.flowArn">FlowArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#flow_arn MedialiveInput#flow_arn}. |
+| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputMediaConnectFlows.property.flowArn">FlowArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#flow_arn \| MedialiveInput#flow_arn}. |
 
 ---
 
@@ -1654,7 +1656,7 @@ FlowArn *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#flow_arn MedialiveInput#flow_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#flow_arn | MedialiveInput#flow_arn}.
 
 ---
 
@@ -1676,9 +1678,9 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/medialive/v27/medialiveinput"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputSources.property.passwordParam">PasswordParam</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#password_param MedialiveInput#password_param}. |
-| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputSources.property.url">Url</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#url MedialiveInput#url}. |
-| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputSources.property.username">Username</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#username MedialiveInput#username}. |
+| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputSources.property.passwordParam">PasswordParam</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#password_param \| MedialiveInput#password_param}. |
+| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputSources.property.url">Url</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#url \| MedialiveInput#url}. |
+| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputSources.property.username">Username</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#username \| MedialiveInput#username}. |
 
 ---
 
@@ -1690,7 +1692,7 @@ PasswordParam *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#password_param MedialiveInput#password_param}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#password_param | MedialiveInput#password_param}.
 
 ---
 
@@ -1702,7 +1704,7 @@ Url *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#url MedialiveInput#url}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#url | MedialiveInput#url}.
 
 ---
 
@@ -1714,7 +1716,7 @@ Username *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#username MedialiveInput#username}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#username | MedialiveInput#username}.
 
 ---
 
@@ -1736,9 +1738,9 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/medialive/v27/medialiveinput"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#create MedialiveInput#create}. |
-| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#delete MedialiveInput#delete}. |
-| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#update MedialiveInput#update}. |
+| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#create \| MedialiveInput#create}. |
+| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#delete \| MedialiveInput#delete}. |
+| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#update \| MedialiveInput#update}. |
 
 ---
 
@@ -1750,7 +1752,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#create MedialiveInput#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#create | MedialiveInput#create}.
 
 ---
 
@@ -1762,7 +1764,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#delete MedialiveInput#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#delete | MedialiveInput#delete}.
 
 ---
 
@@ -1774,7 +1776,7 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#update MedialiveInput#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#update | MedialiveInput#update}.
 
 ---
 
@@ -1795,8 +1797,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/medialive/v27/medialiveinput"
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputVpc.property.subnetIds">SubnetIds</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#subnet_ids MedialiveInput#subnet_ids}. |
-| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputVpc.property.securityGroupIds">SecurityGroupIds</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#security_group_ids MedialiveInput#security_group_ids}. |
+| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputVpc.property.subnetIds">SubnetIds</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#subnet_ids \| MedialiveInput#subnet_ids}. |
+| <code><a href="#@cdktn/provider-aws.medialiveInput.MedialiveInputVpc.property.securityGroupIds">SecurityGroupIds</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#security_group_ids \| MedialiveInput#security_group_ids}. |
 
 ---
 
@@ -1808,7 +1810,7 @@ SubnetIds *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#subnet_ids MedialiveInput#subnet_ids}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#subnet_ids | MedialiveInput#subnet_ids}.
 
 ---
 
@@ -1820,13 +1822,15 @@ SecurityGroupIds *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#security_group_ids MedialiveInput#security_group_ids}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/medialive_input#security_group_ids | MedialiveInput#security_group_ids}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### MedialiveInputDestinationsList <a name="MedialiveInputDestinationsList" id="@cdktn/provider-aws.medialiveInput.MedialiveInputDestinationsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.medialiveInput.MedialiveInputDestinationsList.Initializer"></a>
 
@@ -1987,6 +1991,8 @@ func InternalValue() interface{}
 
 
 ### MedialiveInputDestinationsOutputReference <a name="MedialiveInputDestinationsOutputReference" id="@cdktn/provider-aws.medialiveInput.MedialiveInputDestinationsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.medialiveInput.MedialiveInputDestinationsOutputReference.Initializer"></a>
 
@@ -2277,6 +2283,8 @@ func InternalValue() interface{}
 
 ### MedialiveInputInputDevicesList <a name="MedialiveInputInputDevicesList" id="@cdktn/provider-aws.medialiveInput.MedialiveInputInputDevicesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.medialiveInput.MedialiveInputInputDevicesList.Initializer"></a>
 
 ```go
@@ -2436,6 +2444,8 @@ func InternalValue() interface{}
 
 
 ### MedialiveInputInputDevicesOutputReference <a name="MedialiveInputInputDevicesOutputReference" id="@cdktn/provider-aws.medialiveInput.MedialiveInputInputDevicesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.medialiveInput.MedialiveInputInputDevicesOutputReference.Initializer"></a>
 
@@ -2726,6 +2736,8 @@ func InternalValue() interface{}
 
 ### MedialiveInputMediaConnectFlowsList <a name="MedialiveInputMediaConnectFlowsList" id="@cdktn/provider-aws.medialiveInput.MedialiveInputMediaConnectFlowsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.medialiveInput.MedialiveInputMediaConnectFlowsList.Initializer"></a>
 
 ```go
@@ -2885,6 +2897,8 @@ func InternalValue() interface{}
 
 
 ### MedialiveInputMediaConnectFlowsOutputReference <a name="MedialiveInputMediaConnectFlowsOutputReference" id="@cdktn/provider-aws.medialiveInput.MedialiveInputMediaConnectFlowsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.medialiveInput.MedialiveInputMediaConnectFlowsOutputReference.Initializer"></a>
 
@@ -3175,6 +3189,8 @@ func InternalValue() interface{}
 
 ### MedialiveInputSourcesList <a name="MedialiveInputSourcesList" id="@cdktn/provider-aws.medialiveInput.MedialiveInputSourcesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.medialiveInput.MedialiveInputSourcesList.Initializer"></a>
 
 ```go
@@ -3334,6 +3350,8 @@ func InternalValue() interface{}
 
 
 ### MedialiveInputSourcesOutputReference <a name="MedialiveInputSourcesOutputReference" id="@cdktn/provider-aws.medialiveInput.MedialiveInputSourcesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.medialiveInput.MedialiveInputSourcesOutputReference.Initializer"></a>
 
@@ -3667,6 +3685,8 @@ func InternalValue() interface{}
 
 
 ### MedialiveInputTimeoutsOutputReference <a name="MedialiveInputTimeoutsOutputReference" id="@cdktn/provider-aws.medialiveInput.MedialiveInputTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.medialiveInput.MedialiveInputTimeoutsOutputReference.Initializer"></a>
 
@@ -4003,6 +4023,8 @@ func InternalValue() interface{}
 
 
 ### MedialiveInputVpcOutputReference <a name="MedialiveInputVpcOutputReference" id="@cdktn/provider-aws.medialiveInput.MedialiveInputVpcOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.medialiveInput.MedialiveInputVpcOutputReference.Initializer"></a>
 

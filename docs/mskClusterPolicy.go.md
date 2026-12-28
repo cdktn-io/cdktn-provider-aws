@@ -4,7 +4,9 @@
 
 ### MskClusterPolicy <a name="MskClusterPolicy" id="@cdktn/provider-aws.mskClusterPolicy.MskClusterPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_cluster_policy aws_msk_cluster_policy}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_cluster_policy | aws_msk_cluster_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.mskClusterPolicy.MskClusterPolicy.Initializer"></a>
 
@@ -538,7 +540,7 @@ The construct id used in the generated config for the MskClusterPolicy to import
 
 The id of the existing MskClusterPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_cluster_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_cluster_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -865,9 +867,9 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/kafka/v27/mskclusterpolicy"
 | <code><a href="#@cdktn/provider-aws.mskClusterPolicy.MskClusterPolicyConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.mskClusterPolicy.MskClusterPolicyConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.mskClusterPolicy.MskClusterPolicyConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.mskClusterPolicy.MskClusterPolicyConfig.property.clusterArn">ClusterArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_cluster_policy#cluster_arn MskClusterPolicy#cluster_arn}. |
-| <code><a href="#@cdktn/provider-aws.mskClusterPolicy.MskClusterPolicyConfig.property.policy">Policy</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_cluster_policy#policy MskClusterPolicy#policy}. |
-| <code><a href="#@cdktn/provider-aws.mskClusterPolicy.MskClusterPolicyConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_cluster_policy#id MskClusterPolicy#id}. |
+| <code><a href="#@cdktn/provider-aws.mskClusterPolicy.MskClusterPolicyConfig.property.clusterArn">ClusterArn</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_cluster_policy#cluster_arn \| MskClusterPolicy#cluster_arn}. |
+| <code><a href="#@cdktn/provider-aws.mskClusterPolicy.MskClusterPolicyConfig.property.policy">Policy</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_cluster_policy#policy \| MskClusterPolicy#policy}. |
+| <code><a href="#@cdktn/provider-aws.mskClusterPolicy.MskClusterPolicyConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_cluster_policy#id \| MskClusterPolicy#id}. |
 | <code><a href="#@cdktn/provider-aws.mskClusterPolicy.MskClusterPolicyConfig.property.region">Region</a></code> | <code>*string</code> | Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference). |
 
 ---
@@ -950,7 +952,7 @@ ClusterArn *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_cluster_policy#cluster_arn MskClusterPolicy#cluster_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_cluster_policy#cluster_arn | MskClusterPolicy#cluster_arn}.
 
 ---
 
@@ -962,7 +964,7 @@ Policy *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_cluster_policy#policy MskClusterPolicy#policy}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_cluster_policy#policy | MskClusterPolicy#policy}.
 
 ---
 
@@ -974,7 +976,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_cluster_policy#id MskClusterPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_cluster_policy#id | MskClusterPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -991,7 +993,7 @@ Region *string
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_cluster_policy#region MskClusterPolicy#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/msk_cluster_policy#region | MskClusterPolicy#region}
 
 ---
 

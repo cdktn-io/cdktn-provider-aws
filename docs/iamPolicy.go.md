@@ -4,7 +4,9 @@
 
 ### IamPolicy <a name="IamPolicy" id="@cdktn/provider-aws.iamPolicy.IamPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy aws_iam_policy}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy | aws_iam_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.iamPolicy.IamPolicy.Initializer"></a>
 
@@ -580,7 +582,7 @@ The construct id used in the generated config for the IamPolicy to import.
 
 The id of the existing IamPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1044,15 +1046,15 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/iam/v27/iampolicy"
 | <code><a href="#@cdktn/provider-aws.iamPolicy.IamPolicyConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.iamPolicy.IamPolicyConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.iamPolicy.IamPolicyConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.iamPolicy.IamPolicyConfig.property.policy">Policy</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#policy IamPolicy#policy}. |
-| <code><a href="#@cdktn/provider-aws.iamPolicy.IamPolicyConfig.property.delayAfterPolicyCreationInMs">DelayAfterPolicyCreationInMs</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#delay_after_policy_creation_in_ms IamPolicy#delay_after_policy_creation_in_ms}. |
-| <code><a href="#@cdktn/provider-aws.iamPolicy.IamPolicyConfig.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#description IamPolicy#description}. |
-| <code><a href="#@cdktn/provider-aws.iamPolicy.IamPolicyConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#id IamPolicy#id}. |
-| <code><a href="#@cdktn/provider-aws.iamPolicy.IamPolicyConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#name IamPolicy#name}. |
-| <code><a href="#@cdktn/provider-aws.iamPolicy.IamPolicyConfig.property.namePrefix">NamePrefix</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#name_prefix IamPolicy#name_prefix}. |
-| <code><a href="#@cdktn/provider-aws.iamPolicy.IamPolicyConfig.property.path">Path</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#path IamPolicy#path}. |
-| <code><a href="#@cdktn/provider-aws.iamPolicy.IamPolicyConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#tags IamPolicy#tags}. |
-| <code><a href="#@cdktn/provider-aws.iamPolicy.IamPolicyConfig.property.tagsAll">TagsAll</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#tags_all IamPolicy#tags_all}. |
+| <code><a href="#@cdktn/provider-aws.iamPolicy.IamPolicyConfig.property.policy">Policy</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#policy \| IamPolicy#policy}. |
+| <code><a href="#@cdktn/provider-aws.iamPolicy.IamPolicyConfig.property.delayAfterPolicyCreationInMs">DelayAfterPolicyCreationInMs</a></code> | <code>*f64</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#delay_after_policy_creation_in_ms \| IamPolicy#delay_after_policy_creation_in_ms}. |
+| <code><a href="#@cdktn/provider-aws.iamPolicy.IamPolicyConfig.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#description \| IamPolicy#description}. |
+| <code><a href="#@cdktn/provider-aws.iamPolicy.IamPolicyConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#id \| IamPolicy#id}. |
+| <code><a href="#@cdktn/provider-aws.iamPolicy.IamPolicyConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#name \| IamPolicy#name}. |
+| <code><a href="#@cdktn/provider-aws.iamPolicy.IamPolicyConfig.property.namePrefix">NamePrefix</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#name_prefix \| IamPolicy#name_prefix}. |
+| <code><a href="#@cdktn/provider-aws.iamPolicy.IamPolicyConfig.property.path">Path</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#path \| IamPolicy#path}. |
+| <code><a href="#@cdktn/provider-aws.iamPolicy.IamPolicyConfig.property.tags">Tags</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#tags \| IamPolicy#tags}. |
+| <code><a href="#@cdktn/provider-aws.iamPolicy.IamPolicyConfig.property.tagsAll">TagsAll</a></code> | <code>*map[string]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#tags_all \| IamPolicy#tags_all}. |
 
 ---
 
@@ -1134,7 +1136,7 @@ Policy *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#policy IamPolicy#policy}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#policy | IamPolicy#policy}.
 
 ---
 
@@ -1146,7 +1148,7 @@ DelayAfterPolicyCreationInMs *f64
 
 - *Type:* *f64
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#delay_after_policy_creation_in_ms IamPolicy#delay_after_policy_creation_in_ms}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#delay_after_policy_creation_in_ms | IamPolicy#delay_after_policy_creation_in_ms}.
 
 ---
 
@@ -1158,7 +1160,7 @@ Description *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#description IamPolicy#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#description | IamPolicy#description}.
 
 ---
 
@@ -1170,7 +1172,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#id IamPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#id | IamPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1185,7 +1187,7 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#name IamPolicy#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#name | IamPolicy#name}.
 
 ---
 
@@ -1197,7 +1199,7 @@ NamePrefix *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#name_prefix IamPolicy#name_prefix}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#name_prefix | IamPolicy#name_prefix}.
 
 ---
 
@@ -1209,7 +1211,7 @@ Path *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#path IamPolicy#path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#path | IamPolicy#path}.
 
 ---
 
@@ -1221,7 +1223,7 @@ Tags *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#tags IamPolicy#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#tags | IamPolicy#tags}.
 
 ---
 
@@ -1233,7 +1235,7 @@ TagsAll *map[string]*string
 
 - *Type:* *map[string]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#tags_all IamPolicy#tags_all}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/iam_policy#tags_all | IamPolicy#tags_all}.
 
 ---
 

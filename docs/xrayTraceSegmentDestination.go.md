@@ -4,7 +4,9 @@
 
 ### XrayTraceSegmentDestination <a name="XrayTraceSegmentDestination" id="@cdktn/provider-aws.xrayTraceSegmentDestination.XrayTraceSegmentDestination"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/xray_trace_segment_destination aws_xray_trace_segment_destination}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/xray_trace_segment_destination | aws_xray_trace_segment_destination}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.xrayTraceSegmentDestination.XrayTraceSegmentDestination.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the XrayTraceSegmentDestinatio
 
 The id of the existing XrayTraceSegmentDestination that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/xray_trace_segment_destination#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/xray_trace_segment_destination#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -855,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/xray/v27/xraytracesegmentdesti
 | <code><a href="#@cdktn/provider-aws.xrayTraceSegmentDestination.XrayTraceSegmentDestinationConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.xrayTraceSegmentDestination.XrayTraceSegmentDestinationConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.xrayTraceSegmentDestination.XrayTraceSegmentDestinationConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.xrayTraceSegmentDestination.XrayTraceSegmentDestinationConfig.property.destination">Destination</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/xray_trace_segment_destination#destination XrayTraceSegmentDestination#destination}. |
+| <code><a href="#@cdktn/provider-aws.xrayTraceSegmentDestination.XrayTraceSegmentDestinationConfig.property.destination">Destination</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/xray_trace_segment_destination#destination \| XrayTraceSegmentDestination#destination}. |
 | <code><a href="#@cdktn/provider-aws.xrayTraceSegmentDestination.XrayTraceSegmentDestinationConfig.property.region">Region</a></code> | <code>*string</code> | Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference). |
 | <code><a href="#@cdktn/provider-aws.xrayTraceSegmentDestination.XrayTraceSegmentDestinationConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-aws.xrayTraceSegmentDestination.XrayTraceSegmentDestinationTimeouts">XrayTraceSegmentDestinationTimeouts</a></code> | timeouts block. |
 
@@ -939,7 +941,7 @@ Destination *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/xray_trace_segment_destination#destination XrayTraceSegmentDestination#destination}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/xray_trace_segment_destination#destination | XrayTraceSegmentDestination#destination}.
 
 ---
 
@@ -953,7 +955,7 @@ Region *string
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/xray_trace_segment_destination#region XrayTraceSegmentDestination#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/xray_trace_segment_destination#region | XrayTraceSegmentDestination#region}
 
 ---
 
@@ -967,7 +969,7 @@ Timeouts XrayTraceSegmentDestinationTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/xray_trace_segment_destination#timeouts XrayTraceSegmentDestination#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/xray_trace_segment_destination#timeouts | XrayTraceSegmentDestination#timeouts}
 
 ---
 
@@ -1003,7 +1005,7 @@ Create *string
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/xray_trace_segment_destination#create XrayTraceSegmentDestination#create}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/xray_trace_segment_destination#create | XrayTraceSegmentDestination#create}
 
 ---
 
@@ -1017,13 +1019,15 @@ Update *string
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/xray_trace_segment_destination#update XrayTraceSegmentDestination#update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/xray_trace_segment_destination#update | XrayTraceSegmentDestination#update}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### XrayTraceSegmentDestinationTimeoutsOutputReference <a name="XrayTraceSegmentDestinationTimeoutsOutputReference" id="@cdktn/provider-aws.xrayTraceSegmentDestination.XrayTraceSegmentDestinationTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.xrayTraceSegmentDestination.XrayTraceSegmentDestinationTimeoutsOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### OpensearchPackage <a name="OpensearchPackage" id="@cdktn/provider-aws.opensearchPackage.OpensearchPackage"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package aws_opensearch_package}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package | aws_opensearch_package}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.opensearchPackage.OpensearchPackage.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the OpensearchPackage to impor
 
 The id of the existing OpensearchPackage that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -972,12 +974,12 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/opensearch/v27/opensearchpacka
 | <code><a href="#@cdktn/provider-aws.opensearchPackage.OpensearchPackageConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.opensearchPackage.OpensearchPackageConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.opensearchPackage.OpensearchPackageConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.opensearchPackage.OpensearchPackageConfig.property.packageName">PackageName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#package_name OpensearchPackage#package_name}. |
+| <code><a href="#@cdktn/provider-aws.opensearchPackage.OpensearchPackageConfig.property.packageName">PackageName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#package_name \| OpensearchPackage#package_name}. |
 | <code><a href="#@cdktn/provider-aws.opensearchPackage.OpensearchPackageConfig.property.packageSource">PackageSource</a></code> | <code><a href="#@cdktn/provider-aws.opensearchPackage.OpensearchPackagePackageSource">OpensearchPackagePackageSource</a></code> | package_source block. |
-| <code><a href="#@cdktn/provider-aws.opensearchPackage.OpensearchPackageConfig.property.packageType">PackageType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#package_type OpensearchPackage#package_type}. |
-| <code><a href="#@cdktn/provider-aws.opensearchPackage.OpensearchPackageConfig.property.engineVersion">EngineVersion</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#engine_version OpensearchPackage#engine_version}. |
-| <code><a href="#@cdktn/provider-aws.opensearchPackage.OpensearchPackageConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#id OpensearchPackage#id}. |
-| <code><a href="#@cdktn/provider-aws.opensearchPackage.OpensearchPackageConfig.property.packageDescription">PackageDescription</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#package_description OpensearchPackage#package_description}. |
+| <code><a href="#@cdktn/provider-aws.opensearchPackage.OpensearchPackageConfig.property.packageType">PackageType</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#package_type \| OpensearchPackage#package_type}. |
+| <code><a href="#@cdktn/provider-aws.opensearchPackage.OpensearchPackageConfig.property.engineVersion">EngineVersion</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#engine_version \| OpensearchPackage#engine_version}. |
+| <code><a href="#@cdktn/provider-aws.opensearchPackage.OpensearchPackageConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#id \| OpensearchPackage#id}. |
+| <code><a href="#@cdktn/provider-aws.opensearchPackage.OpensearchPackageConfig.property.packageDescription">PackageDescription</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#package_description \| OpensearchPackage#package_description}. |
 | <code><a href="#@cdktn/provider-aws.opensearchPackage.OpensearchPackageConfig.property.region">Region</a></code> | <code>*string</code> | Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference). |
 
 ---
@@ -1060,7 +1062,7 @@ PackageName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#package_name OpensearchPackage#package_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#package_name | OpensearchPackage#package_name}.
 
 ---
 
@@ -1074,7 +1076,7 @@ PackageSource OpensearchPackagePackageSource
 
 package_source block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#package_source OpensearchPackage#package_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#package_source | OpensearchPackage#package_source}
 
 ---
 
@@ -1086,7 +1088,7 @@ PackageType *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#package_type OpensearchPackage#package_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#package_type | OpensearchPackage#package_type}.
 
 ---
 
@@ -1098,7 +1100,7 @@ EngineVersion *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#engine_version OpensearchPackage#engine_version}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#engine_version | OpensearchPackage#engine_version}.
 
 ---
 
@@ -1110,7 +1112,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#id OpensearchPackage#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#id | OpensearchPackage#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1125,7 +1127,7 @@ PackageDescription *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#package_description OpensearchPackage#package_description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#package_description | OpensearchPackage#package_description}.
 
 ---
 
@@ -1139,7 +1141,7 @@ Region *string
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#region OpensearchPackage#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#region | OpensearchPackage#region}
 
 ---
 
@@ -1160,8 +1162,8 @@ import "github.com/cdktn-io/cdktn-provider-aws-go/opensearch/v27/opensearchpacka
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.opensearchPackage.OpensearchPackagePackageSource.property.s3BucketName">S3BucketName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#s3_bucket_name OpensearchPackage#s3_bucket_name}. |
-| <code><a href="#@cdktn/provider-aws.opensearchPackage.OpensearchPackagePackageSource.property.s3Key">S3Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#s3_key OpensearchPackage#s3_key}. |
+| <code><a href="#@cdktn/provider-aws.opensearchPackage.OpensearchPackagePackageSource.property.s3BucketName">S3BucketName</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#s3_bucket_name \| OpensearchPackage#s3_bucket_name}. |
+| <code><a href="#@cdktn/provider-aws.opensearchPackage.OpensearchPackagePackageSource.property.s3Key">S3Key</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#s3_key \| OpensearchPackage#s3_key}. |
 
 ---
 
@@ -1173,7 +1175,7 @@ S3BucketName *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#s3_bucket_name OpensearchPackage#s3_bucket_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#s3_bucket_name | OpensearchPackage#s3_bucket_name}.
 
 ---
 
@@ -1185,13 +1187,15 @@ S3Key *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#s3_key OpensearchPackage#s3_key}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/opensearch_package#s3_key | OpensearchPackage#s3_key}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### OpensearchPackagePackageSourceOutputReference <a name="OpensearchPackagePackageSourceOutputReference" id="@cdktn/provider-aws.opensearchPackage.OpensearchPackagePackageSourceOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.opensearchPackage.OpensearchPackagePackageSourceOutputReference.Initializer"></a>
 

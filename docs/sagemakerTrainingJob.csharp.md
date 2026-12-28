@@ -4,7 +4,9 @@
 
 ### SagemakerTrainingJob <a name="SagemakerTrainingJob" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJob"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job aws_sagemaker_training_job}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job | aws_sagemaker_training_job}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJob.Initializer"></a>
 
@@ -1007,7 +1009,7 @@ The construct id used in the generated config for the SagemakerTrainingJob to im
 
 The id of the existing SagemakerTrainingJob that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1952,13 +1954,13 @@ new SagemakerTrainingJobAlgorithmSpecification {
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecification.property.algorithmName">AlgorithmName</a></code> | <code>string</code> | Name or ARN of a SageMaker algorithm resource. Exactly one of `algorithm_name` or `training_image` must be set. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecification.property.containerArguments">ContainerArguments</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#container_arguments SagemakerTrainingJob#container_arguments}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecification.property.containerEntrypoint">ContainerEntrypoint</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#container_entrypoint SagemakerTrainingJob#container_entrypoint}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecification.property.containerArguments">ContainerArguments</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#container_arguments \| SagemakerTrainingJob#container_arguments}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecification.property.containerEntrypoint">ContainerEntrypoint</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#container_entrypoint \| SagemakerTrainingJob#container_entrypoint}. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecification.property.enableSagemakerMetricsTimeSeries">EnableSagemakerMetricsTimeSeries</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether SageMaker AI should publish time-series metrics. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecification.property.metricDefinitions">MetricDefinitions</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationMetricDefinitions">SagemakerTrainingJobAlgorithmSpecificationMetricDefinitions</a>[]</code> | metric_definitions block. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecification.property.trainingImage">TrainingImage</a></code> | <code>string</code> | Registry path of the training image. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecification.property.trainingImageConfig">TrainingImageConfig</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfig">SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfig</a>[]</code> | training_image_config block. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecification.property.trainingInputMode">TrainingInputMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_input_mode SagemakerTrainingJob#training_input_mode}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecification.property.trainingInputMode">TrainingInputMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_input_mode \| SagemakerTrainingJob#training_input_mode}. |
 
 ---
 
@@ -1972,7 +1974,7 @@ public string AlgorithmName { get; set; }
 
 Name or ARN of a SageMaker algorithm resource. Exactly one of `algorithm_name` or `training_image` must be set.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#algorithm_name SagemakerTrainingJob#algorithm_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#algorithm_name | SagemakerTrainingJob#algorithm_name}
 
 ---
 
@@ -1984,7 +1986,7 @@ public string[] ContainerArguments { get; set; }
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#container_arguments SagemakerTrainingJob#container_arguments}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#container_arguments | SagemakerTrainingJob#container_arguments}.
 
 ---
 
@@ -1996,7 +1998,7 @@ public string[] ContainerEntrypoint { get; set; }
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#container_entrypoint SagemakerTrainingJob#container_entrypoint}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#container_entrypoint | SagemakerTrainingJob#container_entrypoint}.
 
 ---
 
@@ -2012,7 +2014,7 @@ Whether SageMaker AI should publish time-series metrics.
 
 SageMaker enables this automatically for built-in algorithms, supported prebuilt images, and jobs with explicit `metric_definitions`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_sagemaker_metrics_time_series SagemakerTrainingJob#enable_sagemaker_metrics_time_series}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_sagemaker_metrics_time_series | SagemakerTrainingJob#enable_sagemaker_metrics_time_series}
 
 ---
 
@@ -2026,7 +2028,7 @@ public IResolvable|SagemakerTrainingJobAlgorithmSpecificationMetricDefinitions[]
 
 metric_definitions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#metric_definitions SagemakerTrainingJob#metric_definitions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#metric_definitions | SagemakerTrainingJob#metric_definitions}
 
 ---
 
@@ -2042,7 +2044,7 @@ Registry path of the training image.
 
 Exactly one of `algorithm_name` or `training_image` must be set. Use `metric_definitions` only when you need to extract custom metrics from your own training container logs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_image SagemakerTrainingJob#training_image}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_image | SagemakerTrainingJob#training_image}
 
 ---
 
@@ -2056,7 +2058,7 @@ public IResolvable|SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfig
 
 training_image_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_image_config SagemakerTrainingJob#training_image_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_image_config | SagemakerTrainingJob#training_image_config}
 
 ---
 
@@ -2068,7 +2070,7 @@ public string TrainingInputMode { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_input_mode SagemakerTrainingJob#training_input_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_input_mode | SagemakerTrainingJob#training_input_mode}.
 
 ---
 
@@ -2089,8 +2091,8 @@ new SagemakerTrainingJobAlgorithmSpecificationMetricDefinitions {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationMetricDefinitions.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#name SagemakerTrainingJob#name}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationMetricDefinitions.property.regex">Regex</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#regex SagemakerTrainingJob#regex}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationMetricDefinitions.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#name \| SagemakerTrainingJob#name}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationMetricDefinitions.property.regex">Regex</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#regex \| SagemakerTrainingJob#regex}. |
 
 ---
 
@@ -2102,7 +2104,7 @@ public string Name { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#name SagemakerTrainingJob#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#name | SagemakerTrainingJob#name}.
 
 ---
 
@@ -2114,7 +2116,7 @@ public string Regex { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#regex SagemakerTrainingJob#regex}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#regex | SagemakerTrainingJob#regex}.
 
 ---
 
@@ -2135,7 +2137,7 @@ new SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfig.property.trainingRepositoryAccessMode">TrainingRepositoryAccessMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_repository_access_mode SagemakerTrainingJob#training_repository_access_mode}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfig.property.trainingRepositoryAccessMode">TrainingRepositoryAccessMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_repository_access_mode \| SagemakerTrainingJob#training_repository_access_mode}. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfig.property.trainingRepositoryAuthConfig">TrainingRepositoryAuthConfig</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfigTrainingRepositoryAuthConfig">SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfigTrainingRepositoryAuthConfig</a>[]</code> | training_repository_auth_config block. |
 
 ---
@@ -2148,7 +2150,7 @@ public string TrainingRepositoryAccessMode { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_repository_access_mode SagemakerTrainingJob#training_repository_access_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_repository_access_mode | SagemakerTrainingJob#training_repository_access_mode}.
 
 ---
 
@@ -2162,7 +2164,7 @@ public IResolvable|SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfig
 
 training_repository_auth_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_repository_auth_config SagemakerTrainingJob#training_repository_auth_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_repository_auth_config | SagemakerTrainingJob#training_repository_auth_config}
 
 ---
 
@@ -2182,7 +2184,7 @@ new SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfigTrainingReposit
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfigTrainingRepositoryAuthConfig.property.trainingRepositoryCredentialsProviderArn">TrainingRepositoryCredentialsProviderArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_repository_credentials_provider_arn SagemakerTrainingJob#training_repository_credentials_provider_arn}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfigTrainingRepositoryAuthConfig.property.trainingRepositoryCredentialsProviderArn">TrainingRepositoryCredentialsProviderArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_repository_credentials_provider_arn \| SagemakerTrainingJob#training_repository_credentials_provider_arn}. |
 
 ---
 
@@ -2194,7 +2196,7 @@ public string TrainingRepositoryCredentialsProviderArn { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_repository_credentials_provider_arn SagemakerTrainingJob#training_repository_credentials_provider_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_repository_credentials_provider_arn | SagemakerTrainingJob#training_repository_credentials_provider_arn}.
 
 ---
 
@@ -2215,8 +2217,8 @@ new SagemakerTrainingJobCheckpointConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobCheckpointConfig.property.s3Uri">S3Uri</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_uri SagemakerTrainingJob#s3_uri}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobCheckpointConfig.property.localPath">LocalPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#local_path SagemakerTrainingJob#local_path}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobCheckpointConfig.property.s3Uri">S3Uri</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_uri \| SagemakerTrainingJob#s3_uri}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobCheckpointConfig.property.localPath">LocalPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#local_path \| SagemakerTrainingJob#local_path}. |
 
 ---
 
@@ -2228,7 +2230,7 @@ public string S3Uri { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_uri SagemakerTrainingJob#s3_uri}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_uri | SagemakerTrainingJob#s3_uri}.
 
 ---
 
@@ -2240,7 +2242,7 @@ public string LocalPath { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#local_path SagemakerTrainingJob#local_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#local_path | SagemakerTrainingJob#local_path}.
 
 ---
 
@@ -2305,20 +2307,20 @@ new SagemakerTrainingJobConfig {
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.roleArn">RoleArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#role_arn SagemakerTrainingJob#role_arn}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.trainingJobName">TrainingJobName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_job_name SagemakerTrainingJob#training_job_name}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.roleArn">RoleArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#role_arn \| SagemakerTrainingJob#role_arn}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.trainingJobName">TrainingJobName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_job_name \| SagemakerTrainingJob#training_job_name}. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.algorithmSpecification">AlgorithmSpecification</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecification">SagemakerTrainingJobAlgorithmSpecification</a>[]</code> | algorithm_specification block. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.checkpointConfig">CheckpointConfig</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobCheckpointConfig">SagemakerTrainingJobCheckpointConfig</a>[]</code> | checkpoint_config block. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.debugHookConfig">DebugHookConfig</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugHookConfig">SagemakerTrainingJobDebugHookConfig</a>[]</code> | debug_hook_config block. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.debugRuleConfigurations">DebugRuleConfigurations</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugRuleConfigurations">SagemakerTrainingJobDebugRuleConfigurations</a>[]</code> | debug_rule_configurations block. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.deleteModelPackagesOnDestroy">DeleteModelPackagesOnDestroy</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether to delete model packages in the configured model package group when destroying the training job. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.deleteVpcEnisOnDestroy">DeleteVpcEnisOnDestroy</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether to delete detached VPC ENIs that SageMaker may leave behind when destroying the training job. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.enableInterContainerTrafficEncryption">EnableInterContainerTrafficEncryption</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_inter_container_traffic_encryption SagemakerTrainingJob#enable_inter_container_traffic_encryption}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.enableManagedSpotTraining">EnableManagedSpotTraining</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_managed_spot_training SagemakerTrainingJob#enable_managed_spot_training}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.enableNetworkIsolation">EnableNetworkIsolation</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_network_isolation SagemakerTrainingJob#enable_network_isolation}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.environment">Environment</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#environment SagemakerTrainingJob#environment}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.enableInterContainerTrafficEncryption">EnableInterContainerTrafficEncryption</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_inter_container_traffic_encryption \| SagemakerTrainingJob#enable_inter_container_traffic_encryption}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.enableManagedSpotTraining">EnableManagedSpotTraining</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_managed_spot_training \| SagemakerTrainingJob#enable_managed_spot_training}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.enableNetworkIsolation">EnableNetworkIsolation</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_network_isolation \| SagemakerTrainingJob#enable_network_isolation}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.environment">Environment</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#environment \| SagemakerTrainingJob#environment}. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.experimentConfig">ExperimentConfig</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobExperimentConfig">SagemakerTrainingJobExperimentConfig</a>[]</code> | experiment_config block. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.hyperParameters">HyperParameters</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#hyper_parameters SagemakerTrainingJob#hyper_parameters}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.hyperParameters">HyperParameters</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#hyper_parameters \| SagemakerTrainingJob#hyper_parameters}. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.infraCheckConfig">InfraCheckConfig</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInfraCheckConfig">SagemakerTrainingJobInfraCheckConfig</a>[]</code> | infra_check_config block. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.inputDataConfig">InputDataConfig</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfig">SagemakerTrainingJobInputDataConfig</a>[]</code> | input_data_config block. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.mlflowConfig">MlflowConfig</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobMlflowConfig">SagemakerTrainingJobMlflowConfig</a>[]</code> | mlflow_config block. |
@@ -2333,7 +2335,7 @@ new SagemakerTrainingJobConfig {
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.serverlessJobConfig">ServerlessJobConfig</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobServerlessJobConfig">SagemakerTrainingJobServerlessJobConfig</a>[]</code> | serverless_job_config block. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.sessionChainingConfig">SessionChainingConfig</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobSessionChainingConfig">SagemakerTrainingJobSessionChainingConfig</a>[]</code> | session_chaining_config block. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.stoppingCondition">StoppingCondition</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobStoppingCondition">SagemakerTrainingJobStoppingCondition</a>[]</code> | stopping_condition block. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.tags">Tags</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#tags SagemakerTrainingJob#tags}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.tags">Tags</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#tags \| SagemakerTrainingJob#tags}. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.tensorBoardOutputConfig">TensorBoardOutputConfig</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobTensorBoardOutputConfig">SagemakerTrainingJobTensorBoardOutputConfig</a>[]</code> | tensor_board_output_config block. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobTimeouts">SagemakerTrainingJobTimeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobConfig.property.vpcConfig">VpcConfig</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobVpcConfig">SagemakerTrainingJobVpcConfig</a>[]</code> | vpc_config block. |
@@ -2418,7 +2420,7 @@ public string RoleArn { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#role_arn SagemakerTrainingJob#role_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#role_arn | SagemakerTrainingJob#role_arn}.
 
 ---
 
@@ -2430,7 +2432,7 @@ public string TrainingJobName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_job_name SagemakerTrainingJob#training_job_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_job_name | SagemakerTrainingJob#training_job_name}.
 
 ---
 
@@ -2444,7 +2446,7 @@ public IResolvable|SagemakerTrainingJobAlgorithmSpecification[] AlgorithmSpecifi
 
 algorithm_specification block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#algorithm_specification SagemakerTrainingJob#algorithm_specification}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#algorithm_specification | SagemakerTrainingJob#algorithm_specification}
 
 ---
 
@@ -2458,7 +2460,7 @@ public IResolvable|SagemakerTrainingJobCheckpointConfig[] CheckpointConfig { get
 
 checkpoint_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#checkpoint_config SagemakerTrainingJob#checkpoint_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#checkpoint_config | SagemakerTrainingJob#checkpoint_config}
 
 ---
 
@@ -2472,7 +2474,7 @@ public IResolvable|SagemakerTrainingJobDebugHookConfig[] DebugHookConfig { get; 
 
 debug_hook_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#debug_hook_config SagemakerTrainingJob#debug_hook_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#debug_hook_config | SagemakerTrainingJob#debug_hook_config}
 
 ---
 
@@ -2486,7 +2488,7 @@ public IResolvable|SagemakerTrainingJobDebugRuleConfigurations[] DebugRuleConfig
 
 debug_rule_configurations block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#debug_rule_configurations SagemakerTrainingJob#debug_rule_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#debug_rule_configurations | SagemakerTrainingJob#debug_rule_configurations}
 
 ---
 
@@ -2500,7 +2502,7 @@ public bool|IResolvable DeleteModelPackagesOnDestroy { get; set; }
 
 Whether to delete model packages in the configured model package group when destroying the training job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#delete_model_packages_on_destroy SagemakerTrainingJob#delete_model_packages_on_destroy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#delete_model_packages_on_destroy | SagemakerTrainingJob#delete_model_packages_on_destroy}
 
 ---
 
@@ -2514,7 +2516,7 @@ public bool|IResolvable DeleteVpcEnisOnDestroy { get; set; }
 
 Whether to delete detached VPC ENIs that SageMaker may leave behind when destroying the training job.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#delete_vpc_enis_on_destroy SagemakerTrainingJob#delete_vpc_enis_on_destroy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#delete_vpc_enis_on_destroy | SagemakerTrainingJob#delete_vpc_enis_on_destroy}
 
 ---
 
@@ -2526,7 +2528,7 @@ public bool|IResolvable EnableInterContainerTrafficEncryption { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_inter_container_traffic_encryption SagemakerTrainingJob#enable_inter_container_traffic_encryption}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_inter_container_traffic_encryption | SagemakerTrainingJob#enable_inter_container_traffic_encryption}.
 
 ---
 
@@ -2538,7 +2540,7 @@ public bool|IResolvable EnableManagedSpotTraining { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_managed_spot_training SagemakerTrainingJob#enable_managed_spot_training}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_managed_spot_training | SagemakerTrainingJob#enable_managed_spot_training}.
 
 ---
 
@@ -2550,7 +2552,7 @@ public bool|IResolvable EnableNetworkIsolation { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_network_isolation SagemakerTrainingJob#enable_network_isolation}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_network_isolation | SagemakerTrainingJob#enable_network_isolation}.
 
 ---
 
@@ -2562,7 +2564,7 @@ public System.Collections.Generic.IDictionary<string, string> Environment { get;
 
 - *Type:* System.Collections.Generic.IDictionary<string, string>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#environment SagemakerTrainingJob#environment}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#environment | SagemakerTrainingJob#environment}.
 
 ---
 
@@ -2576,7 +2578,7 @@ public IResolvable|SagemakerTrainingJobExperimentConfig[] ExperimentConfig { get
 
 experiment_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#experiment_config SagemakerTrainingJob#experiment_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#experiment_config | SagemakerTrainingJob#experiment_config}
 
 ---
 
@@ -2588,7 +2590,7 @@ public System.Collections.Generic.IDictionary<string, string> HyperParameters { 
 
 - *Type:* System.Collections.Generic.IDictionary<string, string>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#hyper_parameters SagemakerTrainingJob#hyper_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#hyper_parameters | SagemakerTrainingJob#hyper_parameters}.
 
 ---
 
@@ -2602,7 +2604,7 @@ public IResolvable|SagemakerTrainingJobInfraCheckConfig[] InfraCheckConfig { get
 
 infra_check_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#infra_check_config SagemakerTrainingJob#infra_check_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#infra_check_config | SagemakerTrainingJob#infra_check_config}
 
 ---
 
@@ -2616,7 +2618,7 @@ public IResolvable|SagemakerTrainingJobInputDataConfig[] InputDataConfig { get; 
 
 input_data_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#input_data_config SagemakerTrainingJob#input_data_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#input_data_config | SagemakerTrainingJob#input_data_config}
 
 ---
 
@@ -2630,7 +2632,7 @@ public IResolvable|SagemakerTrainingJobMlflowConfig[] MlflowConfig { get; set; }
 
 mlflow_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#mlflow_config SagemakerTrainingJob#mlflow_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#mlflow_config | SagemakerTrainingJob#mlflow_config}
 
 ---
 
@@ -2644,7 +2646,7 @@ public IResolvable|SagemakerTrainingJobModelPackageConfig[] ModelPackageConfig {
 
 model_package_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#model_package_config SagemakerTrainingJob#model_package_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#model_package_config | SagemakerTrainingJob#model_package_config}
 
 ---
 
@@ -2658,7 +2660,7 @@ public IResolvable|SagemakerTrainingJobOutputDataConfig[] OutputDataConfig { get
 
 output_data_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#output_data_config SagemakerTrainingJob#output_data_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#output_data_config | SagemakerTrainingJob#output_data_config}
 
 ---
 
@@ -2672,7 +2674,7 @@ public IResolvable|SagemakerTrainingJobProfilerConfig[] ProfilerConfig { get; se
 
 profiler_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#profiler_config SagemakerTrainingJob#profiler_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#profiler_config | SagemakerTrainingJob#profiler_config}
 
 ---
 
@@ -2686,7 +2688,7 @@ public IResolvable|SagemakerTrainingJobProfilerRuleConfigurations[] ProfilerRule
 
 profiler_rule_configurations block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#profiler_rule_configurations SagemakerTrainingJob#profiler_rule_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#profiler_rule_configurations | SagemakerTrainingJob#profiler_rule_configurations}
 
 ---
 
@@ -2700,7 +2702,7 @@ public string Region { get; set; }
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#region SagemakerTrainingJob#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#region | SagemakerTrainingJob#region}
 
 ---
 
@@ -2714,7 +2716,7 @@ public IResolvable|SagemakerTrainingJobRemoteDebugConfig[] RemoteDebugConfig { g
 
 remote_debug_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#remote_debug_config SagemakerTrainingJob#remote_debug_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#remote_debug_config | SagemakerTrainingJob#remote_debug_config}
 
 ---
 
@@ -2728,7 +2730,7 @@ public IResolvable|SagemakerTrainingJobResourceConfig[] ResourceConfig { get; se
 
 resource_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#resource_config SagemakerTrainingJob#resource_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#resource_config | SagemakerTrainingJob#resource_config}
 
 ---
 
@@ -2742,7 +2744,7 @@ public IResolvable|SagemakerTrainingJobRetryStrategy[] RetryStrategy { get; set;
 
 retry_strategy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#retry_strategy SagemakerTrainingJob#retry_strategy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#retry_strategy | SagemakerTrainingJob#retry_strategy}
 
 ---
 
@@ -2756,7 +2758,7 @@ public IResolvable|SagemakerTrainingJobServerlessJobConfig[] ServerlessJobConfig
 
 serverless_job_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#serverless_job_config SagemakerTrainingJob#serverless_job_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#serverless_job_config | SagemakerTrainingJob#serverless_job_config}
 
 ---
 
@@ -2770,7 +2772,7 @@ public IResolvable|SagemakerTrainingJobSessionChainingConfig[] SessionChainingCo
 
 session_chaining_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#session_chaining_config SagemakerTrainingJob#session_chaining_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#session_chaining_config | SagemakerTrainingJob#session_chaining_config}
 
 ---
 
@@ -2784,7 +2786,7 @@ public IResolvable|SagemakerTrainingJobStoppingCondition[] StoppingCondition { g
 
 stopping_condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#stopping_condition SagemakerTrainingJob#stopping_condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#stopping_condition | SagemakerTrainingJob#stopping_condition}
 
 ---
 
@@ -2796,7 +2798,7 @@ public System.Collections.Generic.IDictionary<string, string> Tags { get; set; }
 
 - *Type:* System.Collections.Generic.IDictionary<string, string>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#tags SagemakerTrainingJob#tags}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#tags | SagemakerTrainingJob#tags}.
 
 ---
 
@@ -2810,7 +2812,7 @@ public IResolvable|SagemakerTrainingJobTensorBoardOutputConfig[] TensorBoardOutp
 
 tensor_board_output_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#tensor_board_output_config SagemakerTrainingJob#tensor_board_output_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#tensor_board_output_config | SagemakerTrainingJob#tensor_board_output_config}
 
 ---
 
@@ -2824,7 +2826,7 @@ public SagemakerTrainingJobTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#timeouts SagemakerTrainingJob#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#timeouts | SagemakerTrainingJob#timeouts}
 
 ---
 
@@ -2838,7 +2840,7 @@ public IResolvable|SagemakerTrainingJobVpcConfig[] VpcConfig { get; set; }
 
 vpc_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#vpc_config SagemakerTrainingJob#vpc_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#vpc_config | SagemakerTrainingJob#vpc_config}
 
 ---
 
@@ -2861,10 +2863,10 @@ new SagemakerTrainingJobDebugHookConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugHookConfig.property.s3OutputPath">S3OutputPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path SagemakerTrainingJob#s3_output_path}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugHookConfig.property.s3OutputPath">S3OutputPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path \| SagemakerTrainingJob#s3_output_path}. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugHookConfig.property.collectionConfigurations">CollectionConfigurations</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugHookConfigCollectionConfigurations">SagemakerTrainingJobDebugHookConfigCollectionConfigurations</a>[]</code> | collection_configurations block. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugHookConfig.property.hookParameters">HookParameters</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#hook_parameters SagemakerTrainingJob#hook_parameters}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugHookConfig.property.localPath">LocalPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#local_path SagemakerTrainingJob#local_path}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugHookConfig.property.hookParameters">HookParameters</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#hook_parameters \| SagemakerTrainingJob#hook_parameters}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugHookConfig.property.localPath">LocalPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#local_path \| SagemakerTrainingJob#local_path}. |
 
 ---
 
@@ -2876,7 +2878,7 @@ public string S3OutputPath { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path SagemakerTrainingJob#s3_output_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path | SagemakerTrainingJob#s3_output_path}.
 
 ---
 
@@ -2890,7 +2892,7 @@ public IResolvable|SagemakerTrainingJobDebugHookConfigCollectionConfigurations[]
 
 collection_configurations block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#collection_configurations SagemakerTrainingJob#collection_configurations}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#collection_configurations | SagemakerTrainingJob#collection_configurations}
 
 ---
 
@@ -2902,7 +2904,7 @@ public System.Collections.Generic.IDictionary<string, string> HookParameters { g
 
 - *Type:* System.Collections.Generic.IDictionary<string, string>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#hook_parameters SagemakerTrainingJob#hook_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#hook_parameters | SagemakerTrainingJob#hook_parameters}.
 
 ---
 
@@ -2914,7 +2916,7 @@ public string LocalPath { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#local_path SagemakerTrainingJob#local_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#local_path | SagemakerTrainingJob#local_path}.
 
 ---
 
@@ -2935,8 +2937,8 @@ new SagemakerTrainingJobDebugHookConfigCollectionConfigurations {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugHookConfigCollectionConfigurations.property.collectionName">CollectionName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#collection_name SagemakerTrainingJob#collection_name}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugHookConfigCollectionConfigurations.property.collectionParameters">CollectionParameters</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#collection_parameters SagemakerTrainingJob#collection_parameters}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugHookConfigCollectionConfigurations.property.collectionName">CollectionName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#collection_name \| SagemakerTrainingJob#collection_name}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugHookConfigCollectionConfigurations.property.collectionParameters">CollectionParameters</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#collection_parameters \| SagemakerTrainingJob#collection_parameters}. |
 
 ---
 
@@ -2948,7 +2950,7 @@ public string CollectionName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#collection_name SagemakerTrainingJob#collection_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#collection_name | SagemakerTrainingJob#collection_name}.
 
 ---
 
@@ -2960,7 +2962,7 @@ public System.Collections.Generic.IDictionary<string, string> CollectionParamete
 
 - *Type:* System.Collections.Generic.IDictionary<string, string>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#collection_parameters SagemakerTrainingJob#collection_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#collection_parameters | SagemakerTrainingJob#collection_parameters}.
 
 ---
 
@@ -2986,13 +2988,13 @@ new SagemakerTrainingJobDebugRuleConfigurations {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugRuleConfigurations.property.ruleConfigurationName">RuleConfigurationName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_configuration_name SagemakerTrainingJob#rule_configuration_name}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugRuleConfigurations.property.ruleEvaluatorImage">RuleEvaluatorImage</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_evaluator_image SagemakerTrainingJob#rule_evaluator_image}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugRuleConfigurations.property.instanceType">InstanceType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_type SagemakerTrainingJob#instance_type}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugRuleConfigurations.property.localPath">LocalPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#local_path SagemakerTrainingJob#local_path}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugRuleConfigurations.property.ruleParameters">RuleParameters</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_parameters SagemakerTrainingJob#rule_parameters}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugRuleConfigurations.property.s3OutputPath">S3OutputPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path SagemakerTrainingJob#s3_output_path}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugRuleConfigurations.property.volumeSizeInGb">VolumeSizeInGb</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#volume_size_in_gb SagemakerTrainingJob#volume_size_in_gb}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugRuleConfigurations.property.ruleConfigurationName">RuleConfigurationName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_configuration_name \| SagemakerTrainingJob#rule_configuration_name}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugRuleConfigurations.property.ruleEvaluatorImage">RuleEvaluatorImage</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_evaluator_image \| SagemakerTrainingJob#rule_evaluator_image}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugRuleConfigurations.property.instanceType">InstanceType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_type \| SagemakerTrainingJob#instance_type}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugRuleConfigurations.property.localPath">LocalPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#local_path \| SagemakerTrainingJob#local_path}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugRuleConfigurations.property.ruleParameters">RuleParameters</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_parameters \| SagemakerTrainingJob#rule_parameters}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugRuleConfigurations.property.s3OutputPath">S3OutputPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path \| SagemakerTrainingJob#s3_output_path}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugRuleConfigurations.property.volumeSizeInGb">VolumeSizeInGb</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#volume_size_in_gb \| SagemakerTrainingJob#volume_size_in_gb}. |
 
 ---
 
@@ -3004,7 +3006,7 @@ public string RuleConfigurationName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_configuration_name SagemakerTrainingJob#rule_configuration_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_configuration_name | SagemakerTrainingJob#rule_configuration_name}.
 
 ---
 
@@ -3016,7 +3018,7 @@ public string RuleEvaluatorImage { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_evaluator_image SagemakerTrainingJob#rule_evaluator_image}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_evaluator_image | SagemakerTrainingJob#rule_evaluator_image}.
 
 ---
 
@@ -3028,7 +3030,7 @@ public string InstanceType { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_type SagemakerTrainingJob#instance_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_type | SagemakerTrainingJob#instance_type}.
 
 ---
 
@@ -3040,7 +3042,7 @@ public string LocalPath { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#local_path SagemakerTrainingJob#local_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#local_path | SagemakerTrainingJob#local_path}.
 
 ---
 
@@ -3052,7 +3054,7 @@ public System.Collections.Generic.IDictionary<string, string> RuleParameters { g
 
 - *Type:* System.Collections.Generic.IDictionary<string, string>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_parameters SagemakerTrainingJob#rule_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_parameters | SagemakerTrainingJob#rule_parameters}.
 
 ---
 
@@ -3064,7 +3066,7 @@ public string S3OutputPath { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path SagemakerTrainingJob#s3_output_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path | SagemakerTrainingJob#s3_output_path}.
 
 ---
 
@@ -3076,7 +3078,7 @@ public double VolumeSizeInGb { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#volume_size_in_gb SagemakerTrainingJob#volume_size_in_gb}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#volume_size_in_gb | SagemakerTrainingJob#volume_size_in_gb}.
 
 ---
 
@@ -3099,10 +3101,10 @@ new SagemakerTrainingJobExperimentConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobExperimentConfig.property.experimentName">ExperimentName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#experiment_name SagemakerTrainingJob#experiment_name}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobExperimentConfig.property.runName">RunName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#run_name SagemakerTrainingJob#run_name}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobExperimentConfig.property.trialComponentDisplayName">TrialComponentDisplayName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#trial_component_display_name SagemakerTrainingJob#trial_component_display_name}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobExperimentConfig.property.trialName">TrialName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#trial_name SagemakerTrainingJob#trial_name}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobExperimentConfig.property.experimentName">ExperimentName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#experiment_name \| SagemakerTrainingJob#experiment_name}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobExperimentConfig.property.runName">RunName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#run_name \| SagemakerTrainingJob#run_name}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobExperimentConfig.property.trialComponentDisplayName">TrialComponentDisplayName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#trial_component_display_name \| SagemakerTrainingJob#trial_component_display_name}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobExperimentConfig.property.trialName">TrialName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#trial_name \| SagemakerTrainingJob#trial_name}. |
 
 ---
 
@@ -3114,7 +3116,7 @@ public string ExperimentName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#experiment_name SagemakerTrainingJob#experiment_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#experiment_name | SagemakerTrainingJob#experiment_name}.
 
 ---
 
@@ -3126,7 +3128,7 @@ public string RunName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#run_name SagemakerTrainingJob#run_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#run_name | SagemakerTrainingJob#run_name}.
 
 ---
 
@@ -3138,7 +3140,7 @@ public string TrialComponentDisplayName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#trial_component_display_name SagemakerTrainingJob#trial_component_display_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#trial_component_display_name | SagemakerTrainingJob#trial_component_display_name}.
 
 ---
 
@@ -3150,7 +3152,7 @@ public string TrialName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#trial_name SagemakerTrainingJob#trial_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#trial_name | SagemakerTrainingJob#trial_name}.
 
 ---
 
@@ -3170,7 +3172,7 @@ new SagemakerTrainingJobInfraCheckConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInfraCheckConfig.property.enableInfraCheck">EnableInfraCheck</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_infra_check SagemakerTrainingJob#enable_infra_check}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInfraCheckConfig.property.enableInfraCheck">EnableInfraCheck</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_infra_check \| SagemakerTrainingJob#enable_infra_check}. |
 
 ---
 
@@ -3182,7 +3184,7 @@ public bool|IResolvable EnableInfraCheck { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_infra_check SagemakerTrainingJob#enable_infra_check}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_infra_check | SagemakerTrainingJob#enable_infra_check}.
 
 ---
 
@@ -3208,12 +3210,12 @@ new SagemakerTrainingJobInputDataConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfig.property.channelName">ChannelName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#channel_name SagemakerTrainingJob#channel_name}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfig.property.compressionType">CompressionType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#compression_type SagemakerTrainingJob#compression_type}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfig.property.contentType">ContentType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#content_type SagemakerTrainingJob#content_type}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfig.property.channelName">ChannelName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#channel_name \| SagemakerTrainingJob#channel_name}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfig.property.compressionType">CompressionType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#compression_type \| SagemakerTrainingJob#compression_type}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfig.property.contentType">ContentType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#content_type \| SagemakerTrainingJob#content_type}. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfig.property.dataSource">DataSource</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSource">SagemakerTrainingJobInputDataConfigDataSource</a>[]</code> | data_source block. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfig.property.inputMode">InputMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#input_mode SagemakerTrainingJob#input_mode}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfig.property.recordWrapperType">RecordWrapperType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#record_wrapper_type SagemakerTrainingJob#record_wrapper_type}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfig.property.inputMode">InputMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#input_mode \| SagemakerTrainingJob#input_mode}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfig.property.recordWrapperType">RecordWrapperType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#record_wrapper_type \| SagemakerTrainingJob#record_wrapper_type}. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfig.property.shuffleConfig">ShuffleConfig</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigShuffleConfig">SagemakerTrainingJobInputDataConfigShuffleConfig</a>[]</code> | shuffle_config block. |
 
 ---
@@ -3226,7 +3228,7 @@ public string ChannelName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#channel_name SagemakerTrainingJob#channel_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#channel_name | SagemakerTrainingJob#channel_name}.
 
 ---
 
@@ -3238,7 +3240,7 @@ public string CompressionType { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#compression_type SagemakerTrainingJob#compression_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#compression_type | SagemakerTrainingJob#compression_type}.
 
 ---
 
@@ -3250,7 +3252,7 @@ public string ContentType { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#content_type SagemakerTrainingJob#content_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#content_type | SagemakerTrainingJob#content_type}.
 
 ---
 
@@ -3264,7 +3266,7 @@ public IResolvable|SagemakerTrainingJobInputDataConfigDataSource[] DataSource { 
 
 data_source block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#data_source SagemakerTrainingJob#data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#data_source | SagemakerTrainingJob#data_source}
 
 ---
 
@@ -3276,7 +3278,7 @@ public string InputMode { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#input_mode SagemakerTrainingJob#input_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#input_mode | SagemakerTrainingJob#input_mode}.
 
 ---
 
@@ -3288,7 +3290,7 @@ public string RecordWrapperType { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#record_wrapper_type SagemakerTrainingJob#record_wrapper_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#record_wrapper_type | SagemakerTrainingJob#record_wrapper_type}.
 
 ---
 
@@ -3302,7 +3304,7 @@ public IResolvable|SagemakerTrainingJobInputDataConfigShuffleConfig[] ShuffleCon
 
 shuffle_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#shuffle_config SagemakerTrainingJob#shuffle_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#shuffle_config | SagemakerTrainingJob#shuffle_config}
 
 ---
 
@@ -3338,7 +3340,7 @@ public IResolvable|SagemakerTrainingJobInputDataConfigDataSourceFileSystemDataSo
 
 file_system_data_source block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#file_system_data_source SagemakerTrainingJob#file_system_data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#file_system_data_source | SagemakerTrainingJob#file_system_data_source}
 
 ---
 
@@ -3352,7 +3354,7 @@ public IResolvable|SagemakerTrainingJobInputDataConfigDataSourceS3DataSource[] S
 
 s3_data_source block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_data_source SagemakerTrainingJob#s3_data_source}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_data_source | SagemakerTrainingJob#s3_data_source}
 
 ---
 
@@ -3375,10 +3377,10 @@ new SagemakerTrainingJobInputDataConfigDataSourceFileSystemDataSource {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceFileSystemDataSource.property.directoryPath">DirectoryPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#directory_path SagemakerTrainingJob#directory_path}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceFileSystemDataSource.property.fileSystemAccessMode">FileSystemAccessMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#file_system_access_mode SagemakerTrainingJob#file_system_access_mode}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceFileSystemDataSource.property.fileSystemId">FileSystemId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#file_system_id SagemakerTrainingJob#file_system_id}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceFileSystemDataSource.property.fileSystemType">FileSystemType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#file_system_type SagemakerTrainingJob#file_system_type}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceFileSystemDataSource.property.directoryPath">DirectoryPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#directory_path \| SagemakerTrainingJob#directory_path}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceFileSystemDataSource.property.fileSystemAccessMode">FileSystemAccessMode</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#file_system_access_mode \| SagemakerTrainingJob#file_system_access_mode}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceFileSystemDataSource.property.fileSystemId">FileSystemId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#file_system_id \| SagemakerTrainingJob#file_system_id}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceFileSystemDataSource.property.fileSystemType">FileSystemType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#file_system_type \| SagemakerTrainingJob#file_system_type}. |
 
 ---
 
@@ -3390,7 +3392,7 @@ public string DirectoryPath { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#directory_path SagemakerTrainingJob#directory_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#directory_path | SagemakerTrainingJob#directory_path}.
 
 ---
 
@@ -3402,7 +3404,7 @@ public string FileSystemAccessMode { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#file_system_access_mode SagemakerTrainingJob#file_system_access_mode}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#file_system_access_mode | SagemakerTrainingJob#file_system_access_mode}.
 
 ---
 
@@ -3414,7 +3416,7 @@ public string FileSystemId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#file_system_id SagemakerTrainingJob#file_system_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#file_system_id | SagemakerTrainingJob#file_system_id}.
 
 ---
 
@@ -3426,7 +3428,7 @@ public string FileSystemType { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#file_system_type SagemakerTrainingJob#file_system_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#file_system_type | SagemakerTrainingJob#file_system_type}.
 
 ---
 
@@ -3452,13 +3454,13 @@ new SagemakerTrainingJobInputDataConfigDataSourceS3DataSource {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSource.property.s3DataType">S3DataType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_data_type SagemakerTrainingJob#s3_data_type}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSource.property.s3Uri">S3Uri</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_uri SagemakerTrainingJob#s3_uri}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSource.property.attributeNames">AttributeNames</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#attribute_names SagemakerTrainingJob#attribute_names}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSource.property.s3DataType">S3DataType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_data_type \| SagemakerTrainingJob#s3_data_type}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSource.property.s3Uri">S3Uri</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_uri \| SagemakerTrainingJob#s3_uri}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSource.property.attributeNames">AttributeNames</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#attribute_names \| SagemakerTrainingJob#attribute_names}. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSource.property.hubAccessConfig">HubAccessConfig</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceHubAccessConfig">SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceHubAccessConfig</a>[]</code> | hub_access_config block. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSource.property.instanceGroupNames">InstanceGroupNames</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_group_names SagemakerTrainingJob#instance_group_names}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSource.property.instanceGroupNames">InstanceGroupNames</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_group_names \| SagemakerTrainingJob#instance_group_names}. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSource.property.modelAccessConfig">ModelAccessConfig</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceModelAccessConfig">SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceModelAccessConfig</a>[]</code> | model_access_config block. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSource.property.s3DataDistributionType">S3DataDistributionType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_data_distribution_type SagemakerTrainingJob#s3_data_distribution_type}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSource.property.s3DataDistributionType">S3DataDistributionType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_data_distribution_type \| SagemakerTrainingJob#s3_data_distribution_type}. |
 
 ---
 
@@ -3470,7 +3472,7 @@ public string S3DataType { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_data_type SagemakerTrainingJob#s3_data_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_data_type | SagemakerTrainingJob#s3_data_type}.
 
 ---
 
@@ -3482,7 +3484,7 @@ public string S3Uri { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_uri SagemakerTrainingJob#s3_uri}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_uri | SagemakerTrainingJob#s3_uri}.
 
 ---
 
@@ -3494,7 +3496,7 @@ public string[] AttributeNames { get; set; }
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#attribute_names SagemakerTrainingJob#attribute_names}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#attribute_names | SagemakerTrainingJob#attribute_names}.
 
 ---
 
@@ -3508,7 +3510,7 @@ public IResolvable|SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceHubA
 
 hub_access_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#hub_access_config SagemakerTrainingJob#hub_access_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#hub_access_config | SagemakerTrainingJob#hub_access_config}
 
 ---
 
@@ -3520,7 +3522,7 @@ public string[] InstanceGroupNames { get; set; }
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_group_names SagemakerTrainingJob#instance_group_names}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_group_names | SagemakerTrainingJob#instance_group_names}.
 
 ---
 
@@ -3534,7 +3536,7 @@ public IResolvable|SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceMode
 
 model_access_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#model_access_config SagemakerTrainingJob#model_access_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#model_access_config | SagemakerTrainingJob#model_access_config}
 
 ---
 
@@ -3546,7 +3548,7 @@ public string S3DataDistributionType { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_data_distribution_type SagemakerTrainingJob#s3_data_distribution_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_data_distribution_type | SagemakerTrainingJob#s3_data_distribution_type}.
 
 ---
 
@@ -3566,7 +3568,7 @@ new SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceHubAccessConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceHubAccessConfig.property.hubContentArn">HubContentArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#hub_content_arn SagemakerTrainingJob#hub_content_arn}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceHubAccessConfig.property.hubContentArn">HubContentArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#hub_content_arn \| SagemakerTrainingJob#hub_content_arn}. |
 
 ---
 
@@ -3578,7 +3580,7 @@ public string HubContentArn { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#hub_content_arn SagemakerTrainingJob#hub_content_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#hub_content_arn | SagemakerTrainingJob#hub_content_arn}.
 
 ---
 
@@ -3598,7 +3600,7 @@ new SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceModelAccessConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceModelAccessConfig.property.acceptEula">AcceptEula</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#accept_eula SagemakerTrainingJob#accept_eula}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceModelAccessConfig.property.acceptEula">AcceptEula</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#accept_eula \| SagemakerTrainingJob#accept_eula}. |
 
 ---
 
@@ -3610,7 +3612,7 @@ public bool|IResolvable AcceptEula { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#accept_eula SagemakerTrainingJob#accept_eula}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#accept_eula | SagemakerTrainingJob#accept_eula}.
 
 ---
 
@@ -3630,7 +3632,7 @@ new SagemakerTrainingJobInputDataConfigShuffleConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigShuffleConfig.property.seed">Seed</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#seed SagemakerTrainingJob#seed}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigShuffleConfig.property.seed">Seed</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#seed \| SagemakerTrainingJob#seed}. |
 
 ---
 
@@ -3642,7 +3644,7 @@ public double Seed { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#seed SagemakerTrainingJob#seed}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#seed | SagemakerTrainingJob#seed}.
 
 ---
 
@@ -3664,9 +3666,9 @@ new SagemakerTrainingJobMlflowConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobMlflowConfig.property.mlflowResourceArn">MlflowResourceArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#mlflow_resource_arn SagemakerTrainingJob#mlflow_resource_arn}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobMlflowConfig.property.mlflowExperimentName">MlflowExperimentName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#mlflow_experiment_name SagemakerTrainingJob#mlflow_experiment_name}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobMlflowConfig.property.mlflowRunName">MlflowRunName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#mlflow_run_name SagemakerTrainingJob#mlflow_run_name}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobMlflowConfig.property.mlflowResourceArn">MlflowResourceArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#mlflow_resource_arn \| SagemakerTrainingJob#mlflow_resource_arn}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobMlflowConfig.property.mlflowExperimentName">MlflowExperimentName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#mlflow_experiment_name \| SagemakerTrainingJob#mlflow_experiment_name}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobMlflowConfig.property.mlflowRunName">MlflowRunName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#mlflow_run_name \| SagemakerTrainingJob#mlflow_run_name}. |
 
 ---
 
@@ -3678,7 +3680,7 @@ public string MlflowResourceArn { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#mlflow_resource_arn SagemakerTrainingJob#mlflow_resource_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#mlflow_resource_arn | SagemakerTrainingJob#mlflow_resource_arn}.
 
 ---
 
@@ -3690,7 +3692,7 @@ public string MlflowExperimentName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#mlflow_experiment_name SagemakerTrainingJob#mlflow_experiment_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#mlflow_experiment_name | SagemakerTrainingJob#mlflow_experiment_name}.
 
 ---
 
@@ -3702,7 +3704,7 @@ public string MlflowRunName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#mlflow_run_name SagemakerTrainingJob#mlflow_run_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#mlflow_run_name | SagemakerTrainingJob#mlflow_run_name}.
 
 ---
 
@@ -3723,8 +3725,8 @@ new SagemakerTrainingJobModelPackageConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobModelPackageConfig.property.modelPackageGroupArn">ModelPackageGroupArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#model_package_group_arn SagemakerTrainingJob#model_package_group_arn}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobModelPackageConfig.property.sourceModelPackageArn">SourceModelPackageArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#source_model_package_arn SagemakerTrainingJob#source_model_package_arn}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobModelPackageConfig.property.modelPackageGroupArn">ModelPackageGroupArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#model_package_group_arn \| SagemakerTrainingJob#model_package_group_arn}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobModelPackageConfig.property.sourceModelPackageArn">SourceModelPackageArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#source_model_package_arn \| SagemakerTrainingJob#source_model_package_arn}. |
 
 ---
 
@@ -3736,7 +3738,7 @@ public string ModelPackageGroupArn { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#model_package_group_arn SagemakerTrainingJob#model_package_group_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#model_package_group_arn | SagemakerTrainingJob#model_package_group_arn}.
 
 ---
 
@@ -3748,7 +3750,7 @@ public string SourceModelPackageArn { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#source_model_package_arn SagemakerTrainingJob#source_model_package_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#source_model_package_arn | SagemakerTrainingJob#source_model_package_arn}.
 
 ---
 
@@ -3770,9 +3772,9 @@ new SagemakerTrainingJobOutputDataConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobOutputDataConfig.property.s3OutputPath">S3OutputPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path SagemakerTrainingJob#s3_output_path}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobOutputDataConfig.property.compressionType">CompressionType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#compression_type SagemakerTrainingJob#compression_type}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobOutputDataConfig.property.kmsKeyId">KmsKeyId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#kms_key_id SagemakerTrainingJob#kms_key_id}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobOutputDataConfig.property.s3OutputPath">S3OutputPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path \| SagemakerTrainingJob#s3_output_path}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobOutputDataConfig.property.compressionType">CompressionType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#compression_type \| SagemakerTrainingJob#compression_type}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobOutputDataConfig.property.kmsKeyId">KmsKeyId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#kms_key_id \| SagemakerTrainingJob#kms_key_id}. |
 
 ---
 
@@ -3784,7 +3786,7 @@ public string S3OutputPath { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path SagemakerTrainingJob#s3_output_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path | SagemakerTrainingJob#s3_output_path}.
 
 ---
 
@@ -3796,7 +3798,7 @@ public string CompressionType { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#compression_type SagemakerTrainingJob#compression_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#compression_type | SagemakerTrainingJob#compression_type}.
 
 ---
 
@@ -3808,7 +3810,7 @@ public string KmsKeyId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#kms_key_id SagemakerTrainingJob#kms_key_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#kms_key_id | SagemakerTrainingJob#kms_key_id}.
 
 ---
 
@@ -3831,10 +3833,10 @@ new SagemakerTrainingJobProfilerConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerConfig.property.disableProfiler">DisableProfiler</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#disable_profiler SagemakerTrainingJob#disable_profiler}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerConfig.property.profilingIntervalInMilliseconds">ProfilingIntervalInMilliseconds</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#profiling_interval_in_milliseconds SagemakerTrainingJob#profiling_interval_in_milliseconds}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerConfig.property.profilingParameters">ProfilingParameters</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#profiling_parameters SagemakerTrainingJob#profiling_parameters}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerConfig.property.s3OutputPath">S3OutputPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path SagemakerTrainingJob#s3_output_path}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerConfig.property.disableProfiler">DisableProfiler</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#disable_profiler \| SagemakerTrainingJob#disable_profiler}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerConfig.property.profilingIntervalInMilliseconds">ProfilingIntervalInMilliseconds</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#profiling_interval_in_milliseconds \| SagemakerTrainingJob#profiling_interval_in_milliseconds}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerConfig.property.profilingParameters">ProfilingParameters</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#profiling_parameters \| SagemakerTrainingJob#profiling_parameters}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerConfig.property.s3OutputPath">S3OutputPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path \| SagemakerTrainingJob#s3_output_path}. |
 
 ---
 
@@ -3846,7 +3848,7 @@ public bool|IResolvable DisableProfiler { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#disable_profiler SagemakerTrainingJob#disable_profiler}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#disable_profiler | SagemakerTrainingJob#disable_profiler}.
 
 ---
 
@@ -3858,7 +3860,7 @@ public double ProfilingIntervalInMilliseconds { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#profiling_interval_in_milliseconds SagemakerTrainingJob#profiling_interval_in_milliseconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#profiling_interval_in_milliseconds | SagemakerTrainingJob#profiling_interval_in_milliseconds}.
 
 ---
 
@@ -3870,7 +3872,7 @@ public System.Collections.Generic.IDictionary<string, string> ProfilingParameter
 
 - *Type:* System.Collections.Generic.IDictionary<string, string>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#profiling_parameters SagemakerTrainingJob#profiling_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#profiling_parameters | SagemakerTrainingJob#profiling_parameters}.
 
 ---
 
@@ -3882,7 +3884,7 @@ public string S3OutputPath { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path SagemakerTrainingJob#s3_output_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path | SagemakerTrainingJob#s3_output_path}.
 
 ---
 
@@ -3908,13 +3910,13 @@ new SagemakerTrainingJobProfilerRuleConfigurations {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerRuleConfigurations.property.ruleConfigurationName">RuleConfigurationName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_configuration_name SagemakerTrainingJob#rule_configuration_name}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerRuleConfigurations.property.ruleEvaluatorImage">RuleEvaluatorImage</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_evaluator_image SagemakerTrainingJob#rule_evaluator_image}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerRuleConfigurations.property.instanceType">InstanceType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_type SagemakerTrainingJob#instance_type}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerRuleConfigurations.property.localPath">LocalPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#local_path SagemakerTrainingJob#local_path}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerRuleConfigurations.property.ruleParameters">RuleParameters</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_parameters SagemakerTrainingJob#rule_parameters}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerRuleConfigurations.property.s3OutputPath">S3OutputPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path SagemakerTrainingJob#s3_output_path}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerRuleConfigurations.property.volumeSizeInGb">VolumeSizeInGb</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#volume_size_in_gb SagemakerTrainingJob#volume_size_in_gb}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerRuleConfigurations.property.ruleConfigurationName">RuleConfigurationName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_configuration_name \| SagemakerTrainingJob#rule_configuration_name}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerRuleConfigurations.property.ruleEvaluatorImage">RuleEvaluatorImage</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_evaluator_image \| SagemakerTrainingJob#rule_evaluator_image}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerRuleConfigurations.property.instanceType">InstanceType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_type \| SagemakerTrainingJob#instance_type}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerRuleConfigurations.property.localPath">LocalPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#local_path \| SagemakerTrainingJob#local_path}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerRuleConfigurations.property.ruleParameters">RuleParameters</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_parameters \| SagemakerTrainingJob#rule_parameters}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerRuleConfigurations.property.s3OutputPath">S3OutputPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path \| SagemakerTrainingJob#s3_output_path}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerRuleConfigurations.property.volumeSizeInGb">VolumeSizeInGb</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#volume_size_in_gb \| SagemakerTrainingJob#volume_size_in_gb}. |
 
 ---
 
@@ -3926,7 +3928,7 @@ public string RuleConfigurationName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_configuration_name SagemakerTrainingJob#rule_configuration_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_configuration_name | SagemakerTrainingJob#rule_configuration_name}.
 
 ---
 
@@ -3938,7 +3940,7 @@ public string RuleEvaluatorImage { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_evaluator_image SagemakerTrainingJob#rule_evaluator_image}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_evaluator_image | SagemakerTrainingJob#rule_evaluator_image}.
 
 ---
 
@@ -3950,7 +3952,7 @@ public string InstanceType { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_type SagemakerTrainingJob#instance_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_type | SagemakerTrainingJob#instance_type}.
 
 ---
 
@@ -3962,7 +3964,7 @@ public string LocalPath { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#local_path SagemakerTrainingJob#local_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#local_path | SagemakerTrainingJob#local_path}.
 
 ---
 
@@ -3974,7 +3976,7 @@ public System.Collections.Generic.IDictionary<string, string> RuleParameters { g
 
 - *Type:* System.Collections.Generic.IDictionary<string, string>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_parameters SagemakerTrainingJob#rule_parameters}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#rule_parameters | SagemakerTrainingJob#rule_parameters}.
 
 ---
 
@@ -3986,7 +3988,7 @@ public string S3OutputPath { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path SagemakerTrainingJob#s3_output_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path | SagemakerTrainingJob#s3_output_path}.
 
 ---
 
@@ -3998,7 +4000,7 @@ public double VolumeSizeInGb { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#volume_size_in_gb SagemakerTrainingJob#volume_size_in_gb}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#volume_size_in_gb | SagemakerTrainingJob#volume_size_in_gb}.
 
 ---
 
@@ -4018,7 +4020,7 @@ new SagemakerTrainingJobRemoteDebugConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobRemoteDebugConfig.property.enableRemoteDebug">EnableRemoteDebug</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_remote_debug SagemakerTrainingJob#enable_remote_debug}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobRemoteDebugConfig.property.enableRemoteDebug">EnableRemoteDebug</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_remote_debug \| SagemakerTrainingJob#enable_remote_debug}. |
 
 ---
 
@@ -4030,7 +4032,7 @@ public bool|IResolvable EnableRemoteDebug { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_remote_debug SagemakerTrainingJob#enable_remote_debug}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_remote_debug | SagemakerTrainingJob#enable_remote_debug}.
 
 ---
 
@@ -4057,14 +4059,14 @@ new SagemakerTrainingJobResourceConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfig.property.instanceCount">InstanceCount</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_count SagemakerTrainingJob#instance_count}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfig.property.instanceCount">InstanceCount</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_count \| SagemakerTrainingJob#instance_count}. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfig.property.instanceGroups">InstanceGroups</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstanceGroups">SagemakerTrainingJobResourceConfigInstanceGroups</a>[]</code> | instance_groups block. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfig.property.instancePlacementConfig">InstancePlacementConfig</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstancePlacementConfig">SagemakerTrainingJobResourceConfigInstancePlacementConfig</a>[]</code> | instance_placement_config block. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfig.property.instanceType">InstanceType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_type SagemakerTrainingJob#instance_type}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfig.property.keepAlivePeriodInSeconds">KeepAlivePeriodInSeconds</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#keep_alive_period_in_seconds SagemakerTrainingJob#keep_alive_period_in_seconds}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfig.property.trainingPlanArn">TrainingPlanArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_plan_arn SagemakerTrainingJob#training_plan_arn}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfig.property.volumeKmsKeyId">VolumeKmsKeyId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#volume_kms_key_id SagemakerTrainingJob#volume_kms_key_id}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfig.property.volumeSizeInGb">VolumeSizeInGb</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#volume_size_in_gb SagemakerTrainingJob#volume_size_in_gb}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfig.property.instanceType">InstanceType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_type \| SagemakerTrainingJob#instance_type}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfig.property.keepAlivePeriodInSeconds">KeepAlivePeriodInSeconds</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#keep_alive_period_in_seconds \| SagemakerTrainingJob#keep_alive_period_in_seconds}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfig.property.trainingPlanArn">TrainingPlanArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_plan_arn \| SagemakerTrainingJob#training_plan_arn}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfig.property.volumeKmsKeyId">VolumeKmsKeyId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#volume_kms_key_id \| SagemakerTrainingJob#volume_kms_key_id}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfig.property.volumeSizeInGb">VolumeSizeInGb</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#volume_size_in_gb \| SagemakerTrainingJob#volume_size_in_gb}. |
 
 ---
 
@@ -4076,7 +4078,7 @@ public double InstanceCount { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_count SagemakerTrainingJob#instance_count}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_count | SagemakerTrainingJob#instance_count}.
 
 ---
 
@@ -4090,7 +4092,7 @@ public IResolvable|SagemakerTrainingJobResourceConfigInstanceGroups[] InstanceGr
 
 instance_groups block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_groups SagemakerTrainingJob#instance_groups}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_groups | SagemakerTrainingJob#instance_groups}
 
 ---
 
@@ -4104,7 +4106,7 @@ public IResolvable|SagemakerTrainingJobResourceConfigInstancePlacementConfig[] I
 
 instance_placement_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_placement_config SagemakerTrainingJob#instance_placement_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_placement_config | SagemakerTrainingJob#instance_placement_config}
 
 ---
 
@@ -4116,7 +4118,7 @@ public string InstanceType { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_type SagemakerTrainingJob#instance_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_type | SagemakerTrainingJob#instance_type}.
 
 ---
 
@@ -4128,7 +4130,7 @@ public double KeepAlivePeriodInSeconds { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#keep_alive_period_in_seconds SagemakerTrainingJob#keep_alive_period_in_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#keep_alive_period_in_seconds | SagemakerTrainingJob#keep_alive_period_in_seconds}.
 
 ---
 
@@ -4140,7 +4142,7 @@ public string TrainingPlanArn { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_plan_arn SagemakerTrainingJob#training_plan_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#training_plan_arn | SagemakerTrainingJob#training_plan_arn}.
 
 ---
 
@@ -4152,7 +4154,7 @@ public string VolumeKmsKeyId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#volume_kms_key_id SagemakerTrainingJob#volume_kms_key_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#volume_kms_key_id | SagemakerTrainingJob#volume_kms_key_id}.
 
 ---
 
@@ -4164,7 +4166,7 @@ public double VolumeSizeInGb { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#volume_size_in_gb SagemakerTrainingJob#volume_size_in_gb}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#volume_size_in_gb | SagemakerTrainingJob#volume_size_in_gb}.
 
 ---
 
@@ -4186,9 +4188,9 @@ new SagemakerTrainingJobResourceConfigInstanceGroups {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstanceGroups.property.instanceCount">InstanceCount</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_count SagemakerTrainingJob#instance_count}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstanceGroups.property.instanceGroupName">InstanceGroupName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_group_name SagemakerTrainingJob#instance_group_name}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstanceGroups.property.instanceType">InstanceType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_type SagemakerTrainingJob#instance_type}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstanceGroups.property.instanceCount">InstanceCount</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_count \| SagemakerTrainingJob#instance_count}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstanceGroups.property.instanceGroupName">InstanceGroupName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_group_name \| SagemakerTrainingJob#instance_group_name}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstanceGroups.property.instanceType">InstanceType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_type \| SagemakerTrainingJob#instance_type}. |
 
 ---
 
@@ -4200,7 +4202,7 @@ public double InstanceCount { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_count SagemakerTrainingJob#instance_count}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_count | SagemakerTrainingJob#instance_count}.
 
 ---
 
@@ -4212,7 +4214,7 @@ public string InstanceGroupName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_group_name SagemakerTrainingJob#instance_group_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_group_name | SagemakerTrainingJob#instance_group_name}.
 
 ---
 
@@ -4224,7 +4226,7 @@ public string InstanceType { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_type SagemakerTrainingJob#instance_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_type | SagemakerTrainingJob#instance_type}.
 
 ---
 
@@ -4245,7 +4247,7 @@ new SagemakerTrainingJobResourceConfigInstancePlacementConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstancePlacementConfig.property.enableMultipleJobs">EnableMultipleJobs</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_multiple_jobs SagemakerTrainingJob#enable_multiple_jobs}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstancePlacementConfig.property.enableMultipleJobs">EnableMultipleJobs</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_multiple_jobs \| SagemakerTrainingJob#enable_multiple_jobs}. |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstancePlacementConfig.property.placementSpecifications">PlacementSpecifications</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstancePlacementConfigPlacementSpecifications">SagemakerTrainingJobResourceConfigInstancePlacementConfigPlacementSpecifications</a>[]</code> | placement_specifications block. |
 
 ---
@@ -4258,7 +4260,7 @@ public bool|IResolvable EnableMultipleJobs { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_multiple_jobs SagemakerTrainingJob#enable_multiple_jobs}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_multiple_jobs | SagemakerTrainingJob#enable_multiple_jobs}.
 
 ---
 
@@ -4272,7 +4274,7 @@ public IResolvable|SagemakerTrainingJobResourceConfigInstancePlacementConfigPlac
 
 placement_specifications block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#placement_specifications SagemakerTrainingJob#placement_specifications}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#placement_specifications | SagemakerTrainingJob#placement_specifications}
 
 ---
 
@@ -4293,8 +4295,8 @@ new SagemakerTrainingJobResourceConfigInstancePlacementConfigPlacementSpecificat
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstancePlacementConfigPlacementSpecifications.property.instanceCount">InstanceCount</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_count SagemakerTrainingJob#instance_count}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstancePlacementConfigPlacementSpecifications.property.ultraServerId">UltraServerId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#ultra_server_id SagemakerTrainingJob#ultra_server_id}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstancePlacementConfigPlacementSpecifications.property.instanceCount">InstanceCount</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_count \| SagemakerTrainingJob#instance_count}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstancePlacementConfigPlacementSpecifications.property.ultraServerId">UltraServerId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#ultra_server_id \| SagemakerTrainingJob#ultra_server_id}. |
 
 ---
 
@@ -4306,7 +4308,7 @@ public double InstanceCount { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_count SagemakerTrainingJob#instance_count}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#instance_count | SagemakerTrainingJob#instance_count}.
 
 ---
 
@@ -4318,7 +4320,7 @@ public string UltraServerId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#ultra_server_id SagemakerTrainingJob#ultra_server_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#ultra_server_id | SagemakerTrainingJob#ultra_server_id}.
 
 ---
 
@@ -4338,7 +4340,7 @@ new SagemakerTrainingJobRetryStrategy {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobRetryStrategy.property.maximumRetryAttempts">MaximumRetryAttempts</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#maximum_retry_attempts SagemakerTrainingJob#maximum_retry_attempts}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobRetryStrategy.property.maximumRetryAttempts">MaximumRetryAttempts</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#maximum_retry_attempts \| SagemakerTrainingJob#maximum_retry_attempts}. |
 
 ---
 
@@ -4350,7 +4352,7 @@ public double MaximumRetryAttempts { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#maximum_retry_attempts SagemakerTrainingJob#maximum_retry_attempts}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#maximum_retry_attempts | SagemakerTrainingJob#maximum_retry_attempts}.
 
 ---
 
@@ -4377,12 +4379,12 @@ new SagemakerTrainingJobServerlessJobConfig {
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobServerlessJobConfig.property.baseModelArn">BaseModelArn</a></code> | <code>string</code> | Base model ARN in SageMaker Public Hub. SageMaker always selects the latest version of the provided model. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobServerlessJobConfig.property.jobType">JobType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#job_type SagemakerTrainingJob#job_type}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobServerlessJobConfig.property.acceptEula">AcceptEula</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#accept_eula SagemakerTrainingJob#accept_eula}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobServerlessJobConfig.property.customizationTechnique">CustomizationTechnique</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#customization_technique SagemakerTrainingJob#customization_technique}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobServerlessJobConfig.property.evaluationType">EvaluationType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#evaluation_type SagemakerTrainingJob#evaluation_type}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobServerlessJobConfig.property.evaluatorArn">EvaluatorArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#evaluator_arn SagemakerTrainingJob#evaluator_arn}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobServerlessJobConfig.property.peft">Peft</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#peft SagemakerTrainingJob#peft}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobServerlessJobConfig.property.jobType">JobType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#job_type \| SagemakerTrainingJob#job_type}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobServerlessJobConfig.property.acceptEula">AcceptEula</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#accept_eula \| SagemakerTrainingJob#accept_eula}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobServerlessJobConfig.property.customizationTechnique">CustomizationTechnique</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#customization_technique \| SagemakerTrainingJob#customization_technique}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobServerlessJobConfig.property.evaluationType">EvaluationType</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#evaluation_type \| SagemakerTrainingJob#evaluation_type}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobServerlessJobConfig.property.evaluatorArn">EvaluatorArn</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#evaluator_arn \| SagemakerTrainingJob#evaluator_arn}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobServerlessJobConfig.property.peft">Peft</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#peft \| SagemakerTrainingJob#peft}. |
 
 ---
 
@@ -4396,7 +4398,7 @@ public string BaseModelArn { get; set; }
 
 Base model ARN in SageMaker Public Hub. SageMaker always selects the latest version of the provided model.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#base_model_arn SagemakerTrainingJob#base_model_arn}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#base_model_arn | SagemakerTrainingJob#base_model_arn}
 
 ---
 
@@ -4408,7 +4410,7 @@ public string JobType { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#job_type SagemakerTrainingJob#job_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#job_type | SagemakerTrainingJob#job_type}.
 
 ---
 
@@ -4420,7 +4422,7 @@ public bool|IResolvable AcceptEula { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#accept_eula SagemakerTrainingJob#accept_eula}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#accept_eula | SagemakerTrainingJob#accept_eula}.
 
 ---
 
@@ -4432,7 +4434,7 @@ public string CustomizationTechnique { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#customization_technique SagemakerTrainingJob#customization_technique}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#customization_technique | SagemakerTrainingJob#customization_technique}.
 
 ---
 
@@ -4444,7 +4446,7 @@ public string EvaluationType { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#evaluation_type SagemakerTrainingJob#evaluation_type}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#evaluation_type | SagemakerTrainingJob#evaluation_type}.
 
 ---
 
@@ -4456,7 +4458,7 @@ public string EvaluatorArn { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#evaluator_arn SagemakerTrainingJob#evaluator_arn}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#evaluator_arn | SagemakerTrainingJob#evaluator_arn}.
 
 ---
 
@@ -4468,7 +4470,7 @@ public string Peft { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#peft SagemakerTrainingJob#peft}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#peft | SagemakerTrainingJob#peft}.
 
 ---
 
@@ -4488,7 +4490,7 @@ new SagemakerTrainingJobSessionChainingConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobSessionChainingConfig.property.enableSessionTagChaining">EnableSessionTagChaining</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_session_tag_chaining SagemakerTrainingJob#enable_session_tag_chaining}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobSessionChainingConfig.property.enableSessionTagChaining">EnableSessionTagChaining</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_session_tag_chaining \| SagemakerTrainingJob#enable_session_tag_chaining}. |
 
 ---
 
@@ -4500,7 +4502,7 @@ public bool|IResolvable EnableSessionTagChaining { get; set; }
 
 - *Type:* bool|Io.Cdktn.IResolvable
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_session_tag_chaining SagemakerTrainingJob#enable_session_tag_chaining}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#enable_session_tag_chaining | SagemakerTrainingJob#enable_session_tag_chaining}.
 
 ---
 
@@ -4522,9 +4524,9 @@ new SagemakerTrainingJobStoppingCondition {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobStoppingCondition.property.maxPendingTimeInSeconds">MaxPendingTimeInSeconds</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#max_pending_time_in_seconds SagemakerTrainingJob#max_pending_time_in_seconds}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobStoppingCondition.property.maxRuntimeInSeconds">MaxRuntimeInSeconds</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#max_runtime_in_seconds SagemakerTrainingJob#max_runtime_in_seconds}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobStoppingCondition.property.maxWaitTimeInSeconds">MaxWaitTimeInSeconds</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#max_wait_time_in_seconds SagemakerTrainingJob#max_wait_time_in_seconds}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobStoppingCondition.property.maxPendingTimeInSeconds">MaxPendingTimeInSeconds</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#max_pending_time_in_seconds \| SagemakerTrainingJob#max_pending_time_in_seconds}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobStoppingCondition.property.maxRuntimeInSeconds">MaxRuntimeInSeconds</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#max_runtime_in_seconds \| SagemakerTrainingJob#max_runtime_in_seconds}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobStoppingCondition.property.maxWaitTimeInSeconds">MaxWaitTimeInSeconds</a></code> | <code>double</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#max_wait_time_in_seconds \| SagemakerTrainingJob#max_wait_time_in_seconds}. |
 
 ---
 
@@ -4536,7 +4538,7 @@ public double MaxPendingTimeInSeconds { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#max_pending_time_in_seconds SagemakerTrainingJob#max_pending_time_in_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#max_pending_time_in_seconds | SagemakerTrainingJob#max_pending_time_in_seconds}.
 
 ---
 
@@ -4548,7 +4550,7 @@ public double MaxRuntimeInSeconds { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#max_runtime_in_seconds SagemakerTrainingJob#max_runtime_in_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#max_runtime_in_seconds | SagemakerTrainingJob#max_runtime_in_seconds}.
 
 ---
 
@@ -4560,7 +4562,7 @@ public double MaxWaitTimeInSeconds { get; set; }
 
 - *Type:* double
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#max_wait_time_in_seconds SagemakerTrainingJob#max_wait_time_in_seconds}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#max_wait_time_in_seconds | SagemakerTrainingJob#max_wait_time_in_seconds}.
 
 ---
 
@@ -4581,8 +4583,8 @@ new SagemakerTrainingJobTensorBoardOutputConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobTensorBoardOutputConfig.property.s3OutputPath">S3OutputPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path SagemakerTrainingJob#s3_output_path}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobTensorBoardOutputConfig.property.localPath">LocalPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#local_path SagemakerTrainingJob#local_path}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobTensorBoardOutputConfig.property.s3OutputPath">S3OutputPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path \| SagemakerTrainingJob#s3_output_path}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobTensorBoardOutputConfig.property.localPath">LocalPath</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#local_path \| SagemakerTrainingJob#local_path}. |
 
 ---
 
@@ -4594,7 +4596,7 @@ public string S3OutputPath { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path SagemakerTrainingJob#s3_output_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#s3_output_path | SagemakerTrainingJob#s3_output_path}.
 
 ---
 
@@ -4606,7 +4608,7 @@ public string LocalPath { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#local_path SagemakerTrainingJob#local_path}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#local_path | SagemakerTrainingJob#local_path}.
 
 ---
 
@@ -4644,7 +4646,7 @@ public string Create { get; set; }
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#create SagemakerTrainingJob#create}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#create | SagemakerTrainingJob#create}
 
 ---
 
@@ -4658,7 +4660,7 @@ public string Delete { get; set; }
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours). Setting a timeout for a Delete operation is only applicable if changes are saved into state before the destroy operation occurs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#delete SagemakerTrainingJob#delete}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#delete | SagemakerTrainingJob#delete}
 
 ---
 
@@ -4672,7 +4674,7 @@ public string Update { get; set; }
 
 A string that can be [parsed as a duration](https://pkg.go.dev/time#ParseDuration) consisting of numbers and unit suffixes, such as "30s" or "2h45m". Valid time units are "s" (seconds), "m" (minutes), "h" (hours).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#update SagemakerTrainingJob#update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#update | SagemakerTrainingJob#update}
 
 ---
 
@@ -4693,8 +4695,8 @@ new SagemakerTrainingJobVpcConfig {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobVpcConfig.property.securityGroupIds">SecurityGroupIds</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#security_group_ids SagemakerTrainingJob#security_group_ids}. |
-| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobVpcConfig.property.subnets">Subnets</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#subnets SagemakerTrainingJob#subnets}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobVpcConfig.property.securityGroupIds">SecurityGroupIds</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#security_group_ids \| SagemakerTrainingJob#security_group_ids}. |
+| <code><a href="#@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobVpcConfig.property.subnets">Subnets</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#subnets \| SagemakerTrainingJob#subnets}. |
 
 ---
 
@@ -4706,7 +4708,7 @@ public string[] SecurityGroupIds { get; set; }
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#security_group_ids SagemakerTrainingJob#security_group_ids}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#security_group_ids | SagemakerTrainingJob#security_group_ids}.
 
 ---
 
@@ -4718,13 +4720,15 @@ public string[] Subnets { get; set; }
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#subnets SagemakerTrainingJob#subnets}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/resources/sagemaker_training_job#subnets | SagemakerTrainingJob#subnets}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SagemakerTrainingJobAlgorithmSpecificationList <a name="SagemakerTrainingJobAlgorithmSpecificationList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationList.Initializer"></a>
 
@@ -4886,6 +4890,8 @@ public IResolvable|SagemakerTrainingJobAlgorithmSpecification[] InternalValue { 
 
 ### SagemakerTrainingJobAlgorithmSpecificationMetricDefinitionsList <a name="SagemakerTrainingJobAlgorithmSpecificationMetricDefinitionsList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationMetricDefinitionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationMetricDefinitionsList.Initializer"></a>
 
 ```csharp
@@ -5045,6 +5051,8 @@ public IResolvable|SagemakerTrainingJobAlgorithmSpecificationMetricDefinitions[]
 
 
 ### SagemakerTrainingJobAlgorithmSpecificationMetricDefinitionsOutputReference <a name="SagemakerTrainingJobAlgorithmSpecificationMetricDefinitionsOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationMetricDefinitionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationMetricDefinitionsOutputReference.Initializer"></a>
 
@@ -5356,6 +5364,8 @@ public IResolvable|SagemakerTrainingJobAlgorithmSpecificationMetricDefinitions I
 
 
 ### SagemakerTrainingJobAlgorithmSpecificationOutputReference <a name="SagemakerTrainingJobAlgorithmSpecificationOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationOutputReference.Initializer"></a>
 
@@ -5882,6 +5892,8 @@ public IResolvable|SagemakerTrainingJobAlgorithmSpecification InternalValue { ge
 
 ### SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfigList <a name="SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfigList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfigList.Initializer"></a>
 
 ```csharp
@@ -6041,6 +6053,8 @@ public IResolvable|SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfig
 
 
 ### SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfigOutputReference <a name="SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfigOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfigOutputReference.Initializer"></a>
 
@@ -6380,6 +6394,8 @@ public IResolvable|SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfig
 
 ### SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfigTrainingRepositoryAuthConfigList <a name="SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfigTrainingRepositoryAuthConfigList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfigTrainingRepositoryAuthConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfigTrainingRepositoryAuthConfigList.Initializer"></a>
 
 ```csharp
@@ -6539,6 +6555,8 @@ public IResolvable|SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfig
 
 
 ### SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfigTrainingRepositoryAuthConfigOutputReference <a name="SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfigTrainingRepositoryAuthConfigOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfigTrainingRepositoryAuthConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfigTrainingRepositoryAuthConfigOutputReference.Initializer"></a>
 
@@ -6836,6 +6854,8 @@ public IResolvable|SagemakerTrainingJobAlgorithmSpecificationTrainingImageConfig
 
 ### SagemakerTrainingJobCheckpointConfigList <a name="SagemakerTrainingJobCheckpointConfigList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobCheckpointConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobCheckpointConfigList.Initializer"></a>
 
 ```csharp
@@ -6995,6 +7015,8 @@ public IResolvable|SagemakerTrainingJobCheckpointConfig[] InternalValue { get; }
 
 
 ### SagemakerTrainingJobCheckpointConfigOutputReference <a name="SagemakerTrainingJobCheckpointConfigOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobCheckpointConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobCheckpointConfigOutputReference.Initializer"></a>
 
@@ -7314,6 +7336,8 @@ public IResolvable|SagemakerTrainingJobCheckpointConfig InternalValue { get; }
 
 ### SagemakerTrainingJobDebugHookConfigCollectionConfigurationsList <a name="SagemakerTrainingJobDebugHookConfigCollectionConfigurationsList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugHookConfigCollectionConfigurationsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugHookConfigCollectionConfigurationsList.Initializer"></a>
 
 ```csharp
@@ -7473,6 +7497,8 @@ public IResolvable|SagemakerTrainingJobDebugHookConfigCollectionConfigurations[]
 
 
 ### SagemakerTrainingJobDebugHookConfigCollectionConfigurationsOutputReference <a name="SagemakerTrainingJobDebugHookConfigCollectionConfigurationsOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugHookConfigCollectionConfigurationsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugHookConfigCollectionConfigurationsOutputReference.Initializer"></a>
 
@@ -7799,6 +7825,8 @@ public IResolvable|SagemakerTrainingJobDebugHookConfigCollectionConfigurations I
 
 ### SagemakerTrainingJobDebugHookConfigList <a name="SagemakerTrainingJobDebugHookConfigList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugHookConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugHookConfigList.Initializer"></a>
 
 ```csharp
@@ -7958,6 +7986,8 @@ public IResolvable|SagemakerTrainingJobDebugHookConfig[] InternalValue { get; }
 
 
 ### SagemakerTrainingJobDebugHookConfigOutputReference <a name="SagemakerTrainingJobDebugHookConfigOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugHookConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugHookConfigOutputReference.Initializer"></a>
 
@@ -8348,6 +8378,8 @@ public IResolvable|SagemakerTrainingJobDebugHookConfig InternalValue { get; }
 
 ### SagemakerTrainingJobDebugRuleConfigurationsList <a name="SagemakerTrainingJobDebugRuleConfigurationsList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugRuleConfigurationsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugRuleConfigurationsList.Initializer"></a>
 
 ```csharp
@@ -8507,6 +8539,8 @@ public IResolvable|SagemakerTrainingJobDebugRuleConfigurations[] InternalValue {
 
 
 ### SagemakerTrainingJobDebugRuleConfigurationsOutputReference <a name="SagemakerTrainingJobDebugRuleConfigurationsOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugRuleConfigurationsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobDebugRuleConfigurationsOutputReference.Initializer"></a>
 
@@ -8964,6 +8998,8 @@ public IResolvable|SagemakerTrainingJobDebugRuleConfigurations InternalValue { g
 
 ### SagemakerTrainingJobExperimentConfigList <a name="SagemakerTrainingJobExperimentConfigList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobExperimentConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobExperimentConfigList.Initializer"></a>
 
 ```csharp
@@ -9123,6 +9159,8 @@ public IResolvable|SagemakerTrainingJobExperimentConfig[] InternalValue { get; }
 
 
 ### SagemakerTrainingJobExperimentConfigOutputReference <a name="SagemakerTrainingJobExperimentConfigOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobExperimentConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobExperimentConfigOutputReference.Initializer"></a>
 
@@ -9507,6 +9545,8 @@ public IResolvable|SagemakerTrainingJobExperimentConfig InternalValue { get; }
 
 ### SagemakerTrainingJobInfraCheckConfigList <a name="SagemakerTrainingJobInfraCheckConfigList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInfraCheckConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInfraCheckConfigList.Initializer"></a>
 
 ```csharp
@@ -9666,6 +9706,8 @@ public IResolvable|SagemakerTrainingJobInfraCheckConfig[] InternalValue { get; }
 
 
 ### SagemakerTrainingJobInfraCheckConfigOutputReference <a name="SagemakerTrainingJobInfraCheckConfigOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInfraCheckConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInfraCheckConfigOutputReference.Initializer"></a>
 
@@ -9963,6 +10005,8 @@ public IResolvable|SagemakerTrainingJobInfraCheckConfig InternalValue { get; }
 
 ### SagemakerTrainingJobInputDataConfigDataSourceFileSystemDataSourceList <a name="SagemakerTrainingJobInputDataConfigDataSourceFileSystemDataSourceList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceFileSystemDataSourceList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceFileSystemDataSourceList.Initializer"></a>
 
 ```csharp
@@ -10122,6 +10166,8 @@ public IResolvable|SagemakerTrainingJobInputDataConfigDataSourceFileSystemDataSo
 
 
 ### SagemakerTrainingJobInputDataConfigDataSourceFileSystemDataSourceOutputReference <a name="SagemakerTrainingJobInputDataConfigDataSourceFileSystemDataSourceOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceFileSystemDataSourceOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceFileSystemDataSourceOutputReference.Initializer"></a>
 
@@ -10478,6 +10524,8 @@ public IResolvable|SagemakerTrainingJobInputDataConfigDataSourceFileSystemDataSo
 
 ### SagemakerTrainingJobInputDataConfigDataSourceList <a name="SagemakerTrainingJobInputDataConfigDataSourceList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceList.Initializer"></a>
 
 ```csharp
@@ -10637,6 +10685,8 @@ public IResolvable|SagemakerTrainingJobInputDataConfigDataSource[] InternalValue
 
 
 ### SagemakerTrainingJobInputDataConfigDataSourceOutputReference <a name="SagemakerTrainingJobInputDataConfigDataSourceOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceOutputReference.Initializer"></a>
 
@@ -10989,6 +11039,8 @@ public IResolvable|SagemakerTrainingJobInputDataConfigDataSource InternalValue {
 
 ### SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceHubAccessConfigList <a name="SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceHubAccessConfigList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceHubAccessConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceHubAccessConfigList.Initializer"></a>
 
 ```csharp
@@ -11148,6 +11200,8 @@ public IResolvable|SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceHubA
 
 
 ### SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceHubAccessConfigOutputReference <a name="SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceHubAccessConfigOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceHubAccessConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceHubAccessConfigOutputReference.Initializer"></a>
 
@@ -11438,6 +11492,8 @@ public IResolvable|SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceHubA
 
 ### SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceList <a name="SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceList.Initializer"></a>
 
 ```csharp
@@ -11598,6 +11654,8 @@ public IResolvable|SagemakerTrainingJobInputDataConfigDataSourceS3DataSource[] I
 
 ### SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceModelAccessConfigList <a name="SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceModelAccessConfigList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceModelAccessConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceModelAccessConfigList.Initializer"></a>
 
 ```csharp
@@ -11757,6 +11815,8 @@ public IResolvable|SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceMode
 
 
 ### SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceModelAccessConfigOutputReference <a name="SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceModelAccessConfigOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceModelAccessConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceModelAccessConfigOutputReference.Initializer"></a>
 
@@ -12046,6 +12106,8 @@ public IResolvable|SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceMode
 
 
 ### SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceOutputReference <a name="SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigDataSourceS3DataSourceOutputReference.Initializer"></a>
 
@@ -12529,6 +12591,8 @@ public IResolvable|SagemakerTrainingJobInputDataConfigDataSourceS3DataSource Int
 
 ### SagemakerTrainingJobInputDataConfigList <a name="SagemakerTrainingJobInputDataConfigList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigList.Initializer"></a>
 
 ```csharp
@@ -12688,6 +12752,8 @@ public IResolvable|SagemakerTrainingJobInputDataConfig[] InternalValue { get; }
 
 
 ### SagemakerTrainingJobInputDataConfigOutputReference <a name="SagemakerTrainingJobInputDataConfigOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigOutputReference.Initializer"></a>
 
@@ -13178,6 +13244,8 @@ public IResolvable|SagemakerTrainingJobInputDataConfig InternalValue { get; }
 
 ### SagemakerTrainingJobInputDataConfigShuffleConfigList <a name="SagemakerTrainingJobInputDataConfigShuffleConfigList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigShuffleConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigShuffleConfigList.Initializer"></a>
 
 ```csharp
@@ -13337,6 +13405,8 @@ public IResolvable|SagemakerTrainingJobInputDataConfigShuffleConfig[] InternalVa
 
 
 ### SagemakerTrainingJobInputDataConfigShuffleConfigOutputReference <a name="SagemakerTrainingJobInputDataConfigShuffleConfigOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigShuffleConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobInputDataConfigShuffleConfigOutputReference.Initializer"></a>
 
@@ -13634,6 +13704,8 @@ public IResolvable|SagemakerTrainingJobInputDataConfigShuffleConfig InternalValu
 
 ### SagemakerTrainingJobMlflowConfigList <a name="SagemakerTrainingJobMlflowConfigList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobMlflowConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobMlflowConfigList.Initializer"></a>
 
 ```csharp
@@ -13793,6 +13865,8 @@ public IResolvable|SagemakerTrainingJobMlflowConfig[] InternalValue { get; }
 
 
 ### SagemakerTrainingJobMlflowConfigOutputReference <a name="SagemakerTrainingJobMlflowConfigOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobMlflowConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobMlflowConfigOutputReference.Initializer"></a>
 
@@ -14141,6 +14215,8 @@ public IResolvable|SagemakerTrainingJobMlflowConfig InternalValue { get; }
 
 ### SagemakerTrainingJobModelPackageConfigList <a name="SagemakerTrainingJobModelPackageConfigList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobModelPackageConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobModelPackageConfigList.Initializer"></a>
 
 ```csharp
@@ -14300,6 +14376,8 @@ public IResolvable|SagemakerTrainingJobModelPackageConfig[] InternalValue { get;
 
 
 ### SagemakerTrainingJobModelPackageConfigOutputReference <a name="SagemakerTrainingJobModelPackageConfigOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobModelPackageConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobModelPackageConfigOutputReference.Initializer"></a>
 
@@ -14619,6 +14697,8 @@ public IResolvable|SagemakerTrainingJobModelPackageConfig InternalValue { get; }
 
 ### SagemakerTrainingJobOutputDataConfigList <a name="SagemakerTrainingJobOutputDataConfigList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobOutputDataConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobOutputDataConfigList.Initializer"></a>
 
 ```csharp
@@ -14778,6 +14858,8 @@ public IResolvable|SagemakerTrainingJobOutputDataConfig[] InternalValue { get; }
 
 
 ### SagemakerTrainingJobOutputDataConfigOutputReference <a name="SagemakerTrainingJobOutputDataConfigOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobOutputDataConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobOutputDataConfigOutputReference.Initializer"></a>
 
@@ -15126,6 +15208,8 @@ public IResolvable|SagemakerTrainingJobOutputDataConfig InternalValue { get; }
 
 ### SagemakerTrainingJobProfilerConfigList <a name="SagemakerTrainingJobProfilerConfigList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerConfigList.Initializer"></a>
 
 ```csharp
@@ -15285,6 +15369,8 @@ public IResolvable|SagemakerTrainingJobProfilerConfig[] InternalValue { get; }
 
 
 ### SagemakerTrainingJobProfilerConfigOutputReference <a name="SagemakerTrainingJobProfilerConfigOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobProfilerConfigOutputReference.Initializer"></a>
 
@@ -15669,6 +15755,8 @@ public IResolvable|SagemakerTrainingJobProfilerConfig InternalValue { get; }
 
 ### SagemakerTrainingJobRemoteDebugConfigList <a name="SagemakerTrainingJobRemoteDebugConfigList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobRemoteDebugConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobRemoteDebugConfigList.Initializer"></a>
 
 ```csharp
@@ -15828,6 +15916,8 @@ public IResolvable|SagemakerTrainingJobRemoteDebugConfig[] InternalValue { get; 
 
 
 ### SagemakerTrainingJobRemoteDebugConfigOutputReference <a name="SagemakerTrainingJobRemoteDebugConfigOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobRemoteDebugConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobRemoteDebugConfigOutputReference.Initializer"></a>
 
@@ -16125,6 +16215,8 @@ public IResolvable|SagemakerTrainingJobRemoteDebugConfig InternalValue { get; }
 
 ### SagemakerTrainingJobResourceConfigInstanceGroupsList <a name="SagemakerTrainingJobResourceConfigInstanceGroupsList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstanceGroupsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstanceGroupsList.Initializer"></a>
 
 ```csharp
@@ -16284,6 +16376,8 @@ public IResolvable|SagemakerTrainingJobResourceConfigInstanceGroups[] InternalVa
 
 
 ### SagemakerTrainingJobResourceConfigInstanceGroupsOutputReference <a name="SagemakerTrainingJobResourceConfigInstanceGroupsOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstanceGroupsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstanceGroupsOutputReference.Initializer"></a>
 
@@ -16639,6 +16733,8 @@ public IResolvable|SagemakerTrainingJobResourceConfigInstanceGroups InternalValu
 
 ### SagemakerTrainingJobResourceConfigInstancePlacementConfigList <a name="SagemakerTrainingJobResourceConfigInstancePlacementConfigList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstancePlacementConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstancePlacementConfigList.Initializer"></a>
 
 ```csharp
@@ -16798,6 +16894,8 @@ public IResolvable|SagemakerTrainingJobResourceConfigInstancePlacementConfig[] I
 
 
 ### SagemakerTrainingJobResourceConfigInstancePlacementConfigOutputReference <a name="SagemakerTrainingJobResourceConfigInstancePlacementConfigOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstancePlacementConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstancePlacementConfigOutputReference.Initializer"></a>
 
@@ -17137,6 +17235,8 @@ public IResolvable|SagemakerTrainingJobResourceConfigInstancePlacementConfig Int
 
 ### SagemakerTrainingJobResourceConfigInstancePlacementConfigPlacementSpecificationsList <a name="SagemakerTrainingJobResourceConfigInstancePlacementConfigPlacementSpecificationsList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstancePlacementConfigPlacementSpecificationsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstancePlacementConfigPlacementSpecificationsList.Initializer"></a>
 
 ```csharp
@@ -17296,6 +17396,8 @@ public IResolvable|SagemakerTrainingJobResourceConfigInstancePlacementConfigPlac
 
 
 ### SagemakerTrainingJobResourceConfigInstancePlacementConfigPlacementSpecificationsOutputReference <a name="SagemakerTrainingJobResourceConfigInstancePlacementConfigPlacementSpecificationsOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstancePlacementConfigPlacementSpecificationsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigInstancePlacementConfigPlacementSpecificationsOutputReference.Initializer"></a>
 
@@ -17622,6 +17724,8 @@ public IResolvable|SagemakerTrainingJobResourceConfigInstancePlacementConfigPlac
 
 ### SagemakerTrainingJobResourceConfigList <a name="SagemakerTrainingJobResourceConfigList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigList.Initializer"></a>
 
 ```csharp
@@ -17781,6 +17885,8 @@ public IResolvable|SagemakerTrainingJobResourceConfig[] InternalValue { get; }
 
 
 ### SagemakerTrainingJobResourceConfigOutputReference <a name="SagemakerTrainingJobResourceConfigOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobResourceConfigOutputReference.Initializer"></a>
 
@@ -18307,6 +18413,8 @@ public IResolvable|SagemakerTrainingJobResourceConfig InternalValue { get; }
 
 ### SagemakerTrainingJobRetryStrategyList <a name="SagemakerTrainingJobRetryStrategyList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobRetryStrategyList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobRetryStrategyList.Initializer"></a>
 
 ```csharp
@@ -18466,6 +18574,8 @@ public IResolvable|SagemakerTrainingJobRetryStrategy[] InternalValue { get; }
 
 
 ### SagemakerTrainingJobRetryStrategyOutputReference <a name="SagemakerTrainingJobRetryStrategyOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobRetryStrategyOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobRetryStrategyOutputReference.Initializer"></a>
 
@@ -18756,6 +18866,8 @@ public IResolvable|SagemakerTrainingJobRetryStrategy InternalValue { get; }
 
 ### SagemakerTrainingJobServerlessJobConfigList <a name="SagemakerTrainingJobServerlessJobConfigList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobServerlessJobConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobServerlessJobConfigList.Initializer"></a>
 
 ```csharp
@@ -18915,6 +19027,8 @@ public IResolvable|SagemakerTrainingJobServerlessJobConfig[] InternalValue { get
 
 
 ### SagemakerTrainingJobServerlessJobConfigOutputReference <a name="SagemakerTrainingJobServerlessJobConfigOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobServerlessJobConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobServerlessJobConfigOutputReference.Initializer"></a>
 
@@ -19372,6 +19486,8 @@ public IResolvable|SagemakerTrainingJobServerlessJobConfig InternalValue { get; 
 
 ### SagemakerTrainingJobSessionChainingConfigList <a name="SagemakerTrainingJobSessionChainingConfigList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobSessionChainingConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobSessionChainingConfigList.Initializer"></a>
 
 ```csharp
@@ -19531,6 +19647,8 @@ public IResolvable|SagemakerTrainingJobSessionChainingConfig[] InternalValue { g
 
 
 ### SagemakerTrainingJobSessionChainingConfigOutputReference <a name="SagemakerTrainingJobSessionChainingConfigOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobSessionChainingConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobSessionChainingConfigOutputReference.Initializer"></a>
 
@@ -19828,6 +19946,8 @@ public IResolvable|SagemakerTrainingJobSessionChainingConfig InternalValue { get
 
 ### SagemakerTrainingJobStoppingConditionList <a name="SagemakerTrainingJobStoppingConditionList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobStoppingConditionList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobStoppingConditionList.Initializer"></a>
 
 ```csharp
@@ -19987,6 +20107,8 @@ public IResolvable|SagemakerTrainingJobStoppingCondition[] InternalValue { get; 
 
 
 ### SagemakerTrainingJobStoppingConditionOutputReference <a name="SagemakerTrainingJobStoppingConditionOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobStoppingConditionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobStoppingConditionOutputReference.Initializer"></a>
 
@@ -20342,6 +20464,8 @@ public IResolvable|SagemakerTrainingJobStoppingCondition InternalValue { get; }
 
 ### SagemakerTrainingJobTensorBoardOutputConfigList <a name="SagemakerTrainingJobTensorBoardOutputConfigList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobTensorBoardOutputConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobTensorBoardOutputConfigList.Initializer"></a>
 
 ```csharp
@@ -20501,6 +20625,8 @@ public IResolvable|SagemakerTrainingJobTensorBoardOutputConfig[] InternalValue {
 
 
 ### SagemakerTrainingJobTensorBoardOutputConfigOutputReference <a name="SagemakerTrainingJobTensorBoardOutputConfigOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobTensorBoardOutputConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobTensorBoardOutputConfigOutputReference.Initializer"></a>
 
@@ -20819,6 +20945,8 @@ public IResolvable|SagemakerTrainingJobTensorBoardOutputConfig InternalValue { g
 
 
 ### SagemakerTrainingJobTimeoutsOutputReference <a name="SagemakerTrainingJobTimeoutsOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobTimeoutsOutputReference.Initializer"></a>
 
@@ -21156,6 +21284,8 @@ public IResolvable|SagemakerTrainingJobTimeouts InternalValue { get; }
 
 ### SagemakerTrainingJobVpcConfigList <a name="SagemakerTrainingJobVpcConfigList" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobVpcConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobVpcConfigList.Initializer"></a>
 
 ```csharp
@@ -21315,6 +21445,8 @@ public IResolvable|SagemakerTrainingJobVpcConfig[] InternalValue { get; }
 
 
 ### SagemakerTrainingJobVpcConfigOutputReference <a name="SagemakerTrainingJobVpcConfigOutputReference" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobVpcConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.sagemakerTrainingJob.SagemakerTrainingJobVpcConfigOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### DataAwsTimestreaminfluxdbDbBackups <a name="DataAwsTimestreaminfluxdbDbBackups" id="@cdktn/provider-aws.dataAwsTimestreaminfluxdbDbBackups.DataAwsTimestreaminfluxdbDbBackups"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/timestreaminfluxdb_db_backups aws_timestreaminfluxdb_db_backups}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/timestreaminfluxdb_db_backups | aws_timestreaminfluxdb_db_backups}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsTimestreaminfluxdbDbBackups.DataAwsTimestreaminfluxdbDbBackups.Initializer"></a>
 
@@ -436,7 +438,7 @@ The construct id used in the generated config for the DataAwsTimestreaminfluxdbD
 
 The id of the existing DataAwsTimestreaminfluxdbDbBackups that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/timestreaminfluxdb_db_backups#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/timestreaminfluxdb_db_backups#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -783,7 +785,7 @@ The id of the DB instance or DB cluster to list backups for.
 
 If omitted, all backups in the account and Region are returned.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/timestreaminfluxdb_db_backups#db_resource_id DataAwsTimestreaminfluxdbDbBackups#db_resource_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/timestreaminfluxdb_db_backups#db_resource_id | DataAwsTimestreaminfluxdbDbBackups#db_resource_id}
 
 ---
 
@@ -797,13 +799,15 @@ public readonly region: string;
 
 Region where this resource will be [managed](https://docs.aws.amazon.com/general/latest/gr/rande.html#regional-endpoints). Defaults to the Region set in the [provider configuration](https://registry.terraform.io/providers/hashicorp/aws/latest/docs#aws-configuration-reference).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/timestreaminfluxdb_db_backups#region DataAwsTimestreaminfluxdbDbBackups#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/aws/6.75.0/docs/data-sources/timestreaminfluxdb_db_backups#region | DataAwsTimestreaminfluxdbDbBackups#region}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataAwsTimestreaminfluxdbDbBackupsBackupsList <a name="DataAwsTimestreaminfluxdbDbBackupsBackupsList" id="@cdktn/provider-aws.dataAwsTimestreaminfluxdbDbBackups.DataAwsTimestreaminfluxdbDbBackupsBackupsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsTimestreaminfluxdbDbBackups.DataAwsTimestreaminfluxdbDbBackupsBackupsList.Initializer"></a>
 
@@ -953,6 +957,8 @@ public readonly fqn: string;
 
 
 ### DataAwsTimestreaminfluxdbDbBackupsBackupsOutputReference <a name="DataAwsTimestreaminfluxdbDbBackupsBackupsOutputReference" id="@cdktn/provider-aws.dataAwsTimestreaminfluxdbDbBackups.DataAwsTimestreaminfluxdbDbBackupsBackupsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-aws.dataAwsTimestreaminfluxdbDbBackups.DataAwsTimestreaminfluxdbDbBackupsBackupsOutputReference.Initializer"></a>
 
