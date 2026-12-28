@@ -14,8 +14,9 @@ const { GROUP_NAME, MAPPING_FILE, loadMapping, resolve } = require("./go-module-
 const MAX_MODULE_BYTES =
   Number.parseInt(process.env.SPLIT_GO_MODULES_MAX_BYTES || "", 10) || 524288000;
 
+// jsii emits "{@link url text}" up to at least 5.9.57 and "{@link url | text}" by 5.9.67.
 const DOC_LINK =
-  /Represents a \{@link https:\/\/registry\.terraform\.io\/providers\/[^\s/]+\/[^\s/]+\/[^\s/]+\/docs\/[a-z-]+\/\S+ ([a-z0-9_]+)\}/;
+  /Represents a \{@link https:\/\/registry\.terraform\.io\/providers\/[^\s/]+\/[^\s/]+\/[^\s/]+\/docs\/[a-z-]+\/\S+ (?:\| )?([a-z0-9_]+)\}/;
 const BASE_ONLY = new Set(["jsii", "internal"]);
 
 function fail(msg) {
